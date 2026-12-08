@@ -330,7 +330,7 @@ fun UnitsScreen(settings: Settings, update: ((Settings) -> Settings) -> Unit, on
                     if (it == TempUnit.C) "°C" else "°F"
                 }) { v -> update { it.copy(tempUnit = v) } }
                 SettingsChoice(stringResource(R.string.s_units_wind), Icons.Rounded.Air, MaterialShapes.Cookie6Sided, 1, n, WindUnit.entries, settings.windUnit, {
-                    when (it) { WindUnit.KMH -> "km/h"; WindUnit.MS -> "m/s"; WindUnit.MPH -> "mph"; WindUnit.KN -> "kn" }
+                    when (it) { WindUnit.KMH -> "km/h"; WindUnit.MS -> "m/s"; WindUnit.MPH -> "mph"; WindUnit.KN -> "kn"; WindUnit.BFT -> "Bft" }
                 }) { v -> update { it.copy(windUnit = v) } }
                 SettingsChoice(stringResource(R.string.s_units_precip), Icons.Rounded.WaterDrop, MaterialShapes.Cookie7Sided, 2, n, PrecipUnit.entries, settings.precipUnit, {
                     if (it == PrecipUnit.MM) "mm" else "in"

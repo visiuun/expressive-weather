@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Map screen: weather layer names. *_title is the full name shown in the panel header and as
+         accessibility label; *_short is the compact label on the selected layer button in the bottom toolbar. -->
+    <string name="map_layer_none_title">地図</string>
+    <string name="map_layer_none_short">地図</string>
+    <string name="map_layer_radar_title">雨雲レーダー</string>
+    <string name="map_layer_radar_short">レーダー</string>
+    <string name="map_layer_temperature_title">気温</string>
+    <string name="map_layer_temperature_short">気温</string>
+    <string name="map_layer_wind_title">風</string>
+    <string name="map_layer_wind_short">風</string>
+    <string name="map_layer_clouds_title">雲量</string>
+    <string name="map_layer_clouds_short">雲</string>
+    <string name="map_layer_pressure_title">気圧</string>
+    <string name="map_layer_pressure_short">気圧</string>
+    <string name="map_layer_precipitation_title">降水量</string>
+    <string name="map_layer_precipitation_short">降水</string>
+    <string name="map_layer_storms_title">熱帯低気圧・台風</string>
+    <string name="map_layer_storms_short">台風</string>
+
+    <!-- Map screen: error pill shown when a layer fails to download, with a Retry button. -->
+    <string name="map_error_radar">レーダーを読み込めませんでした</string>
+    <string name="map_error_forecast">予報マップを読み込めませんでした</string>
+    <string name="map_error_storms">熱帯低気圧の情報を読み込めませんでした</string>
+    <string name="map_error_generic">地図データを読み込めませんでした</string>
+    <string name="map_retry">再試行</string>
+
+    <!-- Map timeline labels, relative to now. %1$s is a sign character (+ or −), %2$d/%3$d are numbers.
+         Keep these very short (they sit under a slider). -->
+    <string name="map_now">現在</string>
+    <string name="map_rel_minutes">%1$s%2$d分</string>
+    <string name="map_rel_hours">%1$s%2$d時間</string>
+    <string name="map_rel_hours_minutes">%1$s%2$d時間%3$d分</string>
+    <!-- Forecast hour: %1$s = day name (e.g. Today, Tue), %2$s = time of day -->
+    <string name="map_day_time">%1$s %2$s</string>
+    <!-- Radar timeline: %1$s = time of a nowcast (future) radar frame -->
+    <string name="map_radar_forecast_time">予報 · %1$s</string>
+
+    <!-- Map top panel subtitle. %1$s = relative time (e.g. Now, −30 min), %2$s = clock time. RainViewer / Open-Meteo are brand names. -->
+    <string name="map_sub_radar">%1$s · %2$s · RainViewer</string>
+    <string name="map_sub_radar_empty">現在利用できるレーダー画像はありません</string>
+    <!-- %1$s = relative hour (e.g. +3h), %2$s = day and time -->
+    <string name="map_sub_model">%1$s · %2$s · Open-Meteo</string>
+    <plurals name="map_sub_storms_active">
+        <item quantity="other">%1$d 個が発生中 · NOAA NHC</item>
+    </plurals>
+    <string name="map_loading">読み込み中…</string>
+    <string name="map_no_storms">現在、発生中の熱帯低気圧はありません</string>
+
+    <!-- Map legend under the radar layer: precipitation intensity (light rain, moderate rain, heavy rain) -->
+    <string name="map_legend_radar_light">弱い</string>
+    <string name="map_legend_radar_moderate">並</string>
+    <string name="map_legend_radar_heavy">強い</string>
+    <!-- Map legend under the cloud cover layer: clear sky, partly cloudy, overcast -->
+    <string name="map_legend_cloud_clear">快晴</string>
+    <string name="map_legend_cloud_partly">晴れ時々曇り</string>
+    <string name="map_legend_cloud_overcast">曇り</string>
+    <!-- Map legend precipitation rate: %1$s = amount with unit (e.g. 25 mm), "per hour" -->
+    <string name="map_legend_per_hour">%1$s/h</string>
+
+    <!-- Map controls (accessibility labels) -->
+    <string name="map_cd_sources">地図データの提供元</string>
+    <string name="map_cd_recenter">選択中の場所を中心に表示</string>
+    <string name="map_cd_play">再生</string>
+    <string name="map_cd_pause">一時停止</string>
+    <string name="map_cd_back_to_now">現在に戻る</string>
+
+    <!-- Map data sources sheet. Service and licence names (OpenStreetMap, CARTO, ODbL, CC BY 4.0...) stay untranslated. -->
+    <string name="map_sources_title">地図データ</string>
+    <string name="map_sources_body">タイルと気象データは以下のサービスから直接取得されます。アカウントや API キーは不要で、表示中の地図の範囲以外にあなたに関する情報が送信されることはありません。</string>
+    <!-- %1$s = what the service provides, %2$s = its licence -->
+    <string name="map_source_line">%1$s · %2$s</string>
+    <string name="map_source_osm_what">地図データと標準の地図タイル</string>
+    <!-- Positron and Dark Matter are CARTO product names -->
+    <string name="map_source_carto_what">Positron と Dark Matter のベースマップ</string>
+    <string name="map_source_rainviewer_what">レーダー画像</string>
+    <string name="map_source_rainviewer_license">RainViewer 無料 API</string>
+    <string name="map_source_openmeteo_what">気温、風、雲、気圧、降水量</string>
+    <string name="map_source_nhc_what">熱帯低気圧</string>
+    <string name="map_source_nhc_license">米国のパブリックドメイン</string>
+
+    <!-- Tropical cyclone classifications (NOAA National Hurricane Center) -->
+    <string name="map_storm_td">熱帯低気圧</string>
+    <string name="map_storm_std">亜熱帯低気圧</string>
+    <string name="map_storm_ts">熱帯暴風雨</string>
+    <string name="map_storm_sts">亜熱帯暴風雨</string>
+    <string name="map_storm_hu">ハリケーン</string>
+    <!-- %1$d = Saffir–Simpson category 1–5 -->
+    <string name="map_storm_hu_cat">ハリケーン · カテゴリー %1$d</string>
+    <string name="map_storm_ty">台風</string>
+    <!-- %1$d = Saffir–Simpson category 1–5 -->
+    <string name="map_storm_ty_cat">台風 · カテゴリー %1$d</string>
+    <string name="map_storm_ptc">温帯低気圧化</string>
+    <string name="map_storm_pc">熱帯低気圧の可能性</string>
+    <string name="map_storm_generic">熱帯低気圧</string>
+    <!-- Fallback name for a storm the NHC has not named -->
+    <string name="map_storm_unnamed">名称なし</string>
+
+    <!-- Storm marker on the map. Label: %1$s = storm name, %2$s = short category (e.g. Cat 3) or classification code -->
+    <string name="map_storm_marker">%1$s · %2$s</string>
+    <!-- Short Saffir–Simpson category on the storm marker, %1$d = 1–5 -->
+    <string name="map_storm_cat_short">Cat %1$d</string>
+    <!-- Accessibility label of a storm marker: %1$s = classification (e.g. Hurricane · Category 3), %2$s = storm name -->
+    <string name="map_storm_cd">%1$s %2$s</string>
+
+    <!-- Storm details sheet -->
+    <string name="map_storm_wind">最大風速</string>
+    <string name="map_storm_pressure">中心気圧</string>
+    <string name="map_storm_moving">進路</string>
+    <string name="map_storm_stationary">停滞または不明</string>
+    <!-- %1$s = compass direction (e.g. NW), %2$s = speed with unit -->
+    <string name="map_storm_moving_value">%1$s · %2$s</string>
+    <string name="map_storm_position">位置</string>
+    <string name="map_storm_updated">更新</string>
+    <string name="map_storm_advisory">NHC の注意報を読む</string>
+    <!-- Hemisphere letters in coordinates (e.g. 23.4°N, 71.2°W) -->
+    <string name="map_hemi_north">N</string>
+    <string name="map_hemi_south">S</string>
+    <string name="map_hemi_east">E</string>
+    <string name="map_hemi_west">W</string>
+
+</resources>

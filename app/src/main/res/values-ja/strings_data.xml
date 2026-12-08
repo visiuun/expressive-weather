@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App icon picker (Settings > App icon): names of the launcher icon variants -->
+    <string name="d_icon_black">ブラック</string>
+    <string name="d_icon_white">ホワイト</string>
+    <string name="d_icon_color">カラー</string>
+    <!-- Icon that changes with the current weather -->
+    <string name="d_icon_dynamic">ダイナミック</string>
+    <string name="d_icon_sunny">晴れ</string>
+    <string name="d_icon_clear_night">晴れの夜</string>
+    <string name="d_icon_partly">晴れ時々曇り</string>
+    <string name="d_icon_partly_night">曇りの夜</string>
+    <string name="d_icon_cloudy">曇り</string>
+    <string name="d_icon_foggy">霧</string>
+    <string name="d_icon_rainy">雨</string>
+    <string name="d_icon_snowy">雪</string>
+    <string name="d_icon_stormy">嵐</string>
+
+    <!-- Astronomy: solstices/equinoxes by calendar month (hemisphere-neutral) -->
+    <string name="d_astro_march_equinox">春分</string>
+    <string name="d_astro_june_solstice">夏至</string>
+    <string name="d_astro_september_equinox">秋分</string>
+    <string name="d_astro_december_solstice">冬至</string>
+    <!-- Astronomy: hemisphere-aware season event names -->
+    <string name="d_astro_spring_equinox">春分</string>
+    <string name="d_astro_summer_solstice">夏至</string>
+    <string name="d_astro_autumn_equinox">秋分</string>
+    <string name="d_astro_winter_solstice">冬至</string>
+    <!-- Moon phase names -->
+    <string name="d_moon_new">新月</string>
+    <string name="d_moon_waxing_crescent">三日月</string>
+    <string name="d_moon_first_quarter">上弦の月</string>
+    <string name="d_moon_waxing_gibbous">十三夜月</string>
+    <string name="d_moon_full">満月</string>
+    <string name="d_moon_waning_gibbous">寝待月</string>
+    <string name="d_moon_last_quarter">下弦の月</string>
+    <string name="d_moon_waning_crescent">有明月</string>
+
+    <!-- Forecast model picker (Settings > Forecast model). Model and organisation names are brand names and stay untranslated. -->
+    <string name="d_model_auto_name">自動（推奨）</string>
+    <!-- Region where the automatic model choice applies -->
+    <string name="d_model_auto_region">全世界</string>
+    <string name="d_model_auto_detail">現在地に最適な高解像度の各国モデルを選び、先の日程には全球モデルを組み合わせます。</string>
+    <!-- Forecast models: region = where each model is strongest; detail = resolution · forecast range -->
+    <string name="d_model_ecmwf_ifs_region">全球 · 最も精度が高いことが多い全球モデル</string>
+    <string name="d_model_ecmwf_ifs_detail">9 km · 15日間</string>
+    <string name="d_model_ecmwf_aifs025_single_region">全球 · AI ベースのモデル</string>
+    <string name="d_model_ecmwf_aifs025_single_detail">25 km · 15日間 · 紫外線、視程、降水確率なし</string>
+    <string name="d_model_dwd_icon_region">中央ヨーロッパ（2 km）、ヨーロッパ（7 km）、全球</string>
+    <string name="d_model_dwd_icon_detail">2–13 km · 7.5日間</string>
+    <string name="d_model_ncep_gfs_region">アメリカ（HRRR 3 km）、全球</string>
+    <string name="d_model_ncep_gfs_detail">3–25 km · 16日間</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_ncep_gfs_licence">パブリック ドメイン（米国政府）</string>
+    <string name="d_model_meteofrance_region">フランス（1.3 km）、ヨーロッパ、全球</string>
+    <string name="d_model_meteofrance_detail">1.3–25 km · 4日間</string>
+    <string name="d_model_ukmo_region">イギリスとアイルランド（2 km）、全球</string>
+    <string name="d_model_ukmo_detail">2–10 km · 7日間</string>
+    <string name="d_model_knmi_region">オランダとベルギー（2 km）、西ヨーロッパ</string>
+    <string name="d_model_knmi_detail">2–5.5 km · 2.5日間、以降は ECMWF</string>
+    <string name="d_model_dmi_region">デンマーク、北ヨーロッパ、アイスランド、グリーンランド</string>
+    <string name="d_model_dmi_detail">2 km · 2.5日間、以降は ECMWF</string>
+    <string name="d_model_metno_region">ノルウェー、スウェーデン、フィンランド、デンマーク、バルト三国</string>
+    <string name="d_model_metno_detail">1 km · 2.5日間、以降は ECMWF</string>
+    <string name="d_model_meteoswiss_icon_region">スイスとアルプス</string>
+    <string name="d_model_meteoswiss_icon_detail">1–2 km · 5日間、以降は ECMWF</string>
+    <string name="d_model_geosphere_region">オーストリアと東アルプス</string>
+    <string name="d_model_geosphere_detail">1–2.5 km · 2.5日間、以降は ECMWF</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_region">イタリア</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_detail">2.2 km · 3日間</string>
+    <string name="d_model_cmc_gem_region">カナダと北米（2.5 km）、全球</string>
+    <string name="d_model_cmc_gem_detail">2.5–15 km · 10日間</string>
+    <string name="d_model_jma_region">日本と東アジア（5 km）、全球</string>
+    <string name="d_model_jma_detail">5–55 km · 11日間</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_jma_licence">気象庁の利用規約（出典の明記）</string>
+    <string name="d_model_cma_grapes_global_region">全球 · 中国</string>
+    <string name="d_model_cma_grapes_global_detail">15 km · 10日間</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_cma_grapes_global_licence">CMA オープンデータ規約</string>
+
+    <!-- Location labels (widget/notification location pickers, place names) -->
+    <!-- Follows whichever place is selected in the app -->
+    <string name="d_loc_selected_place">選択中の場所</string>
+    <!-- The device's GPS location -->
+    <string name="d_loc_current_location">現在地</string>
+    <string name="d_loc_saved_place">保存した場所</string>
+
+    <!-- Settings > Layout: names of the main-screen sections that can be reordered or hidden -->
+    <string name="d_card_warnings">気象警報</string>
+    <string name="d_card_highlights">ハイライト</string>
+    <string name="d_card_nowcast">この先数時間の雨</string>
+    <string name="d_card_radar">雨雲レーダー</string>
+    <string name="d_card_hourly">1時間ごとの予報</string>
+    <string name="d_card_daily">日ごとの予報</string>
+    <string name="d_card_wardrobe">服装</string>
+    <string name="d_card_friends">家族と友だち</string>
+    <string name="d_card_details">詳細タイル</string>
+
+    <!-- App updater errors (shown after "Update failed: ") -->
+    <string name="d_update_http_error">GitHub から HTTP %1$d が返されました</string>
+    <string name="d_update_download_failed">ダウンロードに失敗しました（HTTP %1$d）</string>
+
+    <!-- Weather condition names (WMO codes) -->
+    <string name="d_wx_sunny">晴れ</string>
+    <string name="d_wx_clear">快晴</string>
+    <string name="d_wx_mostly_sunny">おおむね晴れ</string>
+    <string name="d_wx_mostly_clear">おおむね快晴</string>
+    <string name="d_wx_partly_cloudy">晴れ時々曇り</string>
+    <string name="d_wx_overcast">曇り</string>
+    <string name="d_wx_fog">霧</string>
+    <string name="d_wx_freezing_fog">着氷性の霧</string>
+    <string name="d_wx_light_drizzle">弱い霧雨</string>
+    <string name="d_wx_drizzle">霧雨</string>
+    <string name="d_wx_heavy_drizzle">強い霧雨</string>
+    <string name="d_wx_freezing_drizzle">着氷性の霧雨</string>
+    <string name="d_wx_light_rain">小雨</string>
+    <string name="d_wx_rain">雨</string>
+    <string name="d_wx_heavy_rain">大雨</string>
+    <string name="d_wx_freezing_rain">着氷性の雨</string>
+    <string name="d_wx_light_snow">小雪</string>
+    <string name="d_wx_snow">雪</string>
+    <string name="d_wx_heavy_snow">大雪</string>
+    <string name="d_wx_snow_grains">霧雪</string>
+    <string name="d_wx_light_showers">弱いにわか雨</string>
+    <string name="d_wx_showers">にわか雨</string>
+    <string name="d_wx_violent_showers">激しいにわか雨</string>
+    <string name="d_wx_snow_showers">にわか雪</string>
+    <string name="d_wx_heavy_snow_showers">強いにわか雪</string>
+    <string name="d_wx_thunderstorm">雷雨</string>
+    <string name="d_wx_thunderstorm_with_hail">雷雨（ひょうを伴う）</string>
+    <string name="d_wx_unknown">不明</string>
+
+    <!-- Beaufort wind force names -->
+    <string name="d_bft_calm">静穏</string>
+    <string name="d_bft_light_air">至軽風</string>
+    <string name="d_bft_light_breeze">軽風</string>
+    <string name="d_bft_gentle_breeze">軟風</string>
+    <string name="d_bft_moderate_breeze">和風</string>
+    <string name="d_bft_fresh_breeze">疾風</string>
+    <string name="d_bft_strong_breeze">雄風</string>
+    <string name="d_bft_near_gale">強風</string>
+    <string name="d_bft_gale">疾強風</string>
+    <string name="d_bft_strong_gale">大強風</string>
+    <string name="d_bft_storm">全強風</string>
+    <string name="d_bft_violent_storm">暴風</string>
+    <string name="d_bft_hurricane_force">颶風</string>
+
+    <!-- UV index levels -->
+    <string name="d_uv_low">弱い</string>
+    <string name="d_uv_moderate">中程度</string>
+    <string name="d_uv_high">強い</string>
+    <string name="d_uv_very_high">非常に強い</string>
+    <string name="d_uv_extreme">極端に強い</string>
+
+    <!-- UV index advice -->
+    <string name="d_uv_advice_low">対策は不要です。</string>
+    <string name="d_uv_advice_moderate">長時間外にいる場合は日焼け止めを塗りましょう。</string>
+    <string name="d_uv_advice_high">日焼け止めと帽子を使い、日中は日陰に入りましょう。</string>
+    <string name="d_uv_advice_very_high">日中の外出は避けましょう。</string>
+
+    <!-- Visibility levels -->
+    <string name="d_vis_fog_very_poor">霧 — 非常に悪い</string>
+    <string name="d_vis_poor">悪い</string>
+    <string name="d_vis_moderate">普通</string>
+    <string name="d_vis_good">良い</string>
+    <string name="d_vis_excellent">非常に良い</string>
+
+    <!-- US air quality index (AQI) levels and advice -->
+    <string name="d_usaqi_good">良い</string>
+    <string name="d_usaqi_good_advice">屋外での活動に最適な空気です。</string>
+    <string name="d_usaqi_moderate">普通</string>
+    <string name="d_usaqi_moderate_advice">特に敏感な方は長時間の激しい運動を控えてください。</string>
+    <string name="d_usaqi_sensitive">敏感な人には健康に良くない</string>
+    <string name="d_usaqi_sensitive_advice">影響を受けやすい方は屋外での激しい運動を減らしてください。</string>
+    <string name="d_usaqi_unhealthy">健康に良くない</string>
+    <string name="d_usaqi_unhealthy_advice">全員が屋外での長時間の激しい運動を減らしてください。</string>
+    <string name="d_usaqi_very_unhealthy">非常に健康に良くない</string>
+    <string name="d_usaqi_very_unhealthy_advice">屋外での長時間の激しい運動は避けてください。</string>
+    <string name="d_usaqi_hazardous">危険</string>
+    <string name="d_usaqi_hazardous_advice">屋内にとどまり、活動を控えてください。</string>
+
+    <!-- European air quality index levels -->
+    <string name="d_euaqi_good">良い</string>
+    <string name="d_euaqi_fair">まずまず</string>
+    <string name="d_euaqi_moderate">普通</string>
+    <string name="d_euaqi_poor">悪い</string>
+    <string name="d_euaqi_very_poor">非常に悪い</string>
+    <string name="d_euaqi_extremely_poor">極めて悪い</string>
+
+    <!-- Pollen levels -->
+    <string name="d_pollen_none">なし</string>
+    <string name="d_pollen_low">少ない</string>
+    <string name="d_pollen_moderate">やや多い</string>
+    <string name="d_pollen_high">多い</string>
+    <string name="d_pollen_very_high">非常に多い</string>
+
+    <!-- 16-point compass direction abbreviations (wind direction) -->
+    <string name="d_dir_n">北</string>
+    <string name="d_dir_nne">北北東</string>
+    <string name="d_dir_ne">北東</string>
+    <string name="d_dir_ene">東北東</string>
+    <string name="d_dir_e">東</string>
+    <string name="d_dir_ese">東南東</string>
+    <string name="d_dir_se">南東</string>
+    <string name="d_dir_sse">南南東</string>
+    <string name="d_dir_s">南</string>
+    <string name="d_dir_ssw">南南西</string>
+    <string name="d_dir_sw">南西</string>
+    <string name="d_dir_wsw">西南西</string>
+    <string name="d_dir_w">西</string>
+    <string name="d_dir_wnw">西北西</string>
+    <string name="d_dir_nw">北西</string>
+    <string name="d_dir_nnw">北北西</string>
+
+    <!-- Cooling comfort (how well sweat cools you, from wet-bulb temperature): level names and explanations -->
+    <string name="d_cool_normal">通常</string>
+    <string name="d_cool_normal_text">体の冷却を気にするほどの暑さではありません。</string>
+    <string name="d_cool_good">良好</string>
+    <string name="d_cool_good_text">汗が蒸発しやすく、体がよく冷えます。</string>
+    <string name="d_cool_reduced">低下</string>
+    <string name="d_cool_reduced_text">汗による冷却効果が下がります。運動は控えめにし、水分を補給しましょう。</string>
+    <string name="d_cool_difficult">困難</string>
+    <string name="d_cool_difficult_text">体を冷やしにくい状態です。日中の暑い時間帯は激しい活動を避け、日陰や扇風機を利用しましょう。</string>
+    <string name="d_cool_very_difficult">非常に困難</string>
+    <string name="d_cool_very_difficult_text">体の弱い方は安静にしていても熱ストレスを受けるおそれがあります。涼しい場所で過ごしましょう。</string>
+    <string name="d_cool_critical">危険</string>
+    <string name="d_cool_critical_text">人体の冷却能力の限界に近い状態です。冷房の効いた場所にとどまり、周りの人の様子も確認しましょう。</string>
+
+    <!-- Humidity comfort (from dew point): level names and explanations -->
+    <string name="d_humid_dry">乾燥</string>
+    <string name="d_humid_dry_text">空気が乾いています。肌や唇が乾燥しやすくなります。</string>
+    <string name="d_humid_comfortable">快適</string>
+    <string name="d_humid_comfortable_damp_text">ひんやりと湿った空気ですが、湿気は不快に感じません。</string>
+    <string name="d_humid_comfortable_text">快適で、湿気は気になりません。</string>
+    <string name="d_humid_noticeable">やや湿っぽい</string>
+    <string name="d_humid_noticeable_text">空気中の湿気を感じ始めます。</string>
+    <string name="d_humid_sticky">ベタつく</string>
+    <string name="d_humid_sticky_text">じっとりとして、運動がきつく感じます。</string>
+    <string name="d_humid_muggy">蒸し暑い</string>
+    <string name="d_humid_muggy_text">多くの人にとって重く不快な空気です。</string>
+    <string name="d_humid_oppressive">非常に蒸し暑い</string>
+    <string name="d_humid_oppressive_text">非常に不快です。無理をしないようにしましょう。</string>
+
+    <!-- Fire weather danger levels and advice -->
+    <string name="d_fire_low">低い</string>
+    <string name="d_fire_low_text">火災が急速に広がる可能性は低いです。</string>
+    <string name="d_fire_moderate">中程度</string>
+    <string name="d_fire_moderate_text">乾いた草木から火災が発生し、広がるおそれがあります。屋外での火の取り扱いに注意しましょう。</string>
+    <string name="d_fire_high">高い</string>
+    <string name="d_fire_high_text">火災が急速に広がるおそれがあります。乾いた草の近くでのたき火やバーベキューは避けましょう。</string>
+    <string name="d_fire_very_high">非常に高い</string>
+    <string name="d_fire_very_high_text">火災が急速に広がり、消火が困難になるおそれがあります。屋外での火の使用は控えてください。</string>
+    <string name="d_fire_extreme">極めて高い</string>
+    <string name="d_fire_extreme_text">爆発的な火災が起こりやすい気象条件です。地域の火気使用禁止に従い、指示があればすぐに避難できるよう備えてください。</string>
+
+    <!-- Pollutant value compared to the WHO guideline limit -->
+    <string name="d_who_well_below_limit">基準値を大きく下回る</string>
+    <string name="d_who_near_limit">基準値に近い</string>
+    <string name="d_who_above_limit">基準値を超過</string>
+    <string name="d_who_well_above_limit">基準値を大きく超過</string>
+
+    <!-- European air quality index: levels and health advice -->
+    <string name="d_euaqib_good">良い</string>
+    <string name="d_euaqib_good_text">空気の状態は良好です。いつもどおり屋外での活動をお楽しみください。</string>
+    <string name="d_euaqib_fair">まずまず</string>
+    <string name="d_euaqib_fair_text">いつもどおり屋外での活動をお楽しみください。</string>
+    <string name="d_euaqib_moderate">普通</string>
+    <string name="d_euaqib_moderate_text">影響を受けやすい方は、症状がある場合は屋外での激しい活動を減らすことを検討してください。</string>
+    <string name="d_euaqib_poor">悪い</string>
+    <string name="d_euaqib_poor_text">目の痛み、せき、喉の痛みなどの症状がある場合は、屋外での激しい活動を減らすことを検討してください。</string>
+    <string name="d_euaqib_very_poor">非常に悪い</string>
+    <string name="d_euaqib_very_poor_text">特に症状がある場合は、屋外での運動を減らしてください。</string>
+    <string name="d_euaqib_extremely_poor">極めて悪い</string>
+    <string name="d_euaqib_extremely_poor_text">屋外での運動は避けてください。影響を受けやすい方は屋内にとどまってください。</string>
+
+    <!-- US air quality index: levels and health advice -->
+    <string name="d_usaqib_good">良い</string>
+    <string name="d_usaqib_good_text">空気の状態は良好で、健康へのリスクはほとんどありません。</string>
+    <string name="d_usaqib_moderate">普通</string>
+    <string name="d_usaqib_moderate_text">許容範囲です。特に敏感な方は長時間の激しい運動を控えることを検討してください。</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups">敏感な人には健康に良くない</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups_text">子ども、高齢者、心臓や肺に疾患のある方は長時間の激しい運動を減らしてください。</string>
+    <string name="d_usaqib_unhealthy">健康に良くない</string>
+    <string name="d_usaqib_unhealthy_text">誰もが影響を感じ始める可能性があります。影響を受けやすい方は長時間の激しい運動を避けてください。</string>
+    <string name="d_usaqib_very_unhealthy">非常に健康に良くない</string>
+    <string name="d_usaqib_very_unhealthy_text">健康警報: 全員が屋外での長時間の激しい運動を避けてください。</string>
+    <string name="d_usaqib_hazardous">危険</string>
+    <string name="d_usaqib_hazardous_text">緊急事態: 窓を閉めて屋内にとどまってください。</string>
+
+    <!-- Visibility rating: levels and descriptions -->
+    <string name="d_visr_dense_fog">濃霧</string>
+    <string name="d_visr_dense_fog_text">フォグランプを点灯し、車間距離を十分に取りましょう。</string>
+    <string name="d_visr_fog">霧</string>
+    <string name="d_visr_fog_text">運転はスピードを落として。目印がすぐに見えなくなります。</string>
+    <string name="d_visr_poor">悪い</string>
+    <string name="d_visr_poor_text">もや、かすみ、または強い降水があります。</string>
+    <string name="d_visr_moderate">普通</string>
+    <string name="d_visr_moderate_text">ややかすみがあり、遠くの山がぼやけて見えます。</string>
+    <string name="d_visr_good">良い</string>
+    <string name="d_visr_good_text">街の向こうまでよく見渡せます。</string>
+    <string name="d_visr_excellent">非常に良い</string>
+    <string name="d_visr_excellent_text">澄み切っていて、遠くの地平線までくっきり見えます。</string>
+
+    <!-- Explanations shown under the cooling comfort and fire weather details -->
+    <string name="d_cool_explainer">体は汗をかくことで熱を逃がします。湿球温度は暑さと湿度を組み合わせ、汗がどれだけ蒸発しやすいかを示します。皮膚温度（約 35 °C）に近づくほど、冷却効果は小さくなります。約 31 °C を超えると、健康な人でも長時間体を冷やし続けるのは困難です。</string>
+    <string name="d_fire_explainer">Fosberg 火災気象指数は、気象条件だけから火災がどれだけ速く広がりうるかを評価します。暑さと乾いた空気は草などの細かい燃料を乾燥させ、風は炎を勢いづけます。ここ数週間の地面の乾燥具合は考慮されないため、必ず公式の火災危険度や火気使用禁止に従ってください。</string>
+
+    <!-- Pressure trend (change over the last 3 hours): label and explanation -->
+    <string name="d_press_dropping_fast">急降下</string>
+    <string name="d_press_dropping_fast_text">気圧が急速に下がっています。嵐や強風が近づいている兆候です。</string>
+    <string name="d_press_falling">下降</string>
+    <string name="d_press_falling_text">気圧が下がると、雲や雨、風が近づいていることがよくあります。</string>
+    <string name="d_press_rising_fast">急上昇</string>
+    <string name="d_press_rising_fast_text">気圧が急速に上がっています。天気は回復に向かいますが、風が強くなることがあります。</string>
+    <string name="d_press_rising">上昇</string>
+    <string name="d_press_rising_text">気圧の上昇は、通常は天気が安定し乾燥することを意味します。</string>
+    <string name="d_press_steady">横ばい</string>
+    <string name="d_press_steady_text">気圧からは大きな変化は見込まれません。</string>
+    <string name="d_press_headache_sharp">頭痛リスク: 気圧の急低下は、敏感な方の頭痛や片頭痛の原因になることがあります。</string>
+    <!-- %1$d = pressure drop in hPa (5 or more) -->
+    <string name="d_press_headache_fall">今後1日で気圧が %1$d hPa 下がる見込みです。頭痛や関節痛を感じる人もいます。</string>
+
+    <!-- Air pollutants: what each one is (chemical symbols like PM2.5, NO₂ stay as they are) -->
+    <!-- O₃ is the chemical symbol; translate only the word Ozone -->
+    <string name="d_pollutant_o3">O₃ オゾン</string>
+    <string name="d_pollutant_pm25_about">燃焼や交通から生じる微小粒子で、肺の奥深くまで入り込みます。</string>
+    <string name="d_pollutant_pm10_about">比較的粗い粒子: 粉じん、花粉、建設工事、海塩など。</string>
+    <string name="d_pollutant_o3_about">交通の排出物から日光によって生成され、暑い日の午後にピークになります。</string>
+    <string name="d_pollutant_no2_about">主に車の排気ガスから発生し、交通量の多い道路の近くで最も高くなります。</string>
+    <string name="d_pollutant_so2_about">硫黄を含む燃料の燃焼や船舶から発生します。</string>
+    <string name="d_pollutant_co_about">不完全燃焼で発生する一酸化炭素です。</string>
+
+    <!-- Cloud cover guidance (Clouds detail) -->
+    <string name="d_cloud_full_sun">よく晴れて日差したっぷり。紫外線にご注意ください。</string>
+    <string name="d_cloud_clear_night">雲のない空: 星を見るのに最適ですが、夜は冷え込みます。</string>
+    <string name="d_cloud_mostly_sunny">おおむね晴れ、少し雲があります。</string>
+    <string name="d_cloud_mostly_clear_night">おおむね晴れた夜です。</string>
+    <string name="d_cloud_mixed">晴れたり曇ったりします。</string>
+    <string name="d_cloud_mostly_grey">ほぼ曇りで、時々明るくなります。</string>
+    <string name="d_cloud_mostly_cloudy_night">ほぼ曇りのため、夜も冷え込みは穏やかです。</string>
+    <string name="d_cloud_overcast">曇り。光が弱く、直射日光はありません。</string>
+    <string name="d_cloud_clearing">この先数時間で晴れてきます。</string>
+    <string name="d_cloud_building">この先数時間で雲が増えてきます。</string>
+
+    <!-- Temperature comparisons ("than yesterday" = today's high vs yesterday's; "than today" = tomorrow's high vs today's). Each group has 3 variants picked at random for variety; they may be translated the same. -->
+    <string name="d_cmp_yday_same_1">昨日と同じくらいです。</string>
+    <string name="d_cmp_yday_same_2">昨日とほぼ同じです。</string>
+    <string name="d_cmp_yday_same_3">昨日と変わりません。</string>
+    <string name="d_cmp_yday_little_warmer_1">昨日より少し暖かくなります。</string>
+    <string name="d_cmp_yday_little_warmer_2">昨日よりやや暖かくなります。</string>
+    <string name="d_cmp_yday_little_warmer_3">昨日よりわずかに暖かくなります。</string>
+    <string name="d_cmp_yday_little_cooler_1">昨日より少し涼しくなります。</string>
+    <string name="d_cmp_yday_little_cooler_2">昨日よりやや涼しくなります。</string>
+    <string name="d_cmp_yday_little_cooler_3">昨日よりわずかに涼しくなります。</string>
+    <string name="d_cmp_yday_little_colder_1">昨日より少し寒くなります。</string>
+    <string name="d_cmp_yday_little_colder_2">昨日よりやや寒くなります。</string>
+    <string name="d_cmp_yday_little_colder_3">昨日よりわずかに寒くなります。</string>
+    <string name="d_cmp_yday_few_warmer_1">昨日より数度暖かくなります。</string>
+    <string name="d_cmp_yday_few_warmer_2">昨日よりはっきり暖かくなります。</string>
+    <string name="d_cmp_yday_few_warmer_3">昨日より暖かくなります。</string>
+    <string name="d_cmp_yday_few_cooler_1">昨日より数度涼しくなります。</string>
+    <string name="d_cmp_yday_few_cooler_2">昨日よりはっきり涼しくなります。</string>
+    <string name="d_cmp_yday_few_cooler_3">昨日より涼しくなります。</string>
+    <string name="d_cmp_yday_few_colder_1">昨日より数度寒くなります。</string>
+    <string name="d_cmp_yday_few_colder_2">昨日よりはっきり寒くなります。</string>
+    <string name="d_cmp_yday_few_colder_3">昨日より寒くなります。</string>
+    <string name="d_cmp_yday_much_warmer_1">昨日よりかなり暖かくなります。</string>
+    <string name="d_cmp_yday_much_warmer_2">昨日よりずっと暖かくなります。</string>
+    <string name="d_cmp_yday_much_warmer_3">昨日よりはるかに暖かくなります。</string>
+    <string name="d_cmp_yday_much_cooler_1">昨日よりかなり涼しくなります。</string>
+    <string name="d_cmp_yday_much_cooler_2">昨日よりずっと涼しくなります。</string>
+    <string name="d_cmp_yday_much_cooler_3">昨日よりはるかに涼しくなります。</string>
+    <string name="d_cmp_yday_much_colder_1">昨日よりかなり寒くなります。</string>
+    <string name="d_cmp_yday_much_colder_2">昨日よりずっと寒くなります。</string>
+    <string name="d_cmp_yday_much_colder_3">昨日よりはるかに寒くなります。</string>
+    <string name="d_cmp_today_same_1">今日と同じくらいです。</string>
+    <string name="d_cmp_today_same_2">今日とほぼ同じです。</string>
+    <string name="d_cmp_today_same_3">今日と変わりません。</string>
+    <string name="d_cmp_today_little_warmer_1">今日より少し暖かくなります。</string>
+    <string name="d_cmp_today_little_warmer_2">今日よりやや暖かくなります。</string>
+    <string name="d_cmp_today_little_warmer_3">今日よりわずかに暖かくなります。</string>
+    <string name="d_cmp_today_little_cooler_1">今日より少し涼しくなります。</string>
+    <string name="d_cmp_today_little_cooler_2">今日よりやや涼しくなります。</string>
+    <string name="d_cmp_today_little_cooler_3">今日よりわずかに涼しくなります。</string>
+    <string name="d_cmp_today_little_colder_1">今日より少し寒くなります。</string>
+    <string name="d_cmp_today_little_colder_2">今日よりやや寒くなります。</string>
+    <string name="d_cmp_today_little_colder_3">今日よりわずかに寒くなります。</string>
+    <string name="d_cmp_today_few_warmer_1">今日より数度暖かくなります。</string>
+    <string name="d_cmp_today_few_warmer_2">今日よりはっきり暖かくなります。</string>
+    <string name="d_cmp_today_few_warmer_3">今日より暖かくなります。</string>
+    <string name="d_cmp_today_few_cooler_1">今日より数度涼しくなります。</string>
+    <string name="d_cmp_today_few_cooler_2">今日よりはっきり涼しくなります。</string>
+    <string name="d_cmp_today_few_cooler_3">今日より涼しくなります。</string>
+    <string name="d_cmp_today_few_colder_1">今日より数度寒くなります。</string>
+    <string name="d_cmp_today_few_colder_2">今日よりはっきり寒くなります。</string>
+    <string name="d_cmp_today_few_colder_3">今日より寒くなります。</string>
+    <string name="d_cmp_today_much_warmer_1">今日よりかなり暖かくなります。</string>
+    <string name="d_cmp_today_much_warmer_2">今日よりずっと暖かくなります。</string>
+    <string name="d_cmp_today_much_warmer_3">今日よりはるかに暖かくなります。</string>
+    <string name="d_cmp_today_much_cooler_1">今日よりかなり涼しくなります。</string>
+    <string name="d_cmp_today_much_cooler_2">今日よりずっと涼しくなります。</string>
+    <string name="d_cmp_today_much_cooler_3">今日よりはるかに涼しくなります。</string>
+    <string name="d_cmp_today_much_colder_1">今日よりかなり寒くなります。</string>
+    <string name="d_cmp_today_much_colder_2">今日よりずっと寒くなります。</string>
+    <string name="d_cmp_today_much_colder_3">今日よりはるかに寒くなります。</string>
+
+    <!-- Precipitation today (Precipitation tile/detail) -->
+    <string name="d_prec_snowing_now">現在、雪が降っています</string>
+    <string name="d_prec_falling_now">現在、降っています</string>
+    <string name="d_prec_fell_earlier">今日はすでに降りました</string>
+    <string name="d_prec_none_so_far">今日はまだ降っていません</string>
+    <string name="d_prec_drying_out">このあとは天気が回復します。</string>
+    <string name="d_prec_staying_dry">このあとも降らない見込みです。</string>
+    <string name="d_prec_more_overnight">夜間にも降る見込みです。</string>
+    <string name="d_prec_more_morning">午前中にも降る見込みです。</string>
+    <string name="d_prec_more_afternoon">午後にも降る見込みです。</string>
+    <string name="d_prec_more_evening">夕方にも降る見込みです。</string>
+
+    <!-- Precipitation guidance for the next hours -->
+    <string name="d_precg_freezing">着氷性の雨のおそれ。道路や歩道が凍結することがあります。</string>
+    <string name="d_precg_snow">雪が近づいています。移動には時間に余裕を持ちましょう。</string>
+    <string name="d_precg_heavy">この先数時間は大雨です。水たまりや道路の水しぶきに注意しましょう。</string>
+    <string name="d_precg_umbrella">お出かけの際は傘をお持ちください。</string>
+    <string name="d_precg_shower">にわか雨の可能性があります。薄手の上着があれば十分です。</string>
+    <string name="d_precg_none">この先数時間は傘はいりません。</string>
+
+    <!-- Humidity through the day. %1$s = humidity level name (e.g. Sticky, Muggy), %2$s = another level name -->
+    <string name="d_humday_dry">一日中乾燥</string>
+    <string name="d_humday_dry_text">空気中の湿気が少なく、肌や唇が乾燥しやすくなります。</string>
+    <string name="d_humday_comfortable">一日中快適</string>
+    <string name="d_humday_comfortable_text">湿気は気にならないでしょう。</string>
+    <!-- e.g. "Sticky all day" -->
+    <string name="d_humday_all_day">一日中%1$s</string>
+    <!-- e.g. "Sticky morning" -->
+    <string name="d_humday_morning">朝は%1$s</string>
+    <string name="d_humday_afternoon">午後は%1$s</string>
+    <string name="d_humday_evening">夕方は%1$s</string>
+    <string name="d_humday_night">夜は%1$s</string>
+    <!-- %1$s = a full sentence describing the worst period, %2$s = level name for the rest of the day, e.g. "Clammy; exercise feels harder. Comfortable at other times." -->
+    <string name="d_humday_other_times">%1$s それ以外の時間帯は%2$s。</string>
+
+    <!-- Stargazing rating and forecast sentence -->
+    <string name="d_star_excellent">最高</string>
+    <string name="d_star_good">良い</string>
+    <string name="d_star_fair">まずまず</string>
+    <string name="d_star_poor">悪い</string>
+    <string name="d_star_fog">今夜は霧や低い雲で空の大部分が隠れます。</string>
+    <string name="d_star_cloudy">今夜は雲で空の大部分が隠れます。</string>
+    <string name="d_star_clear_dark">晴れて月明かりもなく、暗い星や天の川を見るのに最適な夜です。</string>
+    <string name="d_star_mostly_clear_dark">おおむね晴れて月明かりもなく、暗い星や天の川を見るのに最適な夜です。</string>
+    <string name="d_star_patchy_dark">ところどころ雲がありますが、月明かりはありません。雲の切れ間を探しましょう。</string>
+    <string name="d_star_clear_bright">晴れていますが、明るい月で暗い星は見えにくくなります。お月見には最適です。</string>
+    <string name="d_star_mostly_clear_bright">おおむね晴れていますが、明るい月で暗い星は見えにくくなります。お月見には最適です。</string>
+    <string name="d_star_patchy_bright">ところどころ雲があり、明るい月で暗い星は見えにくくなります。お月見には最適です。</string>
+    <string name="d_star_clear_partmoon">晴れていますが、夜の一部は月が出ています。月が沈んでいる時間を狙いましょう。</string>
+    <string name="d_star_mostly_clear_partmoon">おおむね晴れていますが、夜の一部は月が出ています。月が沈んでいる時間を狙いましょう。</string>
+    <string name="d_star_patchy_partmoon">ところどころ雲があり、夜の一部は月が出ています。月が沈んでいる時間を狙いましょう。</string>
+    <string name="d_star_clear_some">晴れて月明かりが少しありますが、明るい星や惑星ははっきり見えます。</string>
+    <string name="d_star_mostly_clear_some">おおむね晴れて月明かりが少しありますが、明るい星や惑星ははっきり見えます。</string>
+    <string name="d_star_patchy_some">ところどころ雲があり月明かりも少しありますが、明るい星や惑星ははっきり見えます。</string>
+
+    <!-- Sea: activity picker -->
+    <string name="d_sea_act_general">一般</string>
+    <string name="d_sea_act_swimming">海水浴</string>
+    <string name="d_sea_act_surfing">サーフィン</string>
+    <string name="d_sea_act_sailing">セーリング</string>
+
+    <!-- Sea state (Douglas scale from wave height): name and description -->
+    <string name="d_sea_state_calm">鏡のよう</string>
+    <string name="d_sea_state_calm_text">鏡のように穏やかな水面です。</string>
+    <string name="d_sea_state_rippled">さざ波</string>
+    <string name="d_sea_state_rippled_text">小さなさざ波があり、波頭は砕けていません。</string>
+    <string name="d_sea_state_slight">なめらか</string>
+    <string name="d_sea_state_slight_text">小さな波で、白波が少し見られます。</string>
+    <string name="d_sea_state_moderate">やや波がある</string>
+    <string name="d_sea_state_moderate_text">波が長くなり、白波が多く見られます。</string>
+    <string name="d_sea_state_rough">しける</string>
+    <string name="d_sea_state_rough_text">大きな波で、泡やしぶきが広範囲に立ちます。</string>
+    <string name="d_sea_state_very_rough">かなりしける</string>
+    <string name="d_sea_state_very_rough_text">海面が盛り上がり、泡が筋状に流れます。</string>
+    <string name="d_sea_state_high">大しけ</string>
+    <string name="d_sea_state_high_text">高い波で泡が密集しています。危険です。</string>
+    <string name="d_sea_state_very_high">猛烈なしけ</string>
+    <string name="d_sea_state_very_high_text">非常に高い波で、長い波頭が砕けています。</string>
+    <string name="d_sea_state_phenomenal">異常な状態</string>
+    <string name="d_sea_state_phenomenal_text">例外的で、極めて危険な海況です。</string>
+
+    <!-- Swell quality (surfing) -->
+    <string name="d_swell_short">周期の短い、乱れた風波</string>
+    <string name="d_swell_mixed">平均的な質の混在したうねり</string>
+    <string name="d_swell_clean">整ったグラウンドスウェル</string>
+    <string name="d_swell_long">パワーのある長周期のグラウンドスウェル</string>
+
+    <!-- Wave period explanation. %1$d = seconds between waves -->
+    <string name="d_period_short">%1$d 秒ごとに波が来ます: 地元の風で生まれた、短く荒れた波です。</string>
+    <string name="d_period_mixed">%1$d 秒ごとに波が来ます: 地元の風波と遠くからのうねりが混ざっています。</string>
+    <string name="d_period_long">%1$d 秒ごとに波が来ます: 遠くから伝わってきた波で、高さ以上のエネルギーを持っています。</string>
+
+    <!-- Wetsuit advice by sea temperature -->
+    <string name="d_wetsuit_none">ウェットスーツは不要です。</string>
+    <string name="d_wetsuit_rash">ラッシュガードか、0.5–2 mm の薄手のトップス。</string>
+    <string name="d_wetsuit_shorty">2 mm のスプリング。</string>
+    <string name="d_wetsuit_32">3/2 mm のフルスーツ。</string>
+    <string name="d_wetsuit_43">4/3 mm のフルスーツ。ブーツはお好みで。</string>
+    <string name="d_wetsuit_54">5/4 mm のスーツにブーツとグローブ。</string>
+    <string name="d_wetsuit_65">5/4–6/5 mm のスーツにフード、ブーツ、グローブ。</string>
+
+    <!-- How sea water feels, by temperature (short label) -->
+    <string name="d_water_bath">お風呂のよう</string>
+    <string name="d_water_warm">温かい</string>
+    <string name="d_water_pleasant">快適</string>
+    <string name="d_water_fresh">ひんやり</string>
+    <string name="d_water_cold">冷たい</string>
+    <string name="d_water_very_cold">非常に冷たい</string>
+
+    <!-- Ocean current strength: label and advice -->
+    <string name="d_current_weak">弱い</string>
+    <string name="d_current_weak_text">流れはほとんど感じられません。</string>
+    <string name="d_current_moderate">中程度</string>
+    <string name="d_current_moderate_text">ゆっくり流されますが、逆らって泳ぐのは簡単です。</string>
+    <string name="d_current_strong">強い</string>
+    <string name="d_current_strong_text">遊泳者は注意: 多くの人が泳ぐのと同じくらいの速さです。岸の近くにいましょう。</string>
+    <string name="d_current_very_strong">非常に強い</string>
+    <string name="d_current_very_strong_text">遊泳者には危険: ほとんどの人が泳ぐより速い流れです。</string>
+
+    <!-- Sea guidance: general -->
+    <string name="d_seag_no_data">この地点の波のデータはありません。</string>
+    <string name="d_seag_calm">穏やかな海。海に出たり海辺で過ごしたりするのに良いタイミングです。</string>
+    <string name="d_seag_slight">波は小さめ。ほとんどの活動に問題ありませんが、小型船では多少揺れを感じます。</string>
+    <string name="d_seag_moderate">やや波があります。浜辺ではしぶきがかかり、小型船は揺れるでしょう。</string>
+    <string name="d_seag_rough">海はしけています。防波堤や波打ち際から十分に離れてください。</string>
+    <string name="d_seag_dangerous">危険な海況です。開けた海岸、桟橋、崖の縁には近づかないでください。</string>
+
+    <!-- Sea guidance: swimming -->
+    <string name="d_seag_swim_no_data">波のデータはありません。</string>
+    <string name="d_seag_swim_gentle">穏やかで泳ぎやすい海です。</string>
+    <string name="d_seag_swim_some">多少波があります。足の届く範囲で泳ぎましょう。</string>
+    <string name="d_seag_swim_choppy">波が立っています。ライフガードのいるビーチでのみ泳ぎましょう。</string>
+    <string name="d_seag_swim_rough">波が荒く遊泳には不向きです。強い波や離岸流のおそれがあります。</string>
+    <string name="d_seag_swim_cold">冷たい水: コールドショックのおそれがあります。ゆっくり入り、短時間で切り上げましょう。</string>
+    <!-- Sentence about the water temperature feel -->
+    <string name="d_seag_water_bath">水温はお風呂のようです。</string>
+    <string name="d_seag_water_warm">水温は温かめです。</string>
+    <string name="d_seag_water_pleasant">水温は快適です。</string>
+    <string name="d_seag_water_fresh">水はひんやりしています。</string>
+    <string name="d_seag_water_cold">水は冷たいです。</string>
+    <string name="d_seag_water_very_cold">水は非常に冷たいです。</string>
+
+    <!-- Sea guidance: surfing -->
+    <string name="d_seag_surf_no_data">うねりのデータはありません。</string>
+    <string name="d_seag_surf_flat">フラット。乗れる波はほとんどありません。</string>
+    <string name="d_seag_surf_small_weak">小さく弱い波。ロングボードと初心者向けです。</string>
+    <string name="d_seag_surf_small_clean">小さいながらも整った波。ロングボードや練習に適しています。</string>
+    <string name="d_seag_surf_good">中級者向けの、パワーのある良いうねりです。</string>
+    <string name="d_seag_surf_decent">サイズは十分ですが、周期が短くまとまりに欠けます。</string>
+    <string name="d_seag_surf_big">大きなうねり。上級者向けです。</string>
+    <string name="d_seag_surf_chop">うねりに風波が重なり、波のフェイスが乱れそうです。</string>
+
+    <!-- Sea guidance: sailing -->
+    <string name="d_seag_sail_no_data">風のデータはありません。</string>
+    <string name="d_seag_sail_light">風がとても弱く、進みは遅め。流されるだけになるかもしれません。</string>
+    <string name="d_seag_sail_good">セーリングに適した風です。</string>
+    <string name="d_seag_sail_fresh">やや強い～強い風。早めにリーフを。経験者向けです。</string>
+    <string name="d_seag_sail_strong">強風。小型船は港にとどまりましょう。</string>
+    <string name="d_seag_sail_gusty">突風あり: 急な風向きの変化に注意しましょう。</string>
+
+    <!-- Sea detail disclaimer -->
+    <string name="d_sea_disclaimer">モデルによる目安であり、航海や安全の判断には使用しないでください。ビーチの実際の状況は異なる場合があります。必ず地域の警報、旗、ライフガードの指示を確認してください。</string>
+
+    <!-- Forecast download error. %1$d = HTTP status code, %2$s = server message (technical, may be empty) -->
+    <string name="d_api_http_error">サーバーから HTTP %1$d %2$s が返されました</string>
+    <!-- Pollen types (plants) -->
+    <string name="d_pollen_alder">ハンノキ</string>
+    <string name="d_pollen_birch">シラカバ</string>
+    <string name="d_pollen_grass">イネ科</string>
+    <string name="d_pollen_mugwort">ヨモギ</string>
+    <string name="d_pollen_olive">オリーブ</string>
+    <string name="d_pollen_ragweed">ブタクサ</string>
+
+    <!-- Family & friends: main-screen card and screen -->
+    <string name="d_fr_title">家族と友だち</string>
+    <!-- Label for the user themself in the friends list/avatar -->
+    <string name="d_fr_you">あなた</string>
+    <!-- The user's own row. %1$s = their place name -->
+    <string name="d_fr_you_at">あなた · %1$s</string>
+    <string name="d_fr_card_empty">大切な人が住む場所の天気を確認し、警報を受け取れます。</string>
+    <string name="d_fr_add_someone">追加する</string>
+    <string name="d_fr_similar">全員ほぼ同じ天気です</string>
+    <!-- %1$s = name(s) of who is warmest, %2$s = name(s) of who is coldest -->
+    <string name="d_fr_warmest_coldest">最も暖かい: %1$s · 最も寒い: %2$s</string>
+    <!-- Two first names joined, e.g. "Anna and Ben" -->
+    <string name="d_fr_two_names">%1$sと%2$s</string>
+    <!-- Compare picker -->
+    <string name="d_fr_cmp_temp">気温</string>
+    <string name="d_fr_cmp_rain">降水確率</string>
+    <string name="d_fr_cmp_uv">紫外線指数</string>
+    <!-- Day picker -->
+    <string name="d_fr_now">現在</string>
+    <string name="d_fr_today">今日</string>
+    <string name="d_fr_tomorrow">明日</string>
+    <!-- Button / action: add a person -->
+    <string name="d_fr_add">追加</string>
+    <string name="d_fr_intro_title">家族と友だちの天気</string>
+    <string name="d_fr_intro_compare">大切な人と気温、雨、紫外線を比べられます</string>
+    <string name="d_fr_intro_warnings">相手の地域の公式な気象警報を受け取れます</string>
+    <string name="d_fr_intro_map">天気マップで全員の場所を確認できます</string>
+    <string name="d_fr_privacy">名前と写真は選択した連絡先から取得され、このデバイスにのみ保存されます。天気サービスに送信されるのは場所の座標だけです。</string>
+    <string name="d_fr_see_on_map">マップで全員を表示</string>
+    <!-- Remove dialog. %1$s = person's name -->
+    <string name="d_fr_remove_title">%1$s を削除しますか？</string>
+    <!-- %1$s = the person's place name -->
+    <string name="d_fr_remove_text">「家族と友だち」に表示されなくなり、%1$sの警報も届かなくなります。</string>
+    <string name="d_fr_remove">削除</string>
+    <string name="d_fr_cancel">キャンセル</string>
+    <!-- Warning chip. %1$s = severity colour (e.g. Yellow), %2$s = hazard in lower case (e.g. wind) -->
+    <string name="d_fr_warning">%2$sの%1$s警報</string>
+    <!-- Button: open the person's contact card -->
+    <string name="d_fr_contact">連絡先</string>
+    <!-- Add dialog -->
+    <string name="d_fr_add_title">家族や友だちを追加</string>
+    <string name="d_fr_name">名前</string>
+    <string name="d_fr_pick_contact">連絡先を選択</string>
+    <string name="d_fr_where">どこに住んでいますか？</string>
+</resources>

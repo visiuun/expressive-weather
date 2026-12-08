@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Shared (detail screens) -->
+    <!-- Content description of the back button in the top bar -->
+    <string name="dt_back">戻る</string>
+    <!-- Capitalised day words used as titles/labels -->
+    <string name="dt_today">今日</string>
+    <string name="dt_tomorrow">明日</string>
+    <string name="dt_tonight">今夜</string>
+    <!-- Label for the current hour in charts -->
+    <string name="dt_now">今</string>
+    <!-- Lower-case day words used in the middle of a sentence, e.g. "Roughest tomorrow", "In 3 days" -->
+    <string name="dt_today_lc">今日</string>
+    <string name="dt_tomorrow_lc">明日</string>
+    <!-- Used mid-sentence: "Roughest on Monday". %1$s = full weekday name -->
+    <string name="dt_on_weekday">%1$s</string>
+    <!-- Generic "A · B" join of two values -->
+    <string name="dt_dot_pair">%1$s · %2$s</string>
+    <!-- Generic "label: value" -->
+    <string name="dt_label_value">%1$s: %2$s</string>
+    <!-- "<level> around <time>", e.g. "High around 15:00" -->
+    <string name="dt_label_around">%2$s頃に%1$s</string>
+    <!-- Wave period / seconds value, e.g. "8 s" -->
+    <string name="dt_seconds_short">%1$d秒</string>
+    <!-- Direction something comes from, e.g. "from SW" -->
+    <string name="dt_from_dir">%1$sから</string>
+    <string name="dt_below_horizon">地平線の下</string>
+
+    <!-- ============================================================ Formatting helpers -->
+    <!-- "Today 14:20" etc. %1$s = time -->
+    <string name="dt_when_today">今日 %1$s</string>
+    <string name="dt_when_tomorrow">明日 %1$s</string>
+    <string name="dt_when_yesterday">昨日 %1$s</string>
+    <!-- %1$s = short weekday, %2$s = time -->
+    <string name="dt_when_day">%1$s %2$s</string>
+    <!-- Relative day count, lower case, used mid-sentence and capitalised at start -->
+    <plurals name="dt_in_days">
+        <item quantity="other">%d日後</item>
+    </plurals>
+    <!-- Signed durations, %1$s = sign (+ or −) -->
+    <string name="dt_signed_s">%1$s%2$d秒</string>
+    <string name="dt_signed_h_min">%1$s%2$d時間%3$d分</string>
+    <string name="dt_signed_min_s">%1$s%2$d分%3$d秒</string>
+    <!-- Signed pressure change in 3 hours: %1$s = sign, %2$s = number, %3$s = unit -->
+    <string name="dt_pressure_delta">3時間で%1$s%2$s %3$s</string>
+
+    <!-- ============================================================ Data source line / observation badge -->
+    <!-- %1$s = station code (e.g. EHAM), %2$s = distance -->
+    <string name="dt_obs_label">現地観測で確認済み · %1$s %2$s</string>
+    <!-- %1$s station name, %2$s station code, %3$s distance, %4$s temperature, %5$d minutes, %6$s temperature correction -->
+    <plurals name="dt_obs_detail">
+        <item quantity="other">%3$s先の%1$s（%2$s）で%5$d分前に%4$sが観測されました。今後数時間の予報を%6$s補正し、6時間かけてモデルの予報に戻します。</item>
+    </plurals>
+    <!-- %1$s = forecast model name -->
+    <string name="dt_src_forecast">予報: %1$s（Open-Meteo 経由）</string>
+    <string name="dt_src_best_model">最適な地域モデル</string>
+    <string name="dt_src_gaps">欠損は自動で補完</string>
+    <!-- %1$s = station code, %2$s = distance -->
+    <string name="dt_src_corrected">%1$s（%2$s）で補正</string>
+    <string name="dt_src_sea">海況: Open-Meteo Marine</string>
+
+    <!-- ============================================================ Metric detail screen -->
+    <plurals name="dt_next_hours">
+        <item quantity="other">今後%d時間</item>
+    </plurals>
+    <plurals name="dt_next_days">
+        <item quantity="other">今後%d日間</item>
+    </plurals>
+    <plurals name="dt_next_nights">
+        <item quantity="other">今後%d晩</item>
+    </plurals>
+    <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
+    <string name="dt_about_metric">%1$sについて</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">突風</string>
+    <!-- Chart legend: actual temperature (vs feels-like) -->
+    <string name="dt_actual">気温</string>
+
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">%1$sの風 · %2$s</string>
+    <string name="dt_wind_gusts_up_to">最大瞬間風速 %1$s。</string>
+    <string name="dt_wind_compass_note">矢印は風が吹いていく方向を指します。スマートフォンのコンパスに連動しているため、実際の方角と一致します。</string>
+    <string name="dt_wind_no_compass">このデバイスにはコンパスがないため、上が北になります。</string>
+    <!-- Humidity hero -->
+    <string name="dt_hum_hero_sub">露点 %1$s。スマートフォンを傾けたり振ったりすると、水が一緒に動きます。</string>
+    <!-- Feels-like hero. %1$s = actual temperature -->
+    <string name="dt_feels_actual">実際の気温 %1$s</string>
+    <string name="dt_feels_wind_chill">風のせいで実際より寒く感じます。</string>
+    <string name="dt_feels_colder">温度計の表示より寒く感じます。</string>
+    <string name="dt_feels_humid">湿度のせいで実際より暑く感じます。</string>
+    <string name="dt_feels_warmer">日差しと弱い風のため、実際より暖かく感じます。</string>
+    <string name="dt_feels_close">実際の気温とほぼ同じです。</string>
+    <!-- Visibility hero -->
+    <string name="dt_vis_hero_sub">物体をはっきりと見分けられる距離です。霧、雨、雪、もやによって低下します。</string>
+    <!-- Precipitation hero -->
+    <string name="dt_precip_hero_caption">今後24時間の予想</string>
+    <string name="dt_precip_hero_chance">1時間ごとの降水確率は最大%1$d%%です。</string>
+    <!-- Cloud hero -->
+    <string name="dt_cloud_hero_sub">空が雲に覆われている割合です。</string>
+    <!-- Sun hero. %1$s = daylight duration, %2$s = sunshine duration -->
+    <string name="dt_sun_hero_sub">昼の長さは%1$s、日照時間は%2$sの見込みです。</string>
+    <!-- Air quality -->
+    <string name="dt_us_aqi">米国 AQI</string>
+    <string name="dt_eu_aqi">欧州 AQI</string>
+    <!-- Appended after US AQI advice. %1$d = value, %2$s = level -->
+    <string name="dt_air_eu_suffix">欧州 AQI は%1$d（%2$s）です。</string>
+    <!-- Pollen -->
+    <string name="dt_pollen_unit">粒/m³</string>
+    <string name="dt_pollen_grains">%1$d 粒/m³</string>
+    <string name="dt_pollen_none">花粉データなし</string>
+    <string name="dt_pollen_europe_only">Copernicus CAMS の花粉予報はヨーロッパのみが対象です。</string>
+    <string name="dt_by_plant">植物別</string>
+    <!-- Pollen plant names (only the first 5 letters are shown under the chart) -->
+    <string name="dt_pollen_alder">ハンノキ</string>
+    <string name="dt_pollen_birch">シラカバ</string>
+    <string name="dt_pollen_grass">イネ科</string>
+    <string name="dt_pollen_mugwort">ヨモギ</string>
+    <string name="dt_pollen_olive">オリーブ</string>
+    <string name="dt_pollen_ragweed">ブタクサ</string>
+    <!-- Sun table -->
+    <string name="dt_sunrise_sunset">日の出と日の入り</string>
+    <!-- %1$s = sunshine duration -->
+    <string name="dt_sun_duration">日照 %1$s</string>
+
+    <!-- Cloud cover words (sky condition) -->
+    <string name="dt_cloud_clear">快晴</string>
+    <string name="dt_cloud_mostly_clear">晴れ</string>
+    <string name="dt_cloud_partly">晴れ時々曇り</string>
+    <string name="dt_cloud_mostly_cloudy">曇りがち</string>
+    <string name="dt_cloud_overcast">曇り</string>
+
+    <!-- "About ..." explanations on the metric screen -->
+    <string name="dt_about_wind">風速は地上10 mにおける10分間の平均値です。突風は短時間に吹く強い風で、平均風速を大きく上回ることがあります。風向は風が吹いてくる方向を表します。北風は北から南へ吹く風です。</string>
+    <string name="dt_about_humidity">相対湿度は、その気温で空気が含むことのできる最大量に対して、実際に含まれている水蒸気の割合です。蒸し暑さの目安には露点のほうが適しています。露点が高いほど、空気はじめじめします。</string>
+    <string name="dt_about_uv">紫外線指数は、日焼けの原因となる紫外線の強さを表します。南中時刻ごろに最も強くなり、標高の高い場所や水辺、雪、砂の近くでは高くなります。雲によって弱まりますが、あまり変わらないこともあります。</string>
+    <string name="dt_about_feels">体感温度は、気温に風、湿度、日差しの影響を加えて、肌で感じる暑さ寒さを推定したものです。</string>
+    <string name="dt_about_pressure">海面気圧です。標準気圧は1013 hPaです。高気圧は通常、安定した穏やかな天気をもたらし、低気圧は雲、風、雨をもたらします。気圧の急激な低下は嵐が近づいているサインです。</string>
+    <string name="dt_about_visibility">物体をはっきりと見分けられる水平距離です。1 km未満は霧、10 km未満は通常、もや、煙霧、または降水によるものです。</string>
+    <string name="dt_about_precip">1時間あたりの雨、にわか雨、雪（水換算）の合計量です。パーセンテージは、その1時間に0.1 mm以上の降水がある確率で、複数の気象モデルを組み合わせて算出しています。</string>
+    <string name="dt_about_cloud">あらゆる高さの雲が空を覆っている割合です。低い雲は日差しを最も強く遮りますが、高く薄い雲は日差しを多く通すことがあります。</string>
+    <string name="dt_about_sun">日の出と日の入りは、太陽の上端が地平線に接する時刻です。昼の長さはその間の時間、日照時間は雲に遮られずに直射日光が当たる時間です。</string>
+    <string name="dt_about_moon">月は29.5日の周期で満ち欠けを繰り返します。月相はデバイス上で計算されるため、オフラインでも表示できます。</string>
+    <string name="dt_about_air">大気質指数（AQI）は、汚染物質の濃度を1つの数値で表したものです。現地のセンサーではなく、コペルニクス大気監視サービス（CAMS）のモデルに基づいているため、ごく局所的な発生源は反映されない場合があります。</string>
+    <string name="dt_about_sea">波高は有義波高で、高いほうから3分の1の波の平均値です。経験豊富な観測者が目視で見積もる高さにほぼ相当します。個々の波はその2倍ほどの高さになることもあります。うねりは遠くの嵐によって、風浪はその場所の風によって生じます。データ: Open-Meteo Marine（ECMWF、Météo-France、DWD、Copernicus Marine の波浪・海洋モデル）。</string>
+    <string name="dt_about_pollen">空気1立方メートルあたりの花粉の粒数で、CAMS のヨーロッパ花粉モデルによるものです。敏感な人は、イネ科やシラカバでは10〜20粒/m³程度から症状が出ることがあります。</string>
+
+    <!-- Scale legends on the metric screen: label (range + level) and explanation -->
+    <!-- UV index scale -->
+    <string name="dt_scale_uv_low">0–2 弱い</string>
+    <string name="dt_scale_uv_low_text">対策は不要です。</string>
+    <string name="dt_scale_uv_moderate">3–5 中程度</string>
+    <string name="dt_scale_uv_moderate_text">日中は日陰を利用し、日焼け止めを塗りましょう。</string>
+    <string name="dt_scale_uv_high">6–7 強い</string>
+    <string name="dt_scale_uv_high_text">対策が必須です。日中の日差しを控えましょう。</string>
+    <string name="dt_scale_uv_very_high">8–10 非常に強い</string>
+    <string name="dt_scale_uv_very_high_text">万全な対策を。日中の日差しは避けましょう。</string>
+    <string name="dt_scale_uv_extreme">11+ 極端に強い</string>
+    <string name="dt_scale_uv_extreme_text">日中は屋内で過ごしましょう。</string>
+    <!-- US AQI scale -->
+    <string name="dt_scale_aqi_good">0–50 良好</string>
+    <string name="dt_scale_aqi_good_text">大気質は良好です。</string>
+    <string name="dt_scale_aqi_moderate">51–100 普通</string>
+    <string name="dt_scale_aqi_moderate_text">許容範囲ですが、特に敏感な人は影響を受ける可能性があります。</string>
+    <string name="dt_scale_aqi_sensitive">101–150 敏感な人には健康に悪い</string>
+    <string name="dt_scale_aqi_sensitive_text">子ども、高齢者、肺疾患のある人は激しい運動を控えてください。</string>
+    <string name="dt_scale_aqi_unhealthy">151–200 健康に悪い</string>
+    <string name="dt_scale_aqi_unhealthy_text">誰もが健康への影響を感じ始める可能性があります。</string>
+    <string name="dt_scale_aqi_very_unhealthy">201–300 非常に健康に悪い</string>
+    <string name="dt_scale_aqi_very_unhealthy_text">健康警報レベルです。</string>
+    <string name="dt_scale_aqi_hazardous">301+ 危険</string>
+    <string name="dt_scale_aqi_hazardous_text">緊急事態レベルです。</string>
+    <!-- Humidity (dew point) scale -->
+    <string name="dt_scale_hum_dry">露点 &lt; 10°C · 乾燥</string>
+    <string name="dt_scale_hum_dry_text">さわやかな空気です。</string>
+    <string name="dt_scale_hum_comfortable">10–15°C · 快適</string>
+    <string name="dt_scale_hum_comfortable_text">湿気は気になりません。</string>
+    <string name="dt_scale_hum_noticeable">15–18°C · やや湿気あり</string>
+    <string name="dt_scale_hum_noticeable_text">湿気を感じ始めます。</string>
+    <string name="dt_scale_hum_sticky">18–21°C · べたつく</string>
+    <string name="dt_scale_hum_sticky_text">じめじめして、運動がきつく感じます。</string>
+    <string name="dt_scale_hum_muggy">21–24°C · 蒸し暑い</string>
+    <string name="dt_scale_hum_muggy_text">多くの人が不快に感じます。</string>
+    <string name="dt_scale_hum_oppressive">24°C+ · 息苦しい</string>
+    <string name="dt_scale_hum_oppressive_text">非常に不快です。</string>
+    <!-- Sea state scale (wave height) -->
+    <string name="dt_scale_sea_calm">&lt; 0.1 m · 穏やか</string>
+    <string name="dt_scale_sea_calm_text">鏡のような水面です。</string>
+    <string name="dt_scale_sea_rippled">0.1–0.5 m · さざ波</string>
+    <string name="dt_scale_sea_rippled_text">小さな波で、波頭は砕けません。</string>
+    <string name="dt_scale_sea_slight">0.5–1.25 m · やや波がある</string>
+    <string name="dt_scale_sea_slight_text">小さな波で、白波が少し立ちます。</string>
+    <string name="dt_scale_sea_moderate">1.25–2.5 m · かなり波がある</string>
+    <string name="dt_scale_sea_moderate_text">白波が多く立ちます。</string>
+    <string name="dt_scale_sea_rough">2.5–4 m · 波が高い</string>
+    <string name="dt_scale_sea_rough_text">大きな波で、泡やしぶきが立ちます。</string>
+    <string name="dt_scale_sea_very_rough">4–6 m · 波が非常に高い</string>
+    <string name="dt_scale_sea_very_rough_text">海面が大きく盛り上がります。</string>
+    <string name="dt_scale_sea_high">6 m+ · 大しけ</string>
+    <string name="dt_scale_sea_high_text">危険な海況です。</string>
+    <!-- Fire weather index scale -->
+    <string name="dt_scale_fire_low">0–14 低い</string>
+    <string name="dt_scale_fire_low_text">火が急速に広がる可能性は低いです。</string>
+    <string name="dt_scale_fire_moderate">15–29 中程度</string>
+    <string name="dt_scale_fire_moderate_text">屋外での火の扱いに注意してください。</string>
+    <string name="dt_scale_fire_high">30–49 高い</string>
+    <string name="dt_scale_fire_high_text">乾いた草の近くでのたき火は避けてください。</string>
+    <string name="dt_scale_fire_very_high">50–74 非常に高い</string>
+    <string name="dt_scale_fire_very_high_text">たき火はしないでください。</string>
+    <string name="dt_scale_fire_extreme">75+ 極めて高い</string>
+    <string name="dt_scale_fire_extreme_text">火気使用禁止に従い、避難の準備をしてください。</string>
+    <!-- Wind speed scale (labels are just km/h ranges) -->
+    <string name="dt_scale_wind_light_text">弱い風: 木の葉がそよぎ、旗がはためきます。</string>
+    <string name="dt_scale_wind_moderate_text">やや強い風: 小枝が揺れ、ほこりが舞います。</string>
+    <string name="dt_scale_wind_strong_text">強い風: 大きな枝が揺れ、風に向かって歩くのが困難です。</string>
+    <string name="dt_scale_wind_gale_text">暴風: 小枝が折れ、建物に被害が出るおそれがあります。</string>
+
+    <!-- ============================================================ Humidity / cooling insight cards -->
+    <string name="dt_humidity_comfort">湿度の快適さ</string>
+    <!-- Short labels under the 6-step humidity comfort scale (keep very short) -->
+    <string name="dt_hum_lvl_dry">乾燥</string>
+    <string name="dt_hum_lvl_comfy">快適</string>
+    <string name="dt_hum_lvl_noticed">やや湿</string>
+    <string name="dt_hum_lvl_sticky">べたつき</string>
+    <string name="dt_hum_lvl_muggy">蒸し暑い</string>
+    <string name="dt_hum_lvl_heavy">重苦しい</string>
+    <!-- %1$s = comfort level in lower case, %2$s = dew point -->
+    <string name="dt_hum_right_now">現在: %1$s（露点 %2$s）。</string>
+    <string name="dt_cooling_comfort">体の熱の逃がしやすさ</string>
+    <!-- %1$s = explanation of current level, %2$s = peak level, %3$s = time -->
+    <string name="dt_cooling_body_peak">%1$s %3$s頃に%2$sになります。</string>
+    <string name="dt_wetbulb_now">現在の湿球温度</string>
+    <string name="dt_todays_peak">今日のピーク</string>
+    <string name="dt_feels_like">体感温度</string>
+
+    <!-- ============================================================ Pressure insight cards -->
+    <string name="dt_pressure_trend_title">3時間の傾向</string>
+    <string name="dt_week_ahead">今後1週間</string>
+    <string name="dt_pressure_steady">ほぼ安定</string>
+    <string name="dt_pressure_dip_rise">下降した後に上昇</string>
+    <string name="dt_pressure_rise_dip">上昇した後に下降</string>
+    <!-- %1$s = pressure unit -->
+    <string name="dt_pressure_steady_body">1週間を通して気圧の変動は数%1$s以内で、気圧だけを見ると大きな変化はありません。</string>
+    <!-- %1$s lowest day (lower case), %2$s value, %3$s unit, %4$s highest day (lower case), %5$s value -->
+    <string name="dt_pressure_week_body">最も低いのは%1$s（%2$s %3$s）で、天気が崩れやすいでしょう。最も高いのは%4$s（%5$s）で、穏やかな天気になりそうです。</string>
+
+    <!-- ============================================================ Precipitation insight cards -->
+    <string name="dt_precip_so_far">これまでに%1$s。</string>
+    <string name="dt_precip_more">さらに%1$sの見込みです。</string>
+    <string name="dt_rain">雨</string>
+    <string name="dt_rain_incl_showers">にわか雨を含む</string>
+    <string name="dt_snow">雪</string>
+    <string name="dt_fresh_snow">新雪</string>
+    <string name="dt_ice">氷</string>
+    <string name="dt_freezing_rain">着氷性の雨</string>
+    <string name="dt_this_week">今週</string>
+    <string name="dt_dry_week">雨の少ない1週間</string>
+    <string name="dt_precip_in_7_days">7日間で%1$s</string>
+    <string name="dt_precip_no_wet_day">1 mmを超える降水が予想される日はありません。</string>
+    <string name="dt_precip_no_wet_day_in">1 mm（0.04 in）を超える降水が予想される日はありません。</string>
+    <!-- %1$d wet days, %2$s wettest day (lower case), %3$s amount -->
+    <plurals name="dt_precip_wet_days">
+        <item quantity="other">雨の日は%1$d日。最も多いのは%2$sで%3$sです。</item>
+    </plurals>
+    <string name="dt_precip_snow_total">積雪は合計で最大%1$sです。</string>
+
+    <!-- ============================================================ UV insight cards -->
+    <string name="dt_sun_protection">紫外線対策</string>
+    <string name="dt_uv_no_data">今日の紫外線データはありません</string>
+    <string name="dt_uv_no_protection">今日は対策不要です</string>
+    <!-- %1$s start time, %2$s end time -->
+    <string name="dt_uv_protect">%1$s–%2$sは対策を</string>
+    <string name="dt_uv_low_body">紫外線は弱いままです。日差しの強い日や雪・水辺の近くでは、サングラスがあると安心です。</string>
+    <!-- %1$s start, %2$s end, %3$d peak UV index, %4$s peak time -->
+    <string name="dt_uv_window_body">%1$s〜%2$sは日差しを浴びる時間を減らしましょう。紫外線指数は%4$s頃に最大の%3$dになります。</string>
+    <string name="dt_peak_today">今日のピーク</string>
+    <string name="dt_peak_tomorrow">明日のピーク</string>
+
+    <!-- ============================================================ Air quality insight cards -->
+    <string name="dt_health">健康</string>
+    <string name="dt_eu_guidance">EU の指針: %1$s</string>
+    <string name="dt_pollutants_who">汚染物質と WHO 指針値</string>
+    <!-- %1$s = description of pollutant, %2$d = limit -->
+    <string name="dt_who_guideline">%1$s WHO の指針値は%2$d µg/m³です。</string>
+
+    <!-- ============================================================ Clouds & visibility insight cards -->
+    <string name="dt_sky_outlook">空の見通し</string>
+    <string name="dt_visibility">視程</string>
+    <string name="dt_sunshine_today">今日の日照</string>
+    <!-- Hour with the least cloud -->
+    <string name="dt_clearest">最も晴れる時間</string>
+    <string name="dt_cloud_pct">雲量 %1$d%%</string>
+    <string name="dt_visibility_rating">視程の評価</string>
+    <!-- %1$s time, %2$s distance, %3$s unit, %4$s rating in lower case -->
+    <string name="dt_vis_lowest">最も低いのは%1$s頃: %2$s %3$s（%4$s）。</string>
+
+    <!-- ============================================================ Feels-like insight card -->
+    <string name="dt_compared_yesterday">昨日との比較</string>
+    <string name="dt_tomorrow_prefix">明日: %1$s</string>
+
+    <!-- ============================================================ Fire weather insight cards -->
+    <!-- Short labels under the 5-step fire danger scale (keep very short) -->
+    <string name="dt_fire_lvl_low">低</string>
+    <string name="dt_fire_lvl_moderate">中</string>
+    <string name="dt_fire_lvl_high">高</string>
+    <string name="dt_fire_lvl_very_high">非常に高</string>
+    <string name="dt_fire_lvl_extreme">極度</string>
+    <string name="dt_temperature">気温</string>
+    <string name="dt_humidity">湿度</string>
+    <string name="dt_very_dry">非常に乾燥</string>
+    <string name="dt_wind">風</string>
+    <string name="dt_gusts_lc">突風 %1$s</string>
+
+    <!-- ============================================================ Sea detail -->
+    <!-- Under the big wave height number. %1$s = unit (m or ft) -->
+    <string name="dt_sea_unit_waves">波高（%1$s）</string>
+    <!-- %1$s = compass direction -->
+    <string name="dt_sea_waves_from">%1$sからの波です。</string>
+    <string name="dt_sea_water_temp">水温 %1$s。</string>
+    <string name="dt_swell">うねり</string>
+    <string name="dt_wind_waves">風浪</string>
+    <string name="dt_wave_period">波の周期</string>
+    <string name="dt_wave_similar">1週間を通してほぼ同じ</string>
+    <!-- %1$s = "today", "tomorrow" or "on Monday" -->
+    <string name="dt_wave_roughest">最も荒れるのは%1$s</string>
+    <string name="dt_wave_stay_around">波は%1$s前後で推移します。</string>
+    <!-- %1$s max height, %2$s sea state (lower case), %3$s calmest day ("today"/"on Monday"), %4$s height -->
+    <string name="dt_wave_outlook_body">最大%1$s（%2$s）。最も穏やかなのは%3$sで%4$sです。</string>
+    <string name="dt_wave_outlook">波の見通し</string>
+    <plurals name="dt_wave_reach">
+        <item quantity="other">この地点の波の予報は%d日先までです。</item>
+    </plurals>
+    <string name="dt_sea_temperature">海水温</string>
+    <!-- %1$s = wetsuit advice sentence -->
+    <string name="dt_sea_cold_shock">%1$s コールドショックのおそれがあるため、ゆっくり水に入ってください。</string>
+    <string name="dt_air_now">現在の気温</string>
+    <string name="dt_water_now">現在の水温</string>
+    <string name="dt_next_week">今後1週間</string>
+    <!-- Sea temperature trend -->
+    <string name="dt_trend_steady">安定</string>
+    <string name="dt_trend_warming">上昇中</string>
+    <string name="dt_trend_cooling">低下中</string>
+    <string name="dt_currents">海流</string>
+    <string name="dt_current_flow">%1$s方向に流れています。</string>
+    <string name="dt_current_caution">遊泳時は注意してください。流れに巻き込まれたら逆らわずに、岸と平行に泳いでから岸へ戻りましょう。</string>
+    <string name="dt_tides">潮汐</string>
+    <!-- %1$s = time -->
+    <string name="dt_high_tide">満潮 %1$s</string>
+    <string name="dt_low_tide">干潮 %1$s</string>
+    <string name="dt_tide_coming_in">上げ潮です。</string>
+    <string name="dt_tide_going_out">下げ潮です。</string>
+    <string name="dt_tide_range">今後2日間の潮位差は約%1$sです。モデルによる高潮の影響を含みます。地域の潮汐表のほうが正確です。</string>
+    <!-- Tide chart labels. %1$s = height, e.g. "High +1.2 m" -->
+    <string name="dt_tide_high_short">満潮 %1$s</string>
+    <string name="dt_tide_low_short">干潮 %1$s</string>
+    <string name="dt_activities">アクティビティ</string>
+
+    <!-- ============================================================ Sun detail -->
+    <string name="dt_first_light">夜明け</string>
+    <string name="dt_sunrise">日の出</string>
+    <string name="dt_sunset">日の入り</string>
+    <string name="dt_last_light">日暮れ</string>
+    <string name="dt_sun_today">今日の太陽</string>
+    <string name="dt_sunset_direction">日の入りの方角</string>
+    <!-- %1$s rise compass direction, %2$s rise bearing in degrees, %3$s set compass direction -->
+    <string name="dt_sun_rises_in">%1$s（%2$s°）から昇ります。日の入りは%3$sの方角です。</string>
+    <string name="dt_solar_noon">南中時刻</string>
+    <string name="dt_sun_highest">太陽が最も高くなる時刻</string>
+    <string name="dt_max_elevation">最大高度</string>
+    <string name="dt_golden_hour">ゴールデンアワー</string>
+    <string name="dt_before_sunset">日の入り前</string>
+    <string name="dt_midnight_sun">白夜: 太陽は一日中地平線の上にあります。</string>
+    <string name="dt_polar_night">極夜: 今日は太陽が地平線の下にとどまります。</string>
+    <string name="dt_daylight">昼の長さ</string>
+    <string name="dt_daylight_same">昨日とほぼ同じ</string>
+    <!-- %1$s = signed change, e.g. "+2 min 10 s" -->
+    <string name="dt_daylight_vs_yesterday">昨日比 %1$s</string>
+    <!-- %1$s = duration -->
+    <string name="dt_daylight_today">今日の昼の長さは%1$sです。</string>
+    <string name="dt_daylight_barely">今週は昼の長さがほとんど変わりません。</string>
+    <string name="dt_daylight_longer">日が長くなっています: 先週から%1$s。</string>
+    <string name="dt_daylight_shorter">日が短くなっています: 先週から%1$s。</string>
+    <string name="dt_longest_day">昼が最も長い日</string>
+    <string name="dt_shortest_day">昼が最も短い日</string>
+    <string name="dt_seasonal_highlights">季節の節目</string>
+    <!-- %1$s = when (e.g. "Thu 14:20"), %2$s = daylight duration -->
+    <string name="dt_season_sub">%1$s · 昼の長さ %2$s</string>
+    <!-- Sun elevation at noon -->
+    <string name="dt_elev_very_low">太陽はかなり低い</string>
+    <string name="dt_elev_low">太陽は低め</string>
+    <string name="dt_elev_mid">中くらいの高さ</string>
+    <string name="dt_elev_high">高い位置</string>
+    <!-- One-letter compass points drawn on the small sun compass -->
+    <string name="dt_compass_n">北</string>
+    <string name="dt_compass_e">東</string>
+    <string name="dt_compass_s">南</string>
+    <string name="dt_compass_w">西</string>
+    <!-- 12-hour reference line on the daylight chart -->
+    <string name="dt_chart_12h">12時間</string>
+
+    <!-- ============================================================ Moon detail -->
+    <string name="dt_waxing">満ちていく月</string>
+    <string name="dt_waning">欠けていく月</string>
+    <!-- %1$s illumination %, %2$s waxing/waning, %3$d altitude degrees, %4$s compass direction -->
+    <string name="dt_moon_line_up">輝面比 %1$s · %2$s · 現在%4$sの空、高度%3$d°</string>
+    <string name="dt_moon_line_down">輝面比 %1$s · %2$s · 地平線の下</string>
+    <string name="dt_moonrise">月の出</string>
+    <string name="dt_moonset">月の入り</string>
+    <string name="dt_up_all_day">終日地平線の上</string>
+    <string name="dt_down_all_day">終日地平線の下</string>
+    <string name="dt_stargazing_tonight">今夜の星空観察</string>
+    <!-- Short labels under the 4-step stargazing scale -->
+    <string name="dt_star_lvl_poor">悪い</string>
+    <string name="dt_star_lvl_fair">まずまず</string>
+    <string name="dt_star_lvl_good">良い</string>
+    <string name="dt_star_lvl_excellent">最高</string>
+    <string name="dt_clouds">雲</string>
+    <string name="dt_average_tonight">今夜の平均</string>
+    <string name="dt_moonlight">月明かり</string>
+    <string name="dt_moon_down">月は出ていません</string>
+    <string name="dt_moon_up_pct">夜間の%1$d%%は月が出ています</string>
+    <string name="dt_best_time">おすすめの時間</string>
+    <string name="dt_dark_from">%1$sから暗くなります</string>
+    <string name="dt_moon_facts">月のデータ</string>
+    <string name="dt_next_full_moon">次の満月</string>
+    <string name="dt_next_new_moon">次の新月</string>
+    <string name="dt_distance">距離</string>
+    <string name="dt_moon_perigee">近地点付近 — 月が少し大きく見えます</string>
+    <string name="dt_moon_perigee_super">近地点付近 — 月が少し大きく見えます。スーパームーンです！</string>
+    <string name="dt_moon_apogee">遠地点付近 — 月が少し小さく見えます</string>
+    <string name="dt_moon_avg_distance">平均距離 384,400 km</string>
+    <string name="dt_position_now">現在の位置</string>
+    <string name="dt_alt_compass">高度と方角</string>
+
+    <!-- ============================================================ Day detail screen -->
+    <string name="dt_through_the_day">1日の推移</string>
+    <string name="dt_hour_by_hour">1時間ごと</string>
+    <string name="dt_hourly_source">1時間ごとのモデルデータ · Open-Meteo.com</string>
+    <!-- %1$s max feels-like, %2$s min feels-like -->
+    <string name="dt_feels_like_range">体感温度 %1$s / %2$s</string>
+    <!-- Day summary. %1$s from hour, %2$s to hour, %3$s total amount -->
+    <string name="dt_day_precip_likely_total">%1$s–%2$sに降水の可能性が最も高く、合計%3$sの見込みです。</string>
+    <string name="dt_day_precip_likely">%1$s–%2$sに降水の可能性が最も高くなります。</string>
+    <string name="dt_day_dry">雨の降らない1日になりそうです。</string>
+    <string name="dt_day_warmest">最も暖かいのは%1$s頃、最も涼しいのは%2$s頃です。</string>
+    <!-- %1$s wind speed, %2$s compass direction, %3$s gust speed -->
+    <string name="dt_day_wind_gusts">%2$sの風、最大%1$s、突風%3$s。</string>
+    <string name="dt_day_wind">%2$sの風、最大%1$s。</string>
+    <!-- Stat tile titles -->
+    <string name="dt_precipitation">降水量</string>
+    <string name="dt_uv_max">最大紫外線指数</string>
+    <string name="dt_sunshine">日照</string>
+    <string name="dt_dew_point">露点</string>
+    <string name="dt_pressure">気圧</string>
+    <string name="dt_cloud_cover">雲量</string>
+    <string name="dt_fire_weather">火災気象</string>
+    <!-- Stat tile captions -->
+    <string name="dt_pct_chance">確率 %1$d%%</string>
+    <string name="dt_hours_of_rain">雨 %1$d時間</string>
+    <string name="dt_amount_of_snow">雪 %1$s</string>
+    <!-- Wind tile caption: %1$s gusts, %2$s compass direction, %3$s Beaufort description -->
+    <string name="dt_day_wind_caption_gusts">突風 %1$s · %2$s\n%3$s</string>
+    <string name="dt_day_wind_caption">%1$s\n%2$s</string>
+    <!-- UV tile caption: %1$s UV level, %2$s advice / peak time -->
+    <string name="dt_day_uv_caption">%1$s。%2$s</string>
+    <string name="dt_day_uv_caption_peak">%1$s、ピーク %2$s。%3$s</string>
+    <string name="dt_day_uv_caption_protect">%1$s、ピーク %2$s。%3$s–%4$sは対策を。</string>
+    <!-- %1$d percent, %2$s daylight duration -->
+    <string name="dt_day_sunshine_pct">昼の長さ %2$s のうち %1$d%%</string>
+    <!-- %1$s min, %2$s max -->
+    <string name="dt_range">範囲 %1$s–%2$s</string>
+    <string name="dt_lowest_of_day">1日の最低 · %1$s</string>
+    <string name="dt_average_over_day">1日の平均</string>
+    <string name="dt_feels_warmer_afternoon">午後は%1$sより暖かく感じます</string>
+    <string name="dt_feels_colder_coldest">最も寒い時間帯は%1$sより寒く感じます</string>
+    <string name="dt_feels_close_actual">実際の気温（%1$s – %2$s）に近い</string>
+    <!-- %1$s fire level, %2$s time -->
+    <string name="dt_fire_peak">%1$s、ピーク %2$s</string>
+    <!-- %1$s comfort level, %2$s time -->
+    <string name="dt_wetbulb_peak">%1$s · 湿球温度のピーク %2$s</string>
+    <string name="dt_sun_and_moon">太陽と月</string>
+    <!-- %1$s first light, %2$s last light, %3$d elevation, %4$s solar noon time -->
+    <string name="dt_sun_line">夜明け %1$s · 日暮れ %2$s · %4$sに高度%3$d°</string>
+    <string name="dt_pct_illuminated">輝面比 %1$d%%</string>
+    <!-- Moon rise / set times -->
+    <string name="dt_moon_rise">月の出 %1$s</string>
+    <string name="dt_moon_set">月の入り %1$s</string>
+    <!-- Hour row: %1$s wind speed, %2$s direction, %3$s relative humidity; RH = relative humidity -->
+    <string name="dt_hour_line">%1$s %2$s · 湿度 %3$s</string>
+    <string name="dt_hour_line_snow">%1$s %2$s · 湿度 %3$s · 雪 %4$s</string>
+    <string name="dt_hour_line_precip">%1$s %2$s · 湿度 %3$s · %4$s</string>
+</resources>

@@ -15,6 +15,14 @@ import java.time.format.TextStyle
 import java.util.Locale
 import kotlin.math.roundToInt
 
+/**
+ * A date pattern for [locale]. Day-first European patterns ("d MMM") read wrong in CJK languages
+ * ("8 12月"), so there the platform's best pattern for the same fields is used ("12月8日").
+ */
+fun datePattern(pattern: String, locale: Locale = Locale.getDefault()): String =
+    if (locale.language in setOf("ja", "zh", "ko")) android.text.format.DateFormat.getBestDateTimePattern(locale, pattern.filter { it.isLetter() })
+    else pattern
+
 /** Unit conversion + formatting. All inputs are metric as returned by Open-Meteo. */
 class Fmt(val s: Settings, val zone: ZoneId) {
     private val locale: Locale = Locale.getDefault()
@@ -28,14 +36,22 @@ class Fmt(val s: Settings, val zone: ZoneId) {
         WindUnit.MS -> kmh / 3.6
         WindUnit.MPH -> kmh * 0.621371
         WindUnit.KN -> kmh * 0.539957
+        WindUnit.BFT -> if (kmh.isNaN()) kmh else beaufortForce(kmh).toDouble()
     }
 
     val windUnit: String
         get() = when (s.windUnit) {
-            WindUnit.KMH -> "km/h"; WindUnit.MS -> "m/s"; WindUnit.MPH -> "mph"; WindUnit.KN -> "kn"
+            WindUnit.KMH -> "km/h"; WindUnit.MS -> "m/s"; WindUnit.MPH -> "mph"; WindUnit.KN -> "kn"; WindUnit.BFT -> "Bft"
         }
 
     fun windNum(kmh: Double): String = if (kmh.isNaN()) "–" else windValue(kmh).roundToInt().toString()
+
+    companion object {
+        /** Upper bounds (km/h, exclusive) of Beaufort forces 0–11; anything faster is force 12. */
+        private val BEAUFORT_KMH = doubleArrayOf(1.0, 6.0, 12.0, 20.0, 29.0, 39.0, 50.0, 62.0, 75.0, 89.0, 103.0, 118.0)
+
+        fun beaufortForce(kmh: Double): Int = BEAUFORT_KMH.indexOfFirst { kmh < it }.let { if (it < 0) 12 else it }
+    }
     fun wind(kmh: Double): String = "${windNum(kmh)} $windUnit"
 
     fun precip(mm: Double): String = when {
@@ -86,7 +102,7 @@ class Fmt(val s: Settings, val zone: ZoneId) {
         else -> date.dayOfWeek.getDisplayName(TextStyle.SHORT, locale)
     }
 
-    fun shortDate(date: LocalDate): String = DateTimeFormatter.ofPattern("d MMM", locale).format(date)
+    fun shortDate(date: LocalDate): String = DateTimeFormatter.ofPattern(datePattern("d MMM", locale), locale).format(date)
 
     fun duration(seconds: Double): String {
         if (seconds.isNaN()) return "–"

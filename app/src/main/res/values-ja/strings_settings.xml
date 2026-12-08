@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared settings words -->
+    <string name="s_back">戻る</string>
+    <string name="s_apply">適用</string>
+    <string name="s_cancel">キャンセル</string>
+    <!-- Accessibility label for the tick on the selected item -->
+    <string name="s_selected">選択済み</string>
+    <string name="s_move_up">上へ移動</string>
+    <string name="s_move_down">下へ移動</string>
+    <!-- Accessibility label for the "open in browser" icon next to a data source -->
+    <string name="s_open_website">ウェブサイトを開く</string>
+
+    <!-- Settings main screen -->
+    <string name="s_settings_title">設定</string>
+    <string name="s_group_look">デザイン</string>
+    <string name="s_appearance">外観</string>
+    <string name="s_appearance_sub">色、テーマ、フォント、天気エフェクト</string>
+    <!-- Settings page title: arrangement of the forecast screen -->
+    <string name="s_layout">レイアウト</string>
+    <string name="s_app_icon">アプリアイコン</string>
+    <string name="s_app_icon_sub">固定、または天気に合わせて変化</string>
+    <string name="s_widgets">ウィジェット</string>
+    <string name="s_widgets_sub">ホーム画面にウィジェットを追加</string>
+    <!-- Row that opens the system per-app language page -->
+    <string name="s_language">言語</string>
+    <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
+    <string name="s_language_sub">%1$s · スマートフォンの言語に従う</string>
+    <!-- Settings group header: weather-related settings -->
+    <string name="s_group_weather">天気</string>
+    <string name="s_alerts">警報と通知</string>
+    <string name="s_alerts_sub">警報、雨、毎日のお知らせなど</string>
+    <string name="s_friends">家族と友だち</string>
+    <string name="s_friends_sub">大切な人がいる場所の天気</string>
+    <string name="s_units">単位</string>
+    <string name="s_units_sub">メートル法、ヤード・ポンド法、時刻表示</string>
+    <string name="s_data">データと精度</string>
+    <string name="s_data_sub">予報モデル、ローカル補正、データソース</string>
+    <string name="s_activity">アクティビティ</string>
+    <string name="s_activity_sub">連続記録、最高記録、これまでに見た天気</string>
+    <string name="s_group_updates">アップデート</string>
+    <string name="s_auto_update">アップデートを自動的に確認</string>
+    <string name="s_auto_update_sub">アプリの起動時に GitHub で新しいリリースを確認します</string>
+    <!-- %1$d = download progress in percent -->
+    <string name="s_update_downloading">ダウンロード中… %1$d%%</string>
+    <string name="s_update_checking">確認中…</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_installed">バージョン %1$s をインストールしました</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_install">バージョン %1$s をインストール</string>
+    <string name="s_update_check">アップデートを確認</string>
+    <string name="s_group_about">アプリについて</string>
+    <string name="s_about_open_data">オープンデータ、トラッキングなし</string>
+    <string name="s_about_open_data_body">アカウント、広告、分析、Google Play 開発者サービスは一切使用しません。予報は各国の気象機関のデータを基に Open-Meteo.com（CC BY 4.0）が提供しています。警報は NWS、ECCC、DWD、MeteoAlarm、レーダーは RainViewer、地図は © OpenStreetMap contributors © CARTO によるものです。すべてのデータソースは「データと精度」でご確認いただけます。</string>
+    <!-- %1$s = app version number -->
+    <string name="s_about_version">バージョン %1$s · Material 3 Expressive</string>
+    <string name="s_source_code">ソースコード</string>
+    <string name="s_report_bug">バグを報告</string>
+    <string name="s_report_bug_sub">GitHub で新しい Issue を作成します</string>
+
+    <!-- Settings > Widgets: list of home screen widgets with a short description each -->
+    <string name="s_widgets_tap_to_add">タップしてホーム画面に追加</string>
+    <string name="s_widgets_add_from_picker">ホーム画面のウィジェット選択画面から追加してください</string>
+    <string name="s_widgets_location">場所</string>
+    <string name="s_widgets_follow_location">現在地に合わせる</string>
+    <string name="s_widgets_follow_location_desc">現在地に設定したウィジェットは、アプリを閉じている間も更新されます。位置情報へのアクセスを「常に許可」にする必要があります。</string>
+    <string name="s_widgets_hint">ウィジェットを長押ししてから、ハンドルをドラッグするとサイズを変更できます。ウィジェット上の地名をタップすると、次の保存済みの場所に切り替わります。</string>
+    <!-- Widget name: current conditions -->
+    <string name="s_widget_now">現在</string>
+    <string name="s_widget_now_desc">現在の天気。スリムなピル型からダッシュボードまで</string>
+    <string name="s_widget_hourly">1 時間ごと</string>
+    <string name="s_widget_hourly_desc">今後 48 時間をページ切り替えで表示</string>
+    <string name="s_widget_daily">16 日間予報</string>
+    <string name="s_widget_daily_desc">気温範囲バー付きのスクロール可能な日別リスト</string>
+    <string name="s_widget_hub">予報ハブ</string>
+    <string name="s_widget_hub_desc">1 時間ごと、日別、詳細のタブ</string>
+    <string name="s_widget_clock">時計と天気</string>
+    <string name="s_widget_clock_desc">天気の横に大きな時計と日付</string>
+    <string name="s_widget_details">詳細</string>
+    <string name="s_widget_details_desc">体感温度、風、湿度、UV、大気質など</string>
+    <string name="s_widget_rain">雨</string>
+    <string name="s_widget_rain_desc">ナウキャストと降水確率のグラフ</string>
+    <string name="s_widget_sunmoon">太陽と月</string>
+    <string name="s_widget_sunmoon_desc">太陽の位置と月齢</string>
+    <string name="s_widget_air">大気質</string>
+    <string name="s_widget_air_desc">大きな AQI 表示、レベル、粒子状物質、花粉</string>
+    <string name="s_widget_shape">ウェザーシェイプ</string>
+    <string name="s_widget_shape_desc">好きな個性的な図形で気温を表示</string>
+    <string name="s_widget_stack">予報スタック</string>
+    <string name="s_widget_stack_desc">現在、時間別、日別を重ねたパネルで表示</string>
+    <string name="s_widget_tile">データタイル</string>
+    <string name="s_widget_tile_desc">1 つの指標を大きく表示：風、UV、大気質、太陽、月など</string>
+
+    <!-- Settings > Layout -->
+    <!-- Hourly forecast style option: a temperature graph -->
+    <string name="s_layout_hourly_graph">グラフ</string>
+    <string name="s_layout_hourly_compact">コンパクト</string>
+    <string name="s_layout_hourly_cards">カード</string>
+    <!-- Number of days shown in the daily forecast -->
+    <plurals name="s_layout_days">
+        <item quantity="other">%1$d 日間</item>
+    </plurals>
+    <!-- "Wet bulb" temperature: a heat-stress measure combining heat and humidity -->
+    <string name="s_wetbulb_group">湿球温度</string>
+    <string name="s_wetbulb_show">湿球温度を表示</string>
+    <string name="s_wetbulb_show_sub">「体感温度」の横に表示：この暑さと湿度の中で汗がどれだけ体を冷やせるかの目安です</string>
+    <string name="s_wetbulb_warn">危険なときに警告する</string>
+    <string name="s_wetbulb_warn_sub">湿球温度が危険なレベルに達すると予報された時点で通知します</string>
+    <string name="s_layout_group_screen">天気画面</string>
+    <string name="s_layout_reset_order">並び順をリセット</string>
+
+    <!-- Settings > Units -->
+    <string name="s_units_temperature">気温</string>
+    <string name="s_units_wind">風速</string>
+    <string name="s_units_precip">降水量</string>
+    <string name="s_units_pressure">気圧</string>
+    <string name="s_units_distance">距離</string>
+    <string name="s_units_24h">24 時間表示</string>
+    <string name="s_units_presets">クイック プリセット</string>
+    <string name="s_units_preset_metric">メートル法</string>
+    <string name="s_units_preset_imperial">ヤード・ポンド法</string>
+    <!-- Unit preset as used in the United Kingdom (°C, mph, miles) -->
+    <string name="s_units_preset_uk">英国式</string>
+
+    <!-- Settings > Appearance -->
+    <string name="s_ap_group_theme">テーマ</string>
+    <string name="s_ap_theme">テーマ</string>
+    <!-- Theme mode: follow the system light/dark setting -->
+    <string name="s_ap_theme_system">システム</string>
+    <!-- Theme mode: light (not dark) colours -->
+    <string name="s_ap_theme_light">ライト</string>
+    <!-- Theme mode: dark colours -->
+    <string name="s_ap_theme_dark">ダーク</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_dark_only">%1$s はダークのみです</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_light_only">%1$s はライトのみです</string>
+    <string name="s_ap_oled">OLED ブラック</string>
+    <string name="s_ap_oled_sub">ダークテーマで背景を完全な黒にし、OLED 画面のバッテリーを節約します</string>
+    <string name="s_ap_group_colour">色</string>
+    <string name="s_ap_colour_source">配色の基準</string>
+    <!-- Colour source option: colours follow the current weather -->
+    <string name="s_ap_source_weather">天気</string>
+    <!-- Colour source option: Material You colours from the wallpaper -->
+    <string name="s_ap_source_wallpaper">壁紙</string>
+    <!-- Colour source option: a colour the user picks -->
+    <string name="s_ap_source_custom">カスタム</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_source_overridden">シークレットテーマ「%1$s」が優先されています</string>
+    <string name="s_ap_source_weather_sub">空に合わせて変化：黄金色の太陽、灰色の雲、深い青の夜</string>
+    <string name="s_ap_source_wallpaper_sub">Material You：壁紙から取得した色</string>
+    <string name="s_ap_source_custom_sub">下で選んだ好きな色</string>
+    <string name="s_ap_custom_colour_action">カスタムカラー…</string>
+    <string name="s_ap_palette">パレットのスタイル</string>
+    <string name="s_ap_palette_balanced">バランス</string>
+    <string name="s_ap_palette_vibrant">ビビッド</string>
+    <string name="s_ap_palette_expressive">エクスプレッシブ</string>
+    <string name="s_ap_palette_sub">天気テーマとカスタムテーマの色の鮮やかさ</string>
+    <string name="s_ap_group_secret">シークレットテーマ</string>
+    <!-- %1$d = themes found, %2$d = total number of secret themes -->
+    <string name="s_ap_secret_found">%2$d 個中 %1$d 個発見</string>
+    <string name="s_ap_secret_hint">まだ隠れたテーマがあります。都市の検索欄に気になる言葉を入力してみてください。</string>
+    <!-- The normal (non-secret) theme -->
+    <string name="s_ap_secret_default">デフォルト</string>
+    <string name="s_ap_group_text">テキスト</string>
+    <string name="s_ap_font_style">フォントスタイル</string>
+    <!-- Font style option: the standard font -->
+    <string name="s_ap_font_default">デフォルト</string>
+    <!-- Font style option: wide and heavy letters -->
+    <string name="s_ap_font_chunky">太め</string>
+    <!-- Font style option: narrow, tall letters -->
+    <string name="s_ap_font_tall">縦長</string>
+    <string name="s_ap_font_replaced">読みやすいフォントで置き換えられています</string>
+    <!-- Letter corner style -->
+    <string name="s_ap_edges">角の形</string>
+    <string name="s_ap_edges_sharp">シャープ</string>
+    <string name="s_ap_edges_rounded">丸み</string>
+    <string name="s_ap_reading_font">読みやすいフォント</string>
+    <!-- Reading font option: no special reading font -->
+    <string name="s_ap_reading_none">なし</string>
+    <!-- Reading font option: short for the OpenDyslexic font -->
+    <string name="s_ap_reading_dyslexic">Dyslexic</string>
+    <string name="s_ap_reading_sub">Lexend と OpenDyslexic は読みやすさを重視してデザインされたフォントです</string>
+    <string name="s_ap_hero">ヒーロー背景</string>
+    <string name="s_ap_hero_sub">現在の天気の背後に色付きカードを表示</string>
+    <string name="s_ap_card_style">カードのスタイル</string>
+    <string name="s_ap_card_filled">塗りつぶし</string>
+    <string name="s_ap_card_outlined">枠線</string>
+    <!-- Card style option: no card background -->
+    <string name="s_ap_card_none">なし</string>
+    <string name="s_ap_icons">天気アイコン</string>
+    <string name="s_ap_icons_mono">白黒</string>
+    <!-- Weather icon option: coloured icons -->
+    <string name="s_ap_icons_colour">カラー</string>
+    <string name="s_ap_group_effects">天気エフェクト</string>
+    <string name="s_ap_animations">アニメーション</string>
+    <string name="s_ap_animations_sub">予報の背後で雨、雪、霧、星、稲妻を動きで表現</string>
+    <string name="s_ap_battery_saver">バッテリー セーバー中は一時停止</string>
+    <string name="s_ap_battery_saver_sub">バッテリー セーバーがオンのときは静止した空を表示</string>
+    <string name="s_ap_haptics">触覚フィードバック</string>
+    <string name="s_ap_haptics_sub">雷のとどろきや雨粒の音を振動で感じる</string>
+    <!-- Live preview chip, %1$s = sample temperature like "21°" -->
+    <string name="s_ap_preview_feels">体感 %1$s</string>
+    <string name="s_ap_weather_map">テーマの天気マップ</string>
+    <string name="s_ap_weather_map_sub">空をタップすると上でプレビューできます</string>
+    <string name="s_ap_presets">プリセットカラー</string>
+    <!-- Font sample: example weather condition -->
+    <string name="s_ap_sample_condition">晴れ時々曇り</string>
+    <!-- Font sample: %1$s = sample temperature like "21°" -->
+    <string name="s_ap_sample_detail">体感温度 %1$s · 弱い風</string>
+    <!-- Custom colour dialog -->
+    <string name="s_ap_custom_colour">カスタムカラー</string>
+    <!-- Preview chip: sunny weather -->
+    <string name="s_ap_sample_sunny">晴れ</string>
+    <string name="s_ap_sample_wind">風</string>
+    <string name="s_ap_hue">色相</string>
+    <string name="s_ap_saturation">彩度</string>
+    <string name="s_ap_brightness">明るさ</string>
+    <!-- Hexadecimal colour code field -->
+    <string name="s_ap_hex">16 進数</string>
+
+    <!-- Sky looks used for theme previews (Appearance > Theme weather map) -->
+    <string name="s_sky_clear_day">晴れ</string>
+    <string name="s_sky_clear_night">晴れた夜</string>
+    <string name="s_sky_partly_day">晴れ時々曇り</string>
+    <string name="s_sky_partly_night">曇りがちな夜</string>
+    <string name="s_sky_cloudy_day">曇り</string>
+    <string name="s_sky_cloudy_night">曇りの夜</string>
+    <string name="s_sky_fog_day">霧</string>
+    <string name="s_sky_fog_night">夜の霧</string>
+    <string name="s_sky_drizzle_day">霧雨</string>
+    <string name="s_sky_drizzle_night">夜の霧雨</string>
+    <string name="s_sky_rain_day">雨</string>
+    <string name="s_sky_rain_night">夜の雨</string>
+    <string name="s_sky_freezing_day">着氷性の雨</string>
+    <string name="s_sky_freezing_night">夜の着氷</string>
+    <string name="s_sky_snow_day">雪</string>
+    <string name="s_sky_snow_night">夜の雪</string>
+    <string name="s_sky_thunder_day">雷雨</string>
+    <string name="s_sky_thunder_night">夜の嵐</string>
+
+    <!-- Secret themes: hidden colour themes. Names and descriptions only; the unlock words are not translated. -->
+    <string name="s_secret_terminal">ターミナル</string>
+    <string name="s_secret_terminal_blurb">真っ黒な背景に蛍光グリーン。あなたの中の root ユーザーに。</string>
+    <string name="s_secret_ember">残り火</string>
+    <string name="s_secret_ember_blurb">マットブラックと、ひとつだけ赤く燃える炭。</string>
+    <string name="s_secret_glacier">氷河</string>
+    <string name="s_secret_glacier_blurb">青い氷、白い光、そして凍てつく空気。</string>
+    <string name="s_secret_sakura">桜</string>
+    <string name="s_secret_sakura_blurb">桜のピンクと春の若葉。</string>
+    <string name="s_secret_neon_dusk">ネオンの夕暮れ</string>
+    <string name="s_secret_neon_dusk_blurb">真夜中の街に輝くホットピンクとエレクトリックシアン。</string>
+    <string name="s_secret_brass">真鍮</string>
+    <string name="s_secret_brass_blurb">磨かれた真鍮、緑青、そしてガス灯。</string>
+    <string name="s_secret_moss">苔</string>
+    <string name="s_secret_moss_blurb">森の地面の緑と、午後遅くの金色の光。</string>
+    <string name="s_secret_paper">紙</string>
+    <string name="s_secret_paper_blurb">紙にインク。色もなく、気が散るものもなし。</string>
+    <string name="s_secret_lagoon">ラグーン</string>
+    <string name="s_secret_lagoon_blurb">ターコイズの浅瀬とサンゴ礁。</string>
+
+    <!-- Settings > App icon -->
+    <!-- Icon mode that changes with the current weather -->
+    <string name="s_icon_dynamic">ダイナミック</string>
+    <string name="s_icon_dynamic_sub">天気に合わせて変化</string>
+    <!-- Group of weather-themed app icons -->
+    <string name="s_icon_group_weather">天気</string>
+    <!-- Group of the classic app icons -->
+    <string name="s_icon_group_classic">クラシック</string>
+    <string name="s_icon_hint">アイコンはアプリを閉じたときに更新されます。ランチャーによっては反映まで少し時間がかかります。</string>
+    <string name="s_icon_hero_dynamic">ダイナミック · 現在の天気に合わせて表示</string>
+    <string name="s_icon_hero_fixed">固定アイコン</string>
+    <!-- Accessibility label: badge marking the icon the dynamic mode shows right now -->
+    <string name="s_icon_now_cd">現在</string>
+
+    <!-- Settings > Data & accuracy -->
+    <string name="s_data_title">データ</string>
+    <string name="s_data_intro">予報データの提供元</string>
+    <string name="s_data_intro_body">Expressive Weather は、各国の気象機関が提供する無料のオープンデータを使用しています。アカウントも API キーも不要で、トラッキングもありません。以下のサービスに送信されるのは、表示している場所の情報だけです。</string>
+    <string name="s_data_group_model">予報モデル</string>
+    <string name="s_data_about_models">モデルについて</string>
+    <string name="s_data_about_models_body">「自動」では、地域に最適な高解像度モデル（ドイツなら ICON-D2、フランスなら AROME、米国なら HRRR、オランダなら Harmonie など）を選び、数日先の予報には ECMWF と GFS を組み合わせます。モデルを手動で選ぶと比較に便利です。選んだモデルにデータがない項目（UV、視程、降水確率、数日先の予報）は、「自動」の予報で補われます。</string>
+    <string name="s_data_group_accuracy">精度</string>
+    <string name="s_data_local_correction">ローカル補正</string>
+    <!-- %1$d = search radius in km -->
+    <string name="s_data_local_correction_sub">予報を最寄りの空港の気象観測所（METAR、半径 %1$d km 以内）と比較し、今後 6 時間の予報を実測値に近づけます。プライバシー：NOAA の aviationweather.gov に送信されるのは周辺のおおまかなエリア（約 70 km 四方、丸め処理済み）のみで、正確な位置情報が送信されることはありません。</string>
+    <string name="s_data_show_source">データソースを表示</string>
+    <string name="s_data_show_source_sub">予報の下部に、使用したモデルと観測所を表示します。</string>
+    <string name="s_data_group_sources">データソース</string>
+    <!-- Data sources list: what each provider is used for, and its licence -->
+    <string name="s_src_openmeteo_use">予報、大気質（Copernicus CAMS）、海洋情報、場所の検索</string>
+    <string name="s_src_national">各国の気象機関</string>
+    <string name="s_src_national_use">「自動」で使用するモデル：DWD、NOAA、ECMWF、Météo-France、Met Office、KNMI、DMI、MET Norway、MeteoSwiss、ECCC、気象庁など</string>
+    <string name="s_src_national_licence">オープンデータ（主に CC BY 4.0）</string>
+    <!-- %1$s = forecast model name -->
+    <string name="s_src_model_use">予報モデル：%1$s</string>
+    <string name="s_src_cams_use">大気質と花粉のモデル（Open-Meteo 経由）</string>
+    <string name="s_src_cams_licence">Copernicus ライセンス</string>
+    <string name="s_src_marine_use">波、うねり、海水温、海流、潮汐</string>
+    <string name="s_src_awc_use">ローカル補正用の空港のリアルタイム観測データ（METAR）</string>
+    <string name="s_src_public_domain">パブリック ドメイン</string>
+    <string name="s_src_nominatim_use">現在地の地名</string>
+    <string name="s_src_nominatim_licence">ODbL、© OpenStreetMap contributors</string>
+    <string name="s_src_rainviewer_use">雨雲レーダー画像</string>
+    <string name="s_src_rainviewer_licence">無料 API、帰属表示が必要</string>
+    <string name="s_src_carto_use">レーダーの下に表示される地図タイル</string>
+    <string name="s_src_carto_licence">© CARTO、© OpenStreetMap contributors</string>
+    <string name="s_src_nhc_use">熱帯低気圧とハリケーンの進路</string>
+    <string name="s_src_nws_use">米国の気象警報</string>
+    <string name="s_src_meteoalarm_use">ヨーロッパ全域の気象警報</string>
+    <string name="s_src_dwd_use">ドイツの気象警報</string>
+    <string name="s_src_dwd_licence">DWD オープンデータ、CC BY 4.0</string>
+    <string name="s_src_eccc_use">カナダの気象警報</string>
+    <string name="s_src_eccc_licence">ECCC オープンデータ ライセンス</string>
+    <string name="s_src_github_use">アプリのアップデート</string>
+    <string name="s_src_github_licence">GitHub 利用規約</string>
+
+    <!-- Settings > Your activity (usage stats) -->
+    <string name="s_stats_streak">現在の連続記録</string>
+    <string name="s_stats_best_streak">最長連続記録</string>
+    <!-- Unit shown under a streak number (the number itself is shown separately above) -->
+    <plurals name="s_stats_days_unit">
+        <item quantity="other">日</item>
+    </plurals>
+    <string name="s_stats_hottest">これまでの最高気温</string>
+    <string name="s_stats_coldest">これまでの最低気温</string>
+    <string name="s_stats_days_checked_in">チェックした日数</string>
+    <!-- %1$s = date, e.g. "3 Mar 2026" -->
+    <string name="s_stats_since">%1$s から</string>
+    <string name="s_stats_places">訪れた場所</string>
+    <!-- %1$d = conditions seen, %2$d = total number of conditions -->
+    <string name="s_stats_conditions">観測した天気 · %2$d 種類中 %1$d 種類</string>
+    <string name="s_stats_privacy">このデバイスにのみ保存されます。ここにある情報がアップロードされることはありません。</string>
+    <!-- Weather conditions collected in "Your activity" -->
+    <string name="s_stats_sky_clear">晴れ</string>
+    <string name="s_stats_sky_partly">晴れ時々曇り</string>
+    <string name="s_stats_sky_cloudy">曇り</string>
+    <string name="s_stats_sky_fog">霧</string>
+    <string name="s_stats_sky_drizzle">霧雨</string>
+    <string name="s_stats_sky_rain">雨</string>
+    <string name="s_stats_sky_freezing">着氷</string>
+    <string name="s_stats_sky_snow">雪</string>
+    <string name="s_stats_sky_thunder">雷</string>
+
+    <!-- Places screen (search and saved places) -->
+    <string name="s_loc_search_hint">都市や場所を検索</string>
+    <!-- Accessibility label: clear the search field -->
+    <string name="s_loc_clear">クリア</string>
+    <!-- %1$s = what the user typed -->
+    <string name="s_loc_no_results">「%1$s」に一致する場所は見つかりませんでした</string>
+    <string name="s_loc_your_location">現在地</string>
+    <string name="s_loc_current">現在地</string>
+    <string name="s_loc_current_sub">GPS / ネットワークの位置情報を使用</string>
+    <string name="s_loc_saved">保存した場所</string>
+    <string name="s_loc_empty">上の検索欄から場所を追加してください。</string>
+    <!-- Accessibility label, %1$s = place name -->
+    <string name="s_loc_remove">%1$s を削除</string>
+
+    <!-- App update dialog -->
+    <string name="s_upd_title">アップデートがあります</string>
+    <!-- %1$s = new version, %2$s = installed version -->
+    <string name="s_upd_body">バージョン %1$s が公開されました（現在のバージョン: %2$s）。</string>
+    <!-- Button while downloading, %1$d = percent -->
+    <string name="s_upd_downloading">ダウンロード中 %1$d%%</string>
+    <!-- Button: install the update -->
+    <string name="s_upd_update">アップデート</string>
+    <string name="s_upd_later">後で</string>
+
+    <!-- Drop Dash: hidden mini game (you steer a raindrop) -->
+    <string name="s_game_exit">終了</string>
+    <!-- %1$d = current score, %2$d = best score -->
+    <string name="s_game_score_best">%1$d   ·   ベスト %2$d</string>
+    <!-- Shown when the raindrop is lost (game over) -->
+    <string name="s_game_over">蒸発してしまった！</string>
+    <string name="s_game_title">Drop Dash</string>
+    <!-- %1$d = final score -->
+    <string name="s_game_score">スコア %1$d</string>
+    <!-- %1$d = final score, which is a new personal best -->
+    <string name="s_game_score_new_best">スコア %1$d · 自己ベスト更新！</string>
+    <string name="s_game_intro">ドラッグして雨粒を操作しましょう。\nしずくを集めて、太陽フレアと稲妻をよけてください。</string>
+    <string name="s_game_play_again">もう一度プレイ</string>
+    <string name="s_game_start">スタート</string>
+</resources>

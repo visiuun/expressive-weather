@@ -86,8 +86,8 @@ Twelve home screen widgets with big, chunky numbers and rounded tiles nested ins
 - **Several locations**, and **works offline**: the last forecast for each place is cached
 - **Make it yours**: weather, wallpaper (Material You) or any custom colour in three palette styles; system, light, dark and **OLED black**; fonts in Default, Chunky or Tall with sharp or rounded edges, plus **Lexend** and **OpenDyslexic** for readability; **customize the home screen**: drag sections and detail tiles into your own order and hide what you don't need
 - **A minimal app icon** (the Material 3 Expressive sun shape in white on black), or one that **changes with the weather**, or any of 12 icons; plus app shortcuts for the map, alerts and friends
-- **Speaks your language**: English, German, French, Spanish, Italian, Dutch, Polish and Brazilian Portuguese, following your phone's language (or a per-app language on Android 13+)
-- **Units**: °C/°F, km/h, m/s, mph, knots, mm/in, hPa, inHg, mmHg, km/mi, 12/24-hour clock
+- **Speaks your language**: English, German, French, Spanish, Italian, Dutch, Polish, Brazilian Portuguese and Japanese, following your phone's language (or a per-app language on Android 13+)
+- **Units**: °C/°F, km/h, m/s, mph, knots, Beaufort, mm/in, hPa, inHg, mmHg, km/mi, 12/24-hour clock
 - **Your activity**: check-in streaks, the hottest and coldest weather you've seen and the conditions you've collected, kept only on your phone
 - **Automatic updates** straight from this repository's releases
 - …and a few secrets. Try typing a few unusual words into the place search.
@@ -138,7 +138,7 @@ Once a widget is placed:
 
 | Tap… | …to |
 |---|---|
-| the place name | switch **this widget** to your next saved place (each widget can show a different place) |
+| the place name | switch **this widget** to your next saved place (each widget can show a different place; a place in another time zone also shows its local time) |
 | **Hourly / Daily / Details** (Forecast hub) | switch tabs |
 | **‹ ›** (Hourly) | page through the next 48 hours |
 | a day, tile or chart | open the app on that day or detail screen |

@@ -91,7 +91,9 @@ class NowWidget : WeatherWidget() {
                 }
             }
             else -> Column(GlanceModifier.fillMaxSize().clickable(open)) {
-                PlaceLabel(d)
+                PlaceLabel(d, localTime = false)
+                // Small card: the place's local time on its own line under the name, like a world clock.
+                d.otherZone?.let { z -> Row(GlanceModifier.padding(start = 21.dp)) { LocalTime(d, z, 16.sp, GlanceTheme.colors.primary) } }
                 Fill()
                 Fill()
                 val wide = size.width >= 250.dp
@@ -133,7 +135,7 @@ class NowWidget : WeatherWidget() {
                 Spacer(GlanceModifier.width(12.dp))
                 Column(GlanceModifier.defaultWeight()) {
                     Txt(d.desc, 13.sp, weight = FontWeight.Bold)
-                    if (w >= 240.dp) PlaceLabel(d, 12.sp) else Txt(d.hiLo, 11.sp, GlanceTheme.colors.onSurfaceVariant)
+                    if (w >= 240.dp) PlaceLabel(d, 12.sp, localTime = false) else Txt(d.hiLo, 11.sp, GlanceTheme.colors.onSurfaceVariant)
                 }
             }
         }
@@ -323,7 +325,7 @@ class ClockWidget : WeatherWidget(PreviewSizes.WIDE) {
                 Row(GlanceModifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     DatePill(context, d)
                     Fill()
-                    PlaceLabel(d, 13.sp)
+                    PlaceLabel(d, 13.sp, localTime = false)
                 }
                 Spacer(GlanceModifier.height(6.dp))
                 NowTile(d, GlanceModifier.fillMaxWidth().defaultWeight().clickable(openApp(d)), size.width - 24.dp)
@@ -336,7 +338,7 @@ class ClockWidget : WeatherWidget(PreviewSizes.WIDE) {
                     Column(horizontalAlignment = Alignment.End) {
                         DatePill(context, d)
                         Spacer(GlanceModifier.height(8.dp))
-                        PlaceLabel(d, 13.sp)
+                        PlaceLabel(d, 13.sp, localTime = false)
                     }
                 }
                 Spacer(GlanceModifier.height(6.dp))
@@ -364,7 +366,7 @@ class ClockWidget : WeatherWidget(PreviewSizes.WIDE) {
                             WIcon(d.code, d.isDay, 30.dp, d.s.monoIcons)
                         }
                         Spacer(GlanceModifier.height(4.dp))
-                        PlaceLabel(d, 12.sp)
+                        PlaceLabel(d, 12.sp, localTime = false)
                     }
                 }
             }
@@ -402,9 +404,14 @@ class ClockWidget : WeatherWidget(PreviewSizes.WIDE) {
 
     private fun clockViews(context: Context, d: WData, sp: Float, date: Boolean): RemoteViews {
         val rv = RemoteViews(context.packageName, clockLayout)
+        // Pinned to a place in another time zone: show that place's time and date.
+        d.otherZone?.let { z -> rv.setString(R.id.clock_time, "setTimeZone", z.id); rv.setString(R.id.clock_date, "setTimeZone", z.id) }
         val flags = PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
         if (date) {
             rv.setViewVisibility(R.id.clock_time, View.GONE)
+            val datePattern = dev.vis.weather.ui.datePattern("EEE, d MMM")
+            rv.setCharSequence(R.id.clock_date, "setFormat12Hour", datePattern)
+            rv.setCharSequence(R.id.clock_date, "setFormat24Hour", datePattern)
             rv.setTextViewTextSize(R.id.clock_date, TypedValue.COMPLEX_UNIT_SP, sp)
             rv.setOnClickPendingIntent(
                 R.id.clock_date,

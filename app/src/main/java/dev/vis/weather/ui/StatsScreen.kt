@@ -62,7 +62,7 @@ fun StatsScreen(settings: Settings, onBack: () -> Unit) {
         }
         item {
             Row(w, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                Big("${s.daysCheckedIn}", stringResource(R.string.s_stats_days_checked_in), s.installedSince?.let { stringResource(R.string.s_stats_since, it.format(DateTimeFormatter.ofPattern("d MMM yyyy", Locale.getDefault()))) } ?: "", MaterialShapes.Cookie12Sided, MaterialTheme.colorScheme.secondaryContainer, MaterialTheme.colorScheme.onSecondaryContainer, Modifier.weight(1f))
+                Big("${s.daysCheckedIn}", stringResource(R.string.s_stats_days_checked_in), s.installedSince?.let { stringResource(R.string.s_stats_since, it.format(DateTimeFormatter.ofPattern(datePattern("d MMM yyyy"), Locale.getDefault()))) } ?: "", MaterialShapes.Cookie12Sided, MaterialTheme.colorScheme.secondaryContainer, MaterialTheme.colorScheme.onSecondaryContainer, Modifier.weight(1f))
                 Big("${s.places.size}", stringResource(R.string.s_stats_places), "", MaterialShapes.Clover8Leaf, MaterialTheme.colorScheme.surfaceContainerHighest, MaterialTheme.colorScheme.onSurface, Modifier.weight(1f))
             }
         }

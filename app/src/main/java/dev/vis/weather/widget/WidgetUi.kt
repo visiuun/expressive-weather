@@ -1,6 +1,8 @@
 package dev.vis.weather.widget
 
 import android.content.Context
+import android.util.TypedValue
+import android.widget.RemoteViews
 import androidx.annotation.StringRes
 import android.os.Build
 import androidx.compose.runtime.Composable
@@ -8,6 +10,7 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.DpSize
@@ -24,6 +27,7 @@ import androidx.glance.ImageProvider
 import androidx.glance.LocalContext
 import androidx.glance.action.Action
 import androidx.glance.action.clickable
+import androidx.glance.appwidget.AndroidRemoteViews
 import androidx.glance.appwidget.CircularProgressIndicator
 import androidx.glance.appwidget.GlanceAppWidget
 import androidx.glance.appwidget.PreviewSizeMode
@@ -66,7 +70,9 @@ import dev.vis.weather.data.WeatherInfo
 import dev.vis.weather.ui.Fmt
 import dev.vis.weather.ui.theme.DarkScheme
 import dev.vis.weather.ui.theme.LightScheme
+import java.time.Instant
 import java.time.LocalDate
+import java.time.ZoneId
 import androidx.glance.color.ColorProvider as DayNight
 
 /** Forecast data prepared for drawing, with "now" taken from the clock rather than the fetch time. */
@@ -98,6 +104,12 @@ class WData(
     val hiLo get() = day?.let { "↑${fmt.temp(it.max)}  ↓${fmt.temp(it.min)}" } ?: ""
     val updated get() = fmt.time(f.fetchedAt / 1000)
     val stale get() = nowSec - f.fetchedAt / 1000 > 3 * 3600
+
+    /** The place's time zone when its clock differs from the phone's (e.g. a widget pinned to a city abroad). */
+    val otherZone: ZoneId? = f.zone.takeIf { z ->
+        val now = Instant.now()
+        z.rules.getOffset(now) != ZoneId.systemDefault().rules.getOffset(now)
+    }
 }
 
 /** Typical launcher sizes (about 90 × 111 dp per cell), used for widget-picker previews. */
@@ -369,19 +381,44 @@ fun RainPill(pct: String, surface: ColorProvider = LocalPalette.current.tile, he
 
 /** Pin + place name in the accent colour; tapping it pins the widget to the next saved location. */
 @Composable
-fun PlaceLabel(d: WData, size: TextUnit = 14.sp, modifier: GlanceModifier = GlanceModifier, color: ColorProvider = GlanceTheme.colors.primary) {
+fun PlaceLabel(
+    d: WData,
+    size: TextUnit = 14.sp,
+    modifier: GlanceModifier = GlanceModifier,
+    color: ColorProvider = GlanceTheme.colors.primary,
+    /** Show the place's live local time when it's in another time zone. */
+    localTime: Boolean = true,
+) {
     Row(modifier.clickable(actionRunCallback<NextPlaceAction>()), verticalAlignment = Alignment.CenterVertically) {
         val icon = (size.value + 3).dp
         if (d.busy) CircularProgressIndicator(GlanceModifier.size(icon - 2.dp), color = color)
         else Glyph(if (d.model.isCurrent) R.drawable.ic_w_near_me else R.drawable.ic_w_place, icon, color, wStr(R.string.w_switch_location))
         Spacer(GlanceModifier.width(4.dp))
         Txt(d.model.place.name, size, color, FontWeight.Medium)
+        if (localTime) d.otherZone?.let { zone ->
+            Spacer(GlanceModifier.width(6.dp))
+            LocalTime(d, zone, size, color)
+        }
         if (d.stale) {
             // Data older than 3 h: say when it's from rather than pretending it's current.
             Spacer(GlanceModifier.width(6.dp))
             Txt(d.updated, (size.value - 2).sp, GlanceTheme.colors.error)
         }
     }
+}
+
+/** A live clock for [zone] (TextClock keeps ticking without widget updates). */
+@Composable
+fun LocalTime(d: WData, zone: ZoneId, size: TextUnit, color: ColorProvider, modifier: GlanceModifier = GlanceModifier) {
+    val context = LocalContext.current
+    val rv = RemoteViews(context.packageName, R.layout.widget_local_time)
+    val fmt = if (d.s.use24h) "HH:mm" else "h:mm a"
+    rv.setCharSequence(R.id.local_time, "setFormat12Hour", fmt)
+    rv.setCharSequence(R.id.local_time, "setFormat24Hour", fmt)
+    rv.setString(R.id.local_time, "setTimeZone", zone.id)
+    rv.setTextViewTextSize(R.id.local_time, TypedValue.COMPLEX_UNIT_SP, size.value)
+    rv.setTextColor(R.id.local_time, color.getColor(context).toArgb())
+    AndroidRemoteViews(rv, modifier)
 }
 
 @Composable

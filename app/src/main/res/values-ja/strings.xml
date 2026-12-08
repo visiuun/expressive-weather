@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Expressive Weather</string>
+
+    <string name="widget_now_label">現在</string>
+    <string name="widget_now_desc">現在の天気。小さくするとピル型に、大きくすると1時間ごとの予報を追加できます。</string>
+    <string name="widget_hourly_label">1時間ごと</string>
+    <string name="widget_hourly_desc">48時間先までの予報。矢印でページを切り替えます。</string>
+    <string name="widget_daily_label">16日間予報</string>
+    <string name="widget_daily_desc">気温の幅をバーで表示する、スクロール可能な日別予報。</string>
+    <string name="widget_forecast_label">予報ハブ</string>
+    <string name="widget_forecast_desc">インタラクティブ: 1時間ごと・日別・詳細のタブを切り替えられます。</string>
+    <string name="widget_clock_label">時計と天気</string>
+    <string name="widget_clock_desc">大きな時計と日付に現在の天気を表示。時刻をタップするとアラームを開きます。</string>
+    <string name="widget_details_label">詳細</string>
+    <string name="widget_details_desc">体感温度、風、湿度、紫外線、大気質など。タイルをタップすると詳細を表示します。</string>
+    <string name="widget_rain_label">雨</string>
+    <string name="widget_rain_desc">降水ナウキャストと今後数時間の降水確率。</string>
+    <string name="widget_sunmoon_label">太陽と月</string>
+    <string name="widget_sunmoon_desc">太陽の位置、日の出、日の入り、月齢。</string>
+    <string name="widget_air_label">大気質</string>
+    <string name="widget_air_desc">米国 AQI とそのレベル、粒子状物質、花粉。</string>
+
+    <string name="shortcut_map">マップ</string>
+    <string name="shortcut_map_long">天気マップと雨雲レーダー</string>
+    <string name="shortcut_alerts">警報</string>
+    <string name="shortcut_alerts_long">警報・注意報</string>
+    <string name="shortcut_friends">友だち</string>
+    <string name="shortcut_friends_long">家族と友だち</string>
+
+    <string name="radar_title">雨雲レーダー</string>
+    <string name="radar_open_map">マップ</string>
+    <string name="radar_forecast">予報</string>
+    <string name="radar_unavailable">現在レーダーを利用できません</string>
+    <string name="radar_credit">レーダー © RainViewer · 地図 © OpenStreetMap contributors, © CARTO</string>
+    <string name="graph_wind_legend">風速（%1$s）</string>
+    <string name="graph_gust_legend">最大瞬間風速</string>
+</resources>

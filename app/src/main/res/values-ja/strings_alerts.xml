@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Alert groups (section headers on the Alerts screen) -->
+    <string name="al_group_safety">警報と雨</string>
+    <string name="al_group_daily">毎日のお知らせ</string>
+    <string name="al_group_health">健康と快適さ</string>
+    <string name="al_group_more">その他</string>
+
+    <!-- ============================================================ Alert types: title, one-line subtitle, long description -->
+    <string name="al_type_warnings_title">気象警報</string>
+    <string name="al_type_warnings_subtitle">黄色・オレンジ・赤の公式警報</string>
+    <string name="al_type_warnings_desc">現在地に各国の気象機関から警報が発表されたとき、また警報が引き上げられたときにすぐ通知します。対象はアメリカ（NWS）、カナダ（ECCC）、ドイツ（DWD）と、その他のヨーロッパ36か国（MeteoAlarm）です。</string>
+
+    <string name="al_type_nowcast_title">まもなく雨・雪</string>
+    <string name="al_type_nowcast_subtitle">雨や雪が降り出す数分前にお知らせ</string>
+    <string name="al_type_nowcast_desc">雨や雪が降り出す少し前にお知らせします。降り出すまでライブでカウントダウンが更新され、やむ時刻もお伝えします。15分間隔のナウキャストを使用しており、ヨーロッパと北米ではレーダーに基づく高解像度のデータです。</string>
+
+    <string name="al_type_rain_title">雨のお知らせ</string>
+    <string name="al_type_rain_subtitle">数時間以内の雨の予報</string>
+    <string name="al_type_rain_desc">傘をお忘れなく。この先数時間で雨が降りそうなときに通知します。決まった時刻に1回だけ確認するか、指定した時間帯に終日確認するかを選べます。</string>
+
+    <string name="al_type_storm_title">強風・嵐のお知らせ</string>
+    <string name="al_type_storm_subtitle">強い突風や雷雨の予報</string>
+    <string name="al_type_storm_desc">今後12時間以内に設定値を超える突風や雷雨が予想されるときに通知します。公式の警報が出ていない場合でもお知らせします。</string>
+
+    <string name="al_type_today_title">朝のお知らせ</string>
+    <string name="al_type_today_subtitle">今日の天気をひと目で</string>
+    <string name="al_type_today_desc">毎朝、天気、最高・最低気温、雨の時間帯、風、注目すべき点を昨日と比べて簡潔にお知らせします。</string>
+
+    <string name="al_type_tomorrow_title">明日の天気</string>
+    <string name="al_type_tomorrow_subtitle">夕方に明日の天気をお知らせ</string>
+    <string name="al_type_tomorrow_desc">毎晩、明日の予定を立てやすいように、今日との比較、雨、風、雪をわかりやすくまとめてお届けします。</string>
+
+    <string name="al_type_wardrobe_title">服装アドバイス</string>
+    <string name="al_type_wardrobe_subtitle">服装と持ち物のアドバイス</string>
+    <string name="al_type_wardrobe_desc">通勤・通学の方法、寒さの感じ方、自宅と勤務先の天気に合わせて、毎日の服装と持ち物をアドバイスします。</string>
+
+    <string name="al_type_frost_title">霜のお知らせ</string>
+    <string name="al_type_frost_subtitle">夜間の気温が氷点下になるとき</string>
+    <string name="al_type_frost_desc">夜間の気温が設定値まで下がる予報のとき、前日の夕方に通知します。植物や水道管、ペットを守り、車の霜取りの時間も確保できます。</string>
+
+    <string name="al_type_uv_title">UVのお知らせ</string>
+    <string name="al_type_uv_subtitle">UV指数が設定値を超えるとき</string>
+    <string name="al_type_uv_desc">UV指数が設定値を超える日には、毎朝、肌を守るためのリマインダーと対策が必要な時間帯をお知らせします。</string>
+
+    <string name="al_type_heat_title">危険な湿球温度</string>
+    <string name="al_type_heat_subtitle">暑さと湿度が危険なレベルになるとき</string>
+    <string name="al_type_heat_desc">湿球温度は、暑さと湿度から汗でどれだけ体を冷やせるかを表す指標です。危険なレベルに達する予報が出たらすぐに警告するので、運動を控え、日陰や涼しい場所で過ごし、こまめに水分を補給できます。</string>
+
+    <string name="al_type_air_title">大気質のお知らせ</string>
+    <string name="al_type_air_subtitle">大気質が設定値以下になるとき</string>
+    <string name="al_type_air_desc">設定した時刻にヨーロッパ大気質指数の予報を確認します。設定値以上に悪化する場合は、屋外での激しい運動を控えるようお知らせします。</string>
+
+    <string name="al_type_pollen_title">花粉のお知らせ</string>
+    <string name="al_type_pollen_subtitle">アレルギーの原因となる花粉が多いとき</string>
+    <string name="al_type_pollen_desc">毎朝、選択したアレルゲンの花粉予報を確認し、感度の設定を超えるときにお知らせします。花粉予報の対象はヨーロッパです。</string>
+
+    <string name="al_type_tablet_title">花粉症の薬のリマインダー</string>
+    <string name="al_type_tablet_subtitle">毎日の服薬リマインダー</string>
+    <string name="al_type_tablet_desc">指定した時刻に毎日シンプルなリマインダーを送ります。花粉のお知らせの基準に達した日だけに限定することもできます。</string>
+
+    <string name="al_type_pressure_title">気圧低下のお知らせ</string>
+    <string name="al_type_pressure_subtitle">気圧の急激な低下</string>
+    <string name="al_type_pressure_desc">気圧の急激な低下は荒天の前触れであることが多く、人によっては頭痛や片頭痛の原因になります。3時間で気圧が急に下がる予報のときに通知します。</string>
+
+    <string name="al_type_friends_title">家族と友達</string>
+    <string name="al_type_friends_subtitle">大切な人がいる場所の警報</string>
+    <string name="al_type_friends_desc">「家族と友達」リストに登録した人のいる場所に公式の警報が発表されたときに通知します。</string>
+
+    <string name="al_type_ongoing_title">ステータスバーの天気</string>
+    <string name="al_type_ongoing_subtitle">現在の気温を常に表示</string>
+    <string name="al_type_ongoing_desc">ステータスバーに現在の気温を表示し、今日の予報をサイレント通知で表示します。バックグラウンドで更新されます。</string>
+
+    <!-- ============================================================ Notification channels (shown in Android system settings) -->
+    <string name="al_channel_warnings_title">気象警報</string>
+    <string name="al_channel_warnings_desc">公式の気象警報</string>
+    <string name="al_channel_nowcast_title">まもなく雨・雪</string>
+    <string name="al_channel_nowcast_desc">1時間以内に降り出す雨や雪</string>
+    <string name="al_channel_alerts_title">天気のお知らせ</string>
+    <string name="al_channel_alerts_desc">雨、風、霜、UV、大気質、花粉、気圧のお知らせ</string>
+    <string name="al_channel_daily_title">毎日のお知らせ</string>
+    <string name="al_channel_daily_desc">朝のお知らせ、明日の天気、服装アドバイス</string>
+    <string name="al_channel_reminders_title">リマインダー</string>
+    <string name="al_channel_reminders_desc">花粉症の薬のリマインダー</string>
+    <string name="al_channel_friends_title">家族と友達</string>
+    <string name="al_channel_friends_desc">家族や友達がいる場所の警報</string>
+    <string name="al_channel_ongoing_title">ステータスバーの天気</string>
+    <string name="al_channel_ongoing_desc">現在の天気を常に表示</string>
+
+    <!-- Silent notification shown while a daily alert is being prepared (older Android versions) -->
+    <string name="al_checking_weather">天気を確認しています…</string>
+
+    <!-- ============================================================ Official warnings -->
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">軽度</string>
+    <string name="al_severity_moderate">中程度</string>
+    <string name="al_severity_severe">重大</string>
+    <string name="al_severity_extreme">極めて重大</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">青</string>
+    <string name="al_level_yellow">黄色</string>
+    <string name="al_level_amber">オレンジ</string>
+    <string name="al_level_red">赤</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">雷雨</string>
+    <string name="al_hazard_wind">強風</string>
+    <string name="al_hazard_rain">大雨</string>
+    <string name="al_hazard_flood">洪水</string>
+    <string name="al_hazard_snow_ice">雪・凍結</string>
+    <string name="al_hazard_fog">濃霧</string>
+    <string name="al_hazard_heat">高温</string>
+    <string name="al_hazard_cold">低温</string>
+    <string name="al_hazard_coastal">高潮・高波</string>
+    <string name="al_hazard_fire">火災</string>
+    <string name="al_hazard_avalanche">なだれ</string>
+    <string name="al_hazard_tornado">竜巻</string>
+    <string name="al_hazard_hurricane">ハリケーン</string>
+    <string name="al_hazard_dust">砂じん</string>
+    <string name="al_hazard_weather">気象</string>
+
+    <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
+    <string name="al_warning_title">%2$s警報（%1$s）</string>
+    <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
+    <string name="al_warning_title_friend">%1$s：%3$s警報（%2$s）</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">%1$s～%2$s</string>
+    <string name="al_warning_until">%1$sまで</string>
+    <!-- %1$s = issuing weather service -->
+    <string name="al_warning_issued_by">発表元：%1$s</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">発表元：%1$s · 提供：%2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s警報 · %2$s</string>
+    <string name="al_warning_what_to_do">取るべき行動</string>
+
+    <!-- Test warning notification (sent by "Send a test notification") -->
+    <string name="al_test_warning_event">強風警報（黄色）</string>
+    <string name="al_test_warning_headline">これは気象警報通知のテストです。</string>
+    <!-- %1$s = place name -->
+    <string name="al_test_warning_desc">現在、%1$sに発表中の警報はありません。実際の警報はこのように表示されます。</string>
+    <string name="al_test_source">テスト</string>
+
+    <!-- ============================================================ Imminent rain & snow (nowcast) notifications -->
+    <!-- Short status bar chip text while it is raining / snowing -->
+    <string name="al_nowcast_chip_rain">雨</string>
+    <string name="al_nowcast_chip_snow">雪</string>
+    <!-- Short status bar chip: minutes until rain starts, e.g. "20m" -->
+    <string name="al_nowcast_chip_minutes">%1$d分</string>
+    <string name="al_nowcast_raining_now">雨が降っています</string>
+    <string name="al_nowcast_snowing_now">雪が降っています</string>
+    <!-- %1$s = place name -->
+    <string name="al_nowcast_raining_now_in">%1$sで雨が降っています</string>
+    <string name="al_nowcast_snowing_now_in">%1$sで雪が降っています</string>
+    <plurals name="al_nowcast_ending_in">
+        <item quantity="other">約%1$d分後にやむ見込み</item>
+    </plurals>
+    <string name="al_nowcast_continuing">しばらく続く見込み</string>
+    <!-- Kind of precipitation approaching; used as %1$s in al_nowcast_approaching -->
+    <string name="al_nowcast_kind_light_rain">弱い雨</string>
+    <string name="al_nowcast_kind_rain">雨</string>
+    <string name="al_nowcast_kind_heavy_rain">強い雨</string>
+    <string name="al_nowcast_kind_light_snow">弱い雪</string>
+    <string name="al_nowcast_kind_snow">雪</string>
+    <string name="al_nowcast_kind_heavy_snow">強い雪</string>
+    <!-- %1$s = kind, e.g. "Heavy rain" -->
+    <string name="al_nowcast_approaching">%1$sが近づいています</string>
+    <!-- %1$s = kind, e.g. "Heavy rain", %2$s = place name -->
+    <string name="al_nowcast_approaching_place">%2$sに%1$sが近づいています</string>
+    <string name="al_nowcast_rain_any_moment">まもなく雨が降り出します</string>
+    <string name="al_nowcast_snow_any_moment">まもなく雪が降り出します</string>
+    <plurals name="al_nowcast_starting_in">
+        <item quantity="other">約%1$d分後に降り出す見込み</item>
+    </plurals>
+    <string name="al_nowcast_test_title">雨が近づいています（テスト）</string>
+
+    <!-- ============================================================ Rain alert notification -->
+    <!-- %1$s = time -->
+    <string name="al_rain_expected_at">%1$sごろに雨の予報</string>
+    <string name="al_snow_expected_at">%1$sごろに雪の予報</string>
+    <string name="al_rain_advice">お出かけの際は傘をお持ちください。</string>
+    <string name="al_snow_advice">暖かい服装で、移動時間に余裕を持ちましょう。</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent, %3$s = amount (e.g. "3 mm"), %4$d = hours -->
+    <string name="al_rain_big_amount">%1$s 降水確率%2$d%%、今後%4$d時間で約%3$sの見込みです。</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent -->
+    <string name="al_rain_big">%1$s 降水確率%2$d%%です。</string>
+    <string name="al_no_rain_title">雨の予報はありません</string>
+    <plurals name="al_no_rain_text">
+        <item quantity="other">今後%1$d時間は雨の心配はありません。雨が降りそうなときはここでお知らせします。</item>
+    </plurals>
+
+    <!-- ============================================================ Wind & storm notification -->
+    <!-- %1$s = time -->
+    <string name="al_storm_thunder_title">%1$sから雷雨のおそれ</string>
+    <string name="al_storm_thunder_text">落雷、激しい雨、強い突風のおそれがあります。屋内で過ごせるよう計画しましょう。</string>
+    <!-- %1$s = wind speed, %2$s = time -->
+    <string name="al_storm_gust_title">%2$sごろ最大瞬間風速%1$s</string>
+    <!-- %1$s = time -->
+    <string name="al_storm_gust_text">%1$sから風が強まります。飛ばされやすい物を固定し、自転車や車高の高い車の運転に注意してください。</string>
+
+    <!-- ============================================================ Pressure drop notification -->
+    <!-- %1$s = amount with unit, e.g. "5 hPa" -->
+    <string name="al_pressure_rapid">急激な気圧低下（−%1$s）</string>
+    <string name="al_pressure_significant">大きな気圧低下（−%1$s）</string>
+    <string name="al_pressure_moderate">緩やかな気圧低下（−%1$s）</string>
+    <!-- %1$s = amount with unit, %2$s = time -->
+    <string name="al_pressure_text">%2$sから3時間で気圧が%1$s下がる予報です。体調に合わせて1日の予定を立てましょう。</string>
+
+    <!-- ============================================================ Dangerous wet bulb notification -->
+    <string name="al_heat_safe">湿球温度は現在安全な範囲です</string>
+    <!-- %1$s = temperature -->
+    <string name="al_heat_danger_now">危険な湿球温度：%1$s</string>
+    <!-- %1$s = time -->
+    <string name="al_heat_danger_from">%1$sから危険な湿球温度</string>
+    <!-- %1$s = temperature, %2$s = cooling level (e.g. "Difficult"), %3$s = time, %4$s = guidance sentence -->
+    <string name="al_heat_text_at">%3$sごろ湿球温度が最大%1$s（%2$s）になります。%4$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level, %3$s = guidance sentence -->
+    <string name="al_heat_text">湿球温度は最大%1$s（%2$s）です。%3$s</string>
+
+    <!-- ============================================================ Status bar weather (ongoing notification) -->
+    <!-- %1$s = feels-like temperature -->
+    <string name="al_ongoing_feels">体感 %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high, %3$s = today's low -->
+    <string name="al_ongoing_feels_high_low">体感 %1$s · ↑%2$s ↓%3$s</string>
+    <!-- %1$s = wind speed, %2$s = compass direction -->
+    <string name="al_ongoing_wind">風 %2$s %1$s</string>
+
+    <!-- ============================================================ Daily alerts -->
+    <string name="al_wardrobe_title_today">今日の服装</string>
+    <string name="al_wardrobe_title_tomorrow">明日の服装</string>
+    <string name="al_frost_title">今夜は霜に注意</string>
+    <string name="al_frost_none_title">今夜は霜の心配はありません</string>
+    <!-- %1$s = temperature -->
+    <string name="al_frost_low">最低気温 %1$s。</string>
+    <string name="al_frost_low_advice">最低気温 %1$s。植物や水道管を保護し、車の霜取りの時間を確保しましょう。</string>
+    <!-- %1$d = UV index, %2$s = UV level (e.g. "High") -->
+    <string name="al_uv_title">UV指数：%1$d（%2$s）</string>
+    <!-- %1$s = time -->
+    <string name="al_uv_peaks">%1$sごろがピークです。</string>
+    <!-- %1$s = peak time, %2$s = start time, %3$s = end time -->
+    <string name="al_uv_peaks_protect">%1$sごろがピークです。%2$s～%3$sは紫外線対策をしましょう。</string>
+    <!-- %1$s = air quality level, e.g. "Poor" -->
+    <string name="al_air_title">大気質：%1$s</string>
+    <!-- %1$d = AQI value, %2$s = time -->
+    <string name="al_air_text">%2$sごろヨーロッパ大気質指数が最大%1$dになります。</string>
+    <string name="al_air_text_advice">%2$sごろヨーロッパ大気質指数が最大%1$dになります。屋外での激しい運動は控えましょう。</string>
+    <string name="al_tablet_title">花粉症のリマインダー</string>
+    <string name="al_tablet_text">今日の薬を飲む時間です。</string>
+
+    <!-- Pollen categories as modifiers ("tree pollen", "grass pollen", "weed pollen") -->
+    <string name="al_pollen_tree">樹木</string>
+    <string name="al_pollen_grass">イネ科</string>
+    <string name="al_pollen_weed">雑草</string>
+    <!-- Pollen categories as plural nouns (lists such as "trees, grass, weeds") -->
+    <string name="al_pollen_trees">樹木</string>
+    <string name="al_pollen_grasses">イネ科</string>
+    <string name="al_pollen_weeds">雑草</string>
+    <string name="al_pollen_low_title">今日は花粉が少なめです</string>
+    <!-- %1$s = list of pollen categories -->
+    <string name="al_pollen_low_text">%1$sの花粉は設定した基準を下回っています。</string>
+    <!-- %1$s = pollen category modifier (e.g. "tree") -->
+    <string name="al_pollen_one_very_high_title">今日は%1$s花粉が非常に多い</string>
+    <string name="al_pollen_one_high_title">今日は%1$s花粉が多い</string>
+    <string name="al_pollen_one_elevated_title">今日は%1$s花粉がやや多い</string>
+    <!-- %1$s = pollen category modifier, capitalised (e.g. "Tree") -->
+    <string name="al_pollen_one_very_high_text">%1$s花粉が非常に多くなっています。外出前に対策をしましょう。</string>
+    <string name="al_pollen_one_high_text">%1$s花粉が多くなっています。窓は閉めておきましょう。</string>
+    <string name="al_pollen_one_elevated_text">今日は%1$s花粉がやや多くなっています。</string>
+    <string name="al_pollen_many_very_high_title">今日は花粉が非常に多い</string>
+    <string name="al_pollen_many_high_title">今日は花粉が多い</string>
+    <string name="al_pollen_many_elevated_title">今日は花粉がやや多い</string>
+    <!-- %1$s = list of pollen categories (e.g. "tree, grass") -->
+    <string name="al_pollen_many_text">多い花粉：%1$s。窓は閉めておきましょう。</string>
+
+    <!-- Results of "Send a test notification" -->
+    <string name="al_test_choose_place">先に場所を選択してください</string>
+    <string name="al_test_load_failed">予報を読み込めませんでした</string>
+    <string name="al_test_no_wet_bulb">この場所の湿球温度データはありません</string>
+    <string name="al_test_nothing_now">現在お知らせすることはありません</string>
+    <string name="al_test_nothing_title">お知らせはありません</string>
+    <string name="al_test_nothing_text">今後数時間は設定した基準を下回る見込みです。</string>
+    <string name="al_test_sent">送信しました。通知を確認してください。</string>
+
+    <!-- ============================================================ Briefings: comparison with yesterday (3 variants each) -->
+    <string name="al_cmp_same_1">昨日とほぼ同じです。</string>
+    <string name="al_cmp_same_2">昨日と同じくらいです。</string>
+    <string name="al_cmp_same_3">昨日とあまり変わりません。</string>
+    <string name="al_cmp_warmer_slight_1">昨日よりほんの少し暖かくなります。</string>
+    <string name="al_cmp_warmer_slight_2">昨日よりやや暖かくなります。</string>
+    <string name="al_cmp_warmer_slight_3">昨日より少し穏やかな暖かさです。</string>
+    <string name="al_cmp_cooler_slight_1">昨日よりほんの少し涼しくなります。</string>
+    <string name="al_cmp_cooler_slight_2">昨日よりやや涼しくなります。</string>
+    <string name="al_cmp_cooler_slight_3">昨日より少し涼しくなります。</string>
+    <string name="al_cmp_warmer_1">昨日より数度高くなります。</string>
+    <string name="al_cmp_warmer_2">昨日よりはっきりと暖かくなります。</string>
+    <string name="al_cmp_warmer_3">昨日より暖かくなります。</string>
+    <string name="al_cmp_cooler_1">昨日より数度低くなります。</string>
+    <string name="al_cmp_cooler_2">昨日よりはっきりと涼しくなります。</string>
+    <string name="al_cmp_cooler_3">昨日より涼しくなります。</string>
+    <string name="al_cmp_warmer_big_1">昨日よりかなり暖かくなります。</string>
+    <string name="al_cmp_warmer_big_2">昨日よりずっと暖かくなります。</string>
+    <string name="al_cmp_warmer_big_3">昨日から気温が大きく上がります。</string>
+    <string name="al_cmp_colder_big_1">昨日よりかなり寒くなります。</string>
+    <string name="al_cmp_colder_big_2">昨日よりずっと寒くなります。</string>
+    <string name="al_cmp_colder_big_3">昨日から気温が大きく下がります。</string>
+
+    <!-- Briefings: overall conditions of a day -->
+    <string name="al_cond_thunder">雷雨のおそれがあります。</string>
+    <string name="al_cond_snow">雪が降りそうです。</string>
+    <string name="al_cond_freezing">着氷性の雨のおそれがあります。足元にご注意ください。</string>
+    <string name="al_cond_heavy_rain">強い雨の予報です。傘をお持ちください。</string>
+    <string name="al_cond_rain">雨の予報です。傘をお持ちください。</string>
+    <string name="al_cond_drizzle">霧雨が降りそうです。</string>
+    <string name="al_cond_fog">霧が出ています。運転にご注意ください。</string>
+    <string name="al_cond_windy">風の強い1日です。突風に注意しましょう。</string>
+    <string name="al_cond_cloudy">1日を通して曇りがちです。</string>
+    <string name="al_cond_partly">晴れ時々曇りです。</string>
+    <string name="al_cond_clear">晴天の予報です。</string>
+    <string name="al_cond_mixed">変わりやすい天気の予報です。</string>
+
+    <!-- Briefings: rain timing. %1$s = start time, %2$s = end time, %3$d = chance in percent -->
+    <string name="al_timing_rain_until">%1$s～%2$sは雨が降りそうです（%3$d%%）。</string>
+    <string name="al_timing_snow_until">%1$s～%2$sは雪が降りそうです（%3$d%%）。</string>
+    <string name="al_timing_thunder_until">%1$s～%2$sは雷雨のおそれがあります（%3$d%%）。</string>
+    <string name="al_timing_drizzle_until">%1$s～%2$sは霧雨が降りそうです（%3$d%%）。</string>
+    <!-- %1$s = start time, %2$d = chance in percent -->
+    <string name="al_timing_rain">%1$sから雨が降りそうです（%2$d%%）。</string>
+    <string name="al_timing_snow">%1$sから雪が降りそうです（%2$d%%）。</string>
+    <string name="al_timing_thunder">%1$sから雷雨のおそれがあります（%2$d%%）。</string>
+    <string name="al_timing_drizzle">%1$sから霧雨が降りそうです（%2$d%%）。</string>
+
+    <!-- Briefings: morning / tomorrow -->
+    <!-- %1$s = wind speed -->
+    <string name="al_brief_gusts">最大瞬間風速%1$s。</string>
+    <!-- %1$d = UV index, %2$s = UV level in lower case -->
+    <string name="al_brief_uv">正午ごろのUV指数は%1$d（%2$s）です。</string>
+    <!-- %1$s = condition (e.g. "Partly cloudy"), %2$s = high, %3$s = low -->
+    <string name="al_brief_today_title">今日：%1$s、%2$s / %3$s</string>
+    <string name="al_brief_tomorrow_title">明日：%1$s、%2$s / %3$s</string>
+    <string name="al_tmr_unknown">詳しい予報はアプリでご確認ください。</string>
+    <string name="al_tmr_much_warmer">明日は今日よりかなり暖かくなります。</string>
+    <string name="al_tmr_warmer">明日は今日より少し暖かくなります。</string>
+    <string name="al_tmr_much_colder">明日はかなり寒くなります。</string>
+    <string name="al_tmr_colder">明日は今日より少し寒くなります。</string>
+    <string name="al_tmr_similar">気温は今日と同じくらいです。</string>
+    <!-- %1$s = low temperature -->
+    <string name="al_tmr_snow">最低気温は%1$s前後です。暖かい服装でお出かけください。</string>
+    <string name="al_tmr_umbrella_must">傘が必須です。</string>
+    <string name="al_tmr_umbrella_maybe">傘があると安心です。</string>
+    <string name="al_tmr_gusty">突風が吹くので帽子が飛ばされないようご注意ください。</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_tmr_highs">最高気温は%1$s前後、夜間は%2$sまで下がります。</string>
+
+    <!-- Wet-bulb cooling levels (how well the body can cool itself) and guidance -->
+    <string name="al_cool_critical">危険</string>
+    <string name="al_cool_critical_text">危険な状態です。長時間の屋外活動を避け、冷房の効いた場所で過ごしてください。</string>
+    <string name="al_cool_very_difficult">非常に困難</string>
+    <string name="al_cool_very_difficult_text">体に大きな負担がかかります。激しい活動を避け、日陰で休んでください。</string>
+    <string name="al_cool_difficult">困難</string>
+    <string name="al_cool_difficult_text">屋外での激しい活動は控えましょう。涼しい日陰で休み、水分を十分にとってください。</string>
+    <string name="al_cool_reduced">低下</string>
+    <string name="al_cool_reduced_text">最も暑い時間帯は日陰でこまめに休憩し、水分を補給しましょう。</string>
+    <string name="al_cool_good">良好</string>
+    <string name="al_cool_good_text">屋外での活動に適しています。普段どおり水分を補給しましょう。</string>
+    <string name="al_cool_normal">通常</string>
+    <string name="al_cool_normal_text">特別な対策は不要です。屋外での活動を自由にお楽しみください。</string>
+
+    <!-- European Air Quality Index levels -->
+    <string name="al_eaqi_good">良い</string>
+    <string name="al_eaqi_fair">普通</string>
+    <string name="al_eaqi_moderate">やや悪い</string>
+    <string name="al_eaqi_poor">悪い</string>
+    <string name="al_eaqi_very_poor">非常に悪い</string>
+    <string name="al_eaqi_extremely_poor">極めて悪い</string>
+
+    <!-- ============================================================ What to wear: clothing items -->
+    <string name="al_wear_winter_coat">冬用コート</string>
+    <string name="al_wear_hat_gloves">帽子と手袋</string>
+    <string name="al_wear_thermal_layers">保温インナー</string>
+    <string name="al_wear_warm_sweater">暖かいセーター</string>
+    <string name="al_wear_light_jacket">薄手のジャケット</string>
+    <string name="al_wear_long_sleeve">長袖</string>
+    <string name="al_wear_light_top">薄手のトップス</string>
+    <string name="al_wear_layers">重ね着</string>
+    <string name="al_wear_breathable_shoes">通気性のよい靴</string>
+    <string name="al_wear_snow_boots">スノーブーツ</string>
+    <string name="al_wear_raincoat">レインコート</string>
+    <string name="al_wear_waterproof_shoes">防水シューズ</string>
+    <string name="al_wear_rain_jacket">レインジャケット</string>
+    <string name="al_wear_water_resistant_shoes">撥水シューズ</string>
+    <string name="al_wear_umbrella">傘</string>
+    <string name="al_wear_waterproof_hood">防水フード</string>
+    <string name="al_wear_windbreaker">ウインドブレーカー</string>
+    <string name="al_wear_sun">サングラスと日焼け止め</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_wear_summary">最高 %1$s、最低 %2$s。</string>
+    <!-- Day choice on the "What to wear" card -->
+    <string name="al_day_today">今日</string>
+    <string name="al_day_tomorrow">明日</string>
+
+    <!-- ============================================================ Alerts screen -->
+    <string name="al_screen_title">お知らせ</string>
+    <string name="al_screen_subtitle">警報、雨、毎日の予定に関する通知</string>
+    <!-- Alert on/off state -->
+    <string name="al_on">オン</string>
+    <string name="al_off">オフ</string>
+    <!-- Alert row status. %1$s = start time, %2$s = end time -->
+    <string name="al_status_all_day">終日 %1$s～%2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_status_daily_at">毎日 %1$s</string>
+    <string name="al_status_always_on">常にオン</string>
+    <plurals name="al_status_checks_every">
+        <item quantity="other">%1$d分ごとに確認</item>
+    </plurals>
+    <string name="al_banner_notif_title">通知がオフになっています</string>
+    <string name="al_banner_notif_body">警報やお知らせを時間どおりに受け取るには、通知を許可してください。</string>
+    <string name="al_banner_notif_action">通知を許可</string>
+    <string name="al_banner_exact_title">正確な時刻で通知するには</string>
+    <string name="al_banner_exact_body">「アラームとリマインダー」を許可すると、毎日のお知らせが設定した時刻ちょうどに届きます（許可しない場合は約10分以内）。</string>
+    <string name="al_banner_exact_action">設定で許可</string>
+    <string name="al_not_now">後で</string>
+    <string name="al_active_warnings">発表中の警報</string>
+    <!-- %1$s = place name -->
+    <string name="al_active_warnings_place">発表中の警報 · %1$s</string>
+    <string name="al_no_warnings">発表中の警報はありません</string>
+    <!-- %1$s = weather service name, e.g. "MeteoAlarm" -->
+    <string name="al_checked_with">%1$sで確認済み</string>
+    <string name="al_coverage">公式警報の対象はアメリカ、カナダ、ヨーロッパ37か国です</string>
+    <string name="al_recent">最近の通知</string>
+    <!-- Button: clear notification history -->
+    <string name="al_clear">消去</string>
+    <string name="al_quiet_hours">サイレント時間</string>
+    <string name="al_quiet_hours_desc">夜間のお知らせは音なしで届きます。オレンジと赤の警報は音が鳴ります。</string>
+    <!-- Time chips for the start/end of quiet hours -->
+    <string name="al_quiet_from">開始</string>
+    <string name="al_quiet_until">終了</string>
+    <!-- Time picker dialog buttons -->
+    <string name="al_ok">OK</string>
+    <string name="al_cancel">キャンセル</string>
+
+    <!-- ============================================================ Alert detail screen -->
+    <string name="al_how_it_works">仕組み</string>
+    <string name="al_active_hours">有効な時間帯</string>
+    <string name="al_notification_time">通知時刻</string>
+    <!-- Choice: how often the rain alert checks -->
+    <string name="al_check">確認</string>
+    <string name="al_all_day">終日</string>
+    <string name="al_once_daily">1日1回</string>
+    <!-- Time chips -->
+    <string name="al_start">開始</string>
+    <string name="al_end">終了</string>
+    <string name="al_reminder_time">リマインダーの時刻</string>
+    <string name="al_alert_time">お知らせの時刻</string>
+    <string name="al_location">場所</string>
+    <string name="al_home_location">自宅の場所</string>
+    <string name="al_work_location">勤務先の場所</string>
+    <string name="al_checking_forecast">予報を確認しています…</string>
+    <string name="al_send_test">テスト通知を送信</string>
+
+    <!-- Location picker -->
+    <string name="al_loc_not_set">未設定</string>
+    <string name="al_loc_not_set_sub">終日、自宅の場所を使用</string>
+    <string name="al_loc_auto">アプリに合わせる</string>
+    <string name="al_loc_auto_sub">表示中の場所</string>
+    <string name="al_loc_current">現在地</string>
+    <string name="al_loc_current_sub">デバイスの位置情報</string>
+
+    <!-- Disclaimers at the bottom of the detail screen -->
+    <string name="al_disclaimer_warnings">気象警報は参考情報です。必ず各国の気象機関や地元自治体の公式な指示に従ってください。</string>
+    <string name="al_disclaimer_pollen">花粉データは参考情報であり、専門家のアドバイスに代わるものではありません。</string>
+    <string name="al_disclaimer_health">これは医学的なアドバイスではありません。健康上の不安がある場合は医療機関にご相談ください。</string>
+    <string name="al_disclaimer_precip">降水予報は推定値であり、実際の天気とは異なる場合があります。</string>
+
+    <!-- Warning level legend -->
+    <string name="al_legend_yellow">荒天のおそれがあります。注意して備えてください。</string>
+    <string name="al_legend_amber">荒天の可能性が高くなっています。安全確保のため行動してください。</string>
+    <string name="al_legend_red">極端な気象です。命に危険が及ぶおそれがあります。直ちに行動してください。</string>
+
+    <!-- Options: warnings / friends -->
+    <string name="al_opt_alert_levels">警報レベル</string>
+    <string name="al_opt_notify_from">通知するレベル</string>
+    <string name="al_opt_saved_locations">保存した場所</string>
+    <string name="al_opt_saved_locations_sub">現在地と保存したすべての場所の警報も通知します</string>
+    <string name="al_opt_manage_friends">家族と友達を管理</string>
+    <!-- Options: nowcast -->
+    <string name="al_opt_sensitivity">感度</string>
+    <string name="al_opt_intensity">強さ</string>
+    <!-- Rain intensity choice -->
+    <string name="al_opt_intensity_any">すべて</string>
+    <string name="al_opt_intensity_moderate">中程度以上</string>
+    <string name="al_opt_intensity_heavy">強い</string>
+    <string name="al_opt_heads_up">事前通知</string>
+    <plurals name="al_opt_min_before">
+        <item quantity="other">%1$d分前</item>
+    </plurals>
+    <string name="al_opt_include_snow">雪も含める</string>
+    <!-- Options: rain -->
+    <string name="al_opt_rain">雨</string>
+    <string name="al_opt_lookahead_window">予報の対象期間</string>
+    <!-- Number of hours, short form, e.g. "4 h" -->
+    <string name="al_opt_hours_short">%1$d時間</string>
+    <string name="al_opt_chance_of_rain">降水確率</string>
+    <!-- %1$d = percent -->
+    <string name="al_opt_percent_or_more">%1$d%%以上</string>
+    <!-- Options: storm / frost / UV / heat / air -->
+    <string name="al_opt_thresholds">基準値</string>
+    <string name="al_opt_threshold">基準値</string>
+    <string name="al_opt_gusts">突風</string>
+    <string name="al_opt_look_ahead">予報の対象期間</string>
+    <string name="al_opt_frost_low">夜間の最低気温がこれ以下</string>
+    <string name="al_opt_uv_above">UV指数がこれを超える</string>
+    <string name="al_opt_uv_caption">スライダーで、お知らせを送るUVレベルの下限を設定します。</string>
+    <string name="al_opt_warn_from">警告するレベル</string>
+    <string name="al_opt_heat_caption">湿球温度が31°前後になると、日陰で安静にしていても体は自力で熱を下げられなくなります。</string>
+    <string name="al_opt_alert_from">お知らせするレベル</string>
+    <!-- Options: pollen -->
+    <string name="al_opt_my_allergies">アレルギー</string>
+    <string name="al_opt_allergy_trees">樹木（ハンノキ、シラカバ、オリーブ）</string>
+    <string name="al_opt_allergy_grass">イネ科</string>
+    <string name="al_opt_allergy_weeds">雑草（ヨモギ、ブタクサ）</string>
+    <!-- Pollen sensitivity choice -->
+    <string name="al_opt_sens_low">低</string>
+    <string name="al_opt_sens_moderate">中</string>
+    <string name="al_opt_sens_high">高</string>
+    <!-- Options: tablet -->
+    <string name="al_opt_options">オプション</string>
+    <string name="al_opt_pollen_days">花粉が多い日のみ</string>
+    <string name="al_opt_pollen_days_sub">花粉のお知らせのアレルギーと感度の設定を使用します</string>
+    <!-- Options: pressure. %1$s = threshold number (hPa per 3 hours) -->
+    <string name="al_opt_drop_threshold">低下の基準値</string>
+    <string name="al_opt_drop_low">低（%1$s hPa/3h）</string>
+    <string name="al_opt_drop_medium">中（%1$s hPa/3h）</string>
+    <string name="al_opt_drop_high">高（%1$s hPa/3h）</string>
+    <string name="al_opt_drop_sub">感度が高いほど小さな低下でも通知します</string>
+    <!-- Options: what to wear -->
+    <string name="al_opt_you">あなたについて</string>
+    <string name="al_opt_commute">毎日の通勤・通学</string>
+    <string name="al_opt_commute_walk">徒歩・自転車</string>
+    <string name="al_opt_commute_transit">公共交通機関・車</string>
+    <string name="al_opt_commute_mixed">組み合わせ</string>
+    <string name="al_opt_commute_walk_sub">体を動かす移動で、風やしぶき、寒さにさらされやすい</string>
+    <string name="al_opt_commute_transit_sub">地下鉄、バス、車で、天候の影響をほとんど受けない</string>
+    <string name="al_opt_commute_mixed_sub">駅まで徒歩、複数の手段の組み合わせ、または一般的なアドバイス</string>
+    <string name="al_opt_temp_sensitivity">暑さ寒さの感じ方</string>
+    <string name="al_opt_feel_cold">寒がり</string>
+    <string name="al_opt_feel_normal">普通</string>
+    <string name="al_opt_feel_warm">暑がり</string>
+    <string name="al_opt_temp_sensitivity_sub">寒さや暑さの感じやすさに合わせてアドバイスを調整します</string>
+
+    <!-- "How it works" explanations. Times like %1$s are clock times. -->
+    <string name="al_how_warnings">約30分ごとに、現在地の気象機関の情報を確認します。通知は警報ごとに1回で、警報が引き上げられた場合は再度通知します。オレンジと赤の警報はサイレント時間中でも通知されます。</string>
+    <string name="al_how_warnings_saved">約30分ごとに、現在地と保存した場所の気象機関の情報を確認します。通知は警報ごとに1回で、警報が引き上げられた場合は再度通知します。オレンジと赤の警報はサイレント時間中でも通知されます。</string>
+    <!-- What the nowcast watches for; used as %2$s in al_how_nowcast -->
+    <string name="al_how_nowcast_rain">雨</string>
+    <string name="al_how_nowcast_rain_snow">雨または雪</string>
+    <string name="al_how_nowcast_moderate_rain">中程度以上の雨</string>
+    <string name="al_how_nowcast_moderate_rain_snow">中程度以上の雨または雪</string>
+    <string name="al_how_nowcast_heavy_rain">強い雨</string>
+    <string name="al_how_nowcast_heavy_rain_snow">強い雨または雪</string>
+    <!-- %1$d = minutes, %2$s = what is watched (e.g. "heavy rain or snow") -->
+    <plurals name="al_how_nowcast">
+        <item quantity="other">15分ごとに、15分間隔の降水ナウキャストを確認します。%1$d分以内に%2$sが予想されると、降り出すまで更新されるライブカウントダウンが表示され、その後やむ見込みの時刻をお知らせします。Android 16では、ステータスバーにライブアップデートのチップとして表示されます。</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = start time, %3$s = end time, %4$d = percent -->
+    <plurals name="al_how_rain_all_day">
+        <item quantity="other">%2$s～%3$sの間、約15分ごとに%1$d時間先までの予報を確認します。降水確率が%4$d%%に達するとお知らせします（最大で3時間に1回）。</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = time, %3$d = percent -->
+    <plurals name="al_how_rain_once">
+        <item quantity="other">%2$sに今後%1$d時間の予報を確認します。降水確率が%3$d%%に達する場合は、降り始めの予想時刻とともに通知します。</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = wind speed -->
+    <plurals name="al_how_storm">
+        <item quantity="other">30分ごとに%1$d時間先までの予報を確認し、%2$s以上の突風や雷雨を探します。お知らせは最大で8時間に1回です。</item>
+    </plurals>
+    <string name="al_how_today">%1$sに、天気、最高・最低気温、雨が降りそうな時間帯、注意すべき風やUV、昨日との比較を簡潔にお知らせします。</string>
+    <string name="al_how_tomorrow">%1$sに明日の予報を確認し、予想される天気と今日との比較をわかりやすく簡潔にお知らせします。</string>
+    <string name="al_how_wardrobe">%1$s（15:00より後に設定した場合は前日の夕方）に、外出する時間帯の予報を確認し、寒さの感じ方と通勤・通学の方法を考慮して、服装と持ち物を提案します。</string>
+    <string name="al_how_wardrobe_work">09:00～17:00は勤務先の予報を使用します。</string>
+    <!-- %1$s = time, %2$s = temperature -->
+    <string name="al_how_frost">%1$sに、今夜から明日10:00までの最低気温を確認します。%2$s以下になる場合は霜の警告を通知します。</string>
+    <!-- %1$s = time, %2$d = UV index -->
+    <string name="al_how_uv">%1$sに今日のUV予報を確認します。%2$dを超える場合は、ピークの時刻と紫外線対策が必要な時間帯をお知らせします。</string>
+    <!-- %1$d = hours, %2$s = temperature, %3$s = cooling level in lower case -->
+    <plurals name="al_how_heat">
+        <item quantity="other">30分ごとに、現在と今後%1$d時間の湿球温度を確認します。%2$s（%3$s）に達するとすぐに警告し、同じ日に再度警告するのはさらに悪化した場合のみです。このお知らせはサイレント時間中でも音が鳴ります。</item>
+    </plurals>
+    <!-- %1$s = time, %2$s = air quality level in lower case -->
+    <string name="al_how_air">%1$sに、今後18時間のヨーロッパ大気質指数を確認します。「%2$s」以上に悪化する場合はお知らせします。</string>
+    <!-- %1$s = time, %2$s = list of allergens -->
+    <string name="al_how_pollen">%1$sに、%2$sの花粉予報を確認します。</string>
+    <string name="al_how_pollen_fallback">選択したアレルゲン</string>
+    <string name="al_how_pollen_low">感度「低」では、非常に多いレベルからお知らせします。</string>
+    <string name="al_how_pollen_moderate">感度「中」では、多いレベルからお知らせします。</string>
+    <string name="al_how_pollen_high">感度「高」では、やや多いレベルからお知らせします。</string>
+    <!-- %1$s = time -->
+    <string name="al_how_tablet">毎日%1$sにリマインダーを送ります。</string>
+    <string name="al_how_tablet_pollen">花粉のお知らせの基準に達した日のみ、毎日%1$sにリマインダーを送ります。</string>
+    <!-- %1$d = pressure drop in hPa -->
+    <string name="al_how_pressure">30分ごとに12時間先までの予報を確認し、3時間以内に%1$d hPa以上の気圧低下がないかを調べます。お知らせは最大で18時間に1回です。</string>
+    <!-- %1$s = warning colour level in lower case (e.g. "amber") -->
+    <string name="al_how_friends">約40分ごとに「家族と友達」の各場所の公式警報を確認し、%1$s以上の警報をお知らせします。</string>
+    <string name="al_how_ongoing">サイレント通知で、現在の気温をステータスバーに常に表示し、今日の最高・最低気温、雨の時間帯、今後数時間の予報も表示します。15～30分ごとにバックグラウンドで更新されます。</string>
+
+    <!-- ============================================================ Home cards & warnings screen -->
+    <plurals name="al_more_warnings">
+        <item quantity="other">他%1$d件の警報</item>
+    </plurals>
+    <string name="al_warnings_title">気象警報</string>
+    <!-- Icon button description -->
+    <string name="al_warning_notifications">警報の通知</string>
+    <string name="al_no_warnings_sentence">発表中の警報はありません。</string>
+    <!-- %1$s = place name -->
+    <string name="al_no_warnings_for">%1$sに発表中の警報はありません。</string>
+    <string name="al_warnings_sources">警報は各地域の気象機関から提供されています：NWS（アメリカ）、カナダ環境・気候変動省、ドイツ気象局（Bright Sky経由）、その他のヨーロッパ36か国についてはMeteoAlarm/EUMETNET。警報は参考情報です。必ず各国の気象機関や地元自治体の公式な指示に従ってください。</string>
+    <string name="al_wardrobe_card_title">服装アドバイス</string>
+    <!-- Icon button description -->
+    <string name="al_wardrobe_settings">服装の設定</string>
+    <string name="al_wardrobe_no_data">外出する時間帯の予報データが不足しています。</string>
+</resources>

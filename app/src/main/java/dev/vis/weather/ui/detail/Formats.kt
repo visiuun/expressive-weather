@@ -69,7 +69,7 @@ fun signedMinutes(seconds: Double): String {
 
 fun Fmt.weekday(epoch: Long): String = Instant.ofEpochSecond(epoch).atZone(zone).dayOfWeek.getDisplayName(TextStyle.SHORT, loc)
 
-fun Fmt.longDate(date: LocalDate): String = DateTimeFormatter.ofPattern("EEE d MMM", loc).format(date)
+fun Fmt.longDate(date: LocalDate): String = DateTimeFormatter.ofPattern(dev.vis.weather.ui.datePattern("EEE d MMM", loc), loc).format(date)
 
 fun Fmt.dateOf(epoch: Long): String = longDate(localDate(epoch))
 

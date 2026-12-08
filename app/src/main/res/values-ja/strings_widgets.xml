@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_shape_label">天気シェイプ</string>
+    <string name="widget_shape_desc">表情豊かなシェイプの中に気温と空模様を表示。シェイプと色は設定で選べます。</string>
+    <string name="widget_shape_config_title">天気シェイプ</string>
+    <string name="widget_stack_label">予報スタック</string>
+    <string name="widget_stack_desc">現在、数時間先、数日先の予報を重ねたパネルで表示します。</string>
+    <string name="widget_tile_label">データタイル</string>
+    <string name="widget_tile_desc">1つの数値を大きく表示: 風、紫外線、大気質、湿度、気圧、雨、太陽、月など。ウィジェットの設定で選べます。</string>
+    <string name="widget_tile_config_title">データタイル</string>
+
+    <!-- Home screen widgets: shared empty / loading states -->
+    <string name="w_pick_location">アプリで場所を選択してください</string>
+    <!-- %1$s = place name -->
+    <string name="w_loading_place">%1$sを読み込み中…</string>
+    <!-- %1$s = place name -->
+    <string name="w_tap_to_load_place">タップして%1$sを読み込む</string>
+    <!-- Short versions for the small "Weather shape" widget -->
+    <string name="w_pick_place">場所を選択</string>
+    <string name="w_loading">読み込み中…</string>
+    <string name="w_tap_to_load">タップして読み込む</string>
+
+    <!-- Home screen widgets: common labels -->
+    <!-- First column of an hourly forecast: the current hour -->
+    <string name="w_now">現在</string>
+    <!-- Accessibility: tapping the pin icon switches the widget to the next saved place -->
+    <string name="w_switch_location">場所を切り替え</string>
+    <!-- Accessibility: arrow showing where the wind blows from -->
+    <string name="w_wind_direction">風向</string>
+    <!-- %1$s = feels-like temperature, e.g. "Feels 12°" -->
+    <string name="w_feels">体感 %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high and low ("↑14°  ↓6°") -->
+    <string name="w_feels_hilo">体感 %1$s · %2$s</string>
+    <!-- Accessibility: paging buttons in the hourly strip -->
+    <string name="w_earlier">前へ</string>
+    <string name="w_later">次へ</string>
+
+    <!-- Forecast widget tabs -->
+    <string name="w_tab_hourly">1時間ごと</string>
+    <string name="w_tab_daily">日別</string>
+    <string name="w_tab_details">詳細</string>
+
+    <!-- Metric names (widget tile titles and the Data tile picker) -->
+    <string name="w_metric_wind">風</string>
+    <string name="w_metric_uv">UV 指数</string>
+    <string name="w_metric_air">大気質</string>
+    <string name="w_metric_feels">体感温度</string>
+    <string name="w_metric_humidity">湿度</string>
+    <string name="w_metric_pressure">気圧</string>
+    <string name="w_metric_rain">降水確率</string>
+    <string name="w_metric_sun">日の出・日の入り</string>
+    <string name="w_metric_moon">月</string>
+    <string name="w_metric_visibility">視程</string>
+    <string name="w_metric_cloud">雲量</string>
+    <string name="w_sunrise">日の出</string>
+    <string name="w_sunset">日の入り</string>
+
+    <!-- Small notes under metric values. %1$s is a formatted value (temperature, time, amount) -->
+    <!-- %1$s = actual air temperature -->
+    <string name="w_note_actual">実際 %1$s</string>
+    <!-- Short form of "dew point", space is tight -->
+    <string name="w_note_dew">露点 %1$s</string>
+    <string name="w_note_dew_point">露点 %1$s</string>
+    <!-- %1$s = compass direction, e.g. "From NW" -->
+    <string name="w_note_from">%1$sの風</string>
+    <!-- %1$s = today's total precipitation, e.g. "Today 3 mm" -->
+    <string name="w_note_today_precip">今日 %1$s</string>
+    <!-- %1$s = sunset time, short for "sunset" -->
+    <string name="w_note_set">日没 %1$s</string>
+    <!-- %1$s = sunrise time -->
+    <string name="w_note_sunrise_at">日の出 %1$s</string>
+    <!-- %1$s = sunset time -->
+    <string name="w_note_sunset_at">日の入り %1$s</string>
+
+    <!-- Data tile widget -->
+    <!-- %1$s = compass direction the wind comes from, e.g. "Wind from NW" -->
+    <string name="w_tile_wind_from">%1$sの風</string>
+    <!-- %1$s = gust speed with unit -->
+    <string name="w_tile_gusts">最大瞬間 %1$s</string>
+    <!-- %1$d = today's highest UV index -->
+    <string name="w_tile_uv_max">今日の最大 %1$d</string>
+    <string name="w_unavailable_here">この地域では利用不可</string>
+    <string name="w_tile_feels_colder">実際より寒い</string>
+    <string name="w_tile_feels_warmer">実際より暖かい</string>
+    <string name="w_tile_feels_close">実際とほぼ同じ</string>
+    <!-- Humidity comfort levels (based on dew point) -->
+    <string name="w_tile_humidity_dry">乾燥</string>
+    <string name="w_tile_humidity_comfortable">快適</string>
+    <string name="w_tile_humidity_humid">湿っぽい</string>
+    <string name="w_tile_humidity_muggy">蒸し暑い</string>
+    <!-- Pressure trend -->
+    <string name="w_tile_pressure_rising">上昇</string>
+    <string name="w_tile_pressure_falling">下降</string>
+    <string name="w_tile_pressure_steady">横ばい</string>
+    <string name="w_tile_pressure_note">過去3時間</string>
+    <!-- Rain chance; %1$s = hour, e.g. "Likely at 3 PM" -->
+    <string name="w_tile_rain_likely_at">%1$sに雨の見込み</string>
+    <string name="w_tile_rain_possible">雨の可能性あり</string>
+    <string name="w_tile_rain_unlikely">雨の心配なし</string>
+    <!-- %1$s = total precipitation over the next 12 hours -->
+    <string name="w_tile_rain_note">12時間先まで · %1$s</string>
+    <!-- %1$s = length of daylight, e.g. "12 h 5 min daylight" -->
+    <string name="w_tile_daylight">日照 %1$s</string>
+    <!-- Moon -->
+    <string name="w_tile_moon_full_tonight">今夜満月</string>
+    <!-- %1$d = days until full moon; "d" = days -->
+    <plurals name="w_tile_moon_full_in">
+        <item quantity="other">満月まで%1$d日</item>
+    </plurals>
+    <!-- Shown under the moon's illuminated percentage -->
+    <string name="w_tile_moon_illuminated">輝面比</string>
+
+    <!-- Rain widget -->
+    <!-- Under the biggest rain chance of the next 12 hours -->
+    <string name="w_rain_max_chance">最大確率</string>
+    <string name="w_rain_next_2h">少なくとも2時間は雨が続きます</string>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_stopping">
+        <item quantity="other">約%1$d分後に雨がやみます</item>
+    </plurals>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_starting">
+        <item quantity="other">約%1$d分後に雨が降り始めます</item>
+    </plurals>
+    <!-- %1$s = hour -->
+    <string name="w_rain_likely_around">%1$s頃に雨の見込み</string>
+    <string name="w_rain_slight_chance">12時間以内に雨の可能性が少しあります</string>
+    <string name="w_rain_none">12時間以内に雨の予報はありません</string>
+
+    <!-- Sun & moon widget -->
+    <!-- %1$s = length of daylight -->
+    <string name="w_sun_of_daylight">日照 %1$s</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="w_moon_full_tonight">%1$d%% · 今夜満月</string>
+    <!-- %1$d = illuminated percentage, %2$d = days until full moon ("d" = days) -->
+    <plurals name="w_moon_full_in">
+        <item quantity="other">%1$d%% · 満月まで%2$d日</item>
+    </plurals>
+
+    <!-- Air quality widget -->
+    <!-- %1$s = pollen type (e.g. Grass), %2$s = level in lower case (e.g. high) -->
+    <string name="w_air_pollen">%1$s: %2$s</string>
+    <!-- Short US AQI levels that fit a pill -->
+    <string name="w_aqi_good">良好</string>
+    <string name="w_aqi_moderate">普通</string>
+    <string name="w_aqi_sensitive">敏感な人に悪影響</string>
+    <string name="w_aqi_unhealthy">健康に悪影響</string>
+    <string name="w_aqi_very_unhealthy">非常に悪い</string>
+    <string name="w_aqi_hazardous">危険</string>
+
+    <!-- Widget settings screens (Data tile and Weather shape) -->
+    <string name="w_cfg_cancel">キャンセル</string>
+    <string name="w_cfg_save">保存</string>
+    <!-- Section header: what the widget shows -->
+    <string name="w_cfg_show">表示内容</string>
+    <string name="w_cfg_location">場所</string>
+    <string name="w_cfg_follow_app">アプリと同じ</string>
+    <string name="w_cfg_follow_app_desc">アプリで開いている場所を表示します</string>
+    <string name="w_cfg_your_location">現在地</string>
+    <!-- Weather shape settings -->
+    <string name="w_cfg_shape">シェイプ</string>
+    <string name="w_cfg_colours">色</string>
+    <string name="w_cfg_colour">色</string>
+    <!-- Colour mode name on Android 11 and older (no wallpaper colours) -->
+    <string name="w_cfg_app_colours">アプリの色</string>
+    <!-- Slider for the shape's background opacity -->
+    <string name="w_cfg_background_opacity">背景</string>
+    <string name="w_cfg_background_caption">下げると、シェイプを通して壁紙が透けて見えます。</string>
+    <string name="w_cfg_hilo">最高・最低気温</string>
+    <string name="w_cfg_hilo_desc">ウィジェットが十分大きいときに今日の気温の幅を表示</string>
+    <string name="w_cfg_place_name">地名</string>
+    <string name="w_cfg_place_name_desc">大きいウィジェットに表示されます</string>
+    <!-- Caption under the preview, which shows the widget on a dark / light wallpaper -->
+    <string name="w_cfg_dark_home">暗いホーム画面</string>
+    <string name="w_cfg_light_home">明るいホーム画面</string>
+
+    <!-- Weather shape widget: shape names (Material 3 Expressive shapes). The number is the count of bumps / leaves. -->
+    <string name="w_shape_cookie_9">クッキー 9</string>
+    <string name="w_shape_circle">円</string>
+    <string name="w_shape_square">正方形</string>
+    <string name="w_shape_pill">ピル</string>
+    <string name="w_shape_cookie_4">クッキー 4</string>
+    <string name="w_shape_cookie_6">クッキー 6</string>
+    <string name="w_shape_cookie_7">クッキー 7</string>
+    <string name="w_shape_cookie_12">クッキー 12</string>
+    <string name="w_shape_clover_4">クローバー 4</string>
+    <string name="w_shape_clover_8">クローバー 8</string>
+    <!-- Sun-like shape with rays -->
+    <string name="w_shape_sunny">サニー</string>
+    <string name="w_shape_very_sunny">ベリーサニー</string>
+    <string name="w_shape_soft_burst">ソフトバースト</string>
+    <string name="w_shape_soft_boom">ソフトブーム</string>
+    <string name="w_shape_flower">花</string>
+    <string name="w_shape_pixel_circle">ピクセル円</string>
+    <string name="w_shape_gem">宝石</string>
+    <string name="w_shape_pentagon">五角形</string>
+    <string name="w_shape_diamond">ひし形</string>
+    <string name="w_shape_slanted">斜め</string>
+    <string name="w_shape_bun">バンズ</string>
+    <string name="w_shape_ghost">ゴースト</string>
+    <string name="w_shape_arch">アーチ</string>
+    <string name="w_shape_clamshell">貝殻</string>
+    <string name="w_shape_oval">楕円</string>
+    <string name="w_shape_heart">ハート</string>
+
+    <!-- Weather shape widget: colour choices -->
+    <!-- Colours taken from the wallpaper (Material You) -->
+    <string name="w_color_wallpaper">壁紙</string>
+    <!-- A gradient following the current sky -->
+    <string name="w_color_sky">空</string>
+    <string name="w_color_black">黒</string>
+    <string name="w_color_white">白</string>
+    <string name="w_color_coral">コーラル</string>
+    <string name="w_color_amber">アンバー</string>
+    <string name="w_color_mint">ミント</string>
+    <string name="w_color_sky_blue">スカイブルー</string>
+    <string name="w_color_rose">ローズ</string>
+    <string name="w_color_slate">スレート</string>
+</resources>

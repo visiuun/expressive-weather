@@ -133,7 +133,7 @@ fun DayScreen(
                         style = MaterialTheme.typography.headlineSmallEmphasized,
                     )
                     Text(
-                        DateTimeFormatter.ofPattern("d MMMM yyyy", Locale.getDefault()).format(d.date),
+                        DateTimeFormatter.ofPattern(datePattern("d MMMM yyyy"), Locale.getDefault()).format(d.date),
                         style = MaterialTheme.typography.labelLarge,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )

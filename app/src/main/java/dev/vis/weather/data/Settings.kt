@@ -6,7 +6,7 @@ import dev.vis.weather.R
 
 enum class ThemeMode { SYSTEM, LIGHT, DARK }
 enum class TempUnit { C, F }
-enum class WindUnit { KMH, MS, MPH, KN }
+enum class WindUnit { KMH, MS, MPH, KN, BFT }
 enum class PrecipUnit { MM, IN }
 enum class PressureUnit { HPA, INHG, MMHG }
 enum class DistanceUnit { KM, MI }

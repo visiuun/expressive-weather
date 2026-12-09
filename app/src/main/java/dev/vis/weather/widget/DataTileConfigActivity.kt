@@ -108,7 +108,7 @@ class DataTileConfigActivity : ComponentActivity() {
         val ctx = applicationContext
         updateAppWidgetState(ctx, glanceId) { p ->
             p[TileKeys.METRIC] = metric.name
-            if (place.isEmpty()) p.remove(WidgetKeys.PLACE) else p[WidgetKeys.PLACE] = place
+            p[WidgetKeys.PLACE] = place // "" = follow the app
             p[WidgetKeys.STAMP] = System.currentTimeMillis()
         }
         DataTileWidget().update(ctx, glanceId)

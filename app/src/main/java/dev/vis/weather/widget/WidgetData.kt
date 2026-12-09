@@ -88,6 +88,18 @@ object WidgetRepo {
         return WidgetModel(key, place, forecast, prefs.settings.value, pinned != null && pinned.isNotEmpty() && pinned == key)
     }
 
+    /**
+     * A newly placed widget keeps the place it first shows. Without this it followed whatever place was open
+     * in the app, so adding a widget for a second city (with that city open) moved the first widget too.
+     * "Follow the app" is still there as an explicit choice (stored as "").
+     */
+    suspend fun pinIfNew(context: Context, id: GlanceId) {
+        val st = runCatching { getAppWidgetState(context, PreferencesGlanceStateDefinition, id) }.getOrNull() ?: return
+        if (st[WidgetKeys.PLACE] != null) return
+        val key = resolve(context, null)?.first ?: return
+        updateAppWidgetState(context, id) { if (it[WidgetKeys.PLACE] == null) it[WidgetKeys.PLACE] = key }
+    }
+
     suspend fun fetch(context: Context, place: Place): Boolean = runCatching {
         dev.vis.weather.data.ForecastRepo.fetch(context, place)
     }.isSuccess

@@ -53,6 +53,7 @@ class ShapeWidget : GlanceAppWidget() {
     override val previewSizeMode: androidx.glance.appwidget.PreviewSizeMode get() = SizeMode.Responsive(setOf(PreviewSizes.SMALL))
 
     override suspend fun provideGlance(context: Context, id: GlanceId) {
+        WidgetRepo.pinIfNew(context, id)
         if (WidgetRepo.model(context, null)?.forecast == null) WidgetRefreshWorker.runNow(context)
         provideContent {
             val st = currentState<Preferences>()

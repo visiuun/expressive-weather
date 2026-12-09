@@ -158,7 +158,7 @@ class ShapeWidgetConfigActivity : ComponentActivity() {
             p[ShapeKeys.OPACITY] = cfg.opacity
             p[ShapeKeys.SHOW_PLACE] = cfg.showPlace
             p[ShapeKeys.SHOW_HILO] = cfg.showHiLo
-            if (cfg.place.isEmpty()) p.remove(WidgetKeys.PLACE) else p[WidgetKeys.PLACE] = cfg.place
+            p[WidgetKeys.PLACE] = cfg.place // "" = follow the app
             p[WidgetKeys.STAMP] = System.currentTimeMillis()
         }
         ShapeWidget().update(ctx, glanceId)

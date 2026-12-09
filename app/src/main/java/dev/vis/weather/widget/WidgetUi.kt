@@ -131,6 +131,7 @@ abstract class WeatherWidget(private val previewSize: DpSize = PreviewSizes.SMAL
     open val framed: Boolean = true
 
     override suspend fun provideGlance(context: Context, id: GlanceId) {
+        WidgetRepo.pinIfNew(context, id)
         if (WidgetRepo.model(context, null)?.forecast == null) WidgetRefreshWorker.runNow(context)
         provideContent {
             val st = currentState<Preferences>()

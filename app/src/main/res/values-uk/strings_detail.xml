@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Shared (detail screens) -->
+    <!-- Content description of the back button in the top bar -->
+    <string name="dt_back">Назад</string>
+    <!-- Capitalised day words used as titles/labels -->
+    <string name="dt_today">Сьогодні</string>
+    <string name="dt_tomorrow">Завтра</string>
+    <string name="dt_tonight">Сьогодні вночі</string>
+    <!-- Label for the current hour in charts -->
+    <string name="dt_now">Зараз</string>
+    <!-- Lower-case day words used in the middle of a sentence, e.g. "Roughest tomorrow", "In 3 days" -->
+    <string name="dt_today_lc">сьогодні</string>
+    <string name="dt_tomorrow_lc">завтра</string>
+    <!-- Used mid-sentence: "Roughest on Monday". %1$s = full weekday name -->
+    <!-- uk: no preposition, because feminine weekdays would need the accusative ("у середу"); the sentences using it are phrased as "Label: <day>" -->
+    <string name="dt_on_weekday">%1$s</string>
+    <!-- Generic "A · B" join of two values -->
+    <string name="dt_dot_pair">%1$s · %2$s</string>
+    <!-- Generic "label: value" -->
+    <string name="dt_label_value">%1$s: %2$s</string>
+    <!-- "<level> around <time>", e.g. "High around 15:00" -->
+    <string name="dt_label_around">%1$s близько %2$s</string>
+    <!-- Wave period / seconds value, e.g. "8 s" -->
+    <string name="dt_seconds_short">%1$d с</string>
+    <!-- Direction something comes from, e.g. "from SW" -->
+    <string name="dt_from_dir">з %1$s</string>
+    <string name="dt_below_horizon">Під горизонтом</string>
+
+    <!-- ============================================================ Formatting helpers -->
+    <!-- "Today 14:20" etc. %1$s = time -->
+    <string name="dt_when_today">Сьогодні %1$s</string>
+    <string name="dt_when_tomorrow">Завтра %1$s</string>
+    <string name="dt_when_yesterday">Учора %1$s</string>
+    <!-- %1$s = short weekday, %2$s = time -->
+    <string name="dt_when_day">%1$s %2$s</string>
+    <!-- Relative day count, lower case, used mid-sentence and capitalised at start -->
+    <plurals name="dt_in_days">
+        <item quantity="one">через %d день</item>
+        <item quantity="few">через %d дні</item>
+        <item quantity="many">через %d днів</item>
+        <item quantity="other">через %d дня</item>
+    </plurals>
+    <!-- Signed durations, %1$s = sign (+ or −) -->
+    <string name="dt_signed_s">%1$s%2$d с</string>
+    <string name="dt_signed_h_min">%1$s%2$d год %3$d хв</string>
+    <string name="dt_signed_min_s">%1$s%2$d хв %3$d с</string>
+    <!-- Signed pressure change in 3 hours: %1$s = sign, %2$s = number, %3$s = unit -->
+    <string name="dt_pressure_delta">%1$s%2$s %3$s за 3 год</string>
+
+    <!-- ============================================================ Data source line / observation badge -->
+    <!-- %1$s = station code (e.g. EHAM), %2$s = distance -->
+    <string name="dt_obs_label">Перевірено локально · %1$s %2$s</string>
+    <!-- %1$s station name, %2$s station code, %3$s distance, %4$s temperature, %5$d minutes, %6$s temperature correction -->
+    <plurals name="dt_obs_detail">
+        <item quantity="one">%1$s (%2$s), за %3$s звідси, повідомила %4$s %5$d хв тому. Найближчі години скориговано на %6$s, і протягом 6 годин вони плавно повертаються до моделі.</item>
+        <item quantity="few">%1$s (%2$s), за %3$s звідси, повідомила %4$s %5$d хв тому. Найближчі години скориговано на %6$s, і протягом 6 годин вони плавно повертаються до моделі.</item>
+        <item quantity="many">%1$s (%2$s), за %3$s звідси, повідомила %4$s %5$d хв тому. Найближчі години скориговано на %6$s, і протягом 6 годин вони плавно повертаються до моделі.</item>
+        <item quantity="other">%1$s (%2$s), за %3$s звідси, повідомила %4$s %5$d хв тому. Найближчі години скориговано на %6$s, і протягом 6 годин вони плавно повертаються до моделі.</item>
+    </plurals>
+    <!-- %1$s = forecast model name -->
+    <string name="dt_src_forecast">Прогноз: %1$s через Open-Meteo</string>
+    <string name="dt_src_best_model">Найкраща регіональна модель</string>
+    <string name="dt_src_gaps">прогалини заповнено автоматично</string>
+    <!-- %1$s = station code, %2$s = distance -->
+    <string name="dt_src_corrected">скориговано за %1$s (%2$s)</string>
+    <string name="dt_src_sea">море: Open-Meteo Marine</string>
+
+    <!-- ============================================================ Metric detail screen -->
+    <plurals name="dt_next_hours">
+        <item quantity="one">Наступна %d година</item>
+        <item quantity="few">Наступні %d години</item>
+        <item quantity="many">Наступні %d годин</item>
+        <item quantity="other">Наступні %d години</item>
+    </plurals>
+    <plurals name="dt_next_days">
+        <item quantity="one">Наступний %d день</item>
+        <item quantity="few">Наступні %d дні</item>
+        <item quantity="many">Наступні %d днів</item>
+        <item quantity="other">Наступні %d дня</item>
+    </plurals>
+    <plurals name="dt_next_nights">
+        <item quantity="one">Наступна %d ніч</item>
+        <item quantity="few">Наступні %d ночі</item>
+        <item quantity="many">Наступні %d ночей</item>
+        <item quantity="other">Наступні %d ночі</item>
+    </plurals>
+    <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
+    <string name="dt_about_metric">Докладніше: %1$s</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Пориви</string>
+    <!-- Chart legend: actual temperature (vs feels-like) -->
+    <string name="dt_actual">Фактична</string>
+
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">З %1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Пориви до %1$s.</string>
+    <string name="dt_wind_compass_note">Стрілка показує, куди дме вітер. Вона стежить за компасом телефона, тож відповідає реальному світу.</string>
+    <string name="dt_wind_no_compass">На цьому пристрої немає компаса, тому північ угорі.</string>
+    <!-- Humidity hero -->
+    <string name="dt_hum_hero_sub">Точка роси %1$s. Нахиліть або струсніть телефон — вода рухатиметься разом із ним.</string>
+    <!-- Feels-like hero. %1$s = actual temperature -->
+    <string name="dt_feels_actual">Фактично %1$s</string>
+    <string name="dt_feels_wind_chill">Через вітер відчувається холодніше.</string>
+    <string name="dt_feels_colder">Відчувається холодніше, ніж показує термометр.</string>
+    <string name="dt_feels_humid">Через вологість відчувається тепліше.</string>
+    <string name="dt_feels_warmer">Сонце й безвітря роблять відчуття теплішим.</string>
+    <string name="dt_feels_close">Близько до фактичної температури.</string>
+    <!-- Visibility hero -->
+    <string name="dt_vis_hero_sub">На якій відстані чітко видно предмети. Туман, дощ, сніг і серпанок її зменшують.</string>
+    <!-- Precipitation hero -->
+    <string name="dt_precip_hero_caption">Очікується за наступні 24 год</string>
+    <string name="dt_precip_hero_chance">Найвища погодинна ймовірність %1$d%%.</string>
+    <!-- Cloud hero -->
+    <string name="dt_cloud_hero_sub">Частка неба, вкрита хмарами.</string>
+    <!-- Sun hero. %1$s = daylight duration, %2$s = sunshine duration -->
+    <string name="dt_sun_hero_sub">Світловий день %1$s, очікується %2$s сонця.</string>
+    <!-- Air quality -->
+    <string name="dt_us_aqi">US AQI</string>
+    <string name="dt_eu_aqi">Європейський AQI</string>
+    <!-- Appended after US AQI advice. %1$d = value, %2$s = level -->
+    <string name="dt_air_eu_suffix">Європейський AQI %1$d (%2$s).</string>
+    <!-- Pollen -->
+    <string name="dt_pollen_unit">зерен/м³</string>
+    <string name="dt_pollen_grains">%1$d зерен/м³</string>
+    <string name="dt_pollen_none">Немає даних про пилок</string>
+    <string name="dt_pollen_europe_only">Прогнози пилку від Copernicus CAMS охоплюють лише Європу.</string>
+    <string name="dt_by_plant">За рослинами</string>
+    <!-- Pollen plant names (only the first 5 letters are shown under the chart) -->
+    <string name="dt_pollen_alder">Вільха</string>
+    <string name="dt_pollen_birch">Береза</string>
+    <string name="dt_pollen_grass">Злаки</string>
+    <string name="dt_pollen_mugwort">Полин</string>
+    <string name="dt_pollen_olive">Оливка</string>
+    <string name="dt_pollen_ragweed">Амброзія</string>
+    <!-- Sun table -->
+    <string name="dt_sunrise_sunset">Схід і захід сонця</string>
+    <!-- %1$s = sunshine duration -->
+    <string name="dt_sun_duration">%1$s сонця</string>
+
+    <!-- Cloud cover words (sky condition) -->
+    <string name="dt_cloud_clear">Ясно</string>
+    <string name="dt_cloud_mostly_clear">Переважно ясно</string>
+    <string name="dt_cloud_partly">Мінлива хмарність</string>
+    <string name="dt_cloud_mostly_cloudy">Переважно хмарно</string>
+    <string name="dt_cloud_overcast">Похмуро</string>
+
+    <!-- "About ..." explanations on the metric screen -->
+    <string name="dt_about_wind">Швидкість вітру — це середнє значення за 10 хвилин на висоті 10 м над землею. Пориви — короткі посилення, які можуть бути значно сильнішими. Напрямок показує, ЗВІДКИ дме вітер: північний вітер дме з півночі на південь.</string>
+    <string name="dt_about_humidity">Відносна вологість показує, скільки водяної пари міститься в повітрі порівняно з максимумом за цієї температури. Точка роси краще відображає задуху: що вона вища, то липкіше повітря.</string>
+    <string name="dt_about_uv">УФ-індекс вимірює силу ультрафіолетового випромінювання, що спричиняє сонячні опіки. Він найвищий близько сонячного полудня й вищий у горах, біля води, на снігу та піску. Хмари його знижують, але не завжди суттєво.</string>
+    <string name="dt_about_feels">Температура «відчувається як» (ефективна) поєднує температуру повітря з вітром, вологістю й сонцем, щоб оцінити, як погоду відчуває ваша шкіра.</string>
+    <string name="dt_about_pressure">Атмосферний тиск на рівні моря. Нормальний тиск — 1013 гПа. Антициклони зазвичай приносять стійку, спокійну погоду, а циклони — хмари, вітер і дощ. Швидке падіння тиску — ознака наближення шторму.</string>
+    <string name="dt_about_visibility">Горизонтальна відстань, на якій предмети чітко видно. Менше 1 км — це туман; менше 10 км зазвичай означає імлу, серпанок або опади.</string>
+    <string name="dt_about_precip">Загальна кількість дощу, злив і снігу (у перерахунку на воду) за годину. Відсоток — це ймовірність, що за цю годину випаде щонайменше 0,1 мм, на основі кількох погодних моделей.</string>
+    <string name="dt_about_cloud">Частка неба, вкрита хмарами на всіх висотах. Низькі хмари найбільше затуляють сонце; високі тонкі хмари можуть пропускати багато сонячного світла.</string>
+    <string name="dt_about_sun">Схід і захід сонця — це моменти, коли верхній край сонця торкається горизонту. Світловий день — час між ними; тривалість сонячного сяйва — час із прямим сонцем, не закритим хмарами.</string>
+    <string name="dt_about_moon">Місяць проходить повний цикл фаз кожні 29,5 дня. Фази обчислюються на вашому пристрої, тож працюють офлайн.</string>
+    <string name="dt_about_air">Індекс якості повітря (AQI) зводить концентрації забруднювачів до одного числа. Він базується на моделі Служби моніторингу атмосфери Copernicus (CAMS), а не на місцевому датчику, тож дуже локальні джерела забруднення можуть не відображатися.</string>
+    <string name="dt_about_sea">Висота хвиль — це значуща висота хвиль: середнє з найвищої третини хвиль, приблизно те, що оцінив би досвідчений спостерігач. Окремі хвилі можуть бути вдвічі вищими. Зиб створюють далекі шторми, вітрові хвилі — місцевий вітер. Дані: Open-Meteo Marine (хвильові й океанські моделі ECMWF, Météo-France, DWD і Copernicus Marine).</string>
+    <string name="dt_about_pollen">Концентрація пилку в зернах на кубічний метр повітря за європейською моделлю пилку CAMS. Чутливі люди можуть помічати симптоми приблизно від 10–20 зерен/м³ для злаків і берези.</string>
+
+    <!-- Scale legends on the metric screen: label (range + level) and explanation -->
+    <!-- UV index scale -->
+    <string name="dt_scale_uv_low">0–2 Низький</string>
+    <string name="dt_scale_uv_low_text">Захист не потрібен.</string>
+    <string name="dt_scale_uv_moderate">3–5 Помірний</string>
+    <string name="dt_scale_uv_moderate_text">Опівдні тримайтеся в тіні, користуйтеся сонцезахисним кремом.</string>
+    <string name="dt_scale_uv_high">6–7 Високий</string>
+    <string name="dt_scale_uv_high_text">Захист обов\'язковий, менше бувайте на сонці опівдні.</string>
+    <string name="dt_scale_uv_very_high">8–10 Дуже високий</string>
+    <string name="dt_scale_uv_very_high_text">Додатковий захист, уникайте полуденного сонця.</string>
+    <string name="dt_scale_uv_extreme">11+ Екстремальний</string>
+    <string name="dt_scale_uv_extreme_text">Опівдні залишайтеся в приміщенні.</string>
+    <!-- US AQI scale -->
+    <string name="dt_scale_aqi_good">0–50 Добра</string>
+    <string name="dt_scale_aqi_good_text">Якість повітря задовільна.</string>
+    <string name="dt_scale_aqi_moderate">51–100 Помірна</string>
+    <string name="dt_scale_aqi_moderate_text">Прийнятна; на особливо чутливих людей може впливати.</string>
+    <string name="dt_scale_aqi_sensitive">101–150 Шкідлива для чутливих груп</string>
+    <string name="dt_scale_aqi_sensitive_text">Дітям, літнім людям і людям із хворобами легень варто обмежити навантаження.</string>
+    <string name="dt_scale_aqi_unhealthy">151–200 Шкідлива</string>
+    <string name="dt_scale_aqi_unhealthy_text">Вплив може відчути кожен.</string>
+    <string name="dt_scale_aqi_very_unhealthy">201–300 Дуже шкідлива</string>
+    <string name="dt_scale_aqi_very_unhealthy_text">Загроза здоров\'ю.</string>
+    <string name="dt_scale_aqi_hazardous">301+ Небезпечна</string>
+    <string name="dt_scale_aqi_hazardous_text">Надзвичайна ситуація.</string>
+    <!-- Humidity (dew point) scale -->
+    <string name="dt_scale_hum_dry">Точка роси &lt; 10°C · Сухо</string>
+    <string name="dt_scale_hum_dry_text">Свіже повітря.</string>
+    <string name="dt_scale_hum_comfortable">10–15°C · Комфортно</string>
+    <string name="dt_scale_hum_comfortable_text">Вологість не відчувається.</string>
+    <string name="dt_scale_hum_noticeable">15–18°C · Помітно</string>
+    <string name="dt_scale_hum_noticeable_text">Вологість починає відчуватися.</string>
+    <string name="dt_scale_hum_sticky">18–21°C · Липко</string>
+    <string name="dt_scale_hum_sticky_text">Волого; фізичні навантаження даються важче.</string>
+    <string name="dt_scale_hum_muggy">21–24°C · Задушливо</string>
+    <string name="dt_scale_hum_muggy_text">Некомфортно для більшості людей.</string>
+    <string name="dt_scale_hum_oppressive">24°C+ · Гнітюче</string>
+    <string name="dt_scale_hum_oppressive_text">Дуже некомфортно.</string>
+    <!-- Sea state scale (wave height) -->
+    <string name="dt_scale_sea_calm">&lt; 0,1 м · Штиль</string>
+    <string name="dt_scale_sea_calm_text">Дзеркальна вода.</string>
+    <string name="dt_scale_sea_rippled">0,1–0,5 м · Брижі</string>
+    <string name="dt_scale_sea_rippled_text">Дрібні хвилі без гребенів, що перекидаються.</string>
+    <string name="dt_scale_sea_slight">0,5–1,25 м · Слабке</string>
+    <string name="dt_scale_sea_slight_text">Невеликі хвилі, подекуди баранці.</string>
+    <string name="dt_scale_sea_moderate">1,25–2,5 м · Помірне</string>
+    <string name="dt_scale_sea_moderate_text">Багато баранців.</string>
+    <string name="dt_scale_sea_rough">2,5–4 м · Сильне</string>
+    <string name="dt_scale_sea_rough_text">Великі хвилі, піна й бризки.</string>
+    <string name="dt_scale_sea_very_rough">4–6 м · Дуже сильне</string>
+    <string name="dt_scale_sea_very_rough_text">Море здіймається валами.</string>
+    <string name="dt_scale_sea_high">6 м+ · Шторм</string>
+    <string name="dt_scale_sea_high_text">Небезпечне море.</string>
+    <!-- Fire weather index scale -->
+    <string name="dt_scale_fire_low">0–14 Низька</string>
+    <string name="dt_scale_fire_low_text">Пожежі навряд чи швидко поширюватимуться.</string>
+    <string name="dt_scale_fire_moderate">15–29 Помірна</string>
+    <string name="dt_scale_fire_moderate_text">Обережно з вогнем просто неба.</string>
+    <string name="dt_scale_fire_high">30–49 Висока</string>
+    <string name="dt_scale_fire_high_text">Не розпалюйте вогонь біля сухої трави.</string>
+    <string name="dt_scale_fire_very_high">50–74 Дуже висока</string>
+    <string name="dt_scale_fire_very_high_text">Ніякого відкритого вогню.</string>
+    <string name="dt_scale_fire_extreme">75+ Надзвичайна</string>
+    <string name="dt_scale_fire_extreme_text">Дотримуйтеся заборон на вогонь; будьте готові до евакуації.</string>
+    <!-- Wind speed scale (labels are just km/h ranges) -->
+    <string name="dt_scale_wind_light_text">Слабкий: шелестить листя, тріпочуть прапори.</string>
+    <string name="dt_scale_wind_moderate_text">Помірний або свіжий: гойдаються невеликі гілки, здіймається пил.</string>
+    <string name="dt_scale_wind_strong_text">Сильний: гойдаються великі гілки, важко йти проти вітру.</string>
+    <string name="dt_scale_wind_gale_text">Буря: ламаються гілки, можливі пошкодження будівель.</string>
+
+    <!-- ============================================================ Humidity / cooling insight cards -->
+    <string name="dt_humidity_comfort">Комфорт вологості</string>
+    <!-- Short labels under the 6-step humidity comfort scale (keep very short) -->
+    <string name="dt_hum_lvl_dry">Сухо</string>
+    <string name="dt_hum_lvl_comfy">Комфорт</string>
+    <string name="dt_hum_lvl_noticed">Помітно</string>
+    <string name="dt_hum_lvl_sticky">Липко</string>
+    <string name="dt_hum_lvl_muggy">Задуха</string>
+    <string name="dt_hum_lvl_heavy">Важко</string>
+    <!-- %1$s = comfort level in lower case, %2$s = dew point -->
+    <string name="dt_hum_right_now">Зараз: %1$s, точка роси %2$s.</string>
+    <string name="dt_cooling_comfort">Охолодження тіла</string>
+    <!-- %1$s = explanation of current level, %2$s = peak level, %3$s = time -->
+    <string name="dt_cooling_body_peak">%1$s %2$s близько %3$s.</string>
+    <string name="dt_wetbulb_now">Вологий термометр зараз</string>
+    <string name="dt_todays_peak">Пік сьогодні</string>
+    <string name="dt_feels_like">Відчувається як</string>
+
+    <!-- ============================================================ Pressure insight cards -->
+    <string name="dt_pressure_trend_title">Тенденція за 3 години</string>
+    <string name="dt_week_ahead">Наступний тиждень</string>
+    <string name="dt_pressure_steady">Досить стабільний</string>
+    <string name="dt_pressure_dip_rise">Знижується, потім зростає</string>
+    <string name="dt_pressure_rise_dip">Зростає, потім знижується</string>
+    <!-- %1$s = pressure unit -->
+    <string name="dt_pressure_steady_body">Увесь тиждень тиск змінюється в межах кількох %1$s — сам по собі він великих змін не віщує.</string>
+    <!-- %1$s lowest day (lower case), %2$s value, %3$s unit, %4$s highest day (lower case), %5$s value -->
+    <string name="dt_pressure_week_body">Найнижчий: %1$s (%2$s %3$s) — нестійка погода. Найвищий: %4$s (%5$s) — імовірно, спокійніше.</string>
+
+    <!-- ============================================================ Precipitation insight cards -->
+    <string name="dt_precip_so_far">Уже випало %1$s.</string>
+    <string name="dt_precip_more">Очікується ще %1$s.</string>
+    <string name="dt_rain">Дощ</string>
+    <string name="dt_rain_incl_showers">з урахуванням злив</string>
+    <string name="dt_snow">Сніг</string>
+    <string name="dt_fresh_snow">свіжий сніг</string>
+    <string name="dt_ice">Лід</string>
+    <string name="dt_freezing_rain">крижаний дощ</string>
+    <string name="dt_this_week">Цього тижня</string>
+    <string name="dt_dry_week">Сухий тиждень</string>
+    <string name="dt_precip_in_7_days">%1$s за 7 днів</string>
+    <string name="dt_precip_no_wet_day">Не очікується жодного дня з опадами понад 1 мм.</string>
+    <string name="dt_precip_no_wet_day_in">Не очікується жодного дня з опадами понад 1 мм (0,04 in).</string>
+    <!-- %1$d wet days, %2$s wettest day (lower case), %3$s amount -->
+    <plurals name="dt_precip_wet_days">
+        <item quantity="one">%1$d день з опадами; найбільше: %2$s, %3$s.</item>
+        <item quantity="few">%1$d дні з опадами; найбільше: %2$s, %3$s.</item>
+        <item quantity="many">%1$d днів з опадами; найбільше: %2$s, %3$s.</item>
+        <item quantity="other">%1$d дня з опадами; найбільше: %2$s, %3$s.</item>
+    </plurals>
+    <string name="dt_precip_snow_total">Загалом до %1$s снігу.</string>
+
+    <!-- ============================================================ UV insight cards -->
+    <string name="dt_sun_protection">Захист від сонця</string>
+    <string name="dt_uv_no_data">Сьогодні немає даних про УФ</string>
+    <string name="dt_uv_no_protection">Сьогодні захист не потрібен</string>
+    <!-- %1$s start time, %2$s end time -->
+    <string name="dt_uv_protect">Захист %1$s–%2$s</string>
+    <string name="dt_uv_low_body">УФ залишається низьким. Сонцезахисні окуляри все одно не завадять у яскраві дні або біля снігу й води.</string>
+    <!-- %1$s start, %2$s end, %3$d peak UV index, %4$s peak time -->
+    <string name="dt_uv_window_body">Менше перебувайте на сонці з %1$s до %2$s. Пік УФ %3$d близько %4$s.</string>
+    <string name="dt_peak_today">Пік сьогодні</string>
+    <string name="dt_peak_tomorrow">Пік завтра</string>
+
+    <!-- ============================================================ Air quality insight cards -->
+    <string name="dt_health">Здоров\'я</string>
+    <string name="dt_eu_guidance">Рекомендація ЄС: %1$s</string>
+    <string name="dt_pollutants_who">Забруднювачі й норми ВООЗ</string>
+    <!-- %1$s = description of pollutant, %2$d = limit -->
+    <string name="dt_who_guideline">%1$s Норма ВООЗ: %2$d мкг/м³.</string>
+
+    <!-- ============================================================ Clouds & visibility insight cards -->
+    <string name="dt_sky_outlook">Прогноз неба</string>
+    <string name="dt_visibility">Видимість</string>
+    <string name="dt_sunshine_today">Сонце сьогодні</string>
+    <!-- Hour with the least cloud -->
+    <string name="dt_clearest">Найясніше</string>
+    <string name="dt_cloud_pct">Хмарність %1$d%%</string>
+    <string name="dt_visibility_rating">Оцінка видимості</string>
+    <!-- %1$s time, %2$s distance, %3$s unit, %4$s rating in lower case -->
+    <string name="dt_vis_lowest">Найгірша близько %1$s: %2$s %3$s (%4$s).</string>
+
+    <!-- ============================================================ Feels-like insight card -->
+    <string name="dt_compared_yesterday">Порівняно з учора</string>
+    <string name="dt_tomorrow_prefix">Завтра: %1$s</string>
+
+    <!-- ============================================================ Fire weather insight cards -->
+    <!-- Short labels under the 5-step fire danger scale (keep very short) -->
+    <string name="dt_fire_lvl_low">Низька</string>
+    <string name="dt_fire_lvl_moderate">Помірна</string>
+    <string name="dt_fire_lvl_high">Висока</string>
+    <string name="dt_fire_lvl_very_high">Дуже вис.</string>
+    <string name="dt_fire_lvl_extreme">Надзв.</string>
+    <string name="dt_temperature">Температура</string>
+    <string name="dt_humidity">Вологість</string>
+    <string name="dt_very_dry">дуже сухо</string>
+    <string name="dt_wind">Вітер</string>
+    <string name="dt_gusts_lc">пориви %1$s</string>
+
+    <!-- ============================================================ Sea detail -->
+    <!-- Under the big wave height number. %1$s = unit (m or ft) -->
+    <string name="dt_sea_unit_waves">%1$s, хвилі</string>
+    <!-- %1$s = compass direction -->
+    <string name="dt_sea_waves_from">Хвилі з %1$s.</string>
+    <string name="dt_sea_water_temp">Вода %1$s.</string>
+    <string name="dt_swell">Зиб</string>
+    <string name="dt_wind_waves">Вітрові хвилі</string>
+    <string name="dt_wave_period">Період хвиль</string>
+    <string name="dt_wave_similar">Увесь тиждень схоже</string>
+    <!-- %1$s = "today", "tomorrow" or "on Monday" -->
+    <string name="dt_wave_roughest">Найбурхливіше: %1$s</string>
+    <string name="dt_wave_stay_around">Хвилі залишаються близько %1$s.</string>
+    <!-- %1$s max height, %2$s sea state (lower case), %3$s calmest day ("today"/"on Monday"), %4$s height -->
+    <string name="dt_wave_outlook_body">До %1$s (%2$s). Найспокійніше: %3$s, %4$s.</string>
+    <string name="dt_wave_outlook">Прогноз хвиль</string>
+    <plurals name="dt_wave_reach">
+        <item quantity="one">Прогноз хвиль тут охоплює %d день наперед.</item>
+        <item quantity="few">Прогноз хвиль тут охоплює %d дні наперед.</item>
+        <item quantity="many">Прогноз хвиль тут охоплює %d днів наперед.</item>
+        <item quantity="other">Прогноз хвиль тут охоплює %d дня наперед.</item>
+    </plurals>
+    <string name="dt_sea_temperature">Температура моря</string>
+    <!-- %1$s = wetsuit advice sentence -->
+    <string name="dt_sea_cold_shock">%1$s Можливий холодовий шок — заходьте у воду повільно.</string>
+    <string name="dt_air_now">Повітря зараз</string>
+    <string name="dt_water_now">Вода зараз</string>
+    <string name="dt_next_week">Наступний тиждень</string>
+    <!-- Sea temperature trend -->
+    <string name="dt_trend_steady">Стабільно</string>
+    <string name="dt_trend_warming">Теплішає</string>
+    <string name="dt_trend_cooling">Холоднішає</string>
+    <string name="dt_currents">Течії</string>
+    <string name="dt_current_flow">Течія в напрямку %1$s.</string>
+    <string name="dt_current_caution">Обережно, плавці. Якщо вас підхопила течія, не боріться з нею: пливіть паралельно берегу, а потім повертайтеся.</string>
+    <string name="dt_tides">Припливи</string>
+    <!-- %1$s = time -->
+    <string name="dt_high_tide">Приплив %1$s</string>
+    <string name="dt_low_tide">Відплив %1$s</string>
+    <string name="dt_tide_coming_in">Триває приплив.</string>
+    <string name="dt_tide_going_out">Триває відплив.</string>
+    <string name="dt_tide_range">Амплітуда близько %1$s протягом наступних двох днів. Враховано штормовий нагін за моделлю; місцеві таблиці припливів точніші.</string>
+    <!-- Tide chart labels. %1$s = height, e.g. "High +1.2 m" -->
+    <string name="dt_tide_high_short">Приплив %1$s</string>
+    <string name="dt_tide_low_short">Відплив %1$s</string>
+    <string name="dt_activities">Активності</string>
+
+    <!-- ============================================================ Sun detail -->
+    <string name="dt_first_light">Світанок</string>
+    <string name="dt_sunrise">Схід сонця</string>
+    <string name="dt_sunset">Захід сонця</string>
+    <string name="dt_last_light">Смеркання</string>
+    <string name="dt_sun_today">Сонце сьогодні</string>
+    <string name="dt_sunset_direction">Напрямок заходу</string>
+    <!-- %1$s rise compass direction, %2$s rise bearing in degrees, %3$s set compass direction -->
+    <string name="dt_sun_rises_in">Сходить на %1$s (%2$s°). Захід дивіться на %3$s.</string>
+    <string name="dt_solar_noon">Сонячний полудень</string>
+    <string name="dt_sun_highest">Сонце в найвищій точці</string>
+    <string name="dt_max_elevation">Макс. висота</string>
+    <string name="dt_golden_hour">Золота година</string>
+    <string name="dt_before_sunset">перед заходом</string>
+    <string name="dt_midnight_sun">Полярний день: сонце весь день над горизонтом.</string>
+    <string name="dt_polar_night">Полярна ніч: сьогодні сонце не підніметься над горизонтом.</string>
+    <string name="dt_daylight">Світловий день</string>
+    <string name="dt_daylight_same">Приблизно як учора</string>
+    <!-- %1$s = signed change, e.g. "+2 min 10 s" -->
+    <string name="dt_daylight_vs_yesterday">%1$s порівняно з учора</string>
+    <!-- %1$s = duration -->
+    <string name="dt_daylight_today">Сьогодні світловий день триває %1$s.</string>
+    <string name="dt_daylight_barely">Цього тижня тривалість дня майже не змінюється.</string>
+    <string name="dt_daylight_longer">Дні довшають: %1$s за тиждень.</string>
+    <string name="dt_daylight_shorter">Дні коротшають: %1$s за тиждень.</string>
+    <string name="dt_longest_day">Найдовший день</string>
+    <string name="dt_shortest_day">Найкоротший день</string>
+    <string name="dt_seasonal_highlights">Сезонні події</string>
+    <!-- %1$s = when (e.g. "Thu 14:20"), %2$s = daylight duration -->
+    <string name="dt_season_sub">%1$s · світловий день %2$s</string>
+    <!-- Sun elevation at noon -->
+    <string name="dt_elev_very_low">Дуже низьке сонце</string>
+    <string name="dt_elev_low">Низьке сонце</string>
+    <string name="dt_elev_mid">Середня висота</string>
+    <string name="dt_elev_high">Високо в небі</string>
+    <!-- One-letter compass points drawn on the small sun compass -->
+    <string name="dt_compass_n">Пн</string>
+    <string name="dt_compass_e">Сх</string>
+    <string name="dt_compass_s">Пд</string>
+    <string name="dt_compass_w">Зх</string>
+    <!-- 12-hour reference line on the daylight chart -->
+    <string name="dt_chart_12h">12 год</string>
+
+    <!-- ============================================================ Moon detail -->
+    <string name="dt_waxing">зростає</string>
+    <string name="dt_waning">спадає</string>
+    <!-- %1$s illumination %, %2$s waxing/waning, %3$d altitude degrees, %4$s compass direction -->
+    <string name="dt_moon_line_up">Освітлено %1$s · %2$s · зараз над горизонтом, висота %3$d°, напрямок %4$s</string>
+    <string name="dt_moon_line_down">Освітлено %1$s · %2$s · під горизонтом</string>
+    <string name="dt_moonrise">Схід місяця</string>
+    <string name="dt_moonset">Захід місяця</string>
+    <string name="dt_up_all_day">Над горизонтом весь день</string>
+    <string name="dt_down_all_day">Під горизонтом весь день</string>
+    <string name="dt_stargazing_tonight">Спостереження зірок сьогодні</string>
+    <!-- Short labels under the 4-step stargazing scale -->
+    <string name="dt_star_lvl_poor">Погано</string>
+    <string name="dt_star_lvl_fair">Задовільно</string>
+    <string name="dt_star_lvl_good">Добре</string>
+    <string name="dt_star_lvl_excellent">Чудово</string>
+    <string name="dt_clouds">Хмари</string>
+    <string name="dt_average_tonight">у середньому вночі</string>
+    <string name="dt_moonlight">Місячне світло</string>
+    <string name="dt_moon_down">місяць зайшов</string>
+    <string name="dt_moon_up_pct">на небі %1$d%% ночі</string>
+    <string name="dt_best_time">Найкращий час</string>
+    <string name="dt_dark_from">темно з %1$s</string>
+    <string name="dt_moon_facts">Факти про Місяць</string>
+    <string name="dt_next_full_moon">Наступна повня</string>
+    <string name="dt_next_new_moon">Наступний молодик</string>
+    <string name="dt_distance">Відстань</string>
+    <string name="dt_moon_perigee">Поблизу перигею — місяць здається трохи більшим</string>
+    <string name="dt_moon_perigee_super">Поблизу перигею — місяць здається трохи більшим. Суперлуніє!</string>
+    <string name="dt_moon_apogee">Поблизу апогею — місяць здається трохи меншим</string>
+    <string name="dt_moon_avg_distance">Середня відстань 384 400 км</string>
+    <string name="dt_position_now">Положення зараз</string>
+    <string name="dt_alt_compass">Висота й напрямок</string>
+
+    <!-- ============================================================ Day detail screen -->
+    <string name="dt_through_the_day">Протягом дня</string>
+    <string name="dt_hour_by_hour">Погодинно</string>
+    <string name="dt_hourly_source">Погодинні дані моделі · Open-Meteo.com</string>
+    <!-- %1$s max feels-like, %2$s min feels-like -->
+    <string name="dt_feels_like_range">Відчувається як %1$s / %2$s</string>
+    <!-- Day summary. %1$s from hour, %2$s to hour, %3$s total amount -->
+    <string name="dt_day_precip_likely_total">Опади найімовірніші %1$s–%2$s, загалом %3$s.</string>
+    <string name="dt_day_precip_likely">Опади найімовірніші %1$s–%2$s.</string>
+    <string name="dt_day_dry">Очікується сухий день.</string>
+    <string name="dt_day_warmest">Найтепліше близько %1$s, найпрохолодніше близько %2$s.</string>
+    <!-- %1$s wind speed, %2$s compass direction, %3$s gust speed -->
+    <string name="dt_day_wind_gusts">Вітер до %1$s з %2$s, пориви %3$s.</string>
+    <string name="dt_day_wind">Вітер до %1$s з %2$s.</string>
+    <!-- Stat tile titles -->
+    <string name="dt_precipitation">Опади</string>
+    <string name="dt_uv_max">Макс. УФ</string>
+    <string name="dt_sunshine">Сонце</string>
+    <string name="dt_dew_point">Точка роси</string>
+    <string name="dt_pressure">Тиск</string>
+    <string name="dt_cloud_cover">Хмарність</string>
+    <string name="dt_fire_weather">Пожежна небезпека</string>
+    <!-- Stat tile captions -->
+    <string name="dt_pct_chance">Імовірність %1$d%%</string>
+    <string name="dt_hours_of_rain">%1$d год дощу</string>
+    <string name="dt_amount_of_snow">%1$s снігу</string>
+    <!-- Wind tile caption: %1$s gusts, %2$s compass direction, %3$s Beaufort description -->
+    <string name="dt_day_wind_caption_gusts">Пориви %1$s · %2$s\n%3$s</string>
+    <string name="dt_day_wind_caption">%1$s\n%2$s</string>
+    <!-- UV tile caption: %1$s UV level, %2$s advice / peak time -->
+    <string name="dt_day_uv_caption">%1$s. %2$s</string>
+    <string name="dt_day_uv_caption_peak">%1$s, пік %2$s. %3$s</string>
+    <string name="dt_day_uv_caption_protect">%1$s, пік %2$s. Захист %3$s–%4$s.</string>
+    <!-- %1$d percent, %2$s daylight duration -->
+    <string name="dt_day_sunshine_pct">%1$d%% із %2$s світлового дня</string>
+    <!-- %1$s min, %2$s max -->
+    <string name="dt_range">Діапазон %1$s–%2$s</string>
+    <string name="dt_lowest_of_day">Мінімум дня · %1$s</string>
+    <string name="dt_average_over_day">Середнє за день</string>
+    <string name="dt_feels_warmer_afternoon">Удень відчувається тепліше за %1$s</string>
+    <string name="dt_feels_colder_coldest">У найхолодніший час відчувається холодніше за %1$s</string>
+    <string name="dt_feels_close_actual">Близько до фактичної %1$s – %2$s</string>
+    <!-- %1$s fire level, %2$s time -->
+    <string name="dt_fire_peak">%1$s, пік %2$s</string>
+    <!-- %1$s comfort level, %2$s time -->
+    <string name="dt_wetbulb_peak">%1$s · пік вологого термометра %2$s</string>
+    <string name="dt_sun_and_moon">Сонце й місяць</string>
+    <!-- %1$s first light, %2$s last light, %3$d elevation, %4$s solar noon time -->
+    <string name="dt_sun_line">Світанок %1$s · смеркання %2$s · сонце на висоті %3$d° о %4$s</string>
+    <string name="dt_pct_illuminated">Освітлено %1$d%%</string>
+    <!-- Moon rise / set times -->
+    <string name="dt_moon_rise">Схід %1$s</string>
+    <string name="dt_moon_set">Захід %1$s</string>
+    <!-- Hour row: %1$s wind speed, %2$s direction, %3$s relative humidity; RH = relative humidity -->
+    <string name="dt_hour_line">%1$s %2$s · вол. %3$s</string>
+    <string name="dt_hour_line_snow">%1$s %2$s · вол. %3$s · сніг %4$s</string>
+    <string name="dt_hour_line_precip">%1$s %2$s · вол. %3$s · %4$s</string>
+</resources>

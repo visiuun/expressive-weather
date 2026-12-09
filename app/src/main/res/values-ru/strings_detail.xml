@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Shared (detail screens) -->
+    <!-- Content description of the back button in the top bar -->
+    <string name="dt_back">Назад</string>
+    <!-- Capitalised day words used as titles/labels -->
+    <string name="dt_today">Сегодня</string>
+    <string name="dt_tomorrow">Завтра</string>
+    <string name="dt_tonight">Сегодня ночью</string>
+    <!-- Label for the current hour in charts -->
+    <string name="dt_now">Сейчас</string>
+    <!-- Lower-case day words used in the middle of a sentence, e.g. "Roughest tomorrow", "In 3 days" -->
+    <string name="dt_today_lc">сегодня</string>
+    <string name="dt_tomorrow_lc">завтра</string>
+    <!-- Used mid-sentence: "Roughest on Monday". %1$s = full weekday name.
+         Russian: the weekday name comes in the nominative case, so no preposition here
+         (the sentences that use it are phrased with a colon instead). -->
+    <string name="dt_on_weekday">%1$s</string>
+    <!-- Generic "A · B" join of two values -->
+    <string name="dt_dot_pair">%1$s · %2$s</string>
+    <!-- Generic "label: value" -->
+    <string name="dt_label_value">%1$s: %2$s</string>
+    <!-- "<level> around <time>", e.g. "High around 15:00" -->
+    <string name="dt_label_around">%1$s около %2$s</string>
+    <!-- Wave period / seconds value, e.g. "8 s" -->
+    <string name="dt_seconds_short">%1$d с</string>
+    <!-- Direction something comes from, e.g. "from SW" -->
+    <string name="dt_from_dir">с %1$s</string>
+    <string name="dt_below_horizon">За горизонтом</string>
+
+    <!-- ============================================================ Formatting helpers -->
+    <!-- "Today 14:20" etc. %1$s = time -->
+    <string name="dt_when_today">Сегодня, %1$s</string>
+    <string name="dt_when_tomorrow">Завтра, %1$s</string>
+    <string name="dt_when_yesterday">Вчера, %1$s</string>
+    <!-- %1$s = short weekday, %2$s = time -->
+    <string name="dt_when_day">%1$s, %2$s</string>
+    <!-- Relative day count, lower case, used mid-sentence and capitalised at start -->
+    <plurals name="dt_in_days">
+        <item quantity="one">через %d день</item>
+        <item quantity="few">через %d дня</item>
+        <item quantity="many">через %d дней</item>
+        <item quantity="other">через %d дня</item>
+    </plurals>
+    <!-- Signed durations, %1$s = sign (+ or −) -->
+    <string name="dt_signed_s">%1$s%2$d с</string>
+    <string name="dt_signed_h_min">%1$s%2$d ч %3$d мин</string>
+    <string name="dt_signed_min_s">%1$s%2$d мин %3$d с</string>
+    <!-- Signed pressure change in 3 hours: %1$s = sign, %2$s = number, %3$s = unit -->
+    <string name="dt_pressure_delta">%1$s%2$s %3$s за 3 ч</string>
+
+    <!-- ============================================================ Data source line / observation badge -->
+    <!-- %1$s = station code (e.g. EHAM), %2$s = distance -->
+    <string name="dt_obs_label">Сверено с местными данными · %1$s %2$s</string>
+    <!-- %1$s station name, %2$s station code, %3$s distance, %4$s temperature, %5$d minutes, %6$s temperature correction -->
+    <plurals name="dt_obs_detail">
+        <item quantity="one">%1$s (%2$s), в %3$s отсюда: %4$s (%5$d мин назад). Ближайшие часы скорректированы на %6$s, а за 6 часов прогноз плавно вернётся к модели.</item>
+        <item quantity="few">%1$s (%2$s), в %3$s отсюда: %4$s (%5$d мин назад). Ближайшие часы скорректированы на %6$s, а за 6 часов прогноз плавно вернётся к модели.</item>
+        <item quantity="many">%1$s (%2$s), в %3$s отсюда: %4$s (%5$d мин назад). Ближайшие часы скорректированы на %6$s, а за 6 часов прогноз плавно вернётся к модели.</item>
+        <item quantity="other">%1$s (%2$s), в %3$s отсюда: %4$s (%5$d мин назад). Ближайшие часы скорректированы на %6$s, а за 6 часов прогноз плавно вернётся к модели.</item>
+    </plurals>
+    <!-- %1$s = forecast model name -->
+    <string name="dt_src_forecast">Прогноз: %1$s через Open-Meteo</string>
+    <string name="dt_src_best_model">Лучшая региональная модель</string>
+    <string name="dt_src_gaps">пробелы заполнены автоматически</string>
+    <!-- %1$s = station code, %2$s = distance -->
+    <string name="dt_src_corrected">скорректировано по %1$s (%2$s)</string>
+    <string name="dt_src_sea">море: Open-Meteo Marine</string>
+
+    <!-- ============================================================ Metric detail screen -->
+    <plurals name="dt_next_hours">
+        <item quantity="one">Ближайший %d час</item>
+        <item quantity="few">Ближайшие %d часа</item>
+        <item quantity="many">Ближайшие %d часов</item>
+        <item quantity="other">Ближайшие %d часа</item>
+    </plurals>
+    <plurals name="dt_next_days">
+        <item quantity="one">Ближайший %d день</item>
+        <item quantity="few">Ближайшие %d дня</item>
+        <item quantity="many">Ближайшие %d дней</item>
+        <item quantity="other">Ближайшие %d дня</item>
+    </plurals>
+    <plurals name="dt_next_nights">
+        <item quantity="one">Ближайшая %d ночь</item>
+        <item quantity="few">Ближайшие %d ночи</item>
+        <item quantity="many">Ближайшие %d ночей</item>
+        <item quantity="other">Ближайшие %d ночи</item>
+    </plurals>
+    <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
+    <string name="dt_about_metric">Подробнее: %1$s</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Порывы</string>
+    <!-- Chart legend: actual temperature (vs feels-like) -->
+    <string name="dt_actual">Фактическая</string>
+
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">Направление %1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Порывы до %1$s.</string>
+    <string name="dt_wind_compass_note">Стрелка показывает, куда дует ветер. Она следует за компасом телефона, поэтому совпадает с реальными сторонами света.</string>
+    <string name="dt_wind_no_compass">На этом устройстве нет компаса, поэтому север вверху.</string>
+    <!-- Humidity hero -->
+    <string name="dt_hum_hero_sub">Точка росы %1$s. Наклоните или встряхните телефон — вода будет двигаться вместе с ним.</string>
+    <!-- Feels-like hero. %1$s = actual temperature -->
+    <string name="dt_feels_actual">Фактически %1$s</string>
+    <string name="dt_feels_wind_chill">Из-за ветра ощущается холоднее.</string>
+    <string name="dt_feels_colder">Ощущается холоднее, чем показывает термометр.</string>
+    <string name="dt_feels_humid">Из-за влажности ощущается теплее.</string>
+    <string name="dt_feels_warmer">Солнце и безветрие делают погоду теплее на ощупь.</string>
+    <string name="dt_feels_close">Близко к фактической температуре.</string>
+    <!-- Visibility hero -->
+    <string name="dt_vis_hero_sub">Расстояние, на котором чётко видны предметы. Туман, дождь, снег и дымка его уменьшают.</string>
+    <!-- Precipitation hero -->
+    <string name="dt_precip_hero_caption">Ожидается за 24 ч</string>
+    <string name="dt_precip_hero_chance">Максимальная вероятность за час — %1$d%%.</string>
+    <!-- Cloud hero -->
+    <string name="dt_cloud_hero_sub">Доля неба, закрытая облаками.</string>
+    <!-- Sun hero. %1$s = daylight duration, %2$s = sunshine duration -->
+    <string name="dt_sun_hero_sub">Световой день %1$s, ожидается %2$s солнца.</string>
+    <!-- Air quality -->
+    <string name="dt_us_aqi">US AQI</string>
+    <string name="dt_eu_aqi">Европейский AQI</string>
+    <!-- Appended after US AQI advice. %1$d = value, %2$s = level -->
+    <string name="dt_air_eu_suffix">Европейский AQI %1$d (%2$s).</string>
+    <!-- Pollen -->
+    <string name="dt_pollen_unit">зёрен/м³</string>
+    <string name="dt_pollen_grains">%1$d зёрен/м³</string>
+    <string name="dt_pollen_none">Нет данных о пыльце</string>
+    <string name="dt_pollen_europe_only">Прогнозы пыльцы Copernicus CAMS доступны только для Европы.</string>
+    <string name="dt_by_plant">По растениям</string>
+    <!-- Pollen plant names (only the first 5 letters are shown under the chart) -->
+    <string name="dt_pollen_alder">Ольха</string>
+    <string name="dt_pollen_birch">Берёза</string>
+    <string name="dt_pollen_grass">Злаки</string>
+    <string name="dt_pollen_mugwort">Полынь</string>
+    <string name="dt_pollen_olive">Олива</string>
+    <string name="dt_pollen_ragweed">Амброзия</string>
+    <!-- Sun table -->
+    <string name="dt_sunrise_sunset">Восход и закат</string>
+    <!-- %1$s = sunshine duration -->
+    <string name="dt_sun_duration">%1$s солнца</string>
+
+    <!-- Cloud cover words (sky condition) -->
+    <string name="dt_cloud_clear">Ясно</string>
+    <string name="dt_cloud_mostly_clear">Преимущественно ясно</string>
+    <string name="dt_cloud_partly">Переменная облачность</string>
+    <string name="dt_cloud_mostly_cloudy">Облачно</string>
+    <string name="dt_cloud_overcast">Пасмурно</string>
+
+    <!-- "About ..." explanations on the metric screen -->
+    <string name="dt_about_wind">Скорость ветра — это среднее значение за 10 минут на высоте 10 м над землёй. Порывы — короткие всплески, которые могут быть намного сильнее. Направление указывает, ОТКУДА дует ветер: северный ветер дует с севера на юг.</string>
+    <string name="dt_about_humidity">Относительная влажность показывает, сколько водяного пара содержит воздух по сравнению с максимумом при этой температуре. Точка росы лучше отражает ощущение духоты: чем она выше, тем более влажным и липким кажется воздух.</string>
+    <string name="dt_about_uv">УФ-индекс показывает силу ультрафиолетового излучения, вызывающего солнечные ожоги. Он максимален около истинного полудня и выше в горах, у воды, на снегу и песке. Облака снижают его, но не всегда сильно.</string>
+    <string name="dt_about_feels">Ощущаемая температура учитывает температуру воздуха вместе с ветром, влажностью и солнцем, чтобы оценить, какой погода кажется для кожи.</string>
+    <string name="dt_about_pressure">Атмосферное давление на уровне моря. Нормальное давление — 1013 hPa. Антициклоны обычно приносят устойчивую спокойную погоду, циклоны — облака, ветер и дождь. Быстрое падение давления — признак приближающегося шторма.</string>
+    <string name="dt_about_visibility">Расстояние по горизонтали, на котором предметы чётко различимы. Менее 1 km — туман; менее 10 km — обычно дымка, мгла или осадки.</string>
+    <string name="dt_about_precip">Суммарное количество дождя, ливней и снега (в пересчёте на воду) за час. Процент — вероятность того, что за этот час выпадет не менее 0,1 mm; рассчитывается по нескольким погодным моделям.</string>
+    <string name="dt_about_cloud">Доля неба, закрытая облаками на всех высотах. Низкие облака сильнее всего закрывают солнце, а высокие тонкие могут пропускать много солнечного света.</string>
+    <string name="dt_about_sun">Восход и закат — моменты, когда верхний край солнца касается горизонта. Световой день — время между ними, а солнечное сияние — время, когда солнце светит напрямую и не закрыто облаками.</string>
+    <string name="dt_about_moon">Луна проходит полный цикл фаз каждые 29,5 дня. Фазы рассчитываются на устройстве, поэтому работают без интернета.</string>
+    <string name="dt_about_air">Индекс качества воздуха сводит концентрации загрязнителей к одному числу. Он основан на модели службы мониторинга атмосферы Copernicus (CAMS), а не на местном датчике, поэтому очень локальные источники загрязнения могут не учитываться.</string>
+    <string name="dt_about_sea">Высота волн — это значительная высота волны: среднее из трети самых высоких волн, примерно то, что оценил бы опытный наблюдатель. Отдельные волны могут быть вдвое выше. Зыбь создают далёкие штормы, ветровые волны — местный ветер. Данные: Open-Meteo Marine (волновые и океанские модели ECMWF, Météo-France, DWD и Copernicus Marine).</string>
+    <string name="dt_about_pollen">Концентрация пыльцы в зёрнах на кубический метр воздуха по европейской модели пыльцы CAMS. У чувствительных людей симптомы могут появляться примерно от 10–20 зёрен/м³ для злаков и берёзы.</string>
+
+    <!-- Scale legends on the metric screen: label (range + level) and explanation -->
+    <!-- UV index scale -->
+    <string name="dt_scale_uv_low">0–2 Низкий</string>
+    <string name="dt_scale_uv_low_text">Защита не нужна.</string>
+    <string name="dt_scale_uv_moderate">3–5 Умеренный</string>
+    <string name="dt_scale_uv_moderate_text">В полдень держитесь в тени, пользуйтесь солнцезащитным кремом.</string>
+    <string name="dt_scale_uv_high">6–7 Высокий</string>
+    <string name="dt_scale_uv_high_text">Защита обязательна, меньше бывайте на солнце в полдень.</string>
+    <string name="dt_scale_uv_very_high">8–10 Очень высокий</string>
+    <string name="dt_scale_uv_very_high_text">Усиленная защита, избегайте полуденного солнца.</string>
+    <string name="dt_scale_uv_extreme">11+ Экстремальный</string>
+    <string name="dt_scale_uv_extreme_text">Около полудня оставайтесь в помещении.</string>
+    <!-- US AQI scale -->
+    <string name="dt_scale_aqi_good">0–50 Хорошее</string>
+    <string name="dt_scale_aqi_good_text">Качество воздуха удовлетворительное.</string>
+    <string name="dt_scale_aqi_moderate">51–100 Умеренное</string>
+    <string name="dt_scale_aqi_moderate_text">Приемлемое; может повлиять на особо чувствительных людей.</string>
+    <string name="dt_scale_aqi_sensitive">101–150 Вредно для чувствительных групп</string>
+    <string name="dt_scale_aqi_sensitive_text">Детям, пожилым и людям с заболеваниями лёгких следует ограничить нагрузки.</string>
+    <string name="dt_scale_aqi_unhealthy">151–200 Вредно</string>
+    <string name="dt_scale_aqi_unhealthy_text">Последствия могут ощутить все.</string>
+    <string name="dt_scale_aqi_very_unhealthy">201–300 Очень вредно</string>
+    <string name="dt_scale_aqi_very_unhealthy_text">Угроза здоровью.</string>
+    <string name="dt_scale_aqi_hazardous">301+ Опасно</string>
+    <string name="dt_scale_aqi_hazardous_text">Чрезвычайная ситуация.</string>
+    <!-- Humidity (dew point) scale -->
+    <string name="dt_scale_hum_dry">Точка росы &lt; 10°C · Сухо</string>
+    <string name="dt_scale_hum_dry_text">Свежий воздух.</string>
+    <string name="dt_scale_hum_comfortable">10–15°C · Комфортно</string>
+    <string name="dt_scale_hum_comfortable_text">Влажность незаметна.</string>
+    <string name="dt_scale_hum_noticeable">15–18°C · Заметно</string>
+    <string name="dt_scale_hum_noticeable_text">Влажность начинает ощущаться.</string>
+    <string name="dt_scale_hum_sticky">18–21°C · Липко</string>
+    <string name="dt_scale_hum_sticky_text">Влажно и липко; нагрузки даются тяжелее.</string>
+    <string name="dt_scale_hum_muggy">21–24°C · Душно</string>
+    <string name="dt_scale_hum_muggy_text">Некомфортно для большинства людей.</string>
+    <string name="dt_scale_hum_oppressive">24°C+ · Гнетуще</string>
+    <string name="dt_scale_hum_oppressive_text">Очень некомфортно.</string>
+    <!-- Sea state scale (wave height) -->
+    <string name="dt_scale_sea_calm">&lt; 0.1 m · Штиль</string>
+    <string name="dt_scale_sea_calm_text">Зеркальная гладь.</string>
+    <string name="dt_scale_sea_rippled">0.1–0.5 m · Рябь</string>
+    <string name="dt_scale_sea_rippled_text">Небольшие волны без барашков.</string>
+    <string name="dt_scale_sea_slight">0.5–1.25 m · Слабое</string>
+    <string name="dt_scale_sea_slight_text">Небольшие волны, местами барашки.</string>
+    <string name="dt_scale_sea_moderate">1.25–2.5 m · Умеренное</string>
+    <string name="dt_scale_sea_moderate_text">Много барашков.</string>
+    <string name="dt_scale_sea_rough">2.5–4 m · Сильное</string>
+    <string name="dt_scale_sea_rough_text">Крупные волны, пена и брызги.</string>
+    <string name="dt_scale_sea_very_rough">4–6 m · Очень сильное</string>
+    <string name="dt_scale_sea_very_rough_text">Бурное море.</string>
+    <string name="dt_scale_sea_high">6 m+ · Шторм</string>
+    <string name="dt_scale_sea_high_text">Опасное море.</string>
+    <!-- Fire weather index scale -->
+    <string name="dt_scale_fire_low">0–14 Низкая</string>
+    <string name="dt_scale_fire_low_text">Пожары вряд ли будут быстро распространяться.</string>
+    <string name="dt_scale_fire_moderate">15–29 Умеренная</string>
+    <string name="dt_scale_fire_moderate_text">Осторожно с огнём на улице.</string>
+    <string name="dt_scale_fire_high">30–49 Высокая</string>
+    <string name="dt_scale_fire_high_text">Не разводите костры рядом с сухой травой.</string>
+    <string name="dt_scale_fire_very_high">50–74 Очень высокая</string>
+    <string name="dt_scale_fire_very_high_text">Никакого открытого огня.</string>
+    <string name="dt_scale_fire_extreme">75+ Чрезвычайная</string>
+    <string name="dt_scale_fire_extreme_text">Соблюдайте запреты на огонь; будьте готовы уехать.</string>
+    <!-- Wind speed scale (labels are just km/h ranges) -->
+    <string name="dt_scale_wind_light_text">Слабый: шелестят листья, колышутся флаги.</string>
+    <string name="dt_scale_wind_moderate_text">Умеренный и свежий: качаются тонкие ветки, поднимается пыль.</string>
+    <string name="dt_scale_wind_strong_text">Сильный: качаются толстые ветви, идти против ветра трудно.</string>
+    <string name="dt_scale_wind_gale_text">Шторм: ломаются ветки, возможны повреждения построек.</string>
+
+    <!-- ============================================================ Humidity / cooling insight cards -->
+    <string name="dt_humidity_comfort">Комфорт по влажности</string>
+    <!-- Short labels under the 6-step humidity comfort scale (keep very short) -->
+    <string name="dt_hum_lvl_dry">Сухо</string>
+    <string name="dt_hum_lvl_comfy">Комфорт</string>
+    <string name="dt_hum_lvl_noticed">Заметно</string>
+    <string name="dt_hum_lvl_sticky">Липко</string>
+    <string name="dt_hum_lvl_muggy">Душно</string>
+    <string name="dt_hum_lvl_heavy">Тяжело</string>
+    <!-- %1$s = comfort level in lower case, %2$s = dew point -->
+    <string name="dt_hum_right_now">Сейчас: %1$s, точка росы %2$s.</string>
+    <string name="dt_cooling_comfort">Теплоотдача тела</string>
+    <!-- %1$s = explanation of current level, %2$s = peak level, %3$s = time -->
+    <string name="dt_cooling_body_peak">%1$s Пик около %3$s: %2$s.</string>
+    <string name="dt_wetbulb_now">Влажный термометр сейчас</string>
+    <string name="dt_todays_peak">Пик сегодня</string>
+    <string name="dt_feels_like">Ощущается как</string>
+
+    <!-- ============================================================ Pressure insight cards -->
+    <string name="dt_pressure_trend_title">Тенденция за 3 часа</string>
+    <string name="dt_week_ahead">На неделю вперёд</string>
+    <string name="dt_pressure_steady">Почти без изменений</string>
+    <string name="dt_pressure_dip_rise">Сначала падает, затем растёт</string>
+    <string name="dt_pressure_rise_dip">Сначала растёт, затем падает</string>
+    <!-- %1$s = pressure unit -->
+    <string name="dt_pressure_steady_body">Всю неделю давление меняется лишь на несколько %1$s — само по себе оно больших перемен не сулит.</string>
+    <!-- %1$s lowest day (lower case), %2$s value, %3$s unit, %4$s highest day (lower case), %5$s value -->
+    <string name="dt_pressure_week_body">Минимум — %1$s (%2$s %3$s): неустойчивая погода. Максимум — %4$s (%5$s): скорее всего, будет спокойнее.</string>
+
+    <!-- ============================================================ Precipitation insight cards -->
+    <string name="dt_precip_so_far">Уже выпало %1$s.</string>
+    <string name="dt_precip_more">Ожидается ещё %1$s.</string>
+    <string name="dt_rain">Дождь</string>
+    <string name="dt_rain_incl_showers">вкл. ливни</string>
+    <string name="dt_snow">Снег</string>
+    <string name="dt_fresh_snow">свежий снег</string>
+    <string name="dt_ice">Лёд</string>
+    <string name="dt_freezing_rain">ледяной дождь</string>
+    <string name="dt_this_week">На этой неделе</string>
+    <string name="dt_dry_week">Сухая неделя</string>
+    <string name="dt_precip_in_7_days">%1$s за 7 дней</string>
+    <string name="dt_precip_no_wet_day">Ни в один день не ожидается больше 1 mm.</string>
+    <string name="dt_precip_no_wet_day_in">Ни в один день не ожидается больше 1 mm (0.04 in).</string>
+    <!-- %1$d wet days, %2$s wettest day (lower case), %3$s amount -->
+    <plurals name="dt_precip_wet_days">
+        <item quantity="one">%1$d день с осадками; больше всего — %2$s: %3$s.</item>
+        <item quantity="few">%1$d дня с осадками; больше всего — %2$s: %3$s.</item>
+        <item quantity="many">%1$d дней с осадками; больше всего — %2$s: %3$s.</item>
+        <item quantity="other">%1$d дня с осадками; больше всего — %2$s: %3$s.</item>
+    </plurals>
+    <string name="dt_precip_snow_total">Всего до %1$s снега.</string>
+
+    <!-- ============================================================ UV insight cards -->
+    <string name="dt_sun_protection">Защита от солнца</string>
+    <string name="dt_uv_no_data">Нет данных об УФ на сегодня</string>
+    <string name="dt_uv_no_protection">Сегодня защита не нужна</string>
+    <!-- %1$s start time, %2$s end time -->
+    <string name="dt_uv_protect">Защита с %1$s до %2$s</string>
+    <string name="dt_uv_low_body">УФ-индекс остаётся низким. В яркие дни, у снега и воды солнцезащитные очки всё равно не помешают.</string>
+    <!-- %1$s start, %2$s end, %3$d peak UV index, %4$s peak time -->
+    <string name="dt_uv_window_body">С %1$s до %2$s меньше бывайте на солнце. Пик УФ-индекса — %3$d около %4$s.</string>
+    <string name="dt_peak_today">Пик сегодня</string>
+    <string name="dt_peak_tomorrow">Пик завтра</string>
+
+    <!-- ============================================================ Air quality insight cards -->
+    <string name="dt_health">Здоровье</string>
+    <string name="dt_eu_guidance">Рекомендации ЕС: %1$s</string>
+    <string name="dt_pollutants_who">Загрязнители и нормы ВОЗ</string>
+    <!-- %1$s = description of pollutant, %2$d = limit -->
+    <string name="dt_who_guideline">%1$s Норматив ВОЗ: %2$d µg/m³.</string>
+
+    <!-- ============================================================ Clouds & visibility insight cards -->
+    <string name="dt_sky_outlook">Прогноз неба</string>
+    <string name="dt_visibility">Видимость</string>
+    <string name="dt_sunshine_today">Солнце сегодня</string>
+    <!-- Hour with the least cloud -->
+    <string name="dt_clearest">Яснее всего</string>
+    <string name="dt_cloud_pct">Облачность %1$d%%</string>
+    <string name="dt_visibility_rating">Оценка видимости</string>
+    <!-- %1$s time, %2$s distance, %3$s unit, %4$s rating in lower case -->
+    <string name="dt_vis_lowest">Минимум около %1$s: %2$s %3$s (%4$s).</string>
+
+    <!-- ============================================================ Feels-like insight card -->
+    <string name="dt_compared_yesterday">По сравнению со вчера</string>
+    <string name="dt_tomorrow_prefix">Завтра: %1$s</string>
+
+    <!-- ============================================================ Fire weather insight cards -->
+    <!-- Short labels under the 5-step fire danger scale (keep very short) -->
+    <string name="dt_fire_lvl_low">Низкая</string>
+    <string name="dt_fire_lvl_moderate">Умер.</string>
+    <string name="dt_fire_lvl_high">Высокая</string>
+    <string name="dt_fire_lvl_very_high">Оч. выс.</string>
+    <string name="dt_fire_lvl_extreme">Экстрем.</string>
+    <string name="dt_temperature">Температура</string>
+    <string name="dt_humidity">Влажность</string>
+    <string name="dt_very_dry">очень сухо</string>
+    <string name="dt_wind">Ветер</string>
+    <string name="dt_gusts_lc">порывы %1$s</string>
+
+    <!-- ============================================================ Sea detail -->
+    <!-- Under the big wave height number. %1$s = unit (m or ft) -->
+    <string name="dt_sea_unit_waves">Волны, %1$s</string>
+    <!-- %1$s = compass direction -->
+    <string name="dt_sea_waves_from">Волны с направления %1$s.</string>
+    <string name="dt_sea_water_temp">Вода %1$s.</string>
+    <string name="dt_swell">Зыбь</string>
+    <string name="dt_wind_waves">Ветровые волны</string>
+    <string name="dt_wave_period">Период волн</string>
+    <string name="dt_wave_similar">Всю неделю примерно одинаково</string>
+    <!-- %1$s = "today", "tomorrow" or "on Monday" -->
+    <string name="dt_wave_roughest">Сильнее всего волнение: %1$s</string>
+    <string name="dt_wave_stay_around">Волны около %1$s.</string>
+    <!-- %1$s max height, %2$s sea state (lower case), %3$s calmest day ("today"/"on Monday"), %4$s height -->
+    <string name="dt_wave_outlook_body">До %1$s (%2$s). Спокойнее всего: %3$s, %4$s.</string>
+    <string name="dt_wave_outlook">Прогноз волн</string>
+    <plurals name="dt_wave_reach">
+        <item quantity="one">Прогноз волн здесь доступен на %d день вперёд.</item>
+        <item quantity="few">Прогноз волн здесь доступен на %d дня вперёд.</item>
+        <item quantity="many">Прогноз волн здесь доступен на %d дней вперёд.</item>
+        <item quantity="other">Прогноз волн здесь доступен на %d дня вперёд.</item>
+    </plurals>
+    <string name="dt_sea_temperature">Температура моря</string>
+    <!-- %1$s = wetsuit advice sentence -->
+    <string name="dt_sea_cold_shock">%1$s Возможен холодовой шок — заходите в воду медленно.</string>
+    <string name="dt_air_now">Воздух сейчас</string>
+    <string name="dt_water_now">Вода сейчас</string>
+    <string name="dt_next_week">Следующая неделя</string>
+    <!-- Sea temperature trend -->
+    <string name="dt_trend_steady">Без изменений</string>
+    <string name="dt_trend_warming">Теплеет</string>
+    <string name="dt_trend_cooling">Остывает</string>
+    <string name="dt_currents">Течения</string>
+    <string name="dt_current_flow">Течение в направлении %1$s.</string>
+    <string name="dt_current_caution">Осторожно, купающиеся! Если вас подхватило течение, не боритесь с ним: плывите параллельно берегу, а затем к берегу.</string>
+    <string name="dt_tides">Приливы</string>
+    <!-- %1$s = time -->
+    <string name="dt_high_tide">Прилив %1$s</string>
+    <string name="dt_low_tide">Отлив %1$s</string>
+    <string name="dt_tide_coming_in">Идёт прилив.</string>
+    <string name="dt_tide_going_out">Идёт отлив.</string>
+    <string name="dt_tide_range">Перепад около %1$s в ближайшие два дня. Включает штормовой нагон по модели; местные таблицы приливов точнее.</string>
+    <!-- Tide chart labels. %1$s = height, e.g. "High +1.2 m" -->
+    <string name="dt_tide_high_short">Прилив %1$s</string>
+    <string name="dt_tide_low_short">Отлив %1$s</string>
+    <string name="dt_activities">Занятия</string>
+
+    <!-- ============================================================ Sun detail -->
+    <string name="dt_first_light">Рассвет</string>
+    <string name="dt_sunrise">Восход</string>
+    <string name="dt_sunset">Закат</string>
+    <string name="dt_last_light">Сумерки</string>
+    <string name="dt_sun_today">Солнце сегодня</string>
+    <string name="dt_sunset_direction">Направление заката</string>
+    <!-- %1$s rise compass direction, %2$s rise bearing in degrees, %3$s set compass direction -->
+    <string name="dt_sun_rises_in">Восходит: %1$s (%2$s°). Закат смотрите в направлении %3$s.</string>
+    <string name="dt_solar_noon">Истинный полдень</string>
+    <string name="dt_sun_highest">Солнце выше всего</string>
+    <string name="dt_max_elevation">Макс. высота</string>
+    <string name="dt_golden_hour">Золотой час</string>
+    <string name="dt_before_sunset">до заката</string>
+    <string name="dt_midnight_sun">Полярный день: солнце весь день над горизонтом.</string>
+    <string name="dt_polar_night">Полярная ночь: сегодня солнце не поднимается над горизонтом.</string>
+    <string name="dt_daylight">Световой день</string>
+    <string name="dt_daylight_same">Примерно как вчера</string>
+    <!-- %1$s = signed change, e.g. "+2 min 10 s" -->
+    <string name="dt_daylight_vs_yesterday">%1$s по сравнению со вчера</string>
+    <!-- %1$s = duration -->
+    <string name="dt_daylight_today">Сегодня световой день %1$s.</string>
+    <string name="dt_daylight_barely">На этой неделе продолжительность дня почти не меняется.</string>
+    <string name="dt_daylight_longer">Дни становятся длиннее: %1$s за неделю.</string>
+    <string name="dt_daylight_shorter">Дни становятся короче: %1$s за неделю.</string>
+    <string name="dt_longest_day">Самый длинный день</string>
+    <string name="dt_shortest_day">Самый короткий день</string>
+    <string name="dt_seasonal_highlights">Важные даты сезона</string>
+    <!-- %1$s = when (e.g. "Thu 14:20"), %2$s = daylight duration -->
+    <string name="dt_season_sub">%1$s · световой день %2$s</string>
+    <!-- Sun elevation at noon -->
+    <string name="dt_elev_very_low">Очень низкое солнце</string>
+    <string name="dt_elev_low">Низкое солнце</string>
+    <string name="dt_elev_mid">Средняя высота</string>
+    <string name="dt_elev_high">Высоко над головой</string>
+    <!-- One-letter compass points drawn on the small sun compass -->
+    <string name="dt_compass_n">С</string>
+    <string name="dt_compass_e">В</string>
+    <string name="dt_compass_s">Ю</string>
+    <string name="dt_compass_w">З</string>
+    <!-- 12-hour reference line on the daylight chart -->
+    <string name="dt_chart_12h">12 ч</string>
+
+    <!-- ============================================================ Moon detail -->
+    <string name="dt_waxing">растущая</string>
+    <string name="dt_waning">убывающая</string>
+    <!-- %1$s illumination %, %2$s waxing/waning, %3$d altitude degrees, %4$s compass direction -->
+    <string name="dt_moon_line_up">Освещено %1$s · %2$s · над горизонтом, высота %3$d°, направление %4$s</string>
+    <string name="dt_moon_line_down">Освещено %1$s · %2$s · за горизонтом</string>
+    <string name="dt_moonrise">Восход Луны</string>
+    <string name="dt_moonset">Заход Луны</string>
+    <string name="dt_up_all_day">Весь день над горизонтом</string>
+    <string name="dt_down_all_day">Весь день за горизонтом</string>
+    <string name="dt_stargazing_tonight">Наблюдение звёзд сегодня</string>
+    <!-- Short labels under the 4-step stargazing scale -->
+    <string name="dt_star_lvl_poor">Плохо</string>
+    <string name="dt_star_lvl_fair">Средне</string>
+    <string name="dt_star_lvl_good">Хорошо</string>
+    <string name="dt_star_lvl_excellent">Отлично</string>
+    <string name="dt_clouds">Облака</string>
+    <string name="dt_average_tonight">в среднем за ночь</string>
+    <string name="dt_moonlight">Лунный свет</string>
+    <string name="dt_moon_down">Луна за горизонтом</string>
+    <string name="dt_moon_up_pct">видна %1$d%% ночи</string>
+    <string name="dt_best_time">Лучшее время</string>
+    <string name="dt_dark_from">темно с %1$s</string>
+    <string name="dt_moon_facts">О Луне</string>
+    <string name="dt_next_full_moon">Следующее полнолуние</string>
+    <string name="dt_next_new_moon">Следующее новолуние</string>
+    <string name="dt_distance">Расстояние</string>
+    <string name="dt_moon_perigee">Близко к перигею — Луна кажется чуть больше</string>
+    <string name="dt_moon_perigee_super">Близко к перигею — Луна кажется чуть больше. Суперлуние!</string>
+    <string name="dt_moon_apogee">Близко к апогею — Луна кажется чуть меньше</string>
+    <string name="dt_moon_avg_distance">Среднее расстояние 384 400 km</string>
+    <string name="dt_position_now">Положение сейчас</string>
+    <string name="dt_alt_compass">Высота и направление по компасу</string>
+
+    <!-- ============================================================ Day detail screen -->
+    <string name="dt_through_the_day">В течение дня</string>
+    <string name="dt_hour_by_hour">По часам</string>
+    <string name="dt_hourly_source">Почасовые данные моделей · Open-Meteo.com</string>
+    <!-- %1$s max feels-like, %2$s min feels-like -->
+    <string name="dt_feels_like_range">Ощущается как %1$s / %2$s</string>
+    <!-- Day summary. %1$s from hour, %2$s to hour, %3$s total amount -->
+    <string name="dt_day_precip_likely_total">Осадки вероятнее всего с %1$s до %2$s, всего %3$s.</string>
+    <string name="dt_day_precip_likely">Осадки вероятнее всего с %1$s до %2$s.</string>
+    <string name="dt_day_dry">Ожидается сухой день.</string>
+    <string name="dt_day_warmest">Теплее всего около %1$s, прохладнее всего около %2$s.</string>
+    <!-- %1$s wind speed, %2$s compass direction, %3$s gust speed -->
+    <string name="dt_day_wind_gusts">Ветер %2$s до %1$s, порывы %3$s.</string>
+    <string name="dt_day_wind">Ветер %2$s до %1$s.</string>
+    <!-- Stat tile titles -->
+    <string name="dt_precipitation">Осадки</string>
+    <string name="dt_uv_max">Макс. УФ</string>
+    <string name="dt_sunshine">Солнце</string>
+    <string name="dt_dew_point">Точка росы</string>
+    <string name="dt_pressure">Давление</string>
+    <string name="dt_cloud_cover">Облачность</string>
+    <string name="dt_fire_weather">Пожароопасность</string>
+    <!-- Stat tile captions -->
+    <string name="dt_pct_chance">Вероятность %1$d%%</string>
+    <string name="dt_hours_of_rain">%1$d ч дождя</string>
+    <string name="dt_amount_of_snow">%1$s снега</string>
+    <!-- Wind tile caption: %1$s gusts, %2$s compass direction, %3$s Beaufort description -->
+    <string name="dt_day_wind_caption_gusts">Порывы %1$s · %2$s\n%3$s</string>
+    <string name="dt_day_wind_caption">%1$s\n%2$s</string>
+    <!-- UV tile caption: %1$s UV level, %2$s advice / peak time -->
+    <string name="dt_day_uv_caption">%1$s. %2$s</string>
+    <string name="dt_day_uv_caption_peak">%1$s, пик в %2$s. %3$s</string>
+    <string name="dt_day_uv_caption_protect">%1$s, пик в %2$s. Защита с %3$s до %4$s.</string>
+    <!-- %1$d percent, %2$s daylight duration -->
+    <string name="dt_day_sunshine_pct">%1$d%% светового дня (%2$s)</string>
+    <!-- %1$s min, %2$s max -->
+    <string name="dt_range">Диапазон %1$s–%2$s</string>
+    <string name="dt_lowest_of_day">Минимум за день · %1$s</string>
+    <string name="dt_average_over_day">В среднем за день</string>
+    <string name="dt_feels_warmer_afternoon">Днём ощущается теплее %1$s</string>
+    <string name="dt_feels_colder_coldest">В самое холодное время ощущается холоднее %1$s</string>
+    <string name="dt_feels_close_actual">Близко к фактической: %1$s – %2$s</string>
+    <!-- %1$s fire level, %2$s time -->
+    <string name="dt_fire_peak">%1$s, пик в %2$s</string>
+    <!-- %1$s comfort level, %2$s time -->
+    <string name="dt_wetbulb_peak">%1$s · пик влажного термометра в %2$s</string>
+    <string name="dt_sun_and_moon">Солнце и Луна</string>
+    <!-- %1$s first light, %2$s last light, %3$d elevation, %4$s solar noon time -->
+    <string name="dt_sun_line">Рассвет %1$s · сумерки %2$s · солнце на высоте %3$d° в %4$s</string>
+    <string name="dt_pct_illuminated">Освещено %1$d%%</string>
+    <!-- Moon rise / set times -->
+    <string name="dt_moon_rise">Восход %1$s</string>
+    <string name="dt_moon_set">Заход %1$s</string>
+    <!-- Hour row: %1$s wind speed, %2$s direction, %3$s relative humidity; RH = relative humidity -->
+    <string name="dt_hour_line">%1$s %2$s · влажн. %3$s</string>
+    <string name="dt_hour_line_snow">%1$s %2$s · влажн. %3$s · снег %4$s</string>
+    <string name="dt_hour_line_precip">%1$s %2$s · влажн. %3$s · %4$s</string>
+</resources>

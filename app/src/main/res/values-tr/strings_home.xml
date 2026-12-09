@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Customize home (Settings → Layout, and the button at the bottom of the main screen) -->
+    <string name="h_customize_home">Ana ekranı özelleştir</string>
+    <string name="h_sections_hint">Bölümleri sıralamak için tutamaçları sürükleyin. İhtiyacınız olmayanları kapatın, ayarlamak için bir bölüme dokunun.</string>
+    <string name="h_customize_sub">Bölümleri ve kutucukları sıralayın, ihtiyacınız olmayanları gizleyin</string>
+    <string name="h_drag_handle">Yeniden sıralamak için sürükleyin</string>
+    <string name="h_options">Seçenekler</string>
+    <!-- Subtitle of the weather warnings section, which can't be hidden -->
+    <string name="h_warnings_always">Yürürlükte bir uyarı olduğunda gösterilir</string>
+    <!-- Subtitle of the detail tiles section: "12 of 16 tiles" -->
+    <string name="h_tiles_shown">%1$d / %2$d kutucuk</string>
+    <string name="h_tiles_hint">Kutucukları seçin ve sıralayın. Bazıları yalnızca söyleyecek bir şeyleri olduğunda görünür; örneğin yangın havası, serinleme konforu, deniz ve polen.</string>
+    <!-- Marks a tile that spans the full width -->
+    <string name="h_tile_wide">Geniş</string>
+    <!-- Detail tile: today\'s total precipitation -->
+    <string name="h_tile_today_precip">Bugünkü yağış</string>
+</resources>

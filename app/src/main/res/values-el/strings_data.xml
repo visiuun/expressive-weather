@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App icon picker (Settings > App icon): names of the launcher icon variants -->
+    <string name="d_icon_black">Μαύρο</string>
+    <string name="d_icon_white">Λευκό</string>
+    <string name="d_icon_color">Έγχρωμο</string>
+    <!-- Icon that changes with the current weather -->
+    <string name="d_icon_dynamic">Δυναμικό</string>
+    <string name="d_icon_sunny">Ηλιόλουστο</string>
+    <string name="d_icon_clear_night">Αίθρια νύχτα</string>
+    <string name="d_icon_partly">Μερική συννεφιά</string>
+    <string name="d_icon_partly_night">Νύχτα με σύννεφα</string>
+    <string name="d_icon_cloudy">Συννεφιά</string>
+    <string name="d_icon_foggy">Ομίχλη</string>
+    <string name="d_icon_rainy">Βροχή</string>
+    <string name="d_icon_snowy">Χιόνι</string>
+    <string name="d_icon_stormy">Καταιγίδα</string>
+
+    <!-- Astronomy: solstices/equinoxes by calendar month (hemisphere-neutral) -->
+    <string name="d_astro_march_equinox">Ισημερία Μαρτίου</string>
+    <string name="d_astro_june_solstice">Ηλιοστάσιο Ιουνίου</string>
+    <string name="d_astro_september_equinox">Ισημερία Σεπτεμβρίου</string>
+    <string name="d_astro_december_solstice">Ηλιοστάσιο Δεκεμβρίου</string>
+    <!-- Astronomy: hemisphere-aware season event names -->
+    <string name="d_astro_spring_equinox">Εαρινή ισημερία</string>
+    <string name="d_astro_summer_solstice">Θερινό ηλιοστάσιο</string>
+    <string name="d_astro_autumn_equinox">Φθινοπωρινή ισημερία</string>
+    <string name="d_astro_winter_solstice">Χειμερινό ηλιοστάσιο</string>
+    <!-- Moon phase names -->
+    <string name="d_moon_new">Νέα σελήνη</string>
+    <string name="d_moon_waxing_crescent">Αύξων μηνίσκος</string>
+    <string name="d_moon_first_quarter">Πρώτο τέταρτο</string>
+    <string name="d_moon_waxing_gibbous">Αύξουσα αμφίκυρτη</string>
+    <string name="d_moon_full">Πανσέληνος</string>
+    <string name="d_moon_waning_gibbous">Φθίνουσα αμφίκυρτη</string>
+    <string name="d_moon_last_quarter">Τελευταίο τέταρτο</string>
+    <string name="d_moon_waning_crescent">Φθίνων μηνίσκος</string>
+
+    <!-- Forecast model picker (Settings > Forecast model). Model and organisation names are brand names and stay untranslated. -->
+    <string name="d_model_auto_name">Αυτόματο (προτείνεται)</string>
+    <!-- Region where the automatic model choice applies -->
+    <string name="d_model_auto_region">Παντού</string>
+    <string name="d_model_auto_detail">Επιλέγει το καλύτερο εθνικό μοντέλο υψηλής ανάλυσης για την τοποθεσία σας και το συνδυάζει με παγκόσμια μοντέλα για τις επόμενες ημέρες.</string>
+    <!-- Forecast models: region = where each model is strongest; detail = resolution · forecast range -->
+    <string name="d_model_ecmwf_ifs_region">Παγκόσμιο · συχνά το πιο ακριβές παγκόσμιο μοντέλο</string>
+    <string name="d_model_ecmwf_ifs_detail">9 km · 15 ημέρες</string>
+    <string name="d_model_ecmwf_aifs025_single_region">Παγκόσμιο · μοντέλο τεχνητής νοημοσύνης</string>
+    <string name="d_model_ecmwf_aifs025_single_detail">25 km · 15 ημέρες · χωρίς UV, ορατότητα ή πιθανότητα βροχής</string>
+    <string name="d_model_dwd_icon_region">Κεντρική Ευρώπη (2 km), Ευρώπη (7 km), παγκόσμιο</string>
+    <string name="d_model_dwd_icon_detail">2–13 km · 7,5 ημέρες</string>
+    <string name="d_model_ncep_gfs_region">Ηνωμένες Πολιτείες (HRRR 3 km), παγκόσμιο</string>
+    <string name="d_model_ncep_gfs_detail">3–25 km · 16 ημέρες</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_ncep_gfs_licence">Δημόσιος τομέας (κυβέρνηση ΗΠΑ)</string>
+    <string name="d_model_meteofrance_region">Γαλλία (1,3 km), Ευρώπη, παγκόσμιο</string>
+    <string name="d_model_meteofrance_detail">1,3–25 km · 4 ημέρες</string>
+    <string name="d_model_ukmo_region">Ηνωμένο Βασίλειο &amp; Ιρλανδία (2 km), παγκόσμιο</string>
+    <string name="d_model_ukmo_detail">2–10 km · 7 ημέρες</string>
+    <string name="d_model_knmi_region">Ολλανδία &amp; Βέλγιο (2 km), Δυτική Ευρώπη</string>
+    <string name="d_model_knmi_detail">2–5,5 km · 2,5 ημέρες, μετά ECMWF</string>
+    <string name="d_model_dmi_region">Δανία, Βόρεια Ευρώπη, Ισλανδία, Γροιλανδία</string>
+    <string name="d_model_dmi_detail">2 km · 2,5 ημέρες, μετά ECMWF</string>
+    <string name="d_model_metno_region">Νορβηγία, Σουηδία, Φινλανδία, Δανία, Βαλτική</string>
+    <string name="d_model_metno_detail">1 km · 2,5 ημέρες, μετά ECMWF</string>
+    <string name="d_model_meteoswiss_icon_region">Ελβετία και Άλπεις</string>
+    <string name="d_model_meteoswiss_icon_detail">1–2 km · 5 ημέρες, μετά ECMWF</string>
+    <string name="d_model_geosphere_region">Αυστρία και Ανατολικές Άλπεις</string>
+    <string name="d_model_geosphere_detail">1–2,5 km · 2,5 ημέρες, μετά ECMWF</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_region">Ιταλία</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_detail">2,2 km · 3 ημέρες</string>
+    <string name="d_model_cmc_gem_region">Καναδάς &amp; Βόρεια Αμερική (2,5 km), παγκόσμιο</string>
+    <string name="d_model_cmc_gem_detail">2,5–15 km · 10 ημέρες</string>
+    <string name="d_model_jma_region">Ιαπωνία &amp; Ανατολική Ασία (5 km), παγκόσμιο</string>
+    <string name="d_model_jma_detail">5–55 km · 11 ημέρες</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_jma_licence">Όροι JMA (με αναφορά πηγής)</string>
+    <string name="d_model_cma_grapes_global_region">Παγκόσμιο · Κίνα</string>
+    <string name="d_model_cma_grapes_global_detail">15 km · 10 ημέρες</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_cma_grapes_global_licence">Όροι ανοιχτών δεδομένων CMA</string>
+
+    <!-- Location labels (widget/notification location pickers, place names) -->
+    <!-- Follows whichever place is selected in the app -->
+    <string name="d_loc_selected_place">Επιλεγμένο μέρος</string>
+    <!-- The device's GPS location -->
+    <string name="d_loc_current_location">Τρέχουσα τοποθεσία</string>
+    <string name="d_loc_saved_place">Αποθηκευμένο μέρος</string>
+
+    <!-- Settings > Layout: names of the main-screen sections that can be reordered or hidden -->
+    <string name="d_card_warnings">Προειδοποιήσεις καιρού</string>
+    <string name="d_card_highlights">Σημαντικά</string>
+    <string name="d_card_nowcast">Βροχή τις επόμενες ώρες</string>
+    <string name="d_card_radar">Ραντάρ βροχής</string>
+    <string name="d_card_hourly">Ωριαία πρόγνωση</string>
+    <string name="d_card_daily">Ημερήσια πρόγνωση</string>
+    <string name="d_card_wardrobe">Τι να φορέσετε</string>
+    <string name="d_card_friends">Οικογένεια &amp; φίλοι</string>
+    <string name="d_card_details">Πλακίδια λεπτομερειών</string>
+
+    <!-- App updater errors (shown after "Update failed: ") -->
+    <string name="d_update_http_error">Το GitHub επέστρεψε HTTP %1$d</string>
+    <string name="d_update_download_failed">Η λήψη απέτυχε (HTTP %1$d)</string>
+
+    <!-- Weather condition names (WMO codes) -->
+    <string name="d_wx_sunny">Ηλιόλουστος</string>
+    <string name="d_wx_clear">Αίθριος</string>
+    <string name="d_wx_mostly_sunny">Κυρίως ηλιόλουστος</string>
+    <string name="d_wx_mostly_clear">Κυρίως αίθριος</string>
+    <string name="d_wx_partly_cloudy">Μερική συννεφιά</string>
+    <string name="d_wx_overcast">Συννεφιά</string>
+    <string name="d_wx_fog">Ομίχλη</string>
+    <string name="d_wx_freezing_fog">Παγωμένη ομίχλη</string>
+    <string name="d_wx_light_drizzle">Ασθενές ψιχάλισμα</string>
+    <string name="d_wx_drizzle">Ψιχάλισμα</string>
+    <string name="d_wx_heavy_drizzle">Έντονο ψιχάλισμα</string>
+    <string name="d_wx_freezing_drizzle">Παγωμένο ψιχάλισμα</string>
+    <string name="d_wx_light_rain">Ασθενής βροχή</string>
+    <string name="d_wx_rain">Βροχή</string>
+    <string name="d_wx_heavy_rain">Ισχυρή βροχή</string>
+    <string name="d_wx_freezing_rain">Παγωμένη βροχή</string>
+    <string name="d_wx_light_snow">Ασθενής χιονόπτωση</string>
+    <string name="d_wx_snow">Χιονόπτωση</string>
+    <string name="d_wx_heavy_snow">Ισχυρή χιονόπτωση</string>
+    <string name="d_wx_snow_grains">Χιονόκοκκοι</string>
+    <string name="d_wx_light_showers">Ασθενείς μπόρες</string>
+    <string name="d_wx_showers">Μπόρες</string>
+    <string name="d_wx_violent_showers">Ραγδαίες μπόρες</string>
+    <string name="d_wx_snow_showers">Μπόρες χιονιού</string>
+    <string name="d_wx_heavy_snow_showers">Ισχυρές μπόρες χιονιού</string>
+    <string name="d_wx_thunderstorm">Καταιγίδα</string>
+    <string name="d_wx_thunderstorm_with_hail">Καταιγίδα με χαλάζι</string>
+    <string name="d_wx_unknown">Άγνωστο</string>
+
+    <!-- Beaufort wind force names -->
+    <string name="d_bft_calm">Άπνοια</string>
+    <string name="d_bft_light_air">Σχεδόν άπνοια</string>
+    <string name="d_bft_light_breeze">Πολύ ασθενής</string>
+    <string name="d_bft_gentle_breeze">Ασθενής</string>
+    <string name="d_bft_moderate_breeze">Σχεδόν μέτριος</string>
+    <string name="d_bft_fresh_breeze">Μέτριος</string>
+    <string name="d_bft_strong_breeze">Ισχυρός</string>
+    <string name="d_bft_near_gale">Σχεδόν θυελλώδης</string>
+    <string name="d_bft_gale">Θυελλώδης</string>
+    <string name="d_bft_strong_gale">Πολύ θυελλώδης</string>
+    <string name="d_bft_storm">Θύελλα</string>
+    <string name="d_bft_violent_storm">Σφοδρή θύελλα</string>
+    <string name="d_bft_hurricane_force">Τυφώνας</string>
+
+    <!-- UV index levels -->
+    <string name="d_uv_low">Χαμηλός</string>
+    <string name="d_uv_moderate">Μέτριος</string>
+    <string name="d_uv_high">Υψηλός</string>
+    <string name="d_uv_very_high">Πολύ υψηλός</string>
+    <string name="d_uv_extreme">Ακραίος</string>
+
+    <!-- UV index advice -->
+    <string name="d_uv_advice_low">Δεν χρειάζεται προστασία.</string>
+    <string name="d_uv_advice_moderate">Βάλτε αντηλιακό αν θα μείνετε πολύ έξω.</string>
+    <string name="d_uv_advice_high">Αντηλιακό, καπέλο και σκιά το μεσημέρι.</string>
+    <string name="d_uv_advice_very_high">Αποφύγετε τον ήλιο γύρω στο μεσημέρι.</string>
+
+    <!-- Visibility levels -->
+    <string name="d_vis_fog_very_poor">Ομίχλη — πολύ κακή</string>
+    <string name="d_vis_poor">Κακή</string>
+    <string name="d_vis_moderate">Μέτρια</string>
+    <string name="d_vis_good">Καλή</string>
+    <string name="d_vis_excellent">Εξαιρετική</string>
+
+    <!-- US air quality index (AQI) levels and advice -->
+    <string name="d_usaqi_good">Καλή</string>
+    <string name="d_usaqi_good_advice">Η ποιότητα του αέρα είναι εξαιρετική για δραστηριότητες σε εξωτερικούς χώρους.</string>
+    <string name="d_usaqi_moderate">Μέτρια</string>
+    <string name="d_usaqi_moderate_advice">Τα ιδιαίτερα ευαίσθητα άτομα καλό είναι να περιορίσουν την παρατεταμένη έντονη άσκηση.</string>
+    <string name="d_usaqi_sensitive">Ανθυγιεινή για ευαίσθητες ομάδες</string>
+    <string name="d_usaqi_sensitive_advice">Οι ευαίσθητες ομάδες καλό είναι να μειώσουν την έντονη άσκηση σε εξωτερικούς χώρους.</string>
+    <string name="d_usaqi_unhealthy">Ανθυγιεινή</string>
+    <string name="d_usaqi_unhealthy_advice">Όλοι καλό είναι να μειώσουν την παρατεταμένη έντονη άσκηση σε εξωτερικούς χώρους.</string>
+    <string name="d_usaqi_very_unhealthy">Πολύ ανθυγιεινή</string>
+    <string name="d_usaqi_very_unhealthy_advice">Αποφύγετε την παρατεταμένη έντονη άσκηση σε εξωτερικούς χώρους.</string>
+    <string name="d_usaqi_hazardous">Επικίνδυνη</string>
+    <string name="d_usaqi_hazardous_advice">Μείνετε σε εσωτερικούς χώρους και περιορίστε τη δραστηριότητα.</string>
+
+    <!-- European air quality index levels -->
+    <string name="d_euaqi_good">Καλή</string>
+    <string name="d_euaqi_fair">Ικανοποιητική</string>
+    <string name="d_euaqi_moderate">Μέτρια</string>
+    <string name="d_euaqi_poor">Κακή</string>
+    <string name="d_euaqi_very_poor">Πολύ κακή</string>
+    <string name="d_euaqi_extremely_poor">Εξαιρετικά κακή</string>
+
+    <!-- Pollen levels -->
+    <string name="d_pollen_none">Καθόλου</string>
+    <string name="d_pollen_low">Χαμηλή</string>
+    <string name="d_pollen_moderate">Μέτρια</string>
+    <string name="d_pollen_high">Υψηλή</string>
+    <string name="d_pollen_very_high">Πολύ υψηλή</string>
+
+    <!-- 16-point compass direction abbreviations (wind direction) -->
+    <string name="d_dir_n">Β</string>
+    <string name="d_dir_nne">ΒΒΑ</string>
+    <string name="d_dir_ne">ΒΑ</string>
+    <string name="d_dir_ene">ΑΒΑ</string>
+    <string name="d_dir_e">Α</string>
+    <string name="d_dir_ese">ΑΝΑ</string>
+    <string name="d_dir_se">ΝΑ</string>
+    <string name="d_dir_sse">ΝΝΑ</string>
+    <string name="d_dir_s">Ν</string>
+    <string name="d_dir_ssw">ΝΝΔ</string>
+    <string name="d_dir_sw">ΝΔ</string>
+    <string name="d_dir_wsw">ΔΝΔ</string>
+    <string name="d_dir_w">Δ</string>
+    <string name="d_dir_wnw">ΔΒΔ</string>
+    <string name="d_dir_nw">ΒΔ</string>
+    <string name="d_dir_nnw">ΒΒΔ</string>
+
+    <!-- Cooling comfort (how well sweat cools you, from wet-bulb temperature): level names and explanations -->
+    <string name="d_cool_normal">Κανονική</string>
+    <string name="d_cool_normal_text">Δεν κάνει αρκετή ζέστη ώστε να έχει σημασία η ψύξη.</string>
+    <string name="d_cool_good">Καλή</string>
+    <string name="d_cool_good_text">Ο ιδρώτας εξατμίζεται εύκολα και το σώμα σας δροσίζεται καλά.</string>
+    <string name="d_cool_reduced">Μειωμένη</string>
+    <string name="d_cool_reduced_text">Ο ιδρώτας σας δροσίζει λιγότερο. Χαλαρώστε τον ρυθμό στην άσκηση και πίνετε νερό.</string>
+    <string name="d_cool_difficult">Δύσκολη</string>
+    <string name="d_cool_difficult_text">Η ψύξη του σώματος είναι δύσκολη. Αποφύγετε την έντονη δραστηριότητα στις πιο ζεστές ώρες, αναζητήστε σκιά και ανεμιστήρες.</string>
+    <string name="d_cool_very_difficult">Πολύ δύσκολη</string>
+    <string name="d_cool_very_difficult_text">Πιθανή θερμική καταπόνηση ακόμη και σε ηρεμία για ευάλωτα άτομα. Μείνετε σε δροσερούς χώρους.</string>
+    <string name="d_cool_critical">Κρίσιμη</string>
+    <string name="d_cool_critical_text">Κοντά στο όριο ψύξης του ανθρώπινου σώματος. Μείνετε σε κλιματιζόμενο χώρο και ελέγξτε πώς είναι οι γύρω σας.</string>
+
+    <!-- Humidity comfort (from dew point): level names and explanations -->
+    <string name="d_humid_dry">Ξηρή</string>
+    <string name="d_humid_dry_text">Τραγανός αέρας· δέρμα και χείλη μπορεί να ξηραίνονται.</string>
+    <string name="d_humid_comfortable">Άνετη</string>
+    <string name="d_humid_comfortable_damp_text">Δροσερός, νοτερός αέρας, αλλά η υγρασία δεν θα ενοχλεί.</string>
+    <string name="d_humid_comfortable_text">Ευχάριστη, δεν θα καταλάβετε την υγρασία.</string>
+    <string name="d_humid_noticeable">Αισθητή</string>
+    <string name="d_humid_noticeable_text">Αρχίζετε να νιώθετε την υγρασία στον αέρα.</string>
+    <string name="d_humid_sticky">Κολλώδης</string>
+    <string name="d_humid_sticky_text">Ιδρωμένη αίσθηση· η άσκηση φαίνεται πιο κουραστική.</string>
+    <string name="d_humid_muggy">Πνιγηρή</string>
+    <string name="d_humid_muggy_text">Βαρύς, δυσάρεστος αέρας για τους περισσότερους.</string>
+    <string name="d_humid_oppressive">Αποπνικτική</string>
+    <string name="d_humid_oppressive_text">Πολύ δυσάρεστη· πάρτε το χαλαρά.</string>
+
+    <!-- Fire weather danger levels and advice -->
+    <string name="d_fire_low">Χαμηλός</string>
+    <string name="d_fire_low_text">Οι φωτιές δύσκολα εξαπλώνονται γρήγορα.</string>
+    <string name="d_fire_moderate">Μέτριος</string>
+    <string name="d_fire_moderate_text">Φωτιές μπορούν να ξεσπάσουν και να εξαπλωθούν σε ξηρή βλάστηση. Προσέχετε με τις φλόγες σε εξωτερικούς χώρους.</string>
+    <string name="d_fire_high">Υψηλός</string>
+    <string name="d_fire_high_text">Οι φωτιές μπορούν να εξαπλωθούν γρήγορα. Αποφύγετε τις ανοιχτές φωτιές και τα μπάρμπεκιου κοντά σε ξερά χόρτα.</string>
+    <string name="d_fire_very_high">Πολύ υψηλός</string>
+    <string name="d_fire_very_high_text">Οι φωτιές θα εξαπλώνονταν ραγδαία και θα ελέγχονταν δύσκολα. Καμία ανοιχτή φωτιά.</string>
+    <string name="d_fire_extreme">Ακραίος</string>
+    <string name="d_fire_extreme_text">Εκρηκτικές συνθήκες πυρκαγιάς. Τηρείτε τις τοπικές απαγορεύσεις και να είστε έτοιμοι να απομακρυνθείτε αν σας ζητηθεί.</string>
+
+    <!-- Pollutant value compared to the WHO guideline limit -->
+    <string name="d_who_well_below_limit">Πολύ κάτω από το όριο</string>
+    <string name="d_who_near_limit">Κοντά στο όριο</string>
+    <string name="d_who_above_limit">Πάνω από το όριο</string>
+    <string name="d_who_well_above_limit">Πολύ πάνω από το όριο</string>
+
+    <!-- European air quality index: levels and health advice -->
+    <string name="d_euaqib_good">Καλή</string>
+    <string name="d_euaqib_good_text">Η ποιότητα του αέρα είναι καλή. Απολαύστε τις συνηθισμένες δραστηριότητές σας σε εξωτερικούς χώρους.</string>
+    <string name="d_euaqib_fair">Ικανοποιητική</string>
+    <string name="d_euaqib_fair_text">Απολαύστε τις συνηθισμένες δραστηριότητές σας σε εξωτερικούς χώρους.</string>
+    <string name="d_euaqib_moderate">Μέτρια</string>
+    <string name="d_euaqib_moderate_text">Τα ευαίσθητα άτομα ας εξετάσουν να μειώσουν την έντονη δραστηριότητα σε εξωτερικούς χώρους, αν έχουν συμπτώματα.</string>
+    <string name="d_euaqib_poor">Κακή</string>
+    <string name="d_euaqib_poor_text">Εξετάστε να μειώσετε τις έντονες δραστηριότητες σε εξωτερικούς χώρους αν έχετε συμπτώματα όπως τσούξιμο στα μάτια, βήχα ή πονόλαιμο.</string>
+    <string name="d_euaqib_very_poor">Πολύ κακή</string>
+    <string name="d_euaqib_very_poor_text">Μειώστε τη σωματική δραστηριότητα σε εξωτερικούς χώρους, ειδικά αν έχετε συμπτώματα.</string>
+    <string name="d_euaqib_extremely_poor">Εξαιρετικά κακή</string>
+    <string name="d_euaqib_extremely_poor_text">Αποφύγετε τη σωματική δραστηριότητα σε εξωτερικούς χώρους· οι ευαίσθητες ομάδες καλό είναι να μείνουν μέσα.</string>
+
+    <!-- US air quality index: levels and health advice -->
+    <string name="d_usaqib_good">Καλή</string>
+    <string name="d_usaqib_good_text">Η ποιότητα του αέρα είναι ικανοποιητική και ο κίνδυνος ελάχιστος ή μηδενικός.</string>
+    <string name="d_usaqib_moderate">Μέτρια</string>
+    <string name="d_usaqib_moderate_text">Αποδεκτή. Τα ιδιαίτερα ευαίσθητα άτομα ας εξετάσουν να περιορίσουν την παρατεταμένη έντονη άσκηση.</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups">Ανθυγιεινή για ευαίσθητες ομάδες</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups_text">Παιδιά, ηλικιωμένοι και άτομα με καρδιακά ή αναπνευστικά προβλήματα καλό είναι να μειώσουν την παρατεταμένη έντονη άσκηση.</string>
+    <string name="d_usaqib_unhealthy">Ανθυγιεινή</string>
+    <string name="d_usaqib_unhealthy_text">Όλοι μπορεί να αρχίσουν να νιώθουν επιπτώσεις· οι ευαίσθητες ομάδες καλό είναι να αποφεύγουν την παρατεταμένη έντονη άσκηση.</string>
+    <string name="d_usaqib_very_unhealthy">Πολύ ανθυγιεινή</string>
+    <string name="d_usaqib_very_unhealthy_text">Προειδοποίηση για την υγεία: όλοι καλό είναι να αποφεύγουν την παρατεταμένη έντονη άσκηση σε εξωτερικούς χώρους.</string>
+    <string name="d_usaqib_hazardous">Επικίνδυνη</string>
+    <string name="d_usaqib_hazardous_text">Συνθήκες έκτακτης ανάγκης: μείνετε μέσα με κλειστά παράθυρα.</string>
+
+    <!-- Visibility rating: levels and descriptions -->
+    <string name="d_visr_dense_fog">Πυκνή ομίχλη</string>
+    <string name="d_visr_dense_fog_text">Οδηγείτε με προβολείς ομίχλης και κρατήστε μεγάλη απόσταση.</string>
+    <string name="d_visr_fog">Ομίχλη</string>
+    <string name="d_visr_fog_text">Μειώστε ταχύτητα στον δρόμο· τα σημεία αναφοράς χάνονται γρήγορα.</string>
+    <string name="d_visr_poor">Κακή</string>
+    <string name="d_visr_poor_text">Αχλή, καταχνιά ή έντονος υετός.</string>
+    <string name="d_visr_moderate">Μέτρια</string>
+    <string name="d_visr_moderate_text">Λίγη καταχνιά· οι μακρινοί λόφοι φαίνονται θολοί.</string>
+    <string name="d_visr_good">Καλή</string>
+    <string name="d_visr_good_text">Καθαρή θέα σε όλη την πόλη.</string>
+    <string name="d_visr_excellent">Εξαιρετική</string>
+    <string name="d_visr_excellent_text">Πεντακάθαρη — ο μακρινός ορίζοντας φαίνεται καθαρά.</string>
+
+    <!-- Explanations shown under the cooling comfort and fire weather details -->
+    <string name="d_cool_explainer">Το σώμα σας δροσίζεται με τον ιδρώτα. Η θερμοκρασία υγρού θερμομέτρου συνδυάζει ζέστη και υγρασία για να δείξει πόσο καλά μπορεί να εξατμιστεί ο ιδρώτας: όσο πλησιάζει τη θερμοκρασία του δέρματος (~35 °C), τόσο λιγότερο δροσίζεστε. Πάνω από ~31 °C ακόμη και υγιείς άνθρωποι δυσκολεύονται να μείνουν δροσεροί για πολύ.</string>
+    <string name="d_fire_explainer">Ο δείκτης κινδύνου πυρκαγιάς Fosberg εκτιμά πόσο γρήγορα θα μπορούσε να εξαπλωθεί μια φωτιά μόνο από τον καιρό: η ζέστη και ο ξηρός αέρας ξεραίνουν τη λεπτή καύσιμη ύλη όπως τα χόρτα, και ο άνεμος τροφοδοτεί τις φλόγες. Δεν γνωρίζει πόσο ξερό ήταν το έδαφος τις τελευταίες εβδομάδες, γι\' αυτό ακολουθείτε πάντα τους επίσημους δείκτες κινδύνου και τις απαγορεύσεις.</string>
+
+    <!-- Pressure trend (change over the last 3 hours): label and explanation -->
+    <string name="d_press_dropping_fast">Πέφτει γρήγορα</string>
+    <string name="d_press_dropping_fast_text">Η πίεση πέφτει γρήγορα — ένδειξη ότι πλησιάζει καταιγίδα ή ισχυρός άνεμος.</string>
+    <string name="d_press_falling">Πέφτει</string>
+    <string name="d_press_falling_text">Η πτώση της πίεσης συχνά προηγείται σύννεφων, βροχής και ανέμου.</string>
+    <string name="d_press_rising_fast">Ανεβαίνει γρήγορα</string>
+    <string name="d_press_rising_fast_text">Η πίεση ανεβαίνει γρήγορα· ο καιρός καθαρίζει, αλλά μπορεί να φυσάει.</string>
+    <string name="d_press_rising">Ανεβαίνει</string>
+    <string name="d_press_rising_text">Η άνοδος της πίεσης συνήθως σημαίνει πιο σταθερό και ξηρό καιρό.</string>
+    <string name="d_press_steady">Σταθερή</string>
+    <string name="d_press_steady_text">Καμία μεγάλη αλλαγή μόνο από την πίεση.</string>
+    <string name="d_press_headache_sharp">Κίνδυνος πονοκεφάλου: οι απότομες πτώσεις πίεσης μπορεί να προκαλέσουν πονοκεφάλους και ημικρανίες σε ευαίσθητα άτομα.</string>
+    <!-- %1$d = pressure drop in hPa (5 or more) -->
+    <string name="d_press_headache_fall">Η πίεση θα πέσει κατά %1$d hPa το επόμενο 24ωρο, κάτι που κάποιοι νιώθουν ως πονοκέφαλο ή πόνο στις αρθρώσεις.</string>
+
+    <!-- Air pollutants: what each one is (chemical symbols like PM2.5, NO₂ stay as they are) -->
+    <!-- O₃ is the chemical symbol; translate only the word Ozone -->
+    <string name="d_pollutant_o3">O₃ Όζον</string>
+    <string name="d_pollutant_pm25_about">Λεπτά σωματίδια από καύσεις και κυκλοφορία· φτάνουν βαθιά στους πνεύμονες.</string>
+    <string name="d_pollutant_pm10_about">Πιο χονδρά σωματίδια: σκόνη, γύρη, οικοδομικές εργασίες και θαλάσσιο αλάτι.</string>
+    <string name="d_pollutant_o3_about">Σχηματίζεται με το φως του ήλιου από τις εκπομπές της κυκλοφορίας· κορυφώνεται τα ζεστά απογεύματα.</string>
+    <string name="d_pollutant_no2_about">Κυρίως από καυσαέρια οχημάτων· υψηλότερο κοντά σε πολυσύχναστους δρόμους.</string>
+    <string name="d_pollutant_so2_about">Από την καύση καυσίμων που περιέχουν θείο και από τη ναυτιλία.</string>
+    <string name="d_pollutant_co_about">Μονοξείδιο του άνθρακα από ατελή καύση.</string>
+
+    <!-- Cloud cover guidance (Clouds detail) -->
+    <string name="d_cloud_full_sun">Άφθονη λιακάδα — υπέροχο φως, αλλά μην ξεχνάτε την UV.</string>
+    <string name="d_cloud_clear_night">Καθαρός ουρανός: καλός για αστέρια, και θα κρυώσει μέσα στη νύχτα.</string>
+    <string name="d_cloud_mostly_sunny">Κυρίως ηλιόλουστος με λίγα σύννεφα.</string>
+    <string name="d_cloud_mostly_clear_night">Κυρίως αίθρια νύχτα.</string>
+    <string name="d_cloud_mixed">Ήλιος και σύννεφα εναλλάσσονται.</string>
+    <string name="d_cloud_mostly_grey">Κυρίως γκρίζος με περιστασιακά φωτεινά διαστήματα.</string>
+    <string name="d_cloud_mostly_cloudy_night">Κυρίως συννεφιασμένος, κάτι που κρατά τη νύχτα πιο ήπια.</string>
+    <string name="d_cloud_overcast">Συννεφιά — θαμπό φως χωρίς άμεσο ήλιο.</string>
+    <string name="d_cloud_clearing">Ο ουρανός καθαρίζει τις επόμενες ώρες.</string>
+    <string name="d_cloud_building">Τα σύννεφα πυκνώνουν τις επόμενες ώρες.</string>
+
+    <!-- Temperature comparisons ("than yesterday" = today's high vs yesterday's; "than today" = tomorrow's high vs today's). Each group has 3 variants picked at random for variety; they may be translated the same. -->
+    <string name="d_cmp_yday_same_1">Παρόμοια με χθες.</string>
+    <string name="d_cmp_yday_same_2">Περίπου όπως χθες.</string>
+    <string name="d_cmp_yday_same_3">Σχεδόν ίδια με χθες.</string>
+    <string name="d_cmp_yday_little_warmer_1">Λίγο πιο ζεστά από χθες.</string>
+    <string name="d_cmp_yday_little_warmer_2">Ελαφρώς πιο ζεστά από χθες.</string>
+    <string name="d_cmp_yday_little_warmer_3">Λιγάκι πιο ζεστά από χθες.</string>
+    <string name="d_cmp_yday_little_cooler_1">Λίγο πιο δροσερά από χθες.</string>
+    <string name="d_cmp_yday_little_cooler_2">Ελαφρώς πιο δροσερά από χθες.</string>
+    <string name="d_cmp_yday_little_cooler_3">Λιγάκι πιο δροσερά από χθες.</string>
+    <string name="d_cmp_yday_little_colder_1">Λίγο πιο κρύα από χθες.</string>
+    <string name="d_cmp_yday_little_colder_2">Ελαφρώς πιο κρύα από χθες.</string>
+    <string name="d_cmp_yday_little_colder_3">Λιγάκι πιο κρύα από χθες.</string>
+    <string name="d_cmp_yday_few_warmer_1">Μερικούς βαθμούς πιο ζεστά από χθες.</string>
+    <string name="d_cmp_yday_few_warmer_2">Αισθητά πιο ζεστά από χθες.</string>
+    <string name="d_cmp_yday_few_warmer_3">Πιο ζεστά από χθες.</string>
+    <string name="d_cmp_yday_few_cooler_1">Μερικούς βαθμούς πιο δροσερά από χθες.</string>
+    <string name="d_cmp_yday_few_cooler_2">Αισθητά πιο δροσερά από χθες.</string>
+    <string name="d_cmp_yday_few_cooler_3">Πιο δροσερά από χθες.</string>
+    <string name="d_cmp_yday_few_colder_1">Μερικούς βαθμούς πιο κρύα από χθες.</string>
+    <string name="d_cmp_yday_few_colder_2">Αισθητά πιο κρύα από χθες.</string>
+    <string name="d_cmp_yday_few_colder_3">Πιο κρύα από χθες.</string>
+    <string name="d_cmp_yday_much_warmer_1">Πολύ πιο ζεστά από χθες.</string>
+    <string name="d_cmp_yday_much_warmer_2">Αρκετά πιο ζεστά από χθες.</string>
+    <string name="d_cmp_yday_much_warmer_3">Πολύ πιο ζεστά σε σχέση με χθες.</string>
+    <string name="d_cmp_yday_much_cooler_1">Πολύ πιο δροσερά από χθες.</string>
+    <string name="d_cmp_yday_much_cooler_2">Αρκετά πιο δροσερά από χθες.</string>
+    <string name="d_cmp_yday_much_cooler_3">Πολύ πιο δροσερά σε σχέση με χθες.</string>
+    <string name="d_cmp_yday_much_colder_1">Πολύ πιο κρύα από χθες.</string>
+    <string name="d_cmp_yday_much_colder_2">Αρκετά πιο κρύα από χθες.</string>
+    <string name="d_cmp_yday_much_colder_3">Πολύ πιο κρύα σε σχέση με χθες.</string>
+    <string name="d_cmp_today_same_1">Παρόμοια με σήμερα.</string>
+    <string name="d_cmp_today_same_2">Περίπου όπως σήμερα.</string>
+    <string name="d_cmp_today_same_3">Σχεδόν ίδια με σήμερα.</string>
+    <string name="d_cmp_today_little_warmer_1">Λίγο πιο ζεστά από σήμερα.</string>
+    <string name="d_cmp_today_little_warmer_2">Ελαφρώς πιο ζεστά από σήμερα.</string>
+    <string name="d_cmp_today_little_warmer_3">Λιγάκι πιο ζεστά από σήμερα.</string>
+    <string name="d_cmp_today_little_cooler_1">Λίγο πιο δροσερά από σήμερα.</string>
+    <string name="d_cmp_today_little_cooler_2">Ελαφρώς πιο δροσερά από σήμερα.</string>
+    <string name="d_cmp_today_little_cooler_3">Λιγάκι πιο δροσερά από σήμερα.</string>
+    <string name="d_cmp_today_little_colder_1">Λίγο πιο κρύα από σήμερα.</string>
+    <string name="d_cmp_today_little_colder_2">Ελαφρώς πιο κρύα από σήμερα.</string>
+    <string name="d_cmp_today_little_colder_3">Λιγάκι πιο κρύα από σήμερα.</string>
+    <string name="d_cmp_today_few_warmer_1">Μερικούς βαθμούς πιο ζεστά από σήμερα.</string>
+    <string name="d_cmp_today_few_warmer_2">Αισθητά πιο ζεστά από σήμερα.</string>
+    <string name="d_cmp_today_few_warmer_3">Πιο ζεστά από σήμερα.</string>
+    <string name="d_cmp_today_few_cooler_1">Μερικούς βαθμούς πιο δροσερά από σήμερα.</string>
+    <string name="d_cmp_today_few_cooler_2">Αισθητά πιο δροσερά από σήμερα.</string>
+    <string name="d_cmp_today_few_cooler_3">Πιο δροσερά από σήμερα.</string>
+    <string name="d_cmp_today_few_colder_1">Μερικούς βαθμούς πιο κρύα από σήμερα.</string>
+    <string name="d_cmp_today_few_colder_2">Αισθητά πιο κρύα από σήμερα.</string>
+    <string name="d_cmp_today_few_colder_3">Πιο κρύα από σήμερα.</string>
+    <string name="d_cmp_today_much_warmer_1">Πολύ πιο ζεστά από σήμερα.</string>
+    <string name="d_cmp_today_much_warmer_2">Αρκετά πιο ζεστά από σήμερα.</string>
+    <string name="d_cmp_today_much_warmer_3">Πολύ πιο ζεστά σε σχέση με σήμερα.</string>
+    <string name="d_cmp_today_much_cooler_1">Πολύ πιο δροσερά από σήμερα.</string>
+    <string name="d_cmp_today_much_cooler_2">Αρκετά πιο δροσερά από σήμερα.</string>
+    <string name="d_cmp_today_much_cooler_3">Πολύ πιο δροσερά σε σχέση με σήμερα.</string>
+    <string name="d_cmp_today_much_colder_1">Πολύ πιο κρύα από σήμερα.</string>
+    <string name="d_cmp_today_much_colder_2">Αρκετά πιο κρύα από σήμερα.</string>
+    <string name="d_cmp_today_much_colder_3">Πολύ πιο κρύα σε σχέση με σήμερα.</string>
+
+    <!-- Precipitation today (Precipitation tile/detail) -->
+    <string name="d_prec_snowing_now">Χιονίζει τώρα</string>
+    <string name="d_prec_falling_now">Πέφτει τώρα</string>
+    <string name="d_prec_fell_earlier">Έπεσε νωρίτερα σήμερα</string>
+    <string name="d_prec_none_so_far">Τίποτα ως τώρα σήμερα</string>
+    <string name="d_prec_drying_out">Στεγνώνει για το υπόλοιπο της ημέρας.</string>
+    <string name="d_prec_staying_dry">Χωρίς υετό για το υπόλοιπο της ημέρας.</string>
+    <string name="d_prec_more_overnight">Αναμένεται κι άλλος μέσα στη νύχτα.</string>
+    <string name="d_prec_more_morning">Αναμένεται κι άλλος το πρωί.</string>
+    <string name="d_prec_more_afternoon">Αναμένεται κι άλλος το απόγευμα.</string>
+    <string name="d_prec_more_evening">Αναμένεται κι άλλος το βράδυ.</string>
+
+    <!-- Precipitation guidance for the next hours -->
+    <string name="d_precg_freezing">Πιθανή παγωμένη βροχή — δρόμοι και πεζοδρόμια μπορεί να γεμίσουν πάγο.</string>
+    <string name="d_precg_snow">Έρχεται χιόνι. Υπολογίστε περισσότερο χρόνο για τις μετακινήσεις.</string>
+    <string name="d_precg_heavy">Ισχυρή βροχή τις επόμενες ώρες. Αναμένονται λακκούβες με νερά και πιτσιλιές στους δρόμους.</string>
+    <string name="d_precg_umbrella">Πάρτε ομπρέλα αν βγείτε έξω.</string>
+    <string name="d_precg_shower">Πιθανή μπόρα· ένα ελαφρύ μπουφάν αρκεί.</string>
+    <string name="d_precg_none">Δεν χρειάζεστε ομπρέλα για τις επόμενες ώρες.</string>
+
+    <!-- Humidity through the day. %1$s = humidity level name (e.g. Sticky, Muggy), %2$s = another level name -->
+    <string name="d_humday_dry">Ξηρή όλη μέρα</string>
+    <string name="d_humday_dry_text">Λίγη υγρασία στον αέρα· δέρμα και χείλη μπορεί να ξηραίνονται.</string>
+    <string name="d_humday_comfortable">Άνετη όλη μέρα</string>
+    <string name="d_humday_comfortable_text">Η υγρασία δεν θα γίνεται αισθητή.</string>
+    <!-- e.g. "Sticky all day" -->
+    <string name="d_humday_all_day">%1$s όλη μέρα</string>
+    <!-- e.g. "Sticky morning" -->
+    <string name="d_humday_morning">%1$s το πρωί</string>
+    <string name="d_humday_afternoon">%1$s το απόγευμα</string>
+    <string name="d_humday_evening">%1$s το βράδυ</string>
+    <string name="d_humday_night">%1$s τη νύχτα</string>
+    <!-- %1$s = a full sentence describing the worst period, %2$s = level name for the rest of the day, e.g. "Clammy; exercise feels harder. Comfortable at other times." -->
+    <string name="d_humday_other_times">%1$s %2$s τις υπόλοιπες ώρες.</string>
+
+    <!-- Stargazing rating and forecast sentence -->
+    <string name="d_star_excellent">Εξαιρετική</string>
+    <string name="d_star_good">Καλή</string>
+    <string name="d_star_fair">Μέτρια</string>
+    <string name="d_star_poor">Κακή</string>
+    <string name="d_star_fog">Ομίχλη ή χαμηλά σύννεφα θα κρύβουν το μεγαλύτερο μέρος του ουρανού απόψε.</string>
+    <string name="d_star_cloudy">Τα σύννεφα θα κρύβουν το μεγαλύτερο μέρος του ουρανού απόψε.</string>
+    <string name="d_star_clear_dark">Καθαρός ουρανός και σκοτεινή σελήνη — υπέροχη νύχτα για αμυδρά αστέρια και τον Γαλαξία.</string>
+    <string name="d_star_mostly_clear_dark">Κυρίως καθαρός ουρανός και σκοτεινή σελήνη — υπέροχη νύχτα για αμυδρά αστέρια και τον Γαλαξία.</string>
+    <string name="d_star_patchy_dark">Σποραδικά σύννεφα, αλλά σκοτεινή σελήνη: ψάξτε για κενά ανάμεσα στα σύννεφα.</string>
+    <string name="d_star_clear_bright">Καθαρός ουρανός, αλλά η φωτεινή σελήνη θα σβήνει τα πιο αμυδρά αστέρια. Ιδανικά όμως για παρατήρηση της σελήνης.</string>
+    <string name="d_star_mostly_clear_bright">Κυρίως καθαρός ουρανός, αλλά η φωτεινή σελήνη θα σβήνει τα πιο αμυδρά αστέρια. Ιδανικά όμως για παρατήρηση της σελήνης.</string>
+    <string name="d_star_patchy_bright">Σποραδικά σύννεφα, και η φωτεινή σελήνη θα σβήνει τα πιο αμυδρά αστέρια. Ιδανικά όμως για παρατήρηση της σελήνης.</string>
+    <string name="d_star_clear_partmoon">Καθαρός ουρανός, με τη σελήνη ψηλά για μέρος της νύχτας — προτιμήστε τις ώρες που θα έχει δύσει.</string>
+    <string name="d_star_mostly_clear_partmoon">Κυρίως καθαρός ουρανός, με τη σελήνη ψηλά για μέρος της νύχτας — προτιμήστε τις ώρες που θα έχει δύσει.</string>
+    <string name="d_star_patchy_partmoon">Σποραδικά σύννεφα, με τη σελήνη ψηλά για μέρος της νύχτας — προτιμήστε τις ώρες που θα έχει δύσει.</string>
+    <string name="d_star_clear_some">Καθαρός ουρανός με λίγο σεληνόφως· τα λαμπρά αστέρια και οι πλανήτες θα ξεχωρίζουν.</string>
+    <string name="d_star_mostly_clear_some">Κυρίως καθαρός ουρανός με λίγο σεληνόφως· τα λαμπρά αστέρια και οι πλανήτες θα ξεχωρίζουν.</string>
+    <string name="d_star_patchy_some">Σποραδικά σύννεφα με λίγο σεληνόφως· τα λαμπρά αστέρια και οι πλανήτες θα ξεχωρίζουν.</string>
+
+    <!-- Sea: activity picker -->
+    <string name="d_sea_act_general">Γενικά</string>
+    <string name="d_sea_act_swimming">Κολύμπι</string>
+    <string name="d_sea_act_surfing">Σέρφινγκ</string>
+    <string name="d_sea_act_sailing">Ιστιοπλοΐα</string>
+
+    <!-- Sea state (Douglas scale from wave height): name and description -->
+    <string name="d_sea_state_calm">Γαλήνια</string>
+    <string name="d_sea_state_calm_text">Νερό λάδι, σαν καθρέφτης.</string>
+    <string name="d_sea_state_rippled">Ρυτιδωμένη</string>
+    <string name="d_sea_state_rippled_text">Μικροί κυματισμοί χωρίς σπασίματα στις κορυφές.</string>
+    <string name="d_sea_state_slight">Ελαφρώς κυματώδης</string>
+    <string name="d_sea_state_slight_text">Μικρά κύματα· λίγα προβατάκια.</string>
+    <string name="d_sea_state_moderate">Μέτρια</string>
+    <string name="d_sea_state_moderate_text">Μακρύτερα κύματα με πολλά προβατάκια.</string>
+    <string name="d_sea_state_rough">Ταραγμένη</string>
+    <string name="d_sea_state_rough_text">Μεγάλα κύματα, εκτεταμένος αφρός και σταγονίδια.</string>
+    <string name="d_sea_state_very_rough">Πολύ ταραγμένη</string>
+    <string name="d_sea_state_very_rough_text">Φουσκωμένη θάλασσα με λωρίδες αφρού.</string>
+    <string name="d_sea_state_high">Τρικυμιώδης</string>
+    <string name="d_sea_state_high_text">Ψηλά κύματα με πυκνό αφρό· επικίνδυνη.</string>
+    <string name="d_sea_state_very_high">Πολύ τρικυμιώδης</string>
+    <string name="d_sea_state_very_high_text">Πολύ ψηλά κύματα με μακριές κορυφές που σπάνε.</string>
+    <string name="d_sea_state_phenomenal">Εξαιρετικά τρικυμιώδης</string>
+    <string name="d_sea_state_phenomenal_text">Εξαιρετικά επικίνδυνη θάλασσα.</string>
+
+    <!-- Swell quality (surfing) -->
+    <string name="d_swell_short">Μικρός, ακανόνιστος αποθαλασσιός από τον άνεμο</string>
+    <string name="d_swell_mixed">Μικτός αποθαλασσιός μέτριας ποιότητας</string>
+    <string name="d_swell_clean">Καθαρός αποθαλασσιός</string>
+    <string name="d_swell_long">Αποθαλασσιός μεγάλης περιόδου με πραγματική δύναμη</string>
+
+    <!-- Wave period explanation. %1$d = seconds between waves -->
+    <string name="d_period_short">Κύματα κάθε %1$d s: σύντομα και ακανόνιστα, από τον τοπικό άνεμο.</string>
+    <string name="d_period_mixed">Κύματα κάθε %1$d s: μείγμα τοπικού κυματισμού και αποθαλασσιού από πιο μακριά.</string>
+    <string name="d_period_long">Κύματα κάθε %1$d s: έχουν ταξιδέψει μακριά και έχουν περισσότερη ενέργεια απ\' όση δείχνει το ύψος τους.</string>
+
+    <!-- Wetsuit advice by sea temperature -->
+    <string name="d_wetsuit_none">Δεν χρειάζεται στολή.</string>
+    <string name="d_wetsuit_rash">Rash vest ή λεπτό τοπ 0,5–2 mm.</string>
+    <string name="d_wetsuit_shorty">Κοντή στολή 2 mm (shorty).</string>
+    <string name="d_wetsuit_32">Ολόσωμη στολή 3/2 mm.</string>
+    <string name="d_wetsuit_43">Ολόσωμη στολή 4/3 mm· παπουτσάκια προαιρετικά.</string>
+    <string name="d_wetsuit_54">Στολή 5/4 mm με παπουτσάκια και γάντια.</string>
+    <string name="d_wetsuit_65">Στολή 5/4–6/5 mm με κουκούλα, παπουτσάκια και γάντια.</string>
+
+    <!-- How sea water feels, by temperature (short label) -->
+    <string name="d_water_bath">Σαν μπάνιο</string>
+    <string name="d_water_warm">Ζεστό</string>
+    <string name="d_water_pleasant">Ευχάριστο</string>
+    <string name="d_water_fresh">Δροσερό</string>
+    <string name="d_water_cold">Κρύο</string>
+    <string name="d_water_very_cold">Πολύ κρύο</string>
+
+    <!-- Ocean current strength: label and advice -->
+    <string name="d_current_weak">Ασθενές</string>
+    <string name="d_current_weak_text">Ελάχιστα αισθητή παρέκκλιση.</string>
+    <string name="d_current_moderate">Μέτριο</string>
+    <string name="d_current_moderate_text">Θα παρασύρεστε αργά· εύκολα κολυμπάτε αντίθετα.</string>
+    <string name="d_current_strong">Ισχυρό</string>
+    <string name="d_current_strong_text">Προσοχή για τους κολυμβητές: τόσο γρήγορο όσο κολυμπούν πολλοί άνθρωποι. Μείνετε κοντά στην ακτή.</string>
+    <string name="d_current_very_strong">Πολύ ισχυρό</string>
+    <string name="d_current_very_strong_text">Επικίνδυνο για κολυμβητές: πιο γρήγορο απ\' όσο κολυμπούν οι περισσότεροι.</string>
+
+    <!-- Sea guidance: general -->
+    <string name="d_seag_no_data">Δεν υπάρχουν δεδομένα κυμάτων για αυτό το σημείο.</string>
+    <string name="d_seag_calm">Ήρεμη θάλασσα — καλή στιγμή για να είστε στη θάλασσα ή δίπλα της.</string>
+    <string name="d_seag_slight">Ελαφρώς κυματώδης θάλασσα. Εντάξει για τις περισσότερες δραστηριότητες· τα μικρά σκάφη ίσως κουνάνε λίγο.</string>
+    <string name="d_seag_moderate">Μέτρια θάλασσα. Αναμένονται πιτσιλιές στην παραλία και κούνημα στα μικρά σκάφη.</string>
+    <string name="d_seag_rough">Ταραγμένη θάλασσα. Μείνετε μακριά από κυματοθραύστες και την ακτογραμμή.</string>
+    <string name="d_seag_dangerous">Επικίνδυνη θάλασσα. Μείνετε μακριά από εκτεθειμένες ακτές, προβλήτες και άκρες γκρεμών.</string>
+
+    <!-- Sea guidance: swimming -->
+    <string name="d_seag_swim_no_data">Δεν υπάρχουν δεδομένα κυμάτων.</string>
+    <string name="d_seag_swim_gentle">Ήρεμα νερά για κολύμπι.</string>
+    <string name="d_seag_swim_some">Λίγα κύματα· μείνετε εκεί που πατάτε.</string>
+    <string name="d_seag_swim_choppy">Κυματισμός. Κολυμπήστε μόνο σε παραλίες με ναυαγοσώστη.</string>
+    <string name="d_seag_swim_rough">Πολύ ταραγμένη για κολύμπι — πιθανά δυνατά κύματα και ρεύματα επιστροφής.</string>
+    <string name="d_seag_swim_cold">Κρύο νερό: κίνδυνος θερμικού σοκ, μπείτε σιγά σιγά και κολυμπήστε για λίγο.</string>
+    <!-- Sentence about the water temperature feel -->
+    <string name="d_seag_water_bath">Νερό σαν μπάνιο.</string>
+    <string name="d_seag_water_warm">Νερό ζεστό.</string>
+    <string name="d_seag_water_pleasant">Νερό ευχάριστο.</string>
+    <string name="d_seag_water_fresh">Νερό δροσερό.</string>
+    <string name="d_seag_water_cold">Νερό κρύο.</string>
+    <string name="d_seag_water_very_cold">Νερό πολύ κρύο.</string>
+
+    <!-- Sea guidance: surfing -->
+    <string name="d_seag_surf_no_data">Δεν υπάρχουν δεδομένα αποθαλασσιού.</string>
+    <string name="d_seag_surf_flat">Επίπεδη. Δεν έχει πολλά κύματα.</string>
+    <string name="d_seag_surf_small_weak">Μικρά και αδύναμα — μόνο για longboard και αρχάριους.</string>
+    <string name="d_seag_surf_small_clean">Μικρά αλλά καθαρά. Καλά για longboard και εκμάθηση.</string>
+    <string name="d_seag_surf_good">Καλός, δυνατός αποθαλασσιός για μεσαίου επιπέδου σέρφερ.</string>
+    <string name="d_seag_surf_decent">Αξιοπρεπές μέγεθος, αλλά μικρής περιόδου και λιγότερο οργανωμένα.</string>
+    <string name="d_seag_surf_big">Μεγάλος αποθαλασσιός — μόνο για έμπειρους σέρφερ.</string>
+    <string name="d_seag_surf_chop">Ο κυματισμός του ανέμου προστίθεται στον αποθαλασσιό, οπότε περιμένετε ακατάστατα κύματα.</string>
+
+    <!-- Sea guidance: sailing -->
+    <string name="d_seag_sail_no_data">Δεν υπάρχουν δεδομένα ανέμου.</string>
+    <string name="d_seag_sail_light">Πολύ ασθενής άνεμος — αργή πλεύση, ίσως και παρασυρμός.</string>
+    <string name="d_seag_sail_good">Καλός άνεμος για ιστιοπλοΐα.</string>
+    <string name="d_seag_sail_fresh">Μέτριος έως ισχυρός άνεμος. Μαζέψτε πανιά νωρίς· για έμπειρα πληρώματα.</string>
+    <string name="d_seag_sail_strong">Ισχυροί άνεμοι — τα μικρά σκάφη καλό είναι να μείνουν στο λιμάνι.</string>
+    <string name="d_seag_sail_gusty">Ριπές: αναμένονται απότομες αλλαγές.</string>
+
+    <!-- Sea detail disclaimer -->
+    <string name="d_sea_disclaimer">Μόνο ενδεικτική πρόγνωση μοντέλου, όχι για ναυσιπλοΐα ή αποφάσεις ασφαλείας. Οι συνθήκες στην παραλία σας μπορεί να διαφέρουν — ελέγχετε πάντα τις τοπικές προειδοποιήσεις, τις σημαίες και τους ναυαγοσώστες.</string>
+
+    <!-- Forecast download error. %1$d = HTTP status code, %2$s = server message (technical, may be empty) -->
+    <string name="d_api_http_error">Ο διακομιστής επέστρεψε HTTP %1$d %2$s</string>
+    <!-- Pollen types (plants) -->
+    <string name="d_pollen_alder">Σκλήθρα</string>
+    <string name="d_pollen_birch">Σημύδα</string>
+    <string name="d_pollen_grass">Αγρωστώδη</string>
+    <string name="d_pollen_mugwort">Αρτεμισία</string>
+    <string name="d_pollen_olive">Ελιά</string>
+    <string name="d_pollen_ragweed">Αμβροσία</string>
+
+    <!-- Family & friends: main-screen card and screen -->
+    <string name="d_fr_title">Οικογένεια &amp; φίλοι</string>
+    <!-- Label for the user themself in the friends list/avatar -->
+    <string name="d_fr_you">Εσείς</string>
+    <!-- The user's own row. %1$s = their place name -->
+    <string name="d_fr_you_at">Εσείς · %1$s</string>
+    <string name="d_fr_card_empty">Δείτε τον καιρό εκεί όπου ζουν οι άνθρωποι που σας νοιάζουν και λάβετε τις προειδοποιήσεις τους.</string>
+    <string name="d_fr_add_someone">Προσθήκη ατόμου</string>
+    <string name="d_fr_similar">Παρόμοιος καιρός για όλους</string>
+    <!-- %1$s = name(s) of who is warmest, %2$s = name(s) of who is coldest -->
+    <string name="d_fr_warmest_coldest">Πιο ζεστά: %1$s · Πιο κρύα: %2$s</string>
+    <!-- Two first names joined, e.g. "Anna and Ben" -->
+    <string name="d_fr_two_names">%1$s &amp; %2$s</string>
+    <!-- Compare picker -->
+    <string name="d_fr_cmp_temp">Θερμοκρασία</string>
+    <string name="d_fr_cmp_rain">Πιθανότητα βροχής</string>
+    <string name="d_fr_cmp_uv">Δείκτης UV</string>
+    <!-- Day picker -->
+    <string name="d_fr_now">Τώρα</string>
+    <string name="d_fr_today">Σήμερα</string>
+    <string name="d_fr_tomorrow">Αύριο</string>
+    <!-- Button / action: add a person -->
+    <string name="d_fr_add">Προσθήκη</string>
+    <string name="d_fr_intro_title">Ο καιρός για οικογένεια &amp; φίλους</string>
+    <string name="d_fr_intro_compare">Συγκρίνετε θερμοκρασία, βροχή και UV με τους ανθρώπους που σας νοιάζουν</string>
+    <string name="d_fr_intro_warnings">Λάβετε επίσημες προειδοποιήσεις καιρού για τα μέρη τους</string>
+    <string name="d_fr_intro_map">Δείτε όλους στον χάρτη καιρού</string>
+    <string name="d_fr_privacy">Τα ονόματα και οι φωτογραφίες προέρχονται από τις επαφές που επιλέγετε και μένουν σε αυτή τη συσκευή. Τίποτα δεν αποστέλλεται εκτός από τις συντεταγμένες του μέρους τους στην υπηρεσία καιρού.</string>
+    <string name="d_fr_see_on_map">Δείτε όλους στον χάρτη</string>
+    <!-- Remove dialog. %1$s = person's name -->
+    <string name="d_fr_remove_title">Κατάργηση: %1$s;</string>
+    <!-- %1$s = the person's place name -->
+    <string name="d_fr_remove_text">Δεν θα εμφανίζεται πλέον στην ενότητα Οικογένεια &amp; φίλοι και δεν θα λαμβάνετε προειδοποιήσεις για %1$s.</string>
+    <string name="d_fr_remove">Κατάργηση</string>
+    <string name="d_fr_cancel">Ακύρωση</string>
+    <!-- Warning chip. %1$s = severity colour (e.g. Yellow), %2$s = hazard in lower case (e.g. wind) -->
+    <string name="d_fr_warning">%1$s προειδοποίηση για %2$s</string>
+    <!-- Button: open the person's contact card -->
+    <string name="d_fr_contact">Επαφή</string>
+    <!-- Add dialog -->
+    <string name="d_fr_add_title">Προσθήκη οικογένειας ή φίλου</string>
+    <string name="d_fr_name">Όνομα</string>
+    <string name="d_fr_pick_contact">Επιλογή επαφής</string>
+    <string name="d_fr_where">Πού μένει;</string>
+</resources>

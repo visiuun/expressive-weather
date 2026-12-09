@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App icon picker (Settings > App icon): names of the launcher icon variants -->
+    <string name="d_icon_black">Svart</string>
+    <string name="d_icon_white">Vit</string>
+    <string name="d_icon_color">Färg</string>
+    <!-- Icon that changes with the current weather -->
+    <string name="d_icon_dynamic">Dynamisk</string>
+    <string name="d_icon_sunny">Soligt</string>
+    <string name="d_icon_clear_night">Klar natt</string>
+    <string name="d_icon_partly">Halvklart</string>
+    <string name="d_icon_partly_night">Molnig natt</string>
+    <string name="d_icon_cloudy">Molnigt</string>
+    <string name="d_icon_foggy">Dimmigt</string>
+    <string name="d_icon_rainy">Regnigt</string>
+    <string name="d_icon_snowy">Snöigt</string>
+    <string name="d_icon_stormy">Stormigt</string>
+
+    <!-- Astronomy: solstices/equinoxes by calendar month (hemisphere-neutral) -->
+    <string name="d_astro_march_equinox">Marsdagjämning</string>
+    <string name="d_astro_june_solstice">Junisolstånd</string>
+    <string name="d_astro_september_equinox">Septemberdagjämning</string>
+    <string name="d_astro_december_solstice">Decembersolstånd</string>
+    <!-- Astronomy: hemisphere-aware season event names -->
+    <string name="d_astro_spring_equinox">Vårdagjämning</string>
+    <string name="d_astro_summer_solstice">Sommarsolstånd</string>
+    <string name="d_astro_autumn_equinox">Höstdagjämning</string>
+    <string name="d_astro_winter_solstice">Vintersolstånd</string>
+    <!-- Moon phase names -->
+    <string name="d_moon_new">Nymåne</string>
+    <string name="d_moon_waxing_crescent">Tilltagande skära</string>
+    <string name="d_moon_first_quarter">Första kvarteret</string>
+    <string name="d_moon_waxing_gibbous">Tilltagande gibbös måne</string>
+    <string name="d_moon_full">Fullmåne</string>
+    <string name="d_moon_waning_gibbous">Avtagande gibbös måne</string>
+    <string name="d_moon_last_quarter">Sista kvarteret</string>
+    <string name="d_moon_waning_crescent">Avtagande skära</string>
+
+    <!-- Forecast model picker (Settings > Forecast model). Model and organisation names are brand names and stay untranslated. -->
+    <string name="d_model_auto_name">Auto (rekommenderas)</string>
+    <!-- Region where the automatic model choice applies -->
+    <string name="d_model_auto_region">Överallt</string>
+    <string name="d_model_auto_detail">Väljer den bästa högupplösta nationella modellen för din plats och blandar in globala modeller för senare dagar.</string>
+    <!-- Forecast models: region = where each model is strongest; detail = resolution · forecast range -->
+    <string name="d_model_ecmwf_ifs_region">Globalt · ofta den mest träffsäkra globala modellen</string>
+    <string name="d_model_ecmwf_ifs_detail">9 km · 15 dagar</string>
+    <string name="d_model_ecmwf_aifs025_single_region">Globalt · AI-driven modell</string>
+    <string name="d_model_ecmwf_aifs025_single_detail">25 km · 15 dagar · utan UV, sikt och regnrisk</string>
+    <string name="d_model_dwd_icon_region">Centraleuropa (2 km), Europa (7 km), globalt</string>
+    <string name="d_model_dwd_icon_detail">2–13 km · 7,5 dagar</string>
+    <string name="d_model_ncep_gfs_region">USA (HRRR 3 km), globalt</string>
+    <string name="d_model_ncep_gfs_detail">3–25 km · 16 dagar</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_ncep_gfs_licence">Allmän egendom (USA:s regering)</string>
+    <string name="d_model_meteofrance_region">Frankrike (1,3 km), Europa, globalt</string>
+    <string name="d_model_meteofrance_detail">1,3–25 km · 4 dagar</string>
+    <string name="d_model_ukmo_region">Storbritannien och Irland (2 km), globalt</string>
+    <string name="d_model_ukmo_detail">2–10 km · 7 dagar</string>
+    <string name="d_model_knmi_region">Nederländerna och Belgien (2 km), Västeuropa</string>
+    <string name="d_model_knmi_detail">2–5,5 km · 2,5 dagar, sedan ECMWF</string>
+    <string name="d_model_dmi_region">Danmark, Nordeuropa, Island, Grönland</string>
+    <string name="d_model_dmi_detail">2 km · 2,5 dagar, sedan ECMWF</string>
+    <string name="d_model_metno_region">Norge, Sverige, Finland, Danmark, Baltikum</string>
+    <string name="d_model_metno_detail">1 km · 2,5 dagar, sedan ECMWF</string>
+    <string name="d_model_meteoswiss_icon_region">Schweiz och Alperna</string>
+    <string name="d_model_meteoswiss_icon_detail">1–2 km · 5 dagar, sedan ECMWF</string>
+    <string name="d_model_geosphere_region">Österrike och östra Alperna</string>
+    <string name="d_model_geosphere_detail">1–2,5 km · 2,5 dagar, sedan ECMWF</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_region">Italien</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_detail">2,2 km · 3 dagar</string>
+    <string name="d_model_cmc_gem_region">Kanada och Nordamerika (2,5 km), globalt</string>
+    <string name="d_model_cmc_gem_detail">2,5–15 km · 10 dagar</string>
+    <string name="d_model_jma_region">Japan och Östasien (5 km), globalt</string>
+    <string name="d_model_jma_detail">5–55 km · 11 dagar</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_jma_licence">JMA:s villkor (källhänvisning)</string>
+    <string name="d_model_cma_grapes_global_region">Globalt · Kina</string>
+    <string name="d_model_cma_grapes_global_detail">15 km · 10 dagar</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_cma_grapes_global_licence">CMA:s villkor för öppna data</string>
+
+    <!-- Location labels (widget/notification location pickers, place names) -->
+    <!-- Follows whichever place is selected in the app -->
+    <string name="d_loc_selected_place">Vald plats</string>
+    <!-- The device's GPS location -->
+    <string name="d_loc_current_location">Nuvarande plats</string>
+    <string name="d_loc_saved_place">Sparad plats</string>
+
+    <!-- Settings > Layout: names of the main-screen sections that can be reordered or hidden -->
+    <string name="d_card_warnings">Vädervarningar</string>
+    <string name="d_card_highlights">Höjdpunkter</string>
+    <string name="d_card_nowcast">Regn de närmaste timmarna</string>
+    <string name="d_card_radar">Regnradar</string>
+    <string name="d_card_hourly">Timprognos</string>
+    <string name="d_card_daily">Dagsprognos</string>
+    <string name="d_card_wardrobe">Klädtips</string>
+    <string name="d_card_friends">Familj och vänner</string>
+    <string name="d_card_details">Detaljrutor</string>
+
+    <!-- App updater errors (shown after "Update failed: ") -->
+    <string name="d_update_http_error">GitHub svarade med HTTP %1$d</string>
+    <string name="d_update_download_failed">Nedladdningen misslyckades (HTTP %1$d)</string>
+
+    <!-- Weather condition names (WMO codes) -->
+    <string name="d_wx_sunny">Soligt</string>
+    <string name="d_wx_clear">Klart</string>
+    <string name="d_wx_mostly_sunny">Mestadels soligt</string>
+    <string name="d_wx_mostly_clear">Mestadels klart</string>
+    <string name="d_wx_partly_cloudy">Halvklart</string>
+    <string name="d_wx_overcast">Mulet</string>
+    <string name="d_wx_fog">Dimma</string>
+    <string name="d_wx_freezing_fog">Underkyld dimma</string>
+    <string name="d_wx_light_drizzle">Lätt duggregn</string>
+    <string name="d_wx_drizzle">Duggregn</string>
+    <string name="d_wx_heavy_drizzle">Kraftigt duggregn</string>
+    <string name="d_wx_freezing_drizzle">Underkylt duggregn</string>
+    <string name="d_wx_light_rain">Lätt regn</string>
+    <string name="d_wx_rain">Regn</string>
+    <string name="d_wx_heavy_rain">Kraftigt regn</string>
+    <string name="d_wx_freezing_rain">Underkylt regn</string>
+    <string name="d_wx_light_snow">Lätt snöfall</string>
+    <string name="d_wx_snow">Snöfall</string>
+    <string name="d_wx_heavy_snow">Kraftigt snöfall</string>
+    <string name="d_wx_snow_grains">Kornsnö</string>
+    <string name="d_wx_light_showers">Lätta regnskurar</string>
+    <string name="d_wx_showers">Regnskurar</string>
+    <string name="d_wx_violent_showers">Kraftiga regnskurar</string>
+    <string name="d_wx_snow_showers">Snöbyar</string>
+    <string name="d_wx_heavy_snow_showers">Kraftiga snöbyar</string>
+    <string name="d_wx_thunderstorm">Åska</string>
+    <string name="d_wx_thunderstorm_with_hail">Åska med hagel</string>
+    <string name="d_wx_unknown">Okänt</string>
+
+    <!-- Beaufort wind force names -->
+    <string name="d_bft_calm">Stiltje</string>
+    <string name="d_bft_light_air">Nästan stiltje</string>
+    <string name="d_bft_light_breeze">Lätt bris</string>
+    <string name="d_bft_gentle_breeze">God bris</string>
+    <string name="d_bft_moderate_breeze">Frisk bris</string>
+    <string name="d_bft_fresh_breeze">Styv bris</string>
+    <string name="d_bft_strong_breeze">Hård bris</string>
+    <string name="d_bft_near_gale">Styv kuling</string>
+    <string name="d_bft_gale">Hård kuling</string>
+    <string name="d_bft_strong_gale">Halv storm</string>
+    <string name="d_bft_storm">Storm</string>
+    <string name="d_bft_violent_storm">Svår storm</string>
+    <string name="d_bft_hurricane_force">Orkan</string>
+
+    <!-- UV index levels -->
+    <string name="d_uv_low">Låg</string>
+    <string name="d_uv_moderate">Måttlig</string>
+    <string name="d_uv_high">Hög</string>
+    <string name="d_uv_very_high">Mycket hög</string>
+    <string name="d_uv_extreme">Extrem</string>
+
+    <!-- UV index advice -->
+    <string name="d_uv_advice_low">Inget skydd behövs.</string>
+    <string name="d_uv_advice_moderate">Använd solskydd om du är ute länge.</string>
+    <string name="d_uv_advice_high">Solskydd, hatt och skugga mitt på dagen.</string>
+    <string name="d_uv_advice_very_high">Undvik solen mitt på dagen.</string>
+
+    <!-- Visibility levels -->
+    <string name="d_vis_fog_very_poor">Dimma – mycket dålig</string>
+    <string name="d_vis_poor">Dålig</string>
+    <string name="d_vis_moderate">Måttlig</string>
+    <string name="d_vis_good">God</string>
+    <string name="d_vis_excellent">Utmärkt</string>
+
+    <!-- US air quality index (AQI) levels and advice -->
+    <string name="d_usaqi_good">Bra</string>
+    <string name="d_usaqi_good_advice">Luftkvaliteten är utmärkt för aktiviteter utomhus.</string>
+    <string name="d_usaqi_moderate">Måttlig</string>
+    <string name="d_usaqi_moderate_advice">Ovanligt känsliga personer bör begränsa långvarig ansträngning.</string>
+    <string name="d_usaqi_sensitive">Ohälsosam för känsliga grupper</string>
+    <string name="d_usaqi_sensitive_advice">Känsliga grupper bör minska ansträngning utomhus.</string>
+    <string name="d_usaqi_unhealthy">Ohälsosam</string>
+    <string name="d_usaqi_unhealthy_advice">Alla bör minska långvarig ansträngning utomhus.</string>
+    <string name="d_usaqi_very_unhealthy">Mycket ohälsosam</string>
+    <string name="d_usaqi_very_unhealthy_advice">Undvik långvarig ansträngning utomhus.</string>
+    <string name="d_usaqi_hazardous">Farlig</string>
+    <string name="d_usaqi_hazardous_advice">Stanna inomhus och håll aktiviteten låg.</string>
+
+    <!-- European air quality index levels -->
+    <string name="d_euaqi_good">Bra</string>
+    <string name="d_euaqi_fair">Godtagbar</string>
+    <string name="d_euaqi_moderate">Måttlig</string>
+    <string name="d_euaqi_poor">Dålig</string>
+    <string name="d_euaqi_very_poor">Mycket dålig</string>
+    <string name="d_euaqi_extremely_poor">Extremt dålig</string>
+
+    <!-- Pollen levels -->
+    <string name="d_pollen_none">Ingen</string>
+    <string name="d_pollen_low">Låg</string>
+    <string name="d_pollen_moderate">Måttlig</string>
+    <string name="d_pollen_high">Hög</string>
+    <string name="d_pollen_very_high">Mycket hög</string>
+
+    <!-- 16-point compass direction abbreviations (wind direction) -->
+    <string name="d_dir_n">N</string>
+    <string name="d_dir_nne">NNO</string>
+    <string name="d_dir_ne">NO</string>
+    <string name="d_dir_ene">ONO</string>
+    <string name="d_dir_e">O</string>
+    <string name="d_dir_ese">OSO</string>
+    <string name="d_dir_se">SO</string>
+    <string name="d_dir_sse">SSO</string>
+    <string name="d_dir_s">S</string>
+    <string name="d_dir_ssw">SSV</string>
+    <string name="d_dir_sw">SV</string>
+    <string name="d_dir_wsw">VSV</string>
+    <string name="d_dir_w">V</string>
+    <string name="d_dir_wnw">VNV</string>
+    <string name="d_dir_nw">NV</string>
+    <string name="d_dir_nnw">NNV</string>
+
+    <!-- Cooling comfort (how well sweat cools you, from wet-bulb temperature): level names and explanations -->
+    <string name="d_cool_normal">Normal</string>
+    <string name="d_cool_normal_text">Inte varmt nog för att kylningen ska spela någon roll.</string>
+    <string name="d_cool_good">God</string>
+    <string name="d_cool_good_text">Svetten avdunstar lätt och kroppen kyls bra.</string>
+    <string name="d_cool_reduced">Nedsatt</string>
+    <string name="d_cool_reduced_text">Svettningen kyler mindre. Ta det lugnare när du tränar och drick vatten.</string>
+    <string name="d_cool_difficult">Svår</string>
+    <string name="d_cool_difficult_text">Kroppen har svårt att kyla sig. Undvik ansträngning under dagens varmaste timmar och sök skugga och fläktar.</string>
+    <string name="d_cool_very_difficult">Mycket svår</string>
+    <string name="d_cool_very_difficult_text">Värmestress är sannolik även i vila för sårbara personer. Håll dig på svala platser.</string>
+    <string name="d_cool_critical">Kritisk</string>
+    <string name="d_cool_critical_text">Nära gränsen för vad kroppen klarar att kyla. Håll dig i luftkonditionerade lokaler och se till andra.</string>
+
+    <!-- Humidity comfort (from dew point): level names and explanations -->
+    <string name="d_humid_dry">Torrt</string>
+    <string name="d_humid_dry_text">Krispig luft; hud och läppar kan kännas torra.</string>
+    <string name="d_humid_comfortable">Behagligt</string>
+    <string name="d_humid_comfortable_damp_text">Sval, fuktig luft, men luftfuktigheten känns inte obehaglig.</string>
+    <string name="d_humid_comfortable_text">Behagligt, du märker inte av luftfuktigheten.</string>
+    <string name="d_humid_noticeable">Märkbart</string>
+    <string name="d_humid_noticeable_text">Du börjar känna fukten i luften.</string>
+    <string name="d_humid_sticky">Klibbigt</string>
+    <string name="d_humid_sticky_text">Fuktigt och klibbigt; träning känns tyngre.</string>
+    <string name="d_humid_muggy">Kvavt</string>
+    <string name="d_humid_muggy_text">Tung, obehaglig luft för de flesta.</string>
+    <string name="d_humid_oppressive">Tryckande</string>
+    <string name="d_humid_oppressive_text">Mycket obehagligt; ta det lugnt.</string>
+
+    <!-- Fire weather danger levels and advice -->
+    <string name="d_fire_low">Låg</string>
+    <string name="d_fire_low_text">Bränder sprids sannolikt inte snabbt.</string>
+    <string name="d_fire_moderate">Måttlig</string>
+    <string name="d_fire_moderate_text">Bränder kan starta och spridas i torr vegetation. Var försiktig med öppen eld utomhus.</string>
+    <string name="d_fire_high">Hög</string>
+    <string name="d_fire_high_text">Bränder kan spridas snabbt. Undvik eldning och grillning nära torrt gräs.</string>
+    <string name="d_fire_very_high">Mycket hög</string>
+    <string name="d_fire_very_high_text">Bränder skulle spridas mycket snabbt och bli svåra att släcka. Ingen öppen eld.</string>
+    <string name="d_fire_extreme">Extrem</string>
+    <string name="d_fire_extreme_text">Extremt brandväder. Följ lokala eldningsförbud och var beredd att lämna området om du uppmanas.</string>
+
+    <!-- Pollutant value compared to the WHO guideline limit -->
+    <string name="d_who_well_below_limit">Långt under gränsvärdet</string>
+    <string name="d_who_near_limit">Nära gränsvärdet</string>
+    <string name="d_who_above_limit">Över gränsvärdet</string>
+    <string name="d_who_well_above_limit">Långt över gränsvärdet</string>
+
+    <!-- European air quality index: levels and health advice -->
+    <string name="d_euaqib_good">Bra</string>
+    <string name="d_euaqib_good_text">Luftkvaliteten är bra. Njut av dina vanliga aktiviteter utomhus.</string>
+    <string name="d_euaqib_fair">Godtagbar</string>
+    <string name="d_euaqib_fair_text">Njut av dina vanliga aktiviteter utomhus.</string>
+    <string name="d_euaqib_moderate">Måttlig</string>
+    <string name="d_euaqib_moderate_text">Känsliga personer med symtom bör överväga att dra ner på intensiv aktivitet utomhus.</string>
+    <string name="d_euaqib_poor">Dålig</string>
+    <string name="d_euaqib_poor_text">Överväg att dra ner på intensiv aktivitet utomhus om du har symtom som sveda i ögonen, hosta eller halsont.</string>
+    <string name="d_euaqib_very_poor">Mycket dålig</string>
+    <string name="d_euaqib_very_poor_text">Minska fysisk aktivitet utomhus, särskilt om du får symtom.</string>
+    <string name="d_euaqib_extremely_poor">Extremt dålig</string>
+    <string name="d_euaqib_extremely_poor_text">Undvik fysisk aktivitet utomhus; känsliga grupper bör stanna inomhus.</string>
+
+    <!-- US air quality index: levels and health advice -->
+    <string name="d_usaqib_good">Bra</string>
+    <string name="d_usaqib_good_text">Luftkvaliteten är tillfredsställande och innebär liten eller ingen risk.</string>
+    <string name="d_usaqib_moderate">Måttlig</string>
+    <string name="d_usaqib_moderate_text">Godtagbar. Ovanligt känsliga personer bör överväga att begränsa långvarig ansträngning.</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups">Ohälsosam för känsliga grupper</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups_text">Barn, äldre och personer med hjärt- eller lungsjukdom bör minska långvarig ansträngning.</string>
+    <string name="d_usaqib_unhealthy">Ohälsosam</string>
+    <string name="d_usaqib_unhealthy_text">Alla kan börja känna av effekter; känsliga grupper bör undvika långvarig ansträngning.</string>
+    <string name="d_usaqib_very_unhealthy">Mycket ohälsosam</string>
+    <string name="d_usaqib_very_unhealthy_text">Hälsovarning: alla bör undvika långvarig ansträngning utomhus.</string>
+    <string name="d_usaqib_hazardous">Farlig</string>
+    <string name="d_usaqib_hazardous_text">Nödläge: stanna inomhus med stängda fönster.</string>
+
+    <!-- Visibility rating: levels and descriptions -->
+    <string name="d_visr_dense_fog">Tät dimma</string>
+    <string name="d_visr_dense_fog_text">Kör med dimljus och håll stort avstånd.</string>
+    <string name="d_visr_fog">Dimma</string>
+    <string name="d_visr_fog_text">Sänk farten; landmärken försvinner snabbt.</string>
+    <string name="d_visr_poor">Dålig</string>
+    <string name="d_visr_poor_text">Dis, töcken eller kraftig nederbörd.</string>
+    <string name="d_visr_moderate">Måttlig</string>
+    <string name="d_visr_moderate_text">Lätt dis; avlägsna kullar ser bleka ut.</string>
+    <string name="d_visr_good">God</string>
+    <string name="d_visr_good_text">Klar sikt över stan.</string>
+    <string name="d_visr_excellent">Utmärkt</string>
+    <string name="d_visr_excellent_text">Kristallklart – horisonten syns skarpt långt bort.</string>
+
+    <!-- Explanations shown under the cooling comfort and fire weather details -->
+    <string name="d_cool_explainer">Kroppen kyler sig genom att svettas. Våttemperaturen kombinerar värme och luftfuktighet och visar hur väl svetten kan avdunsta: ju närmare hudtemperaturen (~35 °C) den kommer, desto sämre kylning. Över ~31 °C har även friska personer svårt att hålla sig svala länge.</string>
+    <string name="d_fire_explainer">Fosbergs brandväderindex visar hur snabbt en brand skulle kunna spridas utifrån enbart vädret: värme och torr luft torkar ut fint bränsle som gräs, och vinden ger näring åt lågorna. Indexet vet inte hur torr marken har varit de senaste veckorna, så följ alltid officiella brandriskprognoser och eldningsförbud.</string>
+
+    <!-- Pressure trend (change over the last 3 hours): label and explanation -->
+    <string name="d_press_dropping_fast">Sjunker snabbt</string>
+    <string name="d_press_dropping_fast_text">Trycket sjunker snabbt – ett tecken på annalkande oväder eller hård vind.</string>
+    <string name="d_press_falling">Sjunker</string>
+    <string name="d_press_falling_text">Sjunkande tryck kommer ofta före moln, regn och vind.</string>
+    <string name="d_press_rising_fast">Stiger snabbt</string>
+    <string name="d_press_rising_fast_text">Trycket stiger snabbt; vädret klarnar upp, men det kan blåsa.</string>
+    <string name="d_press_rising">Stiger</string>
+    <string name="d_press_rising_text">Stigande tryck brukar betyda lugnare och torrare väder.</string>
+    <string name="d_press_steady">Stabilt</string>
+    <string name="d_press_steady_text">Trycket i sig tyder inte på någon större förändring.</string>
+    <string name="d_press_headache_sharp">Risk för huvudvärk: snabba tryckfall kan utlösa huvudvärk och migrän hos känsliga personer.</string>
+    <!-- %1$d = pressure drop in hPa (5 or more) -->
+    <string name="d_press_headache_fall">Trycket sjunker %1$d hPa det närmaste dygnet, vilket en del känner av som huvudvärk eller ledvärk.</string>
+
+    <!-- Air pollutants: what each one is (chemical symbols like PM2.5, NO₂ stay as they are) -->
+    <!-- O₃ is the chemical symbol; translate only the word Ozone -->
+    <string name="d_pollutant_o3">O₃ Ozon</string>
+    <string name="d_pollutant_pm25_about">Fina partiklar från förbränning och trafik; de når djupt ner i lungorna.</string>
+    <string name="d_pollutant_pm10_about">Grövre partiklar: damm, pollen, byggarbeten och havssalt.</string>
+    <string name="d_pollutant_o3_about">Bildas i solljus från trafikutsläpp; når topp under varma eftermiddagar.</string>
+    <string name="d_pollutant_no2_about">Främst från bilavgaser; högst nära trafikerade vägar.</string>
+    <string name="d_pollutant_so2_about">Från förbränning av svavelhaltiga bränslen och sjöfart.</string>
+    <string name="d_pollutant_co_about">Kolmonoxid från ofullständig förbränning.</string>
+
+    <!-- Cloud cover guidance (Clouds detail) -->
+    <string name="d_cloud_full_sun">Strålande sol – fint ljus, men tänk på UV-strålningen.</string>
+    <string name="d_cloud_clear_night">Klar himmel: bra för stjärnskådning, och det blir kallare under natten.</string>
+    <string name="d_cloud_mostly_sunny">Mestadels soligt med några moln.</string>
+    <string name="d_cloud_mostly_clear_night">Mestadels klar natt.</string>
+    <string name="d_cloud_mixed">Sol och moln om vartannat.</string>
+    <string name="d_cloud_mostly_grey">Mestadels grått med enstaka ljusare stunder.</string>
+    <string name="d_cloud_mostly_cloudy_night">Mestadels molnigt, vilket håller natten mildare.</string>
+    <string name="d_cloud_overcast">Mulet – platt ljus och ingen direkt sol.</string>
+    <string name="d_cloud_clearing">Himlen klarnar upp de närmaste timmarna.</string>
+    <string name="d_cloud_building">Molnen tätnar de närmaste timmarna.</string>
+
+    <!-- Temperature comparisons ("than yesterday" = today's high vs yesterday's; "than today" = tomorrow's high vs today's). Each group has 3 variants picked at random for variety; they may be translated the same. -->
+    <string name="d_cmp_yday_same_1">Ungefär som igår.</string>
+    <string name="d_cmp_yday_same_2">Ungefär samma som igår.</string>
+    <string name="d_cmp_yday_same_3">Likt gårdagen.</string>
+    <string name="d_cmp_yday_little_warmer_1">Lite varmare än igår.</string>
+    <string name="d_cmp_yday_little_warmer_2">Något varmare än igår.</string>
+    <string name="d_cmp_yday_little_warmer_3">En aning varmare än igår.</string>
+    <string name="d_cmp_yday_little_cooler_1">Lite svalare än igår.</string>
+    <string name="d_cmp_yday_little_cooler_2">Något svalare än igår.</string>
+    <string name="d_cmp_yday_little_cooler_3">En aning svalare än igår.</string>
+    <string name="d_cmp_yday_little_colder_1">Lite kallare än igår.</string>
+    <string name="d_cmp_yday_little_colder_2">Något kallare än igår.</string>
+    <string name="d_cmp_yday_little_colder_3">En aning kallare än igår.</string>
+    <string name="d_cmp_yday_few_warmer_1">Några grader varmare än igår.</string>
+    <string name="d_cmp_yday_few_warmer_2">Märkbart varmare än igår.</string>
+    <string name="d_cmp_yday_few_warmer_3">Varmare än igår.</string>
+    <string name="d_cmp_yday_few_cooler_1">Några grader svalare än igår.</string>
+    <string name="d_cmp_yday_few_cooler_2">Märkbart svalare än igår.</string>
+    <string name="d_cmp_yday_few_cooler_3">Svalare än igår.</string>
+    <string name="d_cmp_yday_few_colder_1">Några grader kallare än igår.</string>
+    <string name="d_cmp_yday_few_colder_2">Märkbart kallare än igår.</string>
+    <string name="d_cmp_yday_few_colder_3">Kallare än igår.</string>
+    <string name="d_cmp_yday_much_warmer_1">Mycket varmare än igår.</string>
+    <string name="d_cmp_yday_much_warmer_2">Betydligt varmare än igår.</string>
+    <string name="d_cmp_yday_much_warmer_3">Avsevärt varmare än igår.</string>
+    <string name="d_cmp_yday_much_cooler_1">Mycket svalare än igår.</string>
+    <string name="d_cmp_yday_much_cooler_2">Betydligt svalare än igår.</string>
+    <string name="d_cmp_yday_much_cooler_3">Avsevärt svalare än igår.</string>
+    <string name="d_cmp_yday_much_colder_1">Mycket kallare än igår.</string>
+    <string name="d_cmp_yday_much_colder_2">Betydligt kallare än igår.</string>
+    <string name="d_cmp_yday_much_colder_3">Avsevärt kallare än igår.</string>
+    <string name="d_cmp_today_same_1">Ungefär som idag.</string>
+    <string name="d_cmp_today_same_2">Ungefär samma som idag.</string>
+    <string name="d_cmp_today_same_3">Likt dagens väder.</string>
+    <string name="d_cmp_today_little_warmer_1">Lite varmare än idag.</string>
+    <string name="d_cmp_today_little_warmer_2">Något varmare än idag.</string>
+    <string name="d_cmp_today_little_warmer_3">En aning varmare än idag.</string>
+    <string name="d_cmp_today_little_cooler_1">Lite svalare än idag.</string>
+    <string name="d_cmp_today_little_cooler_2">Något svalare än idag.</string>
+    <string name="d_cmp_today_little_cooler_3">En aning svalare än idag.</string>
+    <string name="d_cmp_today_little_colder_1">Lite kallare än idag.</string>
+    <string name="d_cmp_today_little_colder_2">Något kallare än idag.</string>
+    <string name="d_cmp_today_little_colder_3">En aning kallare än idag.</string>
+    <string name="d_cmp_today_few_warmer_1">Några grader varmare än idag.</string>
+    <string name="d_cmp_today_few_warmer_2">Märkbart varmare än idag.</string>
+    <string name="d_cmp_today_few_warmer_3">Varmare än idag.</string>
+    <string name="d_cmp_today_few_cooler_1">Några grader svalare än idag.</string>
+    <string name="d_cmp_today_few_cooler_2">Märkbart svalare än idag.</string>
+    <string name="d_cmp_today_few_cooler_3">Svalare än idag.</string>
+    <string name="d_cmp_today_few_colder_1">Några grader kallare än idag.</string>
+    <string name="d_cmp_today_few_colder_2">Märkbart kallare än idag.</string>
+    <string name="d_cmp_today_few_colder_3">Kallare än idag.</string>
+    <string name="d_cmp_today_much_warmer_1">Mycket varmare än idag.</string>
+    <string name="d_cmp_today_much_warmer_2">Betydligt varmare än idag.</string>
+    <string name="d_cmp_today_much_warmer_3">Avsevärt varmare än idag.</string>
+    <string name="d_cmp_today_much_cooler_1">Mycket svalare än idag.</string>
+    <string name="d_cmp_today_much_cooler_2">Betydligt svalare än idag.</string>
+    <string name="d_cmp_today_much_cooler_3">Avsevärt svalare än idag.</string>
+    <string name="d_cmp_today_much_colder_1">Mycket kallare än idag.</string>
+    <string name="d_cmp_today_much_colder_2">Betydligt kallare än idag.</string>
+    <string name="d_cmp_today_much_colder_3">Avsevärt kallare än idag.</string>
+
+    <!-- Precipitation today (Precipitation tile/detail) -->
+    <string name="d_prec_snowing_now">Snöar nu</string>
+    <string name="d_prec_falling_now">Faller nu</string>
+    <string name="d_prec_fell_earlier">Föll tidigare idag</string>
+    <string name="d_prec_none_so_far">Inget hittills idag</string>
+    <string name="d_prec_drying_out">Upphör och blir uppehåll resten av dagen.</string>
+    <string name="d_prec_staying_dry">Fortsatt uppehåll resten av dagen.</string>
+    <string name="d_prec_more_overnight">Mer väntas under natten.</string>
+    <string name="d_prec_more_morning">Mer väntas under morgonen.</string>
+    <string name="d_prec_more_afternoon">Mer väntas i eftermiddag.</string>
+    <string name="d_prec_more_evening">Mer väntas i kväll.</string>
+
+    <!-- Precipitation guidance for the next hours -->
+    <string name="d_precg_freezing">Risk för underkylt regn – vägar och gångvägar kan bli flughala.</string>
+    <string name="d_precg_snow">Snö på väg. Räkna med extra restid.</string>
+    <string name="d_precg_heavy">Kraftigt regn de närmaste timmarna. Räkna med vattenpölar och stänk på vägarna.</string>
+    <string name="d_precg_umbrella">Ta med paraply om du ska ut.</string>
+    <string name="d_precg_shower">En skur kan komma; en tunn jacka räcker nog.</string>
+    <string name="d_precg_none">Inget paraply behövs de närmaste timmarna.</string>
+
+    <!-- Humidity through the day. %1$s = humidity level name (e.g. Sticky, Muggy), %2$s = another level name -->
+    <string name="d_humday_dry">Torrt hela dagen</string>
+    <string name="d_humday_dry_text">Lite fukt i luften; hud och läppar kan kännas torra.</string>
+    <string name="d_humday_comfortable">Behagligt hela dagen</string>
+    <string name="d_humday_comfortable_text">Luftfuktigheten märks inte.</string>
+    <!-- e.g. "Sticky all day" -->
+    <string name="d_humday_all_day">%1$s hela dagen</string>
+    <!-- e.g. "Sticky morning" -->
+    <string name="d_humday_morning">%1$s på morgonen</string>
+    <string name="d_humday_afternoon">%1$s på eftermiddagen</string>
+    <string name="d_humday_evening">%1$s på kvällen</string>
+    <string name="d_humday_night">%1$s på natten</string>
+    <!-- %1$s = a full sentence describing the worst period, %2$s = level name for the rest of the day, e.g. "Clammy; exercise feels harder. Comfortable at other times." -->
+    <string name="d_humday_other_times">%1$s %2$s övrig tid.</string>
+
+    <!-- Stargazing rating and forecast sentence -->
+    <string name="d_star_excellent">Utmärkt</string>
+    <string name="d_star_good">Bra</string>
+    <string name="d_star_fair">Hyfsat</string>
+    <string name="d_star_poor">Dåligt</string>
+    <string name="d_star_fog">Dimma eller låga moln döljer större delen av himlen i natt.</string>
+    <string name="d_star_cloudy">Moln döljer större delen av himlen i natt.</string>
+    <string name="d_star_clear_dark">Klar himmel och mörk måne – en perfekt natt för svaga stjärnor och Vintergatan.</string>
+    <string name="d_star_mostly_clear_dark">Mestadels klar himmel och mörk måne – en perfekt natt för svaga stjärnor och Vintergatan.</string>
+    <string name="d_star_patchy_dark">Spridda moln, men mörk måne: spana efter glipor i molnen.</string>
+    <string name="d_star_clear_bright">Klar himmel, men den ljusa månen bleker ut svagare stjärnor. Fint för att titta på månen, däremot.</string>
+    <string name="d_star_mostly_clear_bright">Mestadels klar himmel, men den ljusa månen bleker ut svagare stjärnor. Fint för att titta på månen, däremot.</string>
+    <string name="d_star_patchy_bright">Spridda moln, och den ljusa månen bleker ut svagare stjärnor. Fint för att titta på månen, däremot.</string>
+    <string name="d_star_clear_partmoon">Klar himmel, med månen uppe en del av natten – sikta på när den har gått ner.</string>
+    <string name="d_star_mostly_clear_partmoon">Mestadels klar himmel, med månen uppe en del av natten – sikta på när den har gått ner.</string>
+    <string name="d_star_patchy_partmoon">Spridda moln, med månen uppe en del av natten – sikta på när den har gått ner.</string>
+    <string name="d_star_clear_some">Klar himmel med lite månljus; ljusstarka stjärnor och planeter syns ändå tydligt.</string>
+    <string name="d_star_mostly_clear_some">Mestadels klar himmel med lite månljus; ljusstarka stjärnor och planeter syns ändå tydligt.</string>
+    <string name="d_star_patchy_some">Spridda moln med lite månljus; ljusstarka stjärnor och planeter syns ändå tydligt.</string>
+
+    <!-- Sea: activity picker -->
+    <string name="d_sea_act_general">Allmänt</string>
+    <string name="d_sea_act_swimming">Simning</string>
+    <string name="d_sea_act_surfing">Surfing</string>
+    <string name="d_sea_act_sailing">Segling</string>
+
+    <!-- Sea state (Douglas scale from wave height): name and description -->
+    <string name="d_sea_state_calm">Lugnt</string>
+    <string name="d_sea_state_calm_text">Blankt, spegellikt vatten.</string>
+    <string name="d_sea_state_rippled">Krusigt</string>
+    <string name="d_sea_state_rippled_text">Små krusningar utan brytande vågtoppar.</string>
+    <string name="d_sea_state_slight">Lätt sjö</string>
+    <string name="d_sea_state_slight_text">Små vågor; enstaka vita gäss.</string>
+    <string name="d_sea_state_moderate">Måttlig sjö</string>
+    <string name="d_sea_state_moderate_text">Längre vågor med många vita gäss.</string>
+    <string name="d_sea_state_rough">Grov sjö</string>
+    <string name="d_sea_state_rough_text">Stora vågor, mycket skum och stänk.</string>
+    <string name="d_sea_state_very_rough">Mycket grov sjö</string>
+    <string name="d_sea_state_very_rough_text">Upptornad sjö med skumstrimmor.</string>
+    <string name="d_sea_state_high">Hög sjö</string>
+    <string name="d_sea_state_high_text">Höga vågor med tätt skum; farligt.</string>
+    <string name="d_sea_state_very_high">Mycket hög sjö</string>
+    <string name="d_sea_state_very_high_text">Mycket höga vågor med långa brytande vågkammar.</string>
+    <string name="d_sea_state_phenomenal">Extrem sjö</string>
+    <string name="d_sea_state_phenomenal_text">Exceptionell, extremt farlig sjö.</string>
+
+    <!-- Swell quality (surfing) -->
+    <string name="d_swell_short">Kort, krabb vindsjö</string>
+    <string name="d_swell_mixed">Blandad dyning av medelkvalitet</string>
+    <string name="d_swell_clean">Ren dyning</string>
+    <string name="d_swell_long">Långperiodisk dyning med riktig kraft</string>
+
+    <!-- Wave period explanation. %1$d = seconds between waves -->
+    <string name="d_period_short">Vågorna kommer med %1$d s mellanrum: korta och ojämna, skapade av lokal vind.</string>
+    <string name="d_period_mixed">Vågorna kommer med %1$d s mellanrum: en blandning av lokal krabb sjö och dyning från längre bort.</string>
+    <string name="d_period_long">Vågorna kommer med %1$d s mellanrum: de har färdats långt och bär mer energi än höjden antyder.</string>
+
+    <!-- Wetsuit advice by sea temperature -->
+    <string name="d_wetsuit_none">Ingen våtdräkt behövs.</string>
+    <string name="d_wetsuit_rash">Lycratröja eller en tunn topp på 0,5–2 mm.</string>
+    <string name="d_wetsuit_shorty">2 mm shorty eller springsuit.</string>
+    <string name="d_wetsuit_32">3/2 mm heldräkt.</string>
+    <string name="d_wetsuit_43">4/3 mm heldräkt; neoprenskor valfritt.</string>
+    <string name="d_wetsuit_54">5/4 mm dräkt med neoprenskor och handskar.</string>
+    <string name="d_wetsuit_65">5/4–6/5 mm dräkt med huva, neoprenskor och handskar.</string>
+
+    <!-- How sea water feels, by temperature (short label) -->
+    <string name="d_water_bath">Badkarsvarmt</string>
+    <string name="d_water_warm">Varmt</string>
+    <string name="d_water_pleasant">Behagligt</string>
+    <string name="d_water_fresh">Friskt</string>
+    <string name="d_water_cold">Kallt</string>
+    <string name="d_water_very_cold">Mycket kallt</string>
+
+    <!-- Ocean current strength: label and advice -->
+    <string name="d_current_weak">Svag</string>
+    <string name="d_current_weak_text">Knappt märkbar drift.</string>
+    <string name="d_current_moderate">Måttlig</string>
+    <string name="d_current_moderate_text">Du driver sakta; lätt att simma emot.</string>
+    <string name="d_current_strong">Stark</string>
+    <string name="d_current_strong_text">Varning för simmare: lika snabb som många kan simma. Håll dig nära land.</string>
+    <string name="d_current_very_strong">Mycket stark</string>
+    <string name="d_current_very_strong_text">Farlig för simmare: snabbare än de flesta kan simma.</string>
+
+    <!-- Sea guidance: general -->
+    <string name="d_seag_no_data">Inga vågdata för den här platsen.</string>
+    <string name="d_seag_calm">Lugnt vatten – ett bra tillfälle att vara på eller vid havet.</string>
+    <string name="d_seag_slight">Lätt sjö. Fungerar för de flesta aktiviteter; små båtar kan gunga lite.</string>
+    <string name="d_seag_moderate">Måttlig sjö. Räkna med stänk på stranden och en guppig tur i små båtar.</string>
+    <string name="d_seag_rough">Grov sjö. Håll gott avstånd till vågbrytare och vattenbrynet.</string>
+    <string name="d_seag_dangerous">Farlig sjö. Håll dig borta från utsatta kuster, pirer och klippkanter.</string>
+
+    <!-- Sea guidance: swimming -->
+    <string name="d_seag_swim_no_data">Inga vågdata.</string>
+    <string name="d_seag_swim_gentle">Lugnt vatten för simning.</string>
+    <string name="d_seag_swim_some">Lite vågor; håll dig där du bottnar.</string>
+    <string name="d_seag_swim_choppy">Krabb sjö. Bada bara vid stränder med livräddare.</string>
+    <string name="d_seag_swim_rough">För grovt för simning – kraftiga bränningar och sannolikt ripströmmar.</string>
+    <string name="d_seag_swim_cold">Kallt vatten: risk för köldchock, gå i långsamt och håll simturerna korta.</string>
+    <!-- Sentence about the water temperature feel -->
+    <string name="d_seag_water_bath">Vattnet är badkarsvarmt.</string>
+    <string name="d_seag_water_warm">Vattnet är varmt.</string>
+    <string name="d_seag_water_pleasant">Vattnet är behagligt.</string>
+    <string name="d_seag_water_fresh">Vattnet är friskt.</string>
+    <string name="d_seag_water_cold">Vattnet är kallt.</string>
+    <string name="d_seag_water_very_cold">Vattnet är mycket kallt.</string>
+
+    <!-- Sea guidance: surfing -->
+    <string name="d_seag_surf_no_data">Inga dyningsdata.</string>
+    <string name="d_seag_surf_flat">Platt. Inte mycket att surfa på.</string>
+    <string name="d_seag_surf_small_weak">Små och svaga vågor – bara för longboard och nybörjare.</string>
+    <string name="d_seag_surf_small_clean">Små men rena vågor. Bra för longboard och för att lära sig.</string>
+    <string name="d_seag_surf_good">Bra, kraftfull dyning för medelvana surfare.</string>
+    <string name="d_seag_surf_decent">Hyfsad storlek, men kort period och mindre ordnad.</string>
+    <string name="d_seag_surf_big">Stor dyning – endast för erfarna surfare.</string>
+    <string name="d_seag_surf_chop">Vindvågor ligger ovanpå dyningen, så räkna med stökiga vågor.</string>
+
+    <!-- Sea guidance: sailing -->
+    <string name="d_seag_sail_no_data">Inga vinddata.</string>
+    <string name="d_seag_sail_light">Mycket svag vind – långsam fart, kanske bara drift.</string>
+    <string name="d_seag_sail_good">Bra seglingsvind.</string>
+    <string name="d_seag_sail_fresh">Frisk till hård bris. Reva tidigt; för erfarna besättningar.</string>
+    <string name="d_seag_sail_strong">Hård vind – mindre båtar bör stanna i hamn.</string>
+    <string name="d_seag_sail_gusty">Byig vind: räkna med plötsliga vridningar.</string>
+
+    <!-- Sea detail disclaimer -->
+    <string name="d_sea_disclaimer">Endast modellvägledning, inte för navigering eller säkerhetsbeslut. Förhållandena på din strand kan skilja sig – kontrollera alltid lokala varningar, flaggor och livräddare.</string>
+
+    <!-- Forecast download error. %1$d = HTTP status code, %2$s = server message (technical, may be empty) -->
+    <string name="d_api_http_error">Servern svarade med HTTP %1$d %2$s</string>
+    <!-- Pollen types (plants) -->
+    <string name="d_pollen_alder">Al</string>
+    <string name="d_pollen_birch">Björk</string>
+    <string name="d_pollen_grass">Gräs</string>
+    <string name="d_pollen_mugwort">Gråbo</string>
+    <string name="d_pollen_olive">Olivträd</string>
+    <string name="d_pollen_ragweed">Ambrosia</string>
+
+    <!-- Family & friends: main-screen card and screen -->
+    <string name="d_fr_title">Familj och vänner</string>
+    <!-- Label for the user themself in the friends list/avatar -->
+    <string name="d_fr_you">Du</string>
+    <!-- The user's own row. %1$s = their place name -->
+    <string name="d_fr_you_at">Du · %1$s</string>
+    <string name="d_fr_card_empty">Se vädret där dina nära och kära bor och få deras varningar.</string>
+    <string name="d_fr_add_someone">Lägg till någon</string>
+    <string name="d_fr_similar">Liknande väder för alla</string>
+    <!-- %1$s = name(s) of who is warmest, %2$s = name(s) of who is coldest -->
+    <string name="d_fr_warmest_coldest">Varmast: %1$s · Kallast: %2$s</string>
+    <!-- Two first names joined, e.g. "Anna and Ben" -->
+    <string name="d_fr_two_names">%1$s och %2$s</string>
+    <!-- Compare picker -->
+    <string name="d_fr_cmp_temp">Temperatur</string>
+    <string name="d_fr_cmp_rain">Regnrisk</string>
+    <string name="d_fr_cmp_uv">UV-index</string>
+    <!-- Day picker -->
+    <string name="d_fr_now">Nu</string>
+    <string name="d_fr_today">Idag</string>
+    <string name="d_fr_tomorrow">Imorgon</string>
+    <!-- Button / action: add a person -->
+    <string name="d_fr_add">Lägg till</string>
+    <string name="d_fr_intro_title">Väder för familj och vänner</string>
+    <string name="d_fr_intro_compare">Jämför temperatur, regn och UV med dina nära och kära</string>
+    <string name="d_fr_intro_warnings">Få officiella vädervarningar för deras orter</string>
+    <string name="d_fr_intro_map">Se alla på väderkartan</string>
+    <string name="d_fr_privacy">Namn och foton kommer från kontakter du väljer och stannar på den här enheten. Inget laddas upp förutom koordinaterna för deras ort, som skickas till vädertjänsten.</string>
+    <string name="d_fr_see_on_map">Se alla på kartan</string>
+    <!-- Remove dialog. %1$s = person's name -->
+    <string name="d_fr_remove_title">Ta bort %1$s?</string>
+    <!-- %1$s = the person's place name -->
+    <string name="d_fr_remove_text">Personen visas inte längre under Familj och vänner och du får inga varningar för %1$s.</string>
+    <string name="d_fr_remove">Ta bort</string>
+    <string name="d_fr_cancel">Avbryt</string>
+    <!-- Warning chip. %1$s = severity colour (e.g. Yellow), %2$s = hazard in lower case (e.g. wind) -->
+    <string name="d_fr_warning">%1$s varning för %2$s</string>
+    <!-- Button: open the person's contact card -->
+    <string name="d_fr_contact">Kontakt</string>
+    <!-- Add dialog -->
+    <string name="d_fr_add_title">Lägg till familj eller vän</string>
+    <string name="d_fr_name">Namn</string>
+    <string name="d_fr_pick_contact">Välj en kontakt</string>
+    <string name="d_fr_where">Var bor personen?</string>
+</resources>

@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared settings words -->
+    <string name="s_back">Πίσω</string>
+    <string name="s_apply">Εφαρμογή</string>
+    <string name="s_cancel">Ακύρωση</string>
+    <!-- Accessibility label for the tick on the selected item -->
+    <string name="s_selected">Επιλεγμένο</string>
+    <string name="s_move_up">Μετακίνηση πάνω</string>
+    <string name="s_move_down">Μετακίνηση κάτω</string>
+    <!-- Accessibility label for the "open in browser" icon next to a data source -->
+    <string name="s_open_website">Άνοιγμα ιστότοπου</string>
+
+    <!-- Settings main screen -->
+    <string name="s_settings_title">Ρυθμίσεις</string>
+    <string name="s_group_look">Εμφάνιση &amp; αίσθηση</string>
+    <string name="s_appearance">Εμφάνιση</string>
+    <string name="s_appearance_sub">Χρώματα, θέμα, γραμματοσειρές και καιρικά εφέ</string>
+    <!-- Settings page title: arrangement of the forecast screen -->
+    <string name="s_layout">Διάταξη</string>
+    <string name="s_app_icon">Εικονίδιο εφαρμογής</string>
+    <string name="s_app_icon_sub">Σταθερό ή αλλάζει με τον καιρό</string>
+    <string name="s_widgets">Γραφικά στοιχεία</string>
+    <string name="s_widgets_sub">Προσθέστε γραφικά στοιχεία στην αρχική οθόνη</string>
+    <!-- Row that opens the system per-app language page -->
+    <string name="s_language">Γλώσσα</string>
+    <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
+    <string name="s_language_sub">%1$s · Ακολουθεί τη γλώσσα του τηλεφώνου σας</string>
+    <!-- Settings group header: weather-related settings -->
+    <string name="s_group_weather">Καιρός</string>
+    <string name="s_alerts">Προειδοποιήσεις &amp; ειδοποιήσεις</string>
+    <string name="s_alerts_sub">Προειδοποιήσεις, βροχή, ημερήσιες ενημερώσεις και άλλα</string>
+    <string name="s_friends">Οικογένεια &amp; φίλοι</string>
+    <string name="s_friends_sub">Ο καιρός εκεί που βρίσκονται οι δικοί σας</string>
+    <string name="s_units">Μονάδες</string>
+    <string name="s_units_sub">Μετρικό, αγγλοσαξονικό σύστημα και ρολόι</string>
+    <string name="s_data">Δεδομένα &amp; ακρίβεια</string>
+    <string name="s_data_sub">Μοντέλο πρόγνωσης, τοπική διόρθωση και πηγές</string>
+    <string name="s_activity">Η δραστηριότητά σας</string>
+    <string name="s_activity_sub">Σερί, ρεκόρ και καιρικά φαινόμενα που έχετε δει</string>
+    <string name="s_group_updates">Ενημερώσεις</string>
+    <string name="s_auto_update">Αυτόματος έλεγχος για ενημερώσεις</string>
+    <string name="s_auto_update_sub">Αναζητά νέες εκδόσεις στο GitHub κατά την εκκίνηση της εφαρμογής</string>
+    <!-- %1$d = download progress in percent -->
+    <string name="s_update_downloading">Λήψη… %1$d%%</string>
+    <string name="s_update_checking">Έλεγχος…</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_installed">Εγκατεστημένη έκδοση %1$s</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_install">Εγκατάσταση έκδοσης %1$s</string>
+    <string name="s_update_check">Έλεγχος για ενημερώσεις</string>
+    <string name="s_group_about">Σχετικά</string>
+    <string name="s_about_open_data">Ανοιχτά δεδομένα, χωρίς παρακολούθηση</string>
+    <string name="s_about_open_data_body">Χωρίς λογαριασμούς, διαφημίσεις, αναλυτικά στοιχεία ή Υπηρεσίες Google Play. Προγνώσεις από Open-Meteo.com (CC BY 4.0) με δεδομένα εθνικών μετεωρολογικών υπηρεσιών· προειδοποιήσεις από NWS, ECCC, DWD και MeteoAlarm· ραντάρ από RainViewer· χάρτες © συντελεστές του OpenStreetMap © CARTO. Δείτε όλες τις πηγές στην ενότητα Δεδομένα &amp; ακρίβεια.</string>
+    <!-- %1$s = app version number -->
+    <string name="s_about_version">Έκδοση %1$s · Material 3 Expressive</string>
+    <string name="s_source_code">Πηγαίος κώδικας</string>
+    <string name="s_report_bug">Αναφορά σφάλματος</string>
+    <string name="s_report_bug_sub">Ανοίγει νέο ζήτημα στο GitHub</string>
+
+    <!-- Settings > Widgets: list of home screen widgets with a short description each -->
+    <string name="s_widgets_tap_to_add">Πατήστε για προσθήκη στην αρχική οθόνη</string>
+    <string name="s_widgets_add_from_picker">Προσθέστε το από τη λίστα γραφικών στοιχείων της αρχικής οθόνης</string>
+    <string name="s_widgets_location">Τοποθεσία</string>
+    <string name="s_widgets_follow_location">Ακολούθηση της τοποθεσίας σας</string>
+    <string name="s_widgets_follow_location_desc">Τα γραφικά στοιχεία που χρησιμοποιούν την τοποθεσία σας ενημερώνονται ενώ η εφαρμογή είναι κλειστή. Απαιτείται πρόσβαση στην τοποθεσία «Να επιτρέπεται πάντα».</string>
+    <string name="s_widgets_hint">Πατήστε παρατεταμένα ένα γραφικό στοιχείο και σύρετε τις λαβές του για να αλλάξετε το μέγεθός του. Πατήστε το όνομα της τοποθεσίας στο γραφικό στοιχείο για να μεταβείτε στην επόμενη αποθηκευμένη τοποθεσία.</string>
+    <!-- Widget name: current conditions -->
+    <string name="s_widget_now">Τώρα</string>
+    <string name="s_widget_now_desc">Τρέχουσες συνθήκες, από μια λεπτή κάψουλα έως έναν πλήρη πίνακα</string>
+    <string name="s_widget_hourly">Ωριαία</string>
+    <string name="s_widget_hourly_desc">Οι επόμενες 48 ώρες, σε σελίδες</string>
+    <string name="s_widget_daily">Πρόγνωση 16 ημερών</string>
+    <string name="s_widget_daily_desc">Ημερήσια λίστα με κύλιση και μπάρες εύρους</string>
+    <string name="s_widget_hub">Κέντρο πρόγνωσης</string>
+    <string name="s_widget_hub_desc">Καρτέλες ωριαίας, ημερήσιας πρόγνωσης και λεπτομερειών</string>
+    <string name="s_widget_clock">Ρολόι &amp; καιρός</string>
+    <string name="s_widget_clock_desc">Μεγάλο ρολόι και ημερομηνία δίπλα στον καιρό</string>
+    <string name="s_widget_details">Λεπτομέρειες</string>
+    <string name="s_widget_details_desc">Αισθητή, άνεμος, υγρασία, UV, αέρας και άλλα</string>
+    <string name="s_widget_rain">Βροχή</string>
+    <string name="s_widget_rain_desc">Άμεση πρόγνωση και γράφημα πιθανότητας βροχής</string>
+    <string name="s_widget_sunmoon">Ήλιος &amp; σελήνη</string>
+    <string name="s_widget_sunmoon_desc">Θέση του ήλιου και φάση της σελήνης</string>
+    <string name="s_widget_air">Ποιότητα αέρα</string>
+    <string name="s_widget_air_desc">Μεγάλος AQI, επίπεδο, σωματίδια και γύρη</string>
+    <string name="s_widget_shape">Σχήμα καιρού</string>
+    <string name="s_widget_shape_desc">Η θερμοκρασία σε ένα εκφραστικό σχήμα της επιλογής σας</string>
+    <string name="s_widget_stack">Στοίβα πρόγνωσης</string>
+    <string name="s_widget_stack_desc">Τώρα, ώρες και ημέρες σε στοιβαγμένα πλαίσια</string>
+    <string name="s_widget_tile">Πλακίδιο δεδομένων</string>
+    <string name="s_widget_tile_desc">Ένας δείκτης σε μεγάλο μέγεθος: άνεμος, UV, αέρας, ήλιος, σελήνη και άλλα</string>
+
+    <!-- Settings > Layout -->
+    <!-- Hourly forecast style option: a temperature graph -->
+    <string name="s_layout_hourly_graph">Γράφημα</string>
+    <string name="s_layout_hourly_compact">Συμπαγές</string>
+    <string name="s_layout_hourly_cards">Κάρτες</string>
+    <!-- Number of days shown in the daily forecast -->
+    <plurals name="s_layout_days">
+        <item quantity="one">%1$d ημέρα</item>
+        <item quantity="other">%1$d ημέρες</item>
+    </plurals>
+    <!-- "Wet bulb" temperature: a heat-stress measure combining heat and humidity -->
+    <string name="s_wetbulb_group">Υγρός βολβός</string>
+    <string name="s_wetbulb_show">Εμφάνιση θερμοκρασίας υγρού βολβού</string>
+    <string name="s_wetbulb_show_sub">Δίπλα στην «αισθητή»: πόσο καλά σας δροσίζει ο ιδρώτας σε αυτή τη ζέστη και υγρασία</string>
+    <string name="s_wetbulb_warn">Προειδοποίηση όταν γίνεται επικίνδυνη</string>
+    <string name="s_wetbulb_warn_sub">Ειδοποίηση μόλις η πρόγνωση δείξει ότι ο υγρός βολβός θα φτάσει σε επικίνδυνο επίπεδο</string>
+    <string name="s_layout_group_screen">Οθόνη καιρού</string>
+    <string name="s_layout_reset_order">Επαναφορά σειράς</string>
+
+    <!-- Settings > Units -->
+    <string name="s_units_temperature">Θερμοκρασία</string>
+    <string name="s_units_wind">Ταχύτητα ανέμου</string>
+    <string name="s_units_precip">Βροχόπτωση</string>
+    <string name="s_units_pressure">Πίεση</string>
+    <string name="s_units_distance">Απόσταση</string>
+    <string name="s_units_24h">24ωρη μορφή</string>
+    <string name="s_units_presets">Γρήγορες προεπιλογές</string>
+    <string name="s_units_preset_metric">Μετρικό</string>
+    <string name="s_units_preset_imperial">Αγγλοσαξονικό</string>
+    <!-- Unit preset as used in the United Kingdom (°C, mph, miles) -->
+    <string name="s_units_preset_uk">ΗΒ</string>
+
+    <!-- Settings > Appearance -->
+    <string name="s_ap_group_theme">Θέμα</string>
+    <string name="s_ap_theme">Θέμα</string>
+    <!-- Theme mode: follow the system light/dark setting -->
+    <string name="s_ap_theme_system">Σύστημα</string>
+    <!-- Theme mode: light (not dark) colours -->
+    <string name="s_ap_theme_light">Φωτεινό</string>
+    <!-- Theme mode: dark colours -->
+    <string name="s_ap_theme_dark">Σκούρο</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_dark_only">Το %1$s είναι μόνο σκούρο</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_light_only">Το %1$s είναι μόνο φωτεινό</string>
+    <string name="s_ap_oled">Μαύρο OLED</string>
+    <string name="s_ap_oled_sub">Απόλυτα μαύρο φόντο στο σκούρο θέμα, εξοικονομεί μπαταρία σε οθόνες OLED</string>
+    <string name="s_ap_group_colour">Χρώμα</string>
+    <string name="s_ap_colour_source">Πηγή χρώματος</string>
+    <!-- Colour source option: colours follow the current weather -->
+    <string name="s_ap_source_weather">Καιρός</string>
+    <!-- Colour source option: Material You colours from the wallpaper -->
+    <string name="s_ap_source_wallpaper">Ταπετσαρία</string>
+    <!-- Colour source option: a colour the user picks -->
+    <string name="s_ap_source_custom">Προσαρμογή</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_source_overridden">Παρακάμπτεται από το μυστικό θέμα %1$s</string>
+    <string name="s_ap_source_weather_sub">Αλλάζει με τον ουρανό: χρυσός ήλιος, γκρίζα σύννεφα, βαθυγάλανες νύχτες</string>
+    <string name="s_ap_source_wallpaper_sub">Material You: χρώματα από την ταπετσαρία σας</string>
+    <string name="s_ap_source_custom_sub">Το δικό σας χρώμα, παρακάτω</string>
+    <string name="s_ap_custom_colour_action">Προσαρμοσμένο χρώμα…</string>
+    <string name="s_ap_palette">Στιλ παλέτας</string>
+    <string name="s_ap_palette_balanced">Ισορροπημένο</string>
+    <string name="s_ap_palette_vibrant">Ζωντανό</string>
+    <string name="s_ap_palette_expressive">Εκφραστικό</string>
+    <string name="s_ap_palette_sub">Πόσο πολύχρωμα είναι τα θέματα καιρού και τα προσαρμοσμένα θέματα</string>
+    <string name="s_ap_group_secret">Μυστικά θέματα</string>
+    <!-- %1$d = themes found, %2$d = total number of secret themes -->
+    <string name="s_ap_secret_found">Βρέθηκαν %1$d από %2$d</string>
+    <string name="s_ap_secret_hint">Υπάρχουν κι άλλα κρυμμένα. Δοκιμάστε να πληκτρολογήσετε περίεργες λέξεις στην αναζήτηση πόλης.</string>
+    <!-- The normal (non-secret) theme -->
+    <string name="s_ap_secret_default">Προεπιλογή</string>
+    <string name="s_ap_group_text">Κείμενο</string>
+    <string name="s_ap_font_style">Στιλ γραμματοσειράς</string>
+    <!-- Font style option: the standard font -->
+    <string name="s_ap_font_default">Προεπιλογή</string>
+    <!-- Font style option: wide and heavy letters -->
+    <string name="s_ap_font_chunky">Χοντρή</string>
+    <!-- Font style option: narrow, tall letters -->
+    <string name="s_ap_font_tall">Ψηλή</string>
+    <string name="s_ap_font_replaced">Αντικαταστάθηκε από τη γραμματοσειρά ανάγνωσης</string>
+    <!-- Letter corner style -->
+    <string name="s_ap_edges">Άκρες</string>
+    <string name="s_ap_edges_sharp">Αιχμηρές</string>
+    <string name="s_ap_edges_rounded">Στρογγυλεμένες</string>
+    <string name="s_ap_reading_font">Γραμματοσειρά ανάγνωσης</string>
+    <!-- Reading font option: no special reading font -->
+    <string name="s_ap_reading_none">Καμία</string>
+    <!-- Reading font option: short for the OpenDyslexic font -->
+    <string name="s_ap_reading_dyslexic">Δυσλεξία</string>
+    <string name="s_ap_reading_sub">Οι Lexend και OpenDyslexic έχουν σχεδιαστεί για ευκολότερη ανάγνωση</string>
+    <string name="s_ap_hero">Φόντο κύριας κάρτας</string>
+    <string name="s_ap_hero_sub">Χρωματιστή κάρτα πίσω από τις τρέχουσες συνθήκες</string>
+    <string name="s_ap_card_style">Στιλ καρτών</string>
+    <string name="s_ap_card_filled">Γεμάτο</string>
+    <string name="s_ap_card_outlined">Με περίγραμμα</string>
+    <!-- Card style option: no card background -->
+    <string name="s_ap_card_none">Κανένα</string>
+    <string name="s_ap_icons">Εικονίδια καιρού</string>
+    <string name="s_ap_icons_mono">Ασπρόμαυρα</string>
+    <!-- Weather icon option: coloured icons -->
+    <string name="s_ap_icons_colour">Έγχρωμα</string>
+    <string name="s_ap_group_effects">Καιρικά εφέ</string>
+    <string name="s_ap_animations">Κινούμενα εφέ</string>
+    <string name="s_ap_animations_sub">Ζωντανή βροχή, χιόνι, ομίχλη, αστέρια και κεραυνοί πίσω από την πρόγνωση</string>
+    <string name="s_ap_battery_saver">Παύση στην εξοικονόμηση μπαταρίας</string>
+    <string name="s_ap_battery_saver_sub">Εμφάνιση στατικού ουρανού όταν είναι ενεργή η εξοικονόμηση μπαταρίας</string>
+    <string name="s_ap_haptics">Απτική ανάδραση</string>
+    <string name="s_ap_haptics_sub">Νιώστε το μπουμπουνητό και το τάπα-τάπα της βροχής</string>
+    <!-- Live preview chip, %1$s = sample temperature like "21°" -->
+    <string name="s_ap_preview_feels">Αισθητή %1$s</string>
+    <string name="s_ap_weather_map">Χάρτης καιρού θέματος</string>
+    <string name="s_ap_weather_map_sub">Πατήστε έναν ουρανό για προεπισκόπηση παραπάνω</string>
+    <string name="s_ap_presets">Προκαθορισμένα χρώματα</string>
+    <!-- Font sample: example weather condition -->
+    <string name="s_ap_sample_condition">Λίγα σύννεφα</string>
+    <!-- Font sample: %1$s = sample temperature like "21°" -->
+    <string name="s_ap_sample_detail">Αισθητή %1$s · Ελαφρύ αεράκι</string>
+    <!-- Custom colour dialog -->
+    <string name="s_ap_custom_colour">Προσαρμοσμένο χρώμα</string>
+    <!-- Preview chip: sunny weather -->
+    <string name="s_ap_sample_sunny">Ηλιοφάνεια</string>
+    <string name="s_ap_sample_wind">Άνεμος</string>
+    <string name="s_ap_hue">Απόχρωση</string>
+    <string name="s_ap_saturation">Κορεσμός</string>
+    <string name="s_ap_brightness">Φωτεινότητα</string>
+    <!-- Hexadecimal colour code field -->
+    <string name="s_ap_hex">Hex</string>
+
+    <!-- Sky looks used for theme previews (Appearance > Theme weather map) -->
+    <string name="s_sky_clear_day">Ηλιοφάνεια</string>
+    <string name="s_sky_clear_night">Καθαρή νύχτα</string>
+    <string name="s_sky_partly_day">Λίγα σύννεφα</string>
+    <string name="s_sky_partly_night">Νύχτα με σύννεφα</string>
+    <string name="s_sky_cloudy_day">Συννεφιά</string>
+    <string name="s_sky_cloudy_night">Συννεφιασμένη νύχτα</string>
+    <string name="s_sky_fog_day">Ομίχλη</string>
+    <string name="s_sky_fog_night">Νυχτερινή ομίχλη</string>
+    <string name="s_sky_drizzle_day">Ψιχάλα</string>
+    <string name="s_sky_drizzle_night">Νυχτερινή ψιχάλα</string>
+    <string name="s_sky_rain_day">Βροχή</string>
+    <string name="s_sky_rain_night">Νυχτερινή βροχή</string>
+    <string name="s_sky_freezing_day">Παγωμένη βροχή</string>
+    <string name="s_sky_freezing_night">Νυχτερινός πάγος</string>
+    <string name="s_sky_snow_day">Χιόνι</string>
+    <string name="s_sky_snow_night">Νυχτερινό χιόνι</string>
+    <string name="s_sky_thunder_day">Καταιγίδα</string>
+    <string name="s_sky_thunder_night">Νυχτερινή καταιγίδα</string>
+
+    <!-- Secret themes: hidden colour themes. Names and descriptions only; the unlock words are not translated. -->
+    <string name="s_secret_terminal">Τερματικό</string>
+    <string name="s_secret_terminal_blurb">Πράσινος φωσφόρος σε απόλυτο μαύρο. Για τον root χρήστη μέσα σας.</string>
+    <string name="s_secret_ember">Θράκα</string>
+    <string name="s_secret_ember_blurb">Ματ μαύρο και ένα μοναδικό πυρωμένο κάρβουνο σε κόκκινο.</string>
+    <string name="s_secret_glacier">Παγετώνας</string>
+    <string name="s_secret_glacier_blurb">Γαλάζιος πάγος, λευκό φως και πολύ κρύος αέρας.</string>
+    <string name="s_secret_sakura">Σακούρα</string>
+    <string name="s_secret_sakura_blurb">Ροζ ανθισμένης κερασιάς με φρέσκα ανοιξιάτικα φύλλα.</string>
+    <string name="s_secret_neon_dusk">Νέον σούρουπο</string>
+    <string name="s_secret_neon_dusk_blurb">Έντονο ροζ και ηλεκτρίκ κυανό πάνω από μια μεσονύχτια πόλη.</string>
+    <string name="s_secret_brass">Ορείχαλκος</string>
+    <string name="s_secret_brass_blurb">Γυαλισμένος ορείχαλκος, πράσινη πατίνα και φως γκαζιού.</string>
+    <string name="s_secret_moss">Βρύα</string>
+    <string name="s_secret_moss_blurb">Πράσινα του δάσους και χρυσό του αργού απογεύματος.</string>
+    <string name="s_secret_paper">Χαρτί</string>
+    <string name="s_secret_paper_blurb">Μελάνι σε χαρτί. Χωρίς χρώμα, χωρίς περισπασμούς.</string>
+    <string name="s_secret_lagoon">Λιμνοθάλασσα</string>
+    <string name="s_secret_lagoon_blurb">Τιρκουάζ ρηχά νερά και κοραλλιογενείς ύφαλοι.</string>
+
+    <!-- Settings > App icon -->
+    <!-- Icon mode that changes with the current weather -->
+    <string name="s_icon_dynamic">Δυναμικό</string>
+    <string name="s_icon_dynamic_sub">Αλλάζει με τον καιρό</string>
+    <!-- Group of weather-themed app icons -->
+    <string name="s_icon_group_weather">Καιρός</string>
+    <!-- Group of the classic app icons -->
+    <string name="s_icon_group_classic">Κλασικά</string>
+    <string name="s_icon_hint">Το εικονίδιο ενημερώνεται όταν βγείτε από την εφαρμογή· σε κάποιες εφαρμογές εκκίνησης χρειάζεται λίγος χρόνος.</string>
+    <string name="s_icon_hero_dynamic">Δυναμικό · ταιριάζει με τον καιρό αυτή τη στιγμή</string>
+    <string name="s_icon_hero_fixed">Σταθερό εικονίδιο</string>
+    <!-- Accessibility label: badge marking the icon the dynamic mode shows right now -->
+    <string name="s_icon_now_cd">Τώρα</string>
+
+    <!-- Settings > Data & accuracy -->
+    <string name="s_data_title">Δεδομένα</string>
+    <string name="s_data_intro">Από πού προέρχεται η πρόγνωσή σας</string>
+    <string name="s_data_intro_body">Το Expressive Weather χρησιμοποιεί δωρεάν, ανοιχτά δεδομένα από εθνικές μετεωρολογικές υπηρεσίες. Χωρίς λογαριασμό, χωρίς κλειδί API, χωρίς παρακολούθηση: στις παρακάτω υπηρεσίες στέλνεται μόνο η τοποθεσία που βλέπετε.</string>
+    <string name="s_data_group_model">Μοντέλο πρόγνωσης</string>
+    <string name="s_data_about_models">Σχετικά με τα μοντέλα</string>
+    <string name="s_data_about_models_body">Η Αυτόματη επιλογή διαλέγει το πιο λεπτομερές μοντέλο για την περιοχή σας — για παράδειγμα ICON-D2 στη Γερμανία, AROME στη Γαλλία, HRRR στις ΗΠΑ ή Harmonie στην Ολλανδία — και το συνδυάζει με ECMWF και GFS για τις επόμενες ημέρες. Η χειροκίνητη επιλογή μοντέλου είναι ιδανική για συγκρίσεις· όταν δεν έχει δεδομένα για κάτι (UV, ορατότητα, πιθανότητα βροχής ή μεταγενέστερες ημέρες), η Αυτόματη πρόγνωση καλύπτει το κενό.</string>
+    <string name="s_data_group_accuracy">Ακρίβεια</string>
+    <string name="s_data_local_correction">Τοπική διόρθωση</string>
+    <!-- %1$d = search radius in km -->
+    <string name="s_data_local_correction_sub">Συγκρίνει την πρόγνωση με τον πλησιέστερο μετεωρολογικό σταθμό αεροδρομίου (METAR, σε ακτίνα %1$d km) και προσαρμόζει τις επόμενες 6 ώρες προς ό,τι μετριέται πραγματικά. Απόρρητο: στο aviationweather.gov της NOAA στέλνεται μόνο μια κατά προσέγγιση περιοχή γύρω σας (ένα πλαίσιο ~70 km, στρογγυλεμένο) — ποτέ η ακριβής τοποθεσία σας.</string>
+    <string name="s_data_show_source">Εμφάνιση πηγής δεδομένων</string>
+    <string name="s_data_show_source_sub">Εμφανίζει στο κάτω μέρος της πρόγνωσης ποιο μοντέλο και ποιος σταθμός χρησιμοποιήθηκαν.</string>
+    <string name="s_data_group_sources">Πηγές δεδομένων</string>
+    <!-- Data sources list: what each provider is used for, and its licence -->
+    <string name="s_src_openmeteo_use">Προγνώσεις, ποιότητα αέρα (Copernicus CAMS), θάλασσα και αναζήτηση τοποθεσιών</string>
+    <string name="s_src_national">Εθνικές μετεωρολογικές υπηρεσίες</string>
+    <string name="s_src_national_use">Μοντέλα που χρησιμοποιεί η Αυτόματη επιλογή: DWD, NOAA, ECMWF, Météo-France, Met Office, KNMI, DMI, MET Norway, MeteoSwiss, ECCC, JMA και άλλα</string>
+    <string name="s_src_national_licence">Ανοιχτά δεδομένα, κυρίως CC BY 4.0</string>
+    <!-- %1$s = forecast model name -->
+    <string name="s_src_model_use">Μοντέλο πρόγνωσης: %1$s</string>
+    <string name="s_src_cams_use">Μοντέλο ποιότητας αέρα και γύρης (μέσω Open-Meteo)</string>
+    <string name="s_src_cams_licence">Άδεια Copernicus</string>
+    <string name="s_src_marine_use">Κύματα, αποθαλασσία, θερμοκρασία θάλασσας, ρεύματα και παλίρροιες</string>
+    <string name="s_src_awc_use">Ζωντανές παρατηρήσεις αεροδρομίων (METAR) για την τοπική διόρθωση</string>
+    <string name="s_src_public_domain">Δημόσιος τομέας</string>
+    <string name="s_src_nominatim_use">Ονόματα για την τρέχουσα τοποθεσία σας</string>
+    <string name="s_src_nominatim_licence">ODbL, © συντελεστές του OpenStreetMap</string>
+    <string name="s_src_rainviewer_use">Εικόνες ραντάρ βροχής</string>
+    <string name="s_src_rainviewer_licence">Δωρεάν API, με αναφορά</string>
+    <string name="s_src_carto_use">Πλακίδια χάρτη κάτω από το ραντάρ</string>
+    <string name="s_src_carto_licence">© CARTO, © συντελεστές του OpenStreetMap</string>
+    <string name="s_src_nhc_use">Τροχιές τροπικών καταιγίδων και τυφώνων</string>
+    <string name="s_src_nws_use">Προειδοποιήσεις καιρού στις Ηνωμένες Πολιτείες</string>
+    <string name="s_src_meteoalarm_use">Προειδοποιήσεις καιρού σε όλη την Ευρώπη</string>
+    <string name="s_src_dwd_use">Προειδοποιήσεις καιρού στη Γερμανία</string>
+    <string name="s_src_dwd_licence">Ανοιχτά δεδομένα DWD, CC BY 4.0</string>
+    <string name="s_src_eccc_use">Προειδοποιήσεις καιρού στον Καναδά</string>
+    <string name="s_src_eccc_licence">Άδεια ανοιχτών δεδομένων ECCC</string>
+    <string name="s_src_github_use">Ενημερώσεις εφαρμογής</string>
+    <string name="s_src_github_licence">Όροι του GitHub</string>
+
+    <!-- Settings > Your activity (usage stats) -->
+    <string name="s_stats_streak">Τρέχον σερί</string>
+    <string name="s_stats_best_streak">Καλύτερο σερί</string>
+    <!-- Unit shown under a streak number (the number itself is shown separately above) -->
+    <plurals name="s_stats_days_unit">
+        <item quantity="one">ημέρα</item>
+        <item quantity="other">ημέρες</item>
+    </plurals>
+    <string name="s_stats_hottest">Πιο ζεστή που είδατε</string>
+    <string name="s_stats_coldest">Πιο κρύα που είδατε</string>
+    <string name="s_stats_days_checked_in">Ημέρες επίσκεψης</string>
+    <!-- %1$s = date, e.g. "3 Mar 2026" -->
+    <string name="s_stats_since">από %1$s</string>
+    <string name="s_stats_places">Τοποθεσίες που εξερευνήσατε</string>
+    <!-- %1$d = conditions seen, %2$d = total number of conditions -->
+    <string name="s_stats_conditions">Καιρικά φαινόμενα που είδατε · %1$d από %2$d</string>
+    <string name="s_stats_privacy">Αποθηκεύονται μόνο σε αυτή τη συσκευή. Τίποτα από εδώ δεν ανεβαίνει πουθενά.</string>
+    <!-- Weather conditions collected in "Your activity" -->
+    <string name="s_stats_sky_clear">Αίθριος</string>
+    <string name="s_stats_sky_partly">Λίγα σύννεφα</string>
+    <string name="s_stats_sky_cloudy">Συννεφιά</string>
+    <string name="s_stats_sky_fog">Ομίχλη</string>
+    <string name="s_stats_sky_drizzle">Ψιχάλα</string>
+    <string name="s_stats_sky_rain">Βροχή</string>
+    <string name="s_stats_sky_freezing">Παγετός</string>
+    <string name="s_stats_sky_snow">Χιόνι</string>
+    <string name="s_stats_sky_thunder">Καταιγίδα</string>
+
+    <!-- Places screen (search and saved places) -->
+    <string name="s_loc_search_hint">Αναζήτηση πόλεων και τοποθεσιών</string>
+    <!-- Accessibility label: clear the search field -->
+    <string name="s_loc_clear">Διαγραφή</string>
+    <!-- %1$s = what the user typed -->
+    <string name="s_loc_no_results">Δεν βρέθηκαν τοποθεσίες για «%1$s»</string>
+    <string name="s_loc_your_location">Η τοποθεσία σας</string>
+    <string name="s_loc_current">Τρέχουσα τοποθεσία</string>
+    <string name="s_loc_current_sub">Χρήση GPS / τοποθεσίας δικτύου</string>
+    <string name="s_loc_saved">Αποθηκευμένες τοποθεσίες</string>
+    <string name="s_loc_empty">Κάντε αναζήτηση παραπάνω για να προσθέσετε τοποθεσίες.</string>
+    <!-- Accessibility label, %1$s = place name -->
+    <string name="s_loc_remove">Κατάργηση %1$s</string>
+
+    <!-- App update dialog -->
+    <string name="s_upd_title">Διαθέσιμη ενημέρωση</string>
+    <!-- %1$s = new version, %2$s = installed version -->
+    <string name="s_upd_body">Κυκλοφόρησε η έκδοση %1$s (έχετε την %2$s).</string>
+    <!-- Button while downloading, %1$d = percent -->
+    <string name="s_upd_downloading">Λήψη %1$d%%</string>
+    <!-- Button: install the update -->
+    <string name="s_upd_update">Ενημέρωση</string>
+    <string name="s_upd_later">Αργότερα</string>
+
+    <!-- Drop Dash: hidden mini game (you steer a raindrop) -->
+    <string name="s_game_exit">Έξοδος</string>
+    <!-- %1$d = current score, %2$d = best score -->
+    <string name="s_game_score_best">%1$d   ·   Ρεκόρ %2$d</string>
+    <!-- Shown when the raindrop is lost (game over) -->
+    <string name="s_game_over">Εξατμίστηκε!</string>
+    <string name="s_game_title">Drop Dash</string>
+    <!-- %1$d = final score -->
+    <string name="s_game_score">Σκορ %1$d</string>
+    <!-- %1$d = final score, which is a new personal best -->
+    <string name="s_game_score_new_best">Σκορ %1$d · νέο ρεκόρ!</string>
+    <string name="s_game_intro">Σύρετε για να κατευθύνετε τη σταγόνα σας.\nΜαζέψτε σταγονίδια, αποφύγετε τις ηλιακές εκλάμψεις και τους κεραυνούς.</string>
+    <string name="s_game_play_again">Παίξτε ξανά</string>
+    <string name="s_game_start">Έναρξη</string>
+</resources>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Shared words (used across the whole app) ===== -->
+    <!-- Day label in forecast lists for the current day -->
+    <string name="m_today">Bugün</string>
+    <!-- Day label in forecast lists for the next day -->
+    <string name="m_tomorrow">Yarın</string>
+    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
+    <string name="m_duration_hm">%1$d sa %2$d dk</string>
+    <!-- Label for the current hour in hourly forecasts -->
+    <string name="m_now">Şimdi</string>
+    <string name="m_sunrise">Gün doğumu</string>
+    <string name="m_sunset">Gün batımı</string>
+    <!-- Accessibility label of the back arrow in screen headers -->
+    <string name="m_back">Geri</string>
+
+    <!-- ===== Bottom navigation ===== -->
+    <string name="m_nav_weather">Hava</string>
+    <!-- Bottom navigation: the weather map tab -->
+    <string name="m_nav_map">Harita</string>
+    <string name="m_nav_alerts">Uyarılar</string>
+    <!-- Shown on the map tab when no location has been chosen yet -->
+    <string name="m_choose_place_first">Önce bir yer seçin</string>
+
+    <!-- ===== Main screen: top bar ===== -->
+    <string name="m_current_location">Mevcut konum</string>
+    <string name="m_choose_place">Bir yer seçin</string>
+    <!-- Accessibility label of the settings button -->
+    <string name="m_settings">Ayarlar</string>
+
+    <!-- ===== Main screen: hero (current conditions) ===== -->
+    <!-- %1$s = apparent temperature, e.g. "Feels 12°" -->
+    <string name="m_hero_feels">Hissedilen %1$s</string>
+    <!-- %1$s = wet-bulb temperature -->
+    <string name="m_hero_wet_bulb">Yaş termometre %1$s</string>
+
+    <!-- ===== Main screen: highlight strip (labels under the round number shapes) ===== -->
+    <!-- %1$s = wind unit (km/h, mph…), %2$s = compass direction, e.g. "km/h NW" -->
+    <string name="m_hl_wind">%1$s %2$s</string>
+    <string name="m_hl_humidity">Nem</string>
+    <!-- Highest chance of rain within the next 12 hours -->
+    <string name="m_hl_rain_12h">Yağmur 12 sa</string>
+    <!-- %1$s = UV level in lower case, e.g. "UV moderate" -->
+    <string name="m_hl_uv">UV %1$s</string>
+    <string name="m_hl_air">Hava kalitesi</string>
+    <!-- %1$s = distance unit (km or mi), e.g. "km visibility" -->
+    <string name="m_hl_visibility">%1$s görüş</string>
+
+    <!-- ===== Main screen: one-paragraph forecast summary ===== -->
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">%1$s civarında yağmur bekleniyor.</string>
+    <string name="m_summary_snow_likely">%1$s civarında kar bekleniyor.</string>
+    <string name="m_summary_thunder_likely">%1$s civarında gök gürültülü sağanak bekleniyor.</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">Bugün: %1$s, en yüksek %2$s.</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">Yarın daha sıcak olacak (%1$s).</string>
+    <string name="m_summary_cooler">Yarın daha serin olacak (%1$s).</string>
+    <string name="m_summary_similar">Yarın sıcaklıklar benzer.</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">%1$s hıza varan kuvvetli hamleler.</string>
+
+    <!-- ===== Main screen: stale data banner and footer ===== -->
+    <!-- %1$s = error message (no trailing period), %2$s = time the data was fetched -->
+    <string name="m_error_showing_cached">%1$s. %2$s tarihli veriler gösteriliyor.</string>
+    <string name="m_updated_just_now">Az önce güncellendi</string>
+    <!-- %1$s = time of the last update -->
+    <string name="m_updated_at">Güncellendi: %1$s</string>
+    <string name="m_footer_credits">Hava durumu verileri Open-Meteo.com (CC BY 4.0) · Hava kalitesi: Copernicus CAMS · Yerler © OpenStreetMap katkıda bulunanlar</string>
+    <!-- %1$d = elevation in metres, %2$s = time-zone ID such as Europe/Berlin -->
+    <string name="m_footer_elevation">Rakım %1$d m · %2$s</string>
+
+    <!-- ===== Main screen: loading / welcome / permission / error states ===== -->
+    <string name="m_loading">Tahmin alınıyor…</string>
+    <string name="m_no_data_yet">Henüz veri yok</string>
+    <string name="m_welcome_title">Merhaba, hava durumu</string>
+    <string name="m_welcome_body">Açık verilerden ayrıntılı tahminler. Konumunuzu kullanın veya dünyanın herhangi bir yerini arayın.</string>
+    <string name="m_use_my_location">Konumumu kullan</string>
+    <string name="m_search_place">Bir yer ara</string>
+    <string name="m_permission_title">Konum erişimi</string>
+    <string name="m_permission_body">Bulunduğunuz yerin tahminini almak için konum izni verin. Yaklaşık konum yeterlidir.</string>
+    <string name="m_allow_location">Konuma izin ver</string>
+    <string name="m_open_app_settings">Uygulama ayarlarını aç</string>
+    <string name="m_search_instead">Bunun yerine ara</string>
+    <string name="m_error_title">Hava durumu yüklenemedi</string>
+    <string name="m_try_again">Tekrar dene</string>
+    <string name="m_choose_another_place">Başka bir yer seç</string>
+
+    <!-- ===== Error / status messages ===== -->
+    <string name="m_err_no_internet">İnternet bağlantısı yok</string>
+    <string name="m_err_timeout">Hava durumu hizmeti zaman aşımına uğradı</string>
+    <string name="m_err_generic">Bir sorun oluştu</string>
+    <string name="m_err_location_off">Konum kapalı. Açın veya bir şehir arayın.</string>
+    <string name="m_err_location_failed">Konumunuz alınamadı. Tekrar deneyin veya bir şehir arayın.</string>
+    <string name="m_err_permission_denied">Konum izni reddedildi. Bunun yerine bir şehir arayabilirsiniz.</string>
+    <string name="m_search_failed">Arama başarısız oldu, bağlantınızı kontrol edin</string>
+    <!-- Toast. %1$s = name of the hidden theme that was unlocked -->
+    <string name="m_secret_theme_unlocked">Gizli tema açıldı: %1$s</string>
+
+    <!-- ===== In-app updater ===== -->
+    <!-- %1$s = installed version number -->
+    <string name="m_update_latest">En son sürümü kullanıyorsunuz (%1$s)</string>
+    <!-- %1$s = new version number -->
+    <string name="m_update_available">%1$s sürümü kullanıma sunuldu</string>
+    <string name="m_update_check_failed">Güncellemeler kontrol edilemedi</string>
+    <string name="m_update_allow_install">Expressive Weather için uygulama yükleme izni verin, ardından tekrar Güncelle\'ye dokunun</string>
+    <!-- %1$s = version number being installed -->
+    <string name="m_update_installing">%1$s yükleniyor…</string>
+    <!-- %1$s = technical error message -->
+    <string name="m_update_failed">Güncelleme başarısız: %1$s</string>
+    <string name="m_unknown_error">bilinmeyen hata</string>
+
+    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
+    <string name="m_metric_wind">Rüzgar</string>
+    <string name="m_metric_humidity">Nem</string>
+    <string name="m_metric_uv">UV indeksi</string>
+    <string name="m_metric_feels">Hissedilen</string>
+    <!-- Air pressure -->
+    <string name="m_metric_pressure">Basınç</string>
+    <string name="m_metric_visibility">Görüş mesafesi</string>
+    <string name="m_metric_precip">Yağış</string>
+    <string name="m_metric_cloud">Bulut örtüsü</string>
+    <string name="m_metric_sun">Güneş</string>
+    <string name="m_metric_moon">Ay</string>
+    <string name="m_metric_air">Hava kalitesi</string>
+    <string name="m_metric_pollen">Polen</string>
+    <string name="m_metric_sea">Deniz durumu</string>
+    <string name="m_metric_fire">Yangın riski</string>
+
+    <!-- ===== Hourly / daily forecast cards ===== -->
+    <string name="m_next_48_hours">Sonraki 48 saat</string>
+    <!-- Hourly graph switcher: short tab labels, keep very short -->
+    <string name="m_hourly_temp">Sıcaklık</string>
+    <string name="m_hourly_rain">Yağmur</string>
+    <string name="m_hourly_wind">Rüzgar</string>
+    <string name="m_hourly_uv">UV</string>
+    <!-- Daily forecast card title, e.g. "16-day forecast" -->
+    <plurals name="m_daily_forecast_title">
+        <item quantity="one">%1$d günlük tahmin</item>
+        <item quantity="other">%1$d günlük tahmin</item>
+    </plurals>
+    <!-- Rain nowcast card title. %1$s = time -->
+    <string name="m_nowcast_stop">Yağışın %1$s civarında dinmesi bekleniyor</string>
+    <string name="m_nowcast_continue">Yağış en az 3 saat daha sürecek</string>
+    <!-- %1$s = time -->
+    <string name="m_nowcast_start">%1$s civarından itibaren yağış bekleniyor</string>
+
+    <!-- ===== Detail tiles (grid on the main screen) ===== -->
+    <!-- Letter marking real north on the wind compass -->
+    <string name="m_compass_north">K</string>
+    <!-- %1$s = compass direction the wind comes from, %2$s = gust speed number -->
+    <string name="m_wind_from_gusts">%1$s yönünden · hamleler %2$s</string>
+    <!-- %1$s = dew point temperature -->
+    <string name="m_dew_point">Çiy noktası %1$s</string>
+    <!-- %1$d = today's maximum UV index, %2$s = advice sentence -->
+    <string name="m_uv_today_max">Bugün en yüksek %1$d. %2$s</string>
+    <!-- %1$s = actual air temperature -->
+    <string name="m_feels_actual">Gerçek %1$s</string>
+    <string name="m_feels_wind_colder">Rüzgar havayı daha soğuk hissettiriyor.</string>
+    <string name="m_feels_colder">Gerçek sıcaklıktan daha soğuk hissediliyor.</string>
+    <string name="m_feels_humid_warmer">Nem havayı daha sıcak hissettiriyor.</string>
+    <string name="m_feels_warmer">Gerçek sıcaklıktan daha sıcak hissediliyor.</string>
+    <string name="m_feels_similar">Gerçek sıcaklığa yakın.</string>
+    <string name="m_pressure_headache">Hassas kişiler için baş ağrısı riski</string>
+    <!-- Shown under the pressure trend, e.g. "Rising slowly / over the last 3 hours" -->
+    <string name="m_pressure_last_3h">son 3 saatte</string>
+    <!-- Shown under the precipitation amount -->
+    <string name="m_precip_next_24h">sonraki 24 saatte beklenen</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_last_24h">son 24 saatte %1$s</string>
+    <!-- %1$d = chance of precipitation in percent -->
+    <string name="m_precip_chance_today">Bugün olasılık %%%1$d</string>
+    <!-- Cloud cover levels -->
+    <string name="m_cloud_clear">Açık</string>
+    <string name="m_cloud_mostly_clear">Çoğunlukla açık</string>
+    <string name="m_cloud_partly">Parçalı bulutlu</string>
+    <string name="m_cloud_mostly_cloudy">Çoğunlukla bulutlu</string>
+    <string name="m_cloud_overcast">Kapalı</string>
+    <!-- Title of the tile showing today's precipitation total -->
+    <string name="m_tile_today_precip">Bugün</string>
+    <!-- %1$s = snow amount with unit -->
+    <string name="m_snow_today">Bugün %1$s kar</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_more_later">Daha sonra %1$s daha</string>
+    <!-- %1$s = fire danger level, %2$s = time -->
+    <string name="m_fire_peak_by">%2$s itibarıyla %1$s</string>
+    <string name="m_fire_scale">Fosberg indeksi, 0–100</string>
+    <string name="m_tile_cooling">Serinleme konforu</string>
+    <string name="m_wet_bulb_temp">Yaş termometre sıcaklığı</string>
+    <!-- %1$s = comfort level, %2$s = time -->
+    <string name="m_cooling_peak_around">%1$s, %2$s civarında</string>
+    <!-- %1$s = sea water temperature -->
+    <string name="m_sea_water">Su %1$s</string>
+    <!-- %1$d = swell period in seconds -->
+    <string name="m_sea_swell">%1$d sn soluğan</string>
+    <!-- %1$s = compass direction the waves come from -->
+    <string name="m_sea_from">%1$s yönünden</string>
+    <string name="m_next_24_hours">Sonraki 24 saat</string>
+    <!-- %1$s = time of the next high tide -->
+    <string name="m_tide_high">Kabarma %1$s</string>
+    <!-- %1$s = time of the next low tide -->
+    <string name="m_tide_low">Alçalma %1$s</string>
+    <string name="m_sea_current_caution">Yüzücüler dikkat: güçlü akıntı</string>
+    <!-- Length of the day (sunrise to sunset) -->
+    <string name="m_daylight">Gün ışığı</string>
+    <!-- %1$s = duration, e.g. "6h 12m of sunshine expected today." -->
+    <string name="m_sunshine_today">Bugün %1$s güneşlenme bekleniyor.</string>
+    <plurals name="m_daylight_longer">
+        <item quantity="one">Yarın gün %1$d dk daha uzun.</item>
+        <item quantity="other">Yarın gün %1$d dk daha uzun.</item>
+    </plurals>
+    <plurals name="m_daylight_shorter">
+        <item quantity="one">Yarın gün %1$d dk daha kısa.</item>
+        <item quantity="other">Yarın gün %1$d dk daha kısa.</item>
+    </plurals>
+    <string name="m_daylight_same">Yarın gün uzunluğu hemen hemen aynı.</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="m_moon_illuminated">%%%1$d aydınlık</string>
+    <!-- %1$s = short date of the next full moon -->
+    <string name="m_moon_full_on">Dolunay %1$s</string>
+    <!-- %1$s = short date of the next new moon -->
+    <string name="m_moon_new_on">Yeni ay %1$s</string>
+    <string name="m_aqi_us">ABD AQI</string>
+    <!-- %1$d = European AQI value, %2$s = European AQI level name -->
+    <string name="m_aqi_us_eu">ABD AQI · Avrupa AQI %1$d (%2$s)</string>
+    <string name="m_pollen_footer">tane/m³ · yalnızca Avrupa</string>
+</resources>

@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Shared words (used across the whole app) ===== -->
+    <!-- Day label in forecast lists for the current day -->
+    <string name="m_today">Dnes</string>
+    <!-- Day label in forecast lists for the next day -->
+    <string name="m_tomorrow">Zítra</string>
+    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
+    <string name="m_duration_hm">%1$d h %2$d min</string>
+    <!-- Label for the current hour in hourly forecasts -->
+    <string name="m_now">Teď</string>
+    <string name="m_sunrise">Východ slunce</string>
+    <string name="m_sunset">Západ slunce</string>
+    <!-- Accessibility label of the back arrow in screen headers -->
+    <string name="m_back">Zpět</string>
+
+    <!-- ===== Bottom navigation ===== -->
+    <string name="m_nav_weather">Počasí</string>
+    <!-- Bottom navigation: the weather map tab -->
+    <string name="m_nav_map">Mapa</string>
+    <string name="m_nav_alerts">Výstrahy</string>
+    <!-- Shown on the map tab when no location has been chosen yet -->
+    <string name="m_choose_place_first">Nejdřív vyberte místo</string>
+
+    <!-- ===== Main screen: top bar ===== -->
+    <string name="m_current_location">Aktuální poloha</string>
+    <string name="m_choose_place">Vyberte místo</string>
+    <!-- Accessibility label of the settings button -->
+    <string name="m_settings">Nastavení</string>
+
+    <!-- ===== Main screen: hero (current conditions) ===== -->
+    <!-- %1$s = apparent temperature, e.g. "Feels 12°" -->
+    <string name="m_hero_feels">Pocitově %1$s</string>
+    <!-- %1$s = wet-bulb temperature -->
+    <string name="m_hero_wet_bulb">Vlhký teploměr %1$s</string>
+
+    <!-- ===== Main screen: highlight strip (labels under the round number shapes) ===== -->
+    <!-- %1$s = wind unit (km/h, mph…), %2$s = compass direction, e.g. "km/h NW" -->
+    <string name="m_hl_wind">%1$s %2$s</string>
+    <string name="m_hl_humidity">Vlhkost</string>
+    <!-- Highest chance of rain within the next 12 hours -->
+    <string name="m_hl_rain_12h">Déšť 12 h</string>
+    <!-- %1$s = UV level in lower case, e.g. "UV moderate" -->
+    <string name="m_hl_uv">UV %1$s</string>
+    <string name="m_hl_air">Kvalita ovzduší</string>
+    <!-- %1$s = distance unit (km or mi), e.g. "km visibility" -->
+    <string name="m_hl_visibility">%1$s viditelnost</string>
+
+    <!-- ===== Main screen: one-paragraph forecast summary ===== -->
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">Kolem %1$s pravděpodobně déšť.</string>
+    <string name="m_summary_snow_likely">Kolem %1$s pravděpodobně sníh.</string>
+    <string name="m_summary_thunder_likely">Kolem %1$s pravděpodobně bouřky.</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">Dnes: %1$s, nejvýš %2$s.</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">Zítra bude tepleji (%1$s).</string>
+    <string name="m_summary_cooler">Zítra bude chladněji (%1$s).</string>
+    <string name="m_summary_similar">Zítra podobné teploty.</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">Silné nárazy větru až %1$s.</string>
+
+    <!-- ===== Main screen: stale data banner and footer ===== -->
+    <!-- %1$s = error message (no trailing period), %2$s = time the data was fetched -->
+    <string name="m_error_showing_cached">%1$s. Zobrazují se data z %2$s.</string>
+    <string name="m_updated_just_now">Aktualizováno právě teď</string>
+    <!-- %1$s = time of the last update -->
+    <string name="m_updated_at">Aktualizováno %1$s</string>
+    <string name="m_footer_credits">Data o počasí: Open-Meteo.com (CC BY 4.0) · Kvalita ovzduší: Copernicus CAMS · Místa © přispěvatelé OpenStreetMap</string>
+    <!-- %1$d = elevation in metres, %2$s = time-zone ID such as Europe/Berlin -->
+    <string name="m_footer_elevation">Nadmořská výška %1$d m · %2$s</string>
+
+    <!-- ===== Main screen: loading / welcome / permission / error states ===== -->
+    <string name="m_loading">Načítání předpovědi…</string>
+    <string name="m_no_data_yet">Zatím žádná data</string>
+    <string name="m_welcome_title">Ahoj, počasí</string>
+    <string name="m_welcome_body">Podrobné předpovědi z otevřených dat. Použijte svou polohu nebo vyhledejte jakékoli místo na Zemi.</string>
+    <string name="m_use_my_location">Použít moji polohu</string>
+    <string name="m_search_place">Vyhledat místo</string>
+    <string name="m_permission_title">Přístup k poloze</string>
+    <string name="m_permission_body">Povolte přístup k poloze, abyste dostali předpověď pro místo, kde jste. Stačí přibližná poloha.</string>
+    <string name="m_allow_location">Povolit polohu</string>
+    <string name="m_open_app_settings">Otevřít nastavení aplikace</string>
+    <string name="m_search_instead">Raději vyhledat</string>
+    <string name="m_error_title">Počasí se nepodařilo načíst</string>
+    <string name="m_try_again">Zkusit znovu</string>
+    <string name="m_choose_another_place">Vybrat jiné místo</string>
+
+    <!-- ===== Error / status messages ===== -->
+    <string name="m_err_no_internet">Žádné připojení k internetu</string>
+    <string name="m_err_timeout">Meteorologická služba neodpověděla včas</string>
+    <string name="m_err_generic">Něco se pokazilo</string>
+    <string name="m_err_location_off">Poloha je vypnutá. Zapněte ji nebo vyhledejte město.</string>
+    <string name="m_err_location_failed">Polohu se nepodařilo zjistit. Zkuste to znovu nebo vyhledejte město.</string>
+    <string name="m_err_permission_denied">Oprávnění k poloze bylo zamítnuto. Místo toho můžete vyhledat město.</string>
+    <string name="m_search_failed">Hledání se nezdařilo — zkontrolujte připojení</string>
+    <!-- Toast. %1$s = name of the hidden theme that was unlocked -->
+    <string name="m_secret_theme_unlocked">Odemčen tajný motiv: %1$s</string>
+
+    <!-- ===== In-app updater ===== -->
+    <!-- %1$s = installed version number -->
+    <string name="m_update_latest">Máte nejnovější verzi (%1$s)</string>
+    <!-- %1$s = new version number -->
+    <string name="m_update_available">Je k dispozici verze %1$s</string>
+    <string name="m_update_check_failed">Aktualizace se nepodařilo zkontrolovat</string>
+    <string name="m_update_allow_install">Povolte instalaci aplikací z Expressive Weather a pak znovu klepněte na Aktualizovat</string>
+    <!-- %1$s = version number being installed -->
+    <string name="m_update_installing">Instalace verze %1$s…</string>
+    <!-- %1$s = technical error message -->
+    <string name="m_update_failed">Aktualizace se nezdařila: %1$s</string>
+    <string name="m_unknown_error">neznámá chyba</string>
+
+    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
+    <string name="m_metric_wind">Vítr</string>
+    <string name="m_metric_humidity">Vlhkost</string>
+    <string name="m_metric_uv">UV index</string>
+    <string name="m_metric_feels">Pocitová teplota</string>
+    <!-- Air pressure -->
+    <string name="m_metric_pressure">Tlak</string>
+    <string name="m_metric_visibility">Viditelnost</string>
+    <string name="m_metric_precip">Srážky</string>
+    <string name="m_metric_cloud">Oblačnost</string>
+    <string name="m_metric_sun">Slunce</string>
+    <string name="m_metric_moon">Měsíc</string>
+    <string name="m_metric_air">Kvalita ovzduší</string>
+    <string name="m_metric_pollen">Pyl</string>
+    <string name="m_metric_sea">Stav moře</string>
+    <string name="m_metric_fire">Riziko požárů</string>
+
+    <!-- ===== Hourly / daily forecast cards ===== -->
+    <string name="m_next_48_hours">Příštích 48 hodin</string>
+    <!-- Hourly graph switcher: short tab labels, keep very short -->
+    <string name="m_hourly_temp">Teplota</string>
+    <string name="m_hourly_rain">Déšť</string>
+    <string name="m_hourly_wind">Vítr</string>
+    <string name="m_hourly_uv">UV</string>
+    <!-- Daily forecast card title, e.g. "16-day forecast" -->
+    <plurals name="m_daily_forecast_title">
+        <item quantity="one">Předpověď na %1$d den</item>
+        <item quantity="few">Předpověď na %1$d dny</item>
+        <item quantity="many">Předpověď na %1$d dne</item>
+        <item quantity="other">Předpověď na %1$d dní</item>
+    </plurals>
+    <!-- Rain nowcast card title. %1$s = time -->
+    <string name="m_nowcast_stop">Srážky by měly ustat kolem %1$s</string>
+    <string name="m_nowcast_continue">Srážky potrvají ještě nejméně 3 hodiny</string>
+    <!-- %1$s = time -->
+    <string name="m_nowcast_start">Srážky se očekávají zhruba od %1$s</string>
+
+    <!-- ===== Detail tiles (grid on the main screen) ===== -->
+    <!-- Letter marking real north on the wind compass -->
+    <string name="m_compass_north">S</string>
+    <!-- %1$s = compass direction the wind comes from, %2$s = gust speed number -->
+    <string name="m_wind_from_gusts">Od %1$s · nárazy %2$s</string>
+    <!-- %1$s = dew point temperature -->
+    <string name="m_dew_point">Rosný bod %1$s</string>
+    <!-- %1$d = today's maximum UV index, %2$s = advice sentence -->
+    <string name="m_uv_today_max">Dnešní maximum %1$d. %2$s</string>
+    <!-- %1$s = actual air temperature -->
+    <string name="m_feels_actual">Skutečná %1$s</string>
+    <string name="m_feels_wind_colder">Vítr způsobuje, že je pocitově chladněji.</string>
+    <string name="m_feels_colder">Pocitově chladněji než skutečná teplota.</string>
+    <string name="m_feels_humid_warmer">Vlhkost způsobuje, že je pocitově tepleji.</string>
+    <string name="m_feels_warmer">Pocitově tepleji než skutečná teplota.</string>
+    <string name="m_feels_similar">Podobná skutečné teplotě.</string>
+    <string name="m_pressure_headache">Riziko bolesti hlavy u citlivých lidí</string>
+    <!-- Shown under the pressure trend, e.g. "Rising slowly / over the last 3 hours" -->
+    <string name="m_pressure_last_3h">za poslední 3 hodiny</string>
+    <!-- Shown under the precipitation amount -->
+    <string name="m_precip_next_24h">očekáváno za příštích 24 h</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_last_24h">%1$s za posledních 24 h</string>
+    <!-- %1$d = chance of precipitation in percent -->
+    <string name="m_precip_chance_today">Pravděpodobnost dnes %1$d %%</string>
+    <!-- Cloud cover levels -->
+    <string name="m_cloud_clear">Jasno</string>
+    <string name="m_cloud_mostly_clear">Skoro jasno</string>
+    <string name="m_cloud_partly">Polojasno</string>
+    <string name="m_cloud_mostly_cloudy">Oblačno</string>
+    <string name="m_cloud_overcast">Zataženo</string>
+    <!-- Title of the tile showing today's precipitation total -->
+    <string name="m_tile_today_precip">Dnes</string>
+    <!-- %1$s = snow amount with unit -->
+    <string name="m_snow_today">Dnes %1$s sněhu</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_more_later">Později ještě %1$s</string>
+    <!-- %1$s = fire danger level, %2$s = time -->
+    <string name="m_fire_peak_by">%1$s do %2$s</string>
+    <string name="m_fire_scale">Fosbergův index, 0–100</string>
+    <string name="m_tile_cooling">Komfort ochlazování</string>
+    <string name="m_wet_bulb_temp">Teplota vlhkého teploměru</string>
+    <!-- %1$s = comfort level, %2$s = time -->
+    <string name="m_cooling_peak_around">%1$s kolem %2$s</string>
+    <!-- %1$s = sea water temperature -->
+    <string name="m_sea_water">Voda %1$s</string>
+    <!-- %1$d = swell period in seconds -->
+    <string name="m_sea_swell">Vlnobití %1$d s</string>
+    <!-- %1$s = compass direction the waves come from -->
+    <string name="m_sea_from">od %1$s</string>
+    <string name="m_next_24_hours">Příštích 24 hodin</string>
+    <!-- %1$s = time of the next high tide -->
+    <string name="m_tide_high">Příliv %1$s</string>
+    <!-- %1$s = time of the next low tide -->
+    <string name="m_tide_low">Odliv %1$s</string>
+    <string name="m_sea_current_caution">Pozor při plavání: silný proud</string>
+    <!-- Length of the day (sunrise to sunset) -->
+    <string name="m_daylight">Délka dne</string>
+    <!-- %1$s = duration, e.g. "6h 12m of sunshine expected today." -->
+    <string name="m_sunshine_today">Dnes se očekává %1$s slunečního svitu.</string>
+    <plurals name="m_daylight_longer">
+        <item quantity="one">Zítra bude den o %1$d min delší.</item>
+        <item quantity="few">Zítra bude den o %1$d min delší.</item>
+        <item quantity="many">Zítra bude den o %1$d min delší.</item>
+        <item quantity="other">Zítra bude den o %1$d min delší.</item>
+    </plurals>
+    <plurals name="m_daylight_shorter">
+        <item quantity="one">Zítra bude den o %1$d min kratší.</item>
+        <item quantity="few">Zítra bude den o %1$d min kratší.</item>
+        <item quantity="many">Zítra bude den o %1$d min kratší.</item>
+        <item quantity="other">Zítra bude den o %1$d min kratší.</item>
+    </plurals>
+    <string name="m_daylight_same">Zítra bude den zhruba stejně dlouhý.</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="m_moon_illuminated">Osvětleno %1$d %%</string>
+    <!-- %1$s = short date of the next full moon -->
+    <string name="m_moon_full_on">Úplněk %1$s</string>
+    <!-- %1$s = short date of the next new moon -->
+    <string name="m_moon_new_on">Nov %1$s</string>
+    <string name="m_aqi_us">US AQI</string>
+    <!-- %1$d = European AQI value, %2$s = European AQI level name -->
+    <string name="m_aqi_us_eu">US AQI · Evropský AQI %1$d (%2$s)</string>
+    <string name="m_pollen_footer">zrn/m³ · pouze Evropa</string>
+</resources>

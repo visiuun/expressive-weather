@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Customize home (Settings → Layout, and the button at the bottom of the main screen) -->
+    <string name="h_customize_home">Налаштувати головний екран</string>
+    <string name="h_sections_hint">Перетягуйте за маркери, щоб упорядкувати розділи. Вимкніть зайве й торкніться розділу, щоб налаштувати його.</string>
+    <string name="h_customize_sub">Упорядкуйте розділи й плитки, приховайте зайве</string>
+    <string name="h_drag_handle">Перетягніть, щоб змінити порядок</string>
+    <string name="h_options">Параметри</string>
+    <!-- Subtitle of the weather warnings section, which can't be hidden -->
+    <string name="h_warnings_always">Показується, коли діє попередження</string>
+    <!-- Subtitle of the detail tiles section: "12 of 16 tiles" -->
+    <string name="h_tiles_shown">Плиток: %1$d з %2$d</string>
+    <string name="h_tiles_hint">Виберіть і впорядкуйте плитки. Деякі з\'являються, лише коли є що показати, наприклад пожежна небезпека, комфорт охолодження, море та пилок.</string>
+    <!-- Marks a tile that spans the full width -->
+    <string name="h_tile_wide">Широка</string>
+    <!-- Detail tile: today\'s total precipitation -->
+    <string name="h_tile_today_precip">Опади сьогодні</string>
+</resources>

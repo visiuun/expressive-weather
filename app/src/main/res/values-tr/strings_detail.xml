@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Shared (detail screens) -->
+    <!-- Content description of the back button in the top bar -->
+    <string name="dt_back">Geri</string>
+    <!-- Capitalised day words used as titles/labels -->
+    <string name="dt_today">Bugün</string>
+    <string name="dt_tomorrow">Yarın</string>
+    <string name="dt_tonight">Bu gece</string>
+    <!-- Label for the current hour in charts -->
+    <string name="dt_now">Şimdi</string>
+    <!-- Lower-case day words used in the middle of a sentence, e.g. "Roughest tomorrow", "In 3 days" -->
+    <string name="dt_today_lc">bugün</string>
+    <string name="dt_tomorrow_lc">yarın</string>
+    <!-- Used mid-sentence: "Roughest on Monday". %1$s = full weekday name -->
+    <string name="dt_on_weekday">%1$s günü</string>
+    <!-- Generic "A · B" join of two values -->
+    <string name="dt_dot_pair">%1$s · %2$s</string>
+    <!-- Generic "label: value" -->
+    <string name="dt_label_value">%1$s: %2$s</string>
+    <!-- "<level> around <time>", e.g. "High around 15:00" -->
+    <string name="dt_label_around">%1$s, %2$s civarı</string>
+    <!-- Wave period / seconds value, e.g. "8 s" -->
+    <string name="dt_seconds_short">%1$d sn</string>
+    <!-- Direction something comes from, e.g. "from SW" -->
+    <string name="dt_from_dir">%1$s yönünden</string>
+    <string name="dt_below_horizon">Ufkun altında</string>
+
+    <!-- ============================================================ Formatting helpers -->
+    <!-- "Today 14:20" etc. %1$s = time -->
+    <string name="dt_when_today">Bugün %1$s</string>
+    <string name="dt_when_tomorrow">Yarın %1$s</string>
+    <string name="dt_when_yesterday">Dün %1$s</string>
+    <!-- %1$s = short weekday, %2$s = time -->
+    <string name="dt_when_day">%1$s %2$s</string>
+    <!-- Relative day count, lower case, used mid-sentence and capitalised at start -->
+    <plurals name="dt_in_days">
+        <item quantity="one">%d gün sonra</item>
+        <item quantity="other">%d gün sonra</item>
+    </plurals>
+    <!-- Signed durations, %1$s = sign (+ or −) -->
+    <string name="dt_signed_s">%1$s%2$d sn</string>
+    <string name="dt_signed_h_min">%1$s%2$d sa %3$d dk</string>
+    <string name="dt_signed_min_s">%1$s%2$d dk %3$d sn</string>
+    <!-- Signed pressure change in 3 hours: %1$s = sign, %2$s = number, %3$s = unit -->
+    <string name="dt_pressure_delta">3 saatte %1$s%2$s %3$s</string>
+
+    <!-- ============================================================ Data source line / observation badge -->
+    <!-- %1$s = station code (e.g. EHAM), %2$s = distance -->
+    <string name="dt_obs_label">Yerel olarak doğrulandı · %1$s %2$s</string>
+    <!-- %1$s station name, %2$s station code, %3$s distance, %4$s temperature, %5$d minutes, %6$s temperature correction -->
+    <plurals name="dt_obs_detail">
+        <item quantity="one">%1$s (%2$s), %3$s uzaklıkta, %5$d dk önce %4$s bildirdi. Sonraki saatler %6$s düzeltildi ve 6 saat içinde kademeli olarak modele geri döner.</item>
+        <item quantity="other">%1$s (%2$s), %3$s uzaklıkta, %5$d dk önce %4$s bildirdi. Sonraki saatler %6$s düzeltildi ve 6 saat içinde kademeli olarak modele geri döner.</item>
+    </plurals>
+    <!-- %1$s = forecast model name -->
+    <string name="dt_src_forecast">Tahmin: %1$s, Open-Meteo üzerinden</string>
+    <string name="dt_src_best_model">En iyi bölgesel model</string>
+    <string name="dt_src_gaps">boşluklar otomatik dolduruldu</string>
+    <!-- %1$s = station code, %2$s = distance -->
+    <string name="dt_src_corrected">%1$s ile düzeltildi (%2$s)</string>
+    <string name="dt_src_sea">deniz: Open-Meteo Marine</string>
+
+    <!-- ============================================================ Metric detail screen -->
+    <plurals name="dt_next_hours">
+        <item quantity="one">Sonraki %d saat</item>
+        <item quantity="other">Sonraki %d saat</item>
+    </plurals>
+    <plurals name="dt_next_days">
+        <item quantity="one">Sonraki %d gün</item>
+        <item quantity="other">Sonraki %d gün</item>
+    </plurals>
+    <plurals name="dt_next_nights">
+        <item quantity="one">Sonraki %d gece</item>
+        <item quantity="other">Sonraki %d gece</item>
+    </plurals>
+    <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
+    <string name="dt_about_metric">%1$s hakkında</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Hamleler</string>
+    <!-- Chart legend: actual temperature (vs feels-like) -->
+    <string name="dt_actual">Gerçek</string>
+
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">%1$s yönünden · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Hamleler %1$s değerine kadar.</string>
+    <string name="dt_wind_compass_note">Ok, rüzgarın estiği yönü gösterir. Telefonunuzun pusulasını izlediği için gerçek dünyayla örtüşür.</string>
+    <string name="dt_wind_no_compass">Bu cihazda pusula yok, bu yüzden kuzey üstte.</string>
+    <!-- Humidity hero -->
+    <string name="dt_hum_hero_sub">Çiy noktası %1$s. Telefonunuzu eğin veya sallayın, su da onunla birlikte hareket eder.</string>
+    <!-- Feels-like hero. %1$s = actual temperature -->
+    <string name="dt_feels_actual">Gerçek %1$s</string>
+    <string name="dt_feels_wind_chill">Rüzgar soğutması havayı daha soğuk hissettiriyor.</string>
+    <string name="dt_feels_colder">Termometrenin gösterdiğinden daha soğuk hissediliyor.</string>
+    <string name="dt_feels_humid">Nem havayı daha sıcak hissettiriyor.</string>
+    <string name="dt_feels_warmer">Güneş ve durgun hava daha sıcak hissettiriyor.</string>
+    <string name="dt_feels_close">Gerçek sıcaklığa yakın.</string>
+    <!-- Visibility hero -->
+    <string name="dt_vis_hero_sub">Nesneleri ne kadar uzaktan net görebildiğiniz. Sis, yağmur, kar ve pus görüşü azaltır.</string>
+    <!-- Precipitation hero -->
+    <string name="dt_precip_hero_caption">Sonraki 24 saatte beklenen</string>
+    <string name="dt_precip_hero_chance">En yüksek saatlik olasılık %%%1$d.</string>
+    <!-- Cloud hero -->
+    <string name="dt_cloud_hero_sub">Gökyüzünün bulutlarla kaplı kısmı.</string>
+    <!-- Sun hero. %1$s = daylight duration, %2$s = sunshine duration -->
+    <string name="dt_sun_hero_sub">%1$s gün ışığı, %2$s güneşlenme bekleniyor.</string>
+    <!-- Air quality -->
+    <string name="dt_us_aqi">ABD AQI</string>
+    <string name="dt_eu_aqi">Avrupa AQI</string>
+    <!-- Appended after US AQI advice. %1$d = value, %2$s = level -->
+    <string name="dt_air_eu_suffix">Avrupa AQI %1$d (%2$s).</string>
+    <!-- Pollen -->
+    <string name="dt_pollen_unit">tane/m³</string>
+    <string name="dt_pollen_grains">%1$d tane/m³</string>
+    <string name="dt_pollen_none">Polen verisi yok</string>
+    <string name="dt_pollen_europe_only">Copernicus CAMS polen tahminleri yalnızca Avrupa\'yı kapsar.</string>
+    <string name="dt_by_plant">Bitkiye göre</string>
+    <!-- Pollen plant names (only the first 5 letters are shown under the chart) -->
+    <string name="dt_pollen_alder">Kızılağaç</string>
+    <string name="dt_pollen_birch">Huş</string>
+    <string name="dt_pollen_grass">Çimen</string>
+    <string name="dt_pollen_mugwort">Pelin</string>
+    <string name="dt_pollen_olive">Zeytin</string>
+    <string name="dt_pollen_ragweed">Ambrosia</string>
+    <!-- Sun table -->
+    <string name="dt_sunrise_sunset">Gün doğumu ve batımı</string>
+    <!-- %1$s = sunshine duration -->
+    <string name="dt_sun_duration">%1$s güneş</string>
+
+    <!-- Cloud cover words (sky condition) -->
+    <string name="dt_cloud_clear">Açık</string>
+    <string name="dt_cloud_mostly_clear">Çoğunlukla açık</string>
+    <string name="dt_cloud_partly">Parçalı bulutlu</string>
+    <string name="dt_cloud_mostly_cloudy">Çoğunlukla bulutlu</string>
+    <string name="dt_cloud_overcast">Kapalı</string>
+
+    <!-- "About ..." explanations on the metric screen -->
+    <string name="dt_about_wind">Rüzgar hızı, yerden 10 m yükseklikte 10 dakikalık ortalamadır. Hamleler, çok daha güçlü olabilen kısa ani esintilerdir. Yön, rüzgarın NEREDEN estiğini belirtir: kuzey rüzgarı kuzeyden güneye eser.</string>
+    <string name="dt_about_humidity">Bağıl nem, havanın o sıcaklıkta taşıyabileceği en yüksek miktara göre ne kadar su buharı içerdiğidir. Çiy noktası, havanın ne kadar bunaltıcı hissettirdiğini daha iyi gösterir: ne kadar yüksekse hava o kadar yapışkan olur.</string>
+    <string name="dt_about_uv">UV indeksi, güneş yanığına yol açan ultraviyole ışınımın şiddetini ölçer. Güneş öğlesi civarında en yüksek seviyeye ulaşır; yükseklerde, su, kar ve kum yakınında daha yüksektir. Bulutlar onu azaltır ama her zaman çok fazla değil.</string>
+    <string name="dt_about_feels">Hissedilen sıcaklık, hava sıcaklığını rüzgar, nem ve güneşle birleştirerek havanın teninizde nasıl hissettirdiğini tahmin eder.</string>
+    <string name="dt_about_pressure">Deniz seviyesindeki hava basıncı. Standart basınç 1013 hPa\'dır. Yüksek basınç genellikle istikrarlı, sakin hava getirir; alçak basınç ise bulut, rüzgar ve yağmur getirir. Hızlı düşüşler yaklaşan bir fırtınanın işaretidir.</string>
+    <string name="dt_about_visibility">Nesnelerin net olarak görülebildiği yatay mesafe. 1 km\'nin altı sistir; 10 km\'nin altı genellikle pus, puslu hava veya yağış anlamına gelir.</string>
+    <string name="dt_about_precip">Saatlik toplam yağmur, sağanak ve kar (su eşdeğeri olarak). Yüzde, o saatte en az 0,1 mm yağış düşme olasılığıdır ve birkaç hava modelinin birleşiminden elde edilir.</string>
+    <string name="dt_about_cloud">Gökyüzünün tüm yüksekliklerdeki bulutlarla kaplı oranı. Alçak bulutlar güneşi en çok engeller; yüksek ince bulutlar ise yine de bol güneş ışığı geçirebilir.</string>
+    <string name="dt_about_sun">Gün doğumu ve batımı, güneşin üst kenarının ufka değdiği anlardır. Gün ışığı ikisi arasındaki süredir; güneşlenme ise güneşin bulutlarla örtülmeden doğrudan parladığı süredir.</string>
+    <string name="dt_about_moon">Ay, her 29,5 günde bir evrelerinin tam bir döngüsünü tamamlar. Evreler cihazınızda hesaplanır, bu yüzden çevrimdışı da çalışır.</string>
+    <string name="dt_about_air">Hava Kalitesi İndeksi, kirletici yoğunluklarını tek bir sayıya dönüştürür. Yerel bir sensöre değil, Copernicus Atmosfer İzleme Servisi (CAMS) modeline dayanır; bu yüzden çok yerel kaynaklar görünmeyebilir.</string>
+    <string name="dt_about_sea">Dalga yüksekliği, belirgin dalga yüksekliğidir: dalgaların en yüksek üçte birinin ortalaması, yani deneyimli bir gözlemcinin aşağı yukarı tahmin edeceği değer. Tek tek dalgalar bunun iki katına kadar çıkabilir. Soluğanı uzaktaki fırtınalar, rüzgar dalgalarını ise yerel rüzgar oluşturur. Veri: Open-Meteo Marine (ECMWF, Météo-France, DWD ve Copernicus Marine dalga ve okyanus modelleri).</string>
+    <string name="dt_about_pollen">Metreküp havadaki tane sayısı olarak polen yoğunluğu; CAMS Avrupa polen modelinden alınır. Hassas kişiler çimen ve huş için yaklaşık 10–20 tane/m³ civarından itibaren belirti fark edebilir.</string>
+
+    <!-- Scale legends on the metric screen: label (range + level) and explanation -->
+    <!-- UV index scale -->
+    <string name="dt_scale_uv_low">0–2 Düşük</string>
+    <string name="dt_scale_uv_low_text">Korunma gerekmez.</string>
+    <string name="dt_scale_uv_moderate">3–5 Orta</string>
+    <string name="dt_scale_uv_moderate_text">Öğle saatlerinde gölgede kalın, güneş kremi sürün.</string>
+    <string name="dt_scale_uv_high">6–7 Yüksek</string>
+    <string name="dt_scale_uv_high_text">Korunma şart, öğle güneşinden kaçının.</string>
+    <string name="dt_scale_uv_very_high">8–10 Çok yüksek</string>
+    <string name="dt_scale_uv_very_high_text">Ekstra korunun, öğle güneşinden uzak durun.</string>
+    <string name="dt_scale_uv_extreme">11+ Aşırı</string>
+    <string name="dt_scale_uv_extreme_text">Öğle saatlerinde içeride kalın.</string>
+    <!-- US AQI scale -->
+    <string name="dt_scale_aqi_good">0–50 İyi</string>
+    <string name="dt_scale_aqi_good_text">Hava kalitesi tatmin edici.</string>
+    <string name="dt_scale_aqi_moderate">51–100 Orta</string>
+    <string name="dt_scale_aqi_moderate_text">Kabul edilebilir; olağandışı hassas kişiler etkilenebilir.</string>
+    <string name="dt_scale_aqi_sensitive">101–150 Hassas gruplar için sağlıksız</string>
+    <string name="dt_scale_aqi_sensitive_text">Çocuklar, yaşlılar ve akciğer hastaları efor gerektiren etkinlikleri sınırlamalı.</string>
+    <string name="dt_scale_aqi_unhealthy">151–200 Sağlıksız</string>
+    <string name="dt_scale_aqi_unhealthy_text">Herkes etkilerini hissetmeye başlayabilir.</string>
+    <string name="dt_scale_aqi_very_unhealthy">201–300 Çok sağlıksız</string>
+    <string name="dt_scale_aqi_very_unhealthy_text">Sağlık uyarısı.</string>
+    <string name="dt_scale_aqi_hazardous">301+ Tehlikeli</string>
+    <string name="dt_scale_aqi_hazardous_text">Acil durum koşulları.</string>
+    <!-- Humidity (dew point) scale -->
+    <string name="dt_scale_hum_dry">Çiy noktası &lt; 10°C · Kuru</string>
+    <string name="dt_scale_hum_dry_text">Serin, temiz hava.</string>
+    <string name="dt_scale_hum_comfortable">10–15°C · Konforlu</string>
+    <string name="dt_scale_hum_comfortable_text">Nemi fark etmezsiniz.</string>
+    <string name="dt_scale_hum_noticeable">15–18°C · Hissedilir</string>
+    <string name="dt_scale_hum_noticeable_text">Nem hissedilmeye başlar.</string>
+    <string name="dt_scale_hum_sticky">18–21°C · Yapışkan</string>
+    <string name="dt_scale_hum_sticky_text">Rutubetli; egzersiz daha zor gelir.</string>
+    <string name="dt_scale_hum_muggy">21–24°C · Bunaltıcı</string>
+    <string name="dt_scale_hum_muggy_text">Çoğu kişi için rahatsız edici.</string>
+    <string name="dt_scale_hum_oppressive">24°C+ · Boğucu</string>
+    <string name="dt_scale_hum_oppressive_text">Çok rahatsız edici.</string>
+    <!-- Sea state scale (wave height) -->
+    <string name="dt_scale_sea_calm">&lt; 0,1 m · Sakin</string>
+    <string name="dt_scale_sea_calm_text">Cam gibi deniz.</string>
+    <string name="dt_scale_sea_rippled">0,1–0,5 m · Kırışık</string>
+    <string name="dt_scale_sea_rippled_text">Küçük dalgacıklar, kırılan tepe yok.</string>
+    <string name="dt_scale_sea_slight">0,5–1,25 m · Hafif dalgalı</string>
+    <string name="dt_scale_sea_slight_text">Küçük dalgalar, yer yer beyaz köpükler.</string>
+    <string name="dt_scale_sea_moderate">1,25–2,5 m · Orta dalgalı</string>
+    <string name="dt_scale_sea_moderate_text">Bol beyaz köpüklü dalgalar.</string>
+    <string name="dt_scale_sea_rough">2,5–4 m · Dalgalı</string>
+    <string name="dt_scale_sea_rough_text">Büyük dalgalar, köpük ve serpinti.</string>
+    <string name="dt_scale_sea_very_rough">4–6 m · Çok dalgalı</string>
+    <string name="dt_scale_sea_very_rough_text">Kabarık deniz.</string>
+    <string name="dt_scale_sea_high">6 m+ · Yüksek dalgalı</string>
+    <string name="dt_scale_sea_high_text">Tehlikeli deniz.</string>
+    <!-- Fire weather index scale -->
+    <string name="dt_scale_fire_low">0–14 Düşük</string>
+    <string name="dt_scale_fire_low_text">Yangınların hızla yayılması beklenmez.</string>
+    <string name="dt_scale_fire_moderate">15–29 Orta</string>
+    <string name="dt_scale_fire_moderate_text">Açık havada ateşe dikkat edin.</string>
+    <string name="dt_scale_fire_high">30–49 Yüksek</string>
+    <string name="dt_scale_fire_high_text">Kuru otların yakınında açık ateş yakmayın.</string>
+    <string name="dt_scale_fire_very_high">50–74 Çok yüksek</string>
+    <string name="dt_scale_fire_very_high_text">Açık ateş yakmayın.</string>
+    <string name="dt_scale_fire_extreme">75+ Aşırı</string>
+    <string name="dt_scale_fire_extreme_text">Ateş yasaklarına uyun; tahliyeye hazır olun.</string>
+    <!-- Wind speed scale (labels are just km/h ranges) -->
+    <string name="dt_scale_wind_light_text">Hafif: yapraklar hışırdar, bayraklar dalgalanır.</string>
+    <string name="dt_scale_wind_moderate_text">Orta ile kuvvetli arası: küçük dallar sallanır, toz kalkar.</string>
+    <string name="dt_scale_wind_strong_text">Kuvvetli: büyük dallar sallanır, rüzgara karşı yürümek zorlaşır.</string>
+    <string name="dt_scale_wind_gale_text">Fırtına: ince dallar kırılır, yapısal hasar olabilir.</string>
+
+    <!-- ============================================================ Humidity / cooling insight cards -->
+    <string name="dt_humidity_comfort">Nem konforu</string>
+    <!-- Short labels under the 6-step humidity comfort scale (keep very short) -->
+    <string name="dt_hum_lvl_dry">Kuru</string>
+    <string name="dt_hum_lvl_comfy">Rahat</string>
+    <string name="dt_hum_lvl_noticed">Hafif</string>
+    <string name="dt_hum_lvl_sticky">Yapışkan</string>
+    <string name="dt_hum_lvl_muggy">Bunaltıcı</string>
+    <string name="dt_hum_lvl_heavy">Ağır</string>
+    <!-- %1$s = comfort level in lower case, %2$s = dew point -->
+    <string name="dt_hum_right_now">Şu an: %1$s, çiy noktası %2$s.</string>
+    <string name="dt_cooling_comfort">Serinleme konforu</string>
+    <!-- %1$s = explanation of current level, %2$s = peak level, %3$s = time -->
+    <string name="dt_cooling_body_peak">%1$s %3$s civarında %2$s.</string>
+    <string name="dt_wetbulb_now">Şu anki yaş termometre</string>
+    <string name="dt_todays_peak">Bugünün zirvesi</string>
+    <string name="dt_feels_like">Hissedilen</string>
+
+    <!-- ============================================================ Pressure insight cards -->
+    <string name="dt_pressure_trend_title">3 saatlik eğilim</string>
+    <string name="dt_week_ahead">Önümüzdeki hafta</string>
+    <string name="dt_pressure_steady">Oldukça sabit</string>
+    <string name="dt_pressure_dip_rise">Önce düşüş, sonra yükseliş</string>
+    <string name="dt_pressure_rise_dip">Önce yükseliş, sonra düşüş</string>
+    <!-- %1$s = pressure unit -->
+    <string name="dt_pressure_steady_body">Basınç tüm hafta birkaç %1$s içinde kalıyor; yalnızca basınçtan kaynaklı büyük bir değişiklik yok.</string>
+    <!-- %1$s lowest day (lower case), %2$s value, %3$s unit, %4$s highest day (lower case), %5$s value -->
+    <string name="dt_pressure_week_body">En düşük: %1$s (%2$s %3$s), değişken hava. En yüksek: %4$s (%5$s), muhtemelen daha sakin hava.</string>
+
+    <!-- ============================================================ Precipitation insight cards -->
+    <string name="dt_precip_so_far">Şu ana kadar %1$s.</string>
+    <string name="dt_precip_more">%1$s daha bekleniyor.</string>
+    <string name="dt_rain">Yağmur</string>
+    <string name="dt_rain_incl_showers">sağanak dahil</string>
+    <string name="dt_snow">Kar</string>
+    <string name="dt_fresh_snow">taze kar</string>
+    <string name="dt_ice">Buz</string>
+    <string name="dt_freezing_rain">donan yağmur</string>
+    <string name="dt_this_week">Bu hafta</string>
+    <string name="dt_dry_week">Kuru bir hafta</string>
+    <string name="dt_precip_in_7_days">7 günde %1$s</string>
+    <string name="dt_precip_no_wet_day">1 mm\'den fazla yağış beklenen gün yok.</string>
+    <string name="dt_precip_no_wet_day_in">1 mm\'den (0,04 in) fazla yağış beklenen gün yok.</string>
+    <!-- %1$d wet days, %2$s wettest day (lower case), %3$s amount -->
+    <plurals name="dt_precip_wet_days">
+        <item quantity="one">%1$d yağışlı gün; en yağışlısı %2$s, %3$s.</item>
+        <item quantity="other">%1$d yağışlı gün; en yağışlısı %2$s, %3$s.</item>
+    </plurals>
+    <string name="dt_precip_snow_total">Toplamda %1$s kara kadar.</string>
+
+    <!-- ============================================================ UV insight cards -->
+    <string name="dt_sun_protection">Güneşten korunma</string>
+    <string name="dt_uv_no_data">Bugün UV verisi yok</string>
+    <string name="dt_uv_no_protection">Bugün korunma gerekmiyor</string>
+    <!-- %1$s start time, %2$s end time -->
+    <string name="dt_uv_protect">%1$s–%2$s arası korunun</string>
+    <string name="dt_uv_low_body">UV düşük kalıyor. Parlak günlerde ya da kar ve su yakınında güneş gözlüğü yine de iyi bir fikir.</string>
+    <!-- %1$s start, %2$s end, %3$d peak UV index, %4$s peak time -->
+    <string name="dt_uv_window_body">%1$s ile %2$s arasında güneşte daha az kalın. En yüksek UV %3$d, %4$s civarında.</string>
+    <string name="dt_peak_today">Bugünkü zirve</string>
+    <string name="dt_peak_tomorrow">Yarınki zirve</string>
+
+    <!-- ============================================================ Air quality insight cards -->
+    <string name="dt_health">Sağlık</string>
+    <string name="dt_eu_guidance">AB önerisi: %1$s</string>
+    <string name="dt_pollutants_who">Kirleticiler ve DSÖ sınırları</string>
+    <!-- %1$s = description of pollutant, %2$d = limit -->
+    <string name="dt_who_guideline">%1$s DSÖ kılavuz değeri %2$d µg/m³.</string>
+
+    <!-- ============================================================ Clouds & visibility insight cards -->
+    <string name="dt_sky_outlook">Gökyüzü görünümü</string>
+    <string name="dt_visibility">Görüş mesafesi</string>
+    <string name="dt_sunshine_today">Bugün güneşlenme</string>
+    <!-- Hour with the least cloud -->
+    <string name="dt_clearest">En açık</string>
+    <string name="dt_cloud_pct">%%%1$d bulut</string>
+    <string name="dt_visibility_rating">Görüş değerlendirmesi</string>
+    <!-- %1$s time, %2$s distance, %3$s unit, %4$s rating in lower case -->
+    <string name="dt_vis_lowest">En düşük %1$s civarında: %2$s %3$s (%4$s).</string>
+
+    <!-- ============================================================ Feels-like insight card -->
+    <string name="dt_compared_yesterday">Düne göre</string>
+    <string name="dt_tomorrow_prefix">Yarın: %1$s</string>
+
+    <!-- ============================================================ Fire weather insight cards -->
+    <!-- Short labels under the 5-step fire danger scale (keep very short) -->
+    <string name="dt_fire_lvl_low">Düşük</string>
+    <string name="dt_fire_lvl_moderate">Orta</string>
+    <string name="dt_fire_lvl_high">Yüksek</string>
+    <string name="dt_fire_lvl_very_high">Ç. yüksek</string>
+    <string name="dt_fire_lvl_extreme">Aşırı</string>
+    <string name="dt_temperature">Sıcaklık</string>
+    <string name="dt_humidity">Nem</string>
+    <string name="dt_very_dry">çok kuru</string>
+    <string name="dt_wind">Rüzgar</string>
+    <string name="dt_gusts_lc">hamleler %1$s</string>
+
+    <!-- ============================================================ Sea detail -->
+    <!-- Under the big wave height number. %1$s = unit (m or ft) -->
+    <string name="dt_sea_unit_waves">%1$s dalga</string>
+    <!-- %1$s = compass direction -->
+    <string name="dt_sea_waves_from">Dalgalar %1$s yönünden.</string>
+    <string name="dt_sea_water_temp">Su %1$s.</string>
+    <string name="dt_swell">Soluğan</string>
+    <string name="dt_wind_waves">Rüzgar dalgaları</string>
+    <string name="dt_wave_period">Dalga periyodu</string>
+    <string name="dt_wave_similar">Tüm hafta benzer</string>
+    <!-- %1$s = "today", "tomorrow" or "on Monday" -->
+    <string name="dt_wave_roughest">En dalgalı: %1$s</string>
+    <string name="dt_wave_stay_around">Dalgalar %1$s civarında kalıyor.</string>
+    <!-- %1$s max height, %2$s sea state (lower case), %3$s calmest day ("today"/"on Monday"), %4$s height -->
+    <string name="dt_wave_outlook_body">%1$s değerine kadar (%2$s). En sakin: %3$s, %4$s.</string>
+    <string name="dt_wave_outlook">Dalga görünümü</string>
+    <plurals name="dt_wave_reach">
+        <item quantity="one">Burada dalga tahminleri %d gün ileriye kadar uzanır.</item>
+        <item quantity="other">Burada dalga tahminleri %d gün ileriye kadar uzanır.</item>
+    </plurals>
+    <string name="dt_sea_temperature">Deniz sıcaklığı</string>
+    <!-- %1$s = wetsuit advice sentence -->
+    <string name="dt_sea_cold_shock">%1$s Soğuk su şoku yaşanabilir, suya yavaşça girin.</string>
+    <string name="dt_air_now">Şu an hava</string>
+    <string name="dt_water_now">Şu an su</string>
+    <string name="dt_next_week">Önümüzdeki hafta</string>
+    <!-- Sea temperature trend -->
+    <string name="dt_trend_steady">Sabit</string>
+    <string name="dt_trend_warming">Isınıyor</string>
+    <string name="dt_trend_cooling">Soğuyor</string>
+    <string name="dt_currents">Akıntılar</string>
+    <string name="dt_current_flow">%1$s yönüne akıyor.</string>
+    <string name="dt_current_caution">Yüzücüler dikkat. Akıntıya kapılırsanız onunla savaşmayın: kıyıya paralel yüzün, sonra geri dönün.</string>
+    <string name="dt_tides">Gelgit</string>
+    <!-- %1$s = time -->
+    <string name="dt_high_tide">Kabarma %1$s</string>
+    <string name="dt_low_tide">Alçalma %1$s</string>
+    <string name="dt_tide_coming_in">Su yükseliyor.</string>
+    <string name="dt_tide_going_out">Su çekiliyor.</string>
+    <string name="dt_tide_range">Sonraki iki günde fark yaklaşık %1$s. Modeldeki fırtına kabarmasını içerir; yerel gelgit tabloları daha kesindir.</string>
+    <!-- Tide chart labels. %1$s = height, e.g. "High +1.2 m" -->
+    <string name="dt_tide_high_short">Kabarma %1$s</string>
+    <string name="dt_tide_low_short">Alçalma %1$s</string>
+    <string name="dt_activities">Etkinlikler</string>
+
+    <!-- ============================================================ Sun detail -->
+    <string name="dt_first_light">İlk ışık</string>
+    <string name="dt_sunrise">Gün doğumu</string>
+    <string name="dt_sunset">Gün batımı</string>
+    <string name="dt_last_light">Son ışık</string>
+    <string name="dt_sun_today">Bugün güneş</string>
+    <string name="dt_sunset_direction">Gün batımı yönü</string>
+    <!-- %1$s rise compass direction, %2$s rise bearing in degrees, %3$s set compass direction -->
+    <string name="dt_sun_rises_in">%1$s yönünde doğar (%2$s°). Gün batımı için %3$s yönüne bakın.</string>
+    <string name="dt_solar_noon">Güneş öğlesi</string>
+    <string name="dt_sun_highest">Güneş en yüksekte</string>
+    <string name="dt_max_elevation">En yüksek açı</string>
+    <string name="dt_golden_hour">Altın saat</string>
+    <string name="dt_before_sunset">gün batımından önce</string>
+    <string name="dt_midnight_sun">Gece yarısı güneşi: güneş gün boyu ufkun üstünde kalıyor.</string>
+    <string name="dt_polar_night">Kutup gecesi: güneş bugün ufkun altında kalıyor.</string>
+    <string name="dt_daylight">Gün ışığı</string>
+    <string name="dt_daylight_same">Dünle hemen hemen aynı</string>
+    <!-- %1$s = signed change, e.g. "+2 min 10 s" -->
+    <string name="dt_daylight_vs_yesterday">Düne göre %1$s</string>
+    <!-- %1$s = duration -->
+    <string name="dt_daylight_today">Bugün %1$s gün ışığı.</string>
+    <string name="dt_daylight_barely">Gün uzunluğu bu hafta neredeyse hiç değişmiyor.</string>
+    <string name="dt_daylight_longer">Günler uzuyor: geçen haftadan bu yana %1$s.</string>
+    <string name="dt_daylight_shorter">Günler kısalıyor: geçen haftadan bu yana %1$s.</string>
+    <string name="dt_longest_day">En uzun gün</string>
+    <string name="dt_shortest_day">En kısa gün</string>
+    <string name="dt_seasonal_highlights">Mevsimsel önemli günler</string>
+    <!-- %1$s = when (e.g. "Thu 14:20"), %2$s = daylight duration -->
+    <string name="dt_season_sub">%1$s · %2$s gün ışığı</string>
+    <!-- Sun elevation at noon -->
+    <string name="dt_elev_very_low">Çok alçak güneş</string>
+    <string name="dt_elev_low">Alçak güneş</string>
+    <string name="dt_elev_mid">Orta yükseklik</string>
+    <string name="dt_elev_high">Tepede</string>
+    <!-- One-letter compass points drawn on the small sun compass -->
+    <string name="dt_compass_n">K</string>
+    <string name="dt_compass_e">D</string>
+    <string name="dt_compass_s">G</string>
+    <string name="dt_compass_w">B</string>
+    <!-- 12-hour reference line on the daylight chart -->
+    <string name="dt_chart_12h">12 sa</string>
+
+    <!-- ============================================================ Moon detail -->
+    <string name="dt_waxing">büyüyen</string>
+    <string name="dt_waning">küçülen</string>
+    <!-- %1$s illumination %, %2$s waxing/waning, %3$d altitude degrees, %4$s compass direction -->
+    <string name="dt_moon_line_up">%1$s aydınlık · %2$s · şu an gökte, %4$s yönünde %3$d° yükseklikte</string>
+    <string name="dt_moon_line_down">%1$s aydınlık · %2$s · ufkun altında</string>
+    <string name="dt_moonrise">Ay doğuşu</string>
+    <string name="dt_moonset">Ay batışı</string>
+    <string name="dt_up_all_day">Gün boyu gökte</string>
+    <string name="dt_down_all_day">Gün boyu ufkun altında</string>
+    <string name="dt_stargazing_tonight">Bu gece yıldız gözlemi</string>
+    <!-- Short labels under the 4-step stargazing scale -->
+    <string name="dt_star_lvl_poor">Zayıf</string>
+    <string name="dt_star_lvl_fair">Orta</string>
+    <string name="dt_star_lvl_good">İyi</string>
+    <string name="dt_star_lvl_excellent">Mükemmel</string>
+    <string name="dt_clouds">Bulutlar</string>
+    <string name="dt_average_tonight">bu gece ortalama</string>
+    <string name="dt_moonlight">Ay ışığı</string>
+    <string name="dt_moon_down">ay batmış</string>
+    <string name="dt_moon_up_pct">gecenin %%%1$d kadarında gökte</string>
+    <string name="dt_best_time">En iyi zaman</string>
+    <string name="dt_dark_from">%1$s itibarıyla karanlık</string>
+    <string name="dt_moon_facts">Ay bilgileri</string>
+    <string name="dt_next_full_moon">Sonraki dolunay</string>
+    <string name="dt_next_new_moon">Sonraki yeni ay</string>
+    <string name="dt_distance">Uzaklık</string>
+    <string name="dt_moon_perigee">Yerberiye yakın, ay biraz daha büyük görünüyor</string>
+    <string name="dt_moon_perigee_super">Yerberiye yakın, ay biraz daha büyük görünüyor. Süper Ay!</string>
+    <string name="dt_moon_apogee">Yeröteye yakın, ay biraz daha küçük görünüyor</string>
+    <string name="dt_moon_avg_distance">Ortalama uzaklık 384.400 km</string>
+    <string name="dt_position_now">Şu anki konum</string>
+    <string name="dt_alt_compass">Yükseklik ve pusula yönü</string>
+
+    <!-- ============================================================ Day detail screen -->
+    <string name="dt_through_the_day">Gün boyunca</string>
+    <string name="dt_hour_by_hour">Saat saat</string>
+    <string name="dt_hourly_source">Saatlik model verisi · Open-Meteo.com</string>
+    <!-- %1$s max feels-like, %2$s min feels-like -->
+    <string name="dt_feels_like_range">Hissedilen %1$s / %2$s</string>
+    <!-- Day summary. %1$s from hour, %2$s to hour, %3$s total amount -->
+    <string name="dt_day_precip_likely_total">Yağış en çok %1$s–%2$s arası olası, toplam %3$s.</string>
+    <string name="dt_day_precip_likely">Yağış en çok %1$s–%2$s arası olası.</string>
+    <string name="dt_day_dry">Kuru bir gün bekleniyor.</string>
+    <string name="dt_day_warmest">En sıcak %1$s civarında, en serin %2$s civarında.</string>
+    <!-- %1$s wind speed, %2$s compass direction, %3$s gust speed -->
+    <string name="dt_day_wind_gusts">%2$s yönünden %1$s hıza kadar rüzgar, hamleler %3$s.</string>
+    <string name="dt_day_wind">%2$s yönünden %1$s hıza kadar rüzgar.</string>
+    <!-- Stat tile titles -->
+    <string name="dt_precipitation">Yağış</string>
+    <string name="dt_uv_max">En yüksek UV</string>
+    <string name="dt_sunshine">Güneşlenme</string>
+    <string name="dt_dew_point">Çiy noktası</string>
+    <string name="dt_pressure">Basınç</string>
+    <string name="dt_cloud_cover">Bulut örtüsü</string>
+    <string name="dt_fire_weather">Yangın riski</string>
+    <!-- Stat tile captions -->
+    <string name="dt_pct_chance">%%%1$d olasılık</string>
+    <string name="dt_hours_of_rain">%1$d sa yağmur</string>
+    <string name="dt_amount_of_snow">%1$s kar</string>
+    <!-- Wind tile caption: %1$s gusts, %2$s compass direction, %3$s Beaufort description -->
+    <string name="dt_day_wind_caption_gusts">Hamleler %1$s · %2$s\n%3$s</string>
+    <string name="dt_day_wind_caption">%1$s\n%2$s</string>
+    <!-- UV tile caption: %1$s UV level, %2$s advice / peak time -->
+    <string name="dt_day_uv_caption">%1$s. %2$s</string>
+    <string name="dt_day_uv_caption_peak">%1$s, zirve %2$s. %3$s</string>
+    <string name="dt_day_uv_caption_protect">%1$s, zirve %2$s. %3$s–%4$s arası korunun.</string>
+    <!-- %1$d percent, %2$s daylight duration -->
+    <string name="dt_day_sunshine_pct">%2$s gün ışığının %%%1$d kadarı</string>
+    <!-- %1$s min, %2$s max -->
+    <string name="dt_range">Aralık %1$s–%2$s</string>
+    <string name="dt_lowest_of_day">Günün en düşüğü · %1$s</string>
+    <string name="dt_average_over_day">Gün boyu ortalama</string>
+    <string name="dt_feels_warmer_afternoon">Öğleden sonra %1$s değerinden daha sıcak hissediliyor</string>
+    <string name="dt_feels_colder_coldest">En soğuk anda %1$s değerinden daha soğuk hissediliyor</string>
+    <string name="dt_feels_close_actual">Gerçek değere yakın: %1$s – %2$s</string>
+    <!-- %1$s fire level, %2$s time -->
+    <string name="dt_fire_peak">%1$s, zirve %2$s</string>
+    <!-- %1$s comfort level, %2$s time -->
+    <string name="dt_wetbulb_peak">%1$s · yaş termometre zirvesi %2$s</string>
+    <string name="dt_sun_and_moon">Güneş ve ay</string>
+    <!-- %1$s first light, %2$s last light, %3$d elevation, %4$s solar noon time -->
+    <string name="dt_sun_line">İlk ışık %1$s · son ışık %2$s · güneş %4$s saatinde %3$d° yükseklikte</string>
+    <string name="dt_pct_illuminated">%%%1$d aydınlık</string>
+    <!-- Moon rise / set times -->
+    <string name="dt_moon_rise">Doğuş %1$s</string>
+    <string name="dt_moon_set">Batış %1$s</string>
+    <!-- Hour row: %1$s wind speed, %2$s direction, %3$s relative humidity; RH = relative humidity -->
+    <string name="dt_hour_line">%1$s %2$s · %3$s nem</string>
+    <string name="dt_hour_line_snow">%1$s %2$s · %3$s nem · %4$s kar</string>
+    <string name="dt_hour_line_precip">%1$s %2$s · %3$s nem · %4$s</string>
+</resources>

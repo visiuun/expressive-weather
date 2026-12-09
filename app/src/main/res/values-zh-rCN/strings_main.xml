@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Shared words (used across the whole app) ===== -->
+    <!-- Day label in forecast lists for the current day -->
+    <string name="m_today">今天</string>
+    <!-- Day label in forecast lists for the next day -->
+    <string name="m_tomorrow">明天</string>
+    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
+    <string name="m_duration_hm">%1$d小时%2$d分</string>
+    <!-- Label for the current hour in hourly forecasts -->
+    <string name="m_now">现在</string>
+    <string name="m_sunrise">日出</string>
+    <string name="m_sunset">日落</string>
+    <!-- Accessibility label of the back arrow in screen headers -->
+    <string name="m_back">返回</string>
+
+    <!-- ===== Bottom navigation ===== -->
+    <string name="m_nav_weather">天气</string>
+    <!-- Bottom navigation: the weather map tab -->
+    <string name="m_nav_map">地图</string>
+    <string name="m_nav_alerts">预警</string>
+    <!-- Shown on the map tab when no location has been chosen yet -->
+    <string name="m_choose_place_first">请先选择地点</string>
+
+    <!-- ===== Main screen: top bar ===== -->
+    <string name="m_current_location">当前位置</string>
+    <string name="m_choose_place">选择地点</string>
+    <!-- Accessibility label of the settings button -->
+    <string name="m_settings">设置</string>
+
+    <!-- ===== Main screen: hero (current conditions) ===== -->
+    <!-- %1$s = apparent temperature, e.g. "Feels 12°" -->
+    <string name="m_hero_feels">体感 %1$s</string>
+    <!-- %1$s = wet-bulb temperature -->
+    <string name="m_hero_wet_bulb">湿球 %1$s</string>
+
+    <!-- ===== Main screen: highlight strip (labels under the round number shapes) ===== -->
+    <!-- %1$s = wind unit (km/h, mph…), %2$s = compass direction, e.g. "km/h NW" -->
+    <string name="m_hl_wind">%1$s %2$s</string>
+    <string name="m_hl_humidity">湿度</string>
+    <!-- Highest chance of rain within the next 12 hours -->
+    <string name="m_hl_rain_12h">12 小时降雨</string>
+    <!-- %1$s = UV level in lower case, e.g. "UV moderate" -->
+    <string name="m_hl_uv">紫外线%1$s</string>
+    <string name="m_hl_air">空气质量</string>
+    <!-- %1$s = distance unit (km or mi), e.g. "km visibility" -->
+    <string name="m_hl_visibility">能见度 %1$s</string>
+
+    <!-- ===== Main screen: one-paragraph forecast summary ===== -->
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">%1$s 前后可能有雨。</string>
+    <string name="m_summary_snow_likely">%1$s 前后可能有雪。</string>
+    <string name="m_summary_thunder_likely">%1$s 前后可能有雷暴。</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">今天：%1$s，最高 %2$s。</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">明天会更暖（%1$s）。</string>
+    <string name="m_summary_cooler">明天会更凉（%1$s）。</string>
+    <string name="m_summary_similar">明天气温相近。</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">强阵风，最高 %1$s。</string>
+
+    <!-- ===== Main screen: stale data banner and footer ===== -->
+    <!-- %1$s = error message (no trailing period), %2$s = time the data was fetched -->
+    <string name="m_error_showing_cached">%1$s。正在显示 %2$s 的数据。</string>
+    <string name="m_updated_just_now">刚刚更新</string>
+    <!-- %1$s = time of the last update -->
+    <string name="m_updated_at">更新于 %1$s</string>
+    <string name="m_footer_credits">天气数据来自 Open-Meteo.com（CC BY 4.0）· 空气质量：Copernicus CAMS · 地点 © OpenStreetMap 贡献者</string>
+    <!-- %1$d = elevation in metres, %2$s = time-zone ID such as Europe/Berlin -->
+    <string name="m_footer_elevation">海拔 %1$d 米 · %2$s</string>
+
+    <!-- ===== Main screen: loading / welcome / permission / error states ===== -->
+    <string name="m_loading">正在获取预报…</string>
+    <string name="m_no_data_yet">暂无数据</string>
+    <string name="m_welcome_title">你好，天气</string>
+    <string name="m_welcome_body">基于开放数据的详细预报。使用你的位置，或搜索地球上的任何地方。</string>
+    <string name="m_use_my_location">使用我的位置</string>
+    <string name="m_search_place">搜索地点</string>
+    <string name="m_permission_title">位置权限</string>
+    <string name="m_permission_body">允许访问位置，即可获取你所在地的预报。大致位置就足够了。</string>
+    <string name="m_allow_location">允许访问位置</string>
+    <string name="m_open_app_settings">打开应用设置</string>
+    <string name="m_search_instead">改为搜索</string>
+    <string name="m_error_title">无法加载天气</string>
+    <string name="m_try_again">重试</string>
+    <string name="m_choose_another_place">选择其他地点</string>
+
+    <!-- ===== Error / status messages ===== -->
+    <string name="m_err_no_internet">没有网络连接</string>
+    <string name="m_err_timeout">天气服务响应超时</string>
+    <string name="m_err_generic">出了点问题</string>
+    <string name="m_err_location_off">位置服务已关闭。请开启，或搜索城市。</string>
+    <string name="m_err_location_failed">无法获取你的位置。请重试或搜索城市。</string>
+    <string name="m_err_permission_denied">位置权限被拒绝。你可以改为搜索城市。</string>
+    <string name="m_search_failed">搜索失败，请检查网络连接</string>
+    <!-- Toast. %1$s = name of the hidden theme that was unlocked -->
+    <string name="m_secret_theme_unlocked">已解锁隐藏主题：%1$s</string>
+
+    <!-- ===== In-app updater ===== -->
+    <!-- %1$s = installed version number -->
+    <string name="m_update_latest">已是最新版本（%1$s）</string>
+    <!-- %1$s = new version number -->
+    <string name="m_update_available">版本 %1$s 现已推出</string>
+    <string name="m_update_check_failed">无法检查更新</string>
+    <string name="m_update_allow_install">请允许 Expressive Weather 安装应用，然后再次点按“更新”</string>
+    <!-- %1$s = version number being installed -->
+    <string name="m_update_installing">正在安装 %1$s…</string>
+    <!-- %1$s = technical error message -->
+    <string name="m_update_failed">更新失败：%1$s</string>
+    <string name="m_unknown_error">未知错误</string>
+
+    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
+    <string name="m_metric_wind">风</string>
+    <string name="m_metric_humidity">湿度</string>
+    <string name="m_metric_uv">紫外线指数</string>
+    <string name="m_metric_feels">体感温度</string>
+    <!-- Air pressure -->
+    <string name="m_metric_pressure">气压</string>
+    <string name="m_metric_visibility">能见度</string>
+    <string name="m_metric_precip">降水</string>
+    <string name="m_metric_cloud">云量</string>
+    <string name="m_metric_sun">太阳</string>
+    <string name="m_metric_moon">月亮</string>
+    <string name="m_metric_air">空气质量</string>
+    <string name="m_metric_pollen">花粉</string>
+    <string name="m_metric_sea">海况</string>
+    <string name="m_metric_fire">火险天气</string>
+
+    <!-- ===== Hourly / daily forecast cards ===== -->
+    <string name="m_next_48_hours">未来 48 小时</string>
+    <!-- Hourly graph switcher: short tab labels, keep very short -->
+    <string name="m_hourly_temp">气温</string>
+    <string name="m_hourly_rain">降雨</string>
+    <string name="m_hourly_wind">风</string>
+    <string name="m_hourly_uv">UV</string>
+    <!-- Daily forecast card title, e.g. "16-day forecast" -->
+    <plurals name="m_daily_forecast_title">
+        <item quantity="other">%1$d 天预报</item>
+    </plurals>
+    <!-- Rain nowcast card title. %1$s = time -->
+    <string name="m_nowcast_stop">降水预计在 %1$s 前后停止</string>
+    <string name="m_nowcast_continue">降水将至少持续 3 小时</string>
+    <!-- %1$s = time -->
+    <string name="m_nowcast_start">预计 %1$s 前后开始降水</string>
+
+    <!-- ===== Detail tiles (grid on the main screen) ===== -->
+    <!-- Letter marking real north on the wind compass -->
+    <string name="m_compass_north">北</string>
+    <!-- %1$s = compass direction the wind comes from, %2$s = gust speed number -->
+    <string name="m_wind_from_gusts">%1$s风 · 阵风 %2$s</string>
+    <!-- %1$s = dew point temperature -->
+    <string name="m_dew_point">露点 %1$s</string>
+    <!-- %1$d = today's maximum UV index, %2$s = advice sentence -->
+    <string name="m_uv_today_max">今日最高 %1$d。%2$s</string>
+    <!-- %1$s = actual air temperature -->
+    <string name="m_feels_actual">实际 %1$s</string>
+    <string name="m_feels_wind_colder">风让体感更冷。</string>
+    <string name="m_feels_colder">体感比实际气温更冷。</string>
+    <string name="m_feels_humid_warmer">潮湿让体感更暖。</string>
+    <string name="m_feels_warmer">体感比实际气温更暖。</string>
+    <string name="m_feels_similar">与实际气温相近。</string>
+    <string name="m_pressure_headache">敏感人群有头痛风险</string>
+    <!-- Shown under the pressure trend, e.g. "Rising slowly / over the last 3 hours" -->
+    <string name="m_pressure_last_3h">过去 3 小时</string>
+    <!-- Shown under the precipitation amount -->
+    <string name="m_precip_next_24h">未来 24 小时预计</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_last_24h">过去 24 小时 %1$s</string>
+    <!-- %1$d = chance of precipitation in percent -->
+    <string name="m_precip_chance_today">今日概率 %1$d%%</string>
+    <!-- Cloud cover levels -->
+    <string name="m_cloud_clear">晴朗</string>
+    <string name="m_cloud_mostly_clear">大部晴朗</string>
+    <string name="m_cloud_partly">局部多云</string>
+    <string name="m_cloud_mostly_cloudy">大部多云</string>
+    <string name="m_cloud_overcast">阴天</string>
+    <!-- Title of the tile showing today's precipitation total -->
+    <string name="m_tile_today_precip">今天</string>
+    <!-- %1$s = snow amount with unit -->
+    <string name="m_snow_today">今天降雪 %1$s</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_more_later">稍后还有 %1$s</string>
+    <!-- %1$s = fire danger level, %2$s = time -->
+    <string name="m_fire_peak_by">%2$s 前达到%1$s</string>
+    <string name="m_fire_scale">Fosberg 指数，0–100</string>
+    <string name="m_tile_cooling">散热舒适度</string>
+    <string name="m_wet_bulb_temp">湿球温度</string>
+    <!-- %1$s = comfort level, %2$s = time -->
+    <string name="m_cooling_peak_around">%2$s 前后%1$s</string>
+    <!-- %1$s = sea water temperature -->
+    <string name="m_sea_water">水温 %1$s</string>
+    <!-- %1$d = swell period in seconds -->
+    <string name="m_sea_swell">涌浪周期 %1$d 秒</string>
+    <!-- %1$s = compass direction the waves come from -->
+    <string name="m_sea_from">来自%1$s</string>
+    <string name="m_next_24_hours">未来 24 小时</string>
+    <!-- %1$s = time of the next high tide -->
+    <string name="m_tide_high">高潮 %1$s</string>
+    <!-- %1$s = time of the next low tide -->
+    <string name="m_tide_low">低潮 %1$s</string>
+    <string name="m_sea_current_caution">游泳者请注意：水流强劲</string>
+    <!-- Length of the day (sunrise to sunset) -->
+    <string name="m_daylight">白昼</string>
+    <!-- %1$s = duration, e.g. "6h 12m of sunshine expected today." -->
+    <string name="m_sunshine_today">今天预计日照 %1$s。</string>
+    <plurals name="m_daylight_longer">
+        <item quantity="other">明天白昼长 %1$d 分钟。</item>
+    </plurals>
+    <plurals name="m_daylight_shorter">
+        <item quantity="other">明天白昼短 %1$d 分钟。</item>
+    </plurals>
+    <string name="m_daylight_same">明天白昼时长差不多。</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="m_moon_illuminated">照亮 %1$d%%</string>
+    <!-- %1$s = short date of the next full moon -->
+    <string name="m_moon_full_on">满月 %1$s</string>
+    <!-- %1$s = short date of the next new moon -->
+    <string name="m_moon_new_on">新月 %1$s</string>
+    <string name="m_aqi_us">美国 AQI</string>
+    <!-- %1$d = European AQI value, %2$s = European AQI level name -->
+    <string name="m_aqi_us_eu">美国 AQI · 欧洲 AQI %1$d（%2$s）</string>
+    <string name="m_pollen_footer">粒/m³ · 仅限欧洲</string>
+</resources>

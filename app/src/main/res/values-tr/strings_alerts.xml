@@ -1,0 +1,631 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Alert groups (section headers on the Alerts screen) -->
+    <string name="al_group_safety">Uyarılar ve yağmur</string>
+    <string name="al_group_daily">Günlük özetler</string>
+    <string name="al_group_health">Sağlık ve konfor</string>
+    <string name="al_group_more">Diğer</string>
+
+    <!-- ============================================================ Alert types: title, one-line subtitle, long description -->
+    <string name="al_type_warnings_title">Hava durumu uyarıları</string>
+    <string name="al_type_warnings_subtitle">Resmi sarı, turuncu ve kırmızı uyarılar</string>
+    <string name="al_type_warnings_desc">Ulusal meteoroloji servisi konumunuz için bir uyarı yayımladığında ve uyarı seviyesi yükseltildiğinde hemen bildirim alın. ABD (NWS), Kanada (ECCC), Almanya (DWD) ve 36 Avrupa ülkesini daha (MeteoAlarm) kapsar.</string>
+
+    <string name="al_type_nowcast_title">Yaklaşan yağmur ve kar</string>
+    <string name="al_type_nowcast_subtitle">Yağmur veya kar başlamadan dakikalar önce</string>
+    <string name="al_type_nowcast_desc">Yağmur veya kar gelmeden kısa süre önce haber verir; başlayana kadar güncellenen ve ne zaman duracağını söyleyen canlı bir geri sayım içerir. Avrupa ve Kuzey Amerika\'da yüksek çözünürlüklü radar verilerine dayanan 15 dakikalık anlık tahmini kullanır.</string>
+
+    <string name="al_type_rain_title">Yağmur uyarısı</string>
+    <string name="al_type_rain_subtitle">Önümüzdeki birkaç saat için yağmur tahmini</string>
+    <string name="al_type_rain_desc">Şemsiyenizi alın: önümüzdeki saatlerde yağmur olası olduğunda bildirim alın. Belirlediğiniz bir saatte bir kez ya da seçtiğiniz saatler boyunca tüm gün kontrol edin.</string>
+
+    <string name="al_type_storm_title">Rüzgar ve fırtına uyarısı</string>
+    <string name="al_type_storm_subtitle">Kuvvetli rüzgar hamleleri veya gök gürültülü fırtına yolda</string>
+    <string name="al_type_storm_desc">Önümüzdeki 12 saat içinde sınırınızı aşan rüzgar hamleleri veya gök gürültülü fırtına tahmin edildiğinde, resmi bir uyarı yayımlanmamış olsa bile bildirim alın.</string>
+
+    <string name="al_type_today_title">Sabah özeti</string>
+    <string name="al_type_today_subtitle">Günün hava durumuna hızlı bir bakış</string>
+    <string name="al_type_today_desc">Her sabah kısa bir özet: hava durumu, en yüksek ve en düşük sıcaklık, yağmurun zamanı, rüzgar ve dikkat çeken her şey, düne kıyasla.</string>
+
+    <string name="al_type_tomorrow_title">Yarının hava durumu</string>
+    <string name="al_type_tomorrow_subtitle">Yarın için akşam özeti</string>
+    <string name="al_type_tomorrow_desc">Her akşam, önceden plan yapabilmeniz için yarının okunması kolay bir özeti: bugüne göre nasıl olacağı, yağmur, rüzgar ve kar.</string>
+
+    <string name="al_type_wardrobe_title">Ne giymeli</string>
+    <string name="al_type_wardrobe_subtitle">Giyim ve yanınıza alacaklarınız için öneriler</string>
+    <string name="al_type_wardrobe_desc">İşe gidiş şeklinize, soğuğu ne kadar hissettiğinize, evdeki ve işteki hava durumuna göre ne giyip yanınıza ne almanız gerektiğine dair günlük öneriler.</string>
+
+    <string name="al_type_frost_title">Don uyarısı</string>
+    <string name="al_type_frost_subtitle">Gece sıcaklığı donma noktasında veya altında</string>
+    <string name="al_type_frost_desc">Gece sıcaklığının eşiğinize düşmesi beklendiğinde bir önceki akşam bildirim alın; böylece bitkileri, boruları ve evcil hayvanları koruyabilir, arabanın buzunu çözmek için zaman ayırabilirsiniz.</string>
+
+    <string name="al_type_uv_title">UV uyarısı</string>
+    <string name="al_type_uv_subtitle">UV indeksi eşiğinizin üzerinde</string>
+    <string name="al_type_uv_desc">UV indeksi eşiğinizi aşacağında her sabah, korunmanız gereken saatlerle birlikte cildinizi korumanızı hatırlatır.</string>
+
+    <string name="al_type_heat_title">Tehlikeli yaş termometre</string>
+    <string name="al_type_heat_subtitle">Sıcaklık ve nem tehlikeli hale geldiğinde</string>
+    <string name="al_type_heat_desc">Yaş termometre sıcaklığı, sıcaklık ve nemi terin sizi ne kadar iyi serinletebildiğini gösteren tek bir değerde birleştirir. Tehlikeli bir seviyeye ulaşması beklendiğinde hemen uyarı alın; böylece efor sarf etmeyi sınırlayabilir, gölge veya serin bir yer bulabilir ve bol su içebilirsiniz.</string>
+
+    <string name="al_type_air_title">Hava kalitesi uyarısı</string>
+    <string name="al_type_air_subtitle">Hava kalitesi eşiğinizde veya daha kötü</string>
+    <string name="al_type_air_desc">Uyarı saatinizde Avrupa Hava Kalitesi İndeksi tahminini kontrol eder. Eşiğinize ulaşır veya daha kötü olursa, dışarıda yoğun efordan kaçınmanız için haber alırsınız.</string>
+
+    <string name="al_type_pollen_title">Polen uyarısı</string>
+    <string name="al_type_pollen_subtitle">Alerjileriniz için yüksek polen</string>
+    <string name="al_type_pollen_desc">Her sabah seçtiğiniz alerjenler için polen tahminini kontrol eder ve seviyeler hassasiyetinizi aştığında size haber verir. Polen tahminleri Avrupa\'yı kapsar.</string>
+
+    <string name="al_type_tablet_title">Saman nezlesi ilacı hatırlatıcısı</string>
+    <string name="al_type_tablet_subtitle">İlacınızı almanız için günlük hatırlatma</string>
+    <string name="al_type_tablet_desc">Seçtiğiniz saatte basit bir günlük hatırlatma. İsterseniz yalnızca polen uyarısı eşiğinizin aşıldığı günlerde.</string>
+
+    <string name="al_type_pressure_title">Basınç düşüşü uyarısı</string>
+    <string name="al_type_pressure_subtitle">Hava basıncında hızlı düşüşler</string>
+    <string name="al_type_pressure_desc">Hızlı basınç düşüşleri genellikle fırtınalı havanın habercisidir ve bazı kişilerde baş ağrısı veya migreni tetikleyebilir. Basıncın 3 saat içinde hızla düşmesi beklendiğinde bildirim alın.</string>
+
+    <string name="al_type_friends_title">Aile ve arkadaşlar</string>
+    <string name="al_type_friends_subtitle">Sevdiklerinizin bulunduğu yerlerdeki uyarılar</string>
+    <string name="al_type_friends_desc">Aile ve arkadaşlar listenizdeki birinin bulunduğu yer için resmi bir uyarı yayımlandığında bildirim alın.</string>
+
+    <string name="al_type_ongoing_title">Durum çubuğunda hava durumu</string>
+    <string name="al_type_ongoing_subtitle">Mevcut sıcaklık her zaman görünür</string>
+    <string name="al_type_ongoing_desc">Mevcut sıcaklığı durum çubuğunda ve bugünün tahminini sessiz bir bildirimde gösterir; arka planda yenilenir.</string>
+
+    <!-- ============================================================ Notification channels (shown in Android system settings) -->
+    <string name="al_channel_warnings_title">Hava durumu uyarıları</string>
+    <string name="al_channel_warnings_desc">Resmi şiddetli hava uyarıları</string>
+    <string name="al_channel_nowcast_title">Yaklaşan yağmur ve kar</string>
+    <string name="al_channel_nowcast_desc">Bir saat içinde başlayacak yağmur veya kar</string>
+    <string name="al_channel_alerts_title">Hava durumu bildirimleri</string>
+    <string name="al_channel_alerts_desc">Yağmur, rüzgar, don, UV, hava kalitesi, polen ve basınç uyarıları</string>
+    <string name="al_channel_daily_title">Günlük özetler</string>
+    <string name="al_channel_daily_desc">Sabah özeti, yarının hava durumu ve ne giymeli</string>
+    <string name="al_channel_reminders_title">Hatırlatıcılar</string>
+    <string name="al_channel_reminders_desc">Saman nezlesi ilacı hatırlatıcısı</string>
+    <string name="al_channel_friends_title">Aile ve arkadaşlar</string>
+    <string name="al_channel_friends_desc">Ailenizin ve arkadaşlarınızın bulunduğu yerlerdeki uyarılar</string>
+    <string name="al_channel_ongoing_title">Durum çubuğunda hava durumu</string>
+    <string name="al_channel_ongoing_desc">Mevcut hava durumu, her zaman görünür</string>
+
+    <!-- Silent notification shown while a daily alert is being prepared (older Android versions) -->
+    <string name="al_checking_weather">Hava durumu kontrol ediliyor…</string>
+
+    <!-- ============================================================ Official warnings -->
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">Hafif</string>
+    <string name="al_severity_moderate">Orta</string>
+    <string name="al_severity_severe">Şiddetli</string>
+    <string name="al_severity_extreme">Aşırı</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">Mavi</string>
+    <string name="al_level_yellow">Sarı</string>
+    <string name="al_level_amber">Turuncu</string>
+    <string name="al_level_red">Kırmızı</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">Gök gürültülü fırtına</string>
+    <string name="al_hazard_wind">Rüzgar</string>
+    <string name="al_hazard_rain">Yağmur</string>
+    <string name="al_hazard_flood">Sel</string>
+    <string name="al_hazard_snow_ice">Kar ve buzlanma</string>
+    <string name="al_hazard_fog">Sis</string>
+    <string name="al_hazard_heat">Sıcak hava</string>
+    <string name="al_hazard_cold">Soğuk hava</string>
+    <string name="al_hazard_coastal">Kıyı</string>
+    <string name="al_hazard_fire">Yangın</string>
+    <string name="al_hazard_avalanche">Çığ</string>
+    <string name="al_hazard_tornado">Hortum</string>
+    <string name="al_hazard_hurricane">Kasırga</string>
+    <string name="al_hazard_dust">Toz</string>
+    <string name="al_hazard_weather">Hava durumu</string>
+
+    <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
+    <string name="al_warning_title">%1$s %2$s uyarısı</string>
+    <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
+    <string name="al_warning_title_friend">%1$s: %2$s %3$s uyarısı</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">%1$s – %2$s</string>
+    <string name="al_warning_until">Bitiş: %1$s</string>
+    <!-- %1$s = issuing weather service -->
+    <string name="al_warning_issued_by">Yayımlayan: %1$s</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">Yayımlayan: %1$s · Kaynak: %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s uyarı · %2$s</string>
+    <string name="al_warning_what_to_do">Ne yapmalı</string>
+
+    <!-- Test warning notification (sent by "Send a test notification") -->
+    <string name="al_test_warning_event">Sarı rüzgar uyarısı</string>
+    <string name="al_test_warning_headline">Bu, hava durumu uyarı bildirimlerinin bir testidir.</string>
+    <!-- %1$s = place name -->
+    <string name="al_test_warning_desc">Şu anda %1$s için etkin bir uyarı yok. Gerçek uyarılar böyle görünür.</string>
+    <string name="al_test_source">Test</string>
+
+    <!-- ============================================================ Imminent rain & snow (nowcast) notifications -->
+    <!-- Short status bar chip text while it is raining / snowing -->
+    <string name="al_nowcast_chip_rain">Yağmur</string>
+    <string name="al_nowcast_chip_snow">Kar</string>
+    <!-- Short status bar chip: minutes until rain starts, e.g. "20m" -->
+    <string name="al_nowcast_chip_minutes">%1$ddk</string>
+    <string name="al_nowcast_raining_now">Şu an yağmur yağıyor</string>
+    <string name="al_nowcast_snowing_now">Şu an kar yağıyor</string>
+    <!-- %1$s = place name -->
+    <string name="al_nowcast_raining_now_in">%1$s: şu an yağmur yağıyor</string>
+    <string name="al_nowcast_snowing_now_in">%1$s: şu an kar yağıyor</string>
+    <plurals name="al_nowcast_ending_in">
+        <item quantity="one">~%1$d dk içinde diniyor</item>
+        <item quantity="other">~%1$d dk içinde diniyor</item>
+    </plurals>
+    <string name="al_nowcast_continuing">Bir süre daha devam edecek</string>
+    <!-- Kind of precipitation approaching; used as %1$s in al_nowcast_approaching -->
+    <string name="al_nowcast_kind_light_rain">Hafif yağmur</string>
+    <string name="al_nowcast_kind_rain">Yağmur</string>
+    <string name="al_nowcast_kind_heavy_rain">Şiddetli yağmur</string>
+    <string name="al_nowcast_kind_light_snow">Hafif kar</string>
+    <string name="al_nowcast_kind_snow">Kar</string>
+    <string name="al_nowcast_kind_heavy_snow">Yoğun kar</string>
+    <!-- %1$s = kind, e.g. "Heavy rain" -->
+    <string name="al_nowcast_approaching">%1$s yaklaşıyor</string>
+    <!-- %1$s = kind, e.g. "Heavy rain", %2$s = place name -->
+    <string name="al_nowcast_approaching_place">%2$s: %1$s yaklaşıyor</string>
+    <string name="al_nowcast_rain_any_moment">Yağmur her an başlayabilir</string>
+    <string name="al_nowcast_snow_any_moment">Kar her an başlayabilir</string>
+    <plurals name="al_nowcast_starting_in">
+        <item quantity="one">~%1$d dk içinde başlıyor</item>
+        <item quantity="other">~%1$d dk içinde başlıyor</item>
+    </plurals>
+    <string name="al_nowcast_test_title">Yağmur yaklaşıyor (test)</string>
+
+    <!-- ============================================================ Rain alert notification -->
+    <!-- %1$s = time -->
+    <string name="al_rain_expected_at">Saat %1$s civarı yağmur bekleniyor</string>
+    <string name="al_snow_expected_at">Saat %1$s civarı kar bekleniyor</string>
+    <string name="al_rain_advice">Dışarı çıkmadan önce şemsiyenizi alın.</string>
+    <string name="al_snow_advice">Sıkı giyinin ve yolculuk için ekstra zaman ayırın.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent, %3$s = amount (e.g. "3 mm"), %4$d = hours -->
+    <string name="al_rain_big_amount">%1$s Olasılık %%%2$d, önümüzdeki %4$d saatte yaklaşık %3$s.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent -->
+    <string name="al_rain_big">%1$s Olasılık %%%2$d.</string>
+    <string name="al_no_rain_title">Yağmur beklenmiyor</string>
+    <plurals name="al_no_rain_text">
+        <item quantity="one">Önümüzdeki bir saat kuru geçecek. Yağmur olası olursa burada bildirim alırsınız.</item>
+        <item quantity="other">Önümüzdeki %1$d saat kuru geçecek. Yağmur olası olursa burada bildirim alırsınız.</item>
+    </plurals>
+
+    <!-- ============================================================ Wind & storm notification -->
+    <!-- %1$s = time -->
+    <string name="al_storm_thunder_title">%1$s itibarıyla gök gürültülü fırtına olası</string>
+    <string name="al_storm_thunder_text">Yıldırım, şiddetli sağanak ve kuvvetli rüzgar hamleleri olası. Kapalı alanda olmayı planlayın.</string>
+    <!-- %1$s = wind speed, %2$s = time -->
+    <string name="al_storm_gust_title">Saat %2$s civarı %1$s hıza varan hamleler</string>
+    <!-- %1$s = time -->
+    <string name="al_storm_gust_text">%1$s itibarıyla rüzgarlı. Uçabilecek eşyaları sabitleyin; bisiklette ve yüksek araçlarda dikkatli olun.</string>
+
+    <!-- ============================================================ Pressure drop notification -->
+    <!-- %1$s = amount with unit, e.g. "5 hPa" -->
+    <string name="al_pressure_rapid">Hızlı basınç düşüşü (−%1$s)</string>
+    <string name="al_pressure_significant">Belirgin basınç düşüşü (−%1$s)</string>
+    <string name="al_pressure_moderate">Orta düzeyde basınç düşüşü (−%1$s)</string>
+    <!-- %1$s = amount with unit, %2$s = time -->
+    <string name="al_pressure_text">Basıncın %2$s itibarıyla 3 saat içinde %1$s düşmesi bekleniyor. Gününüzü buna göre planlamak isteyebilirsiniz.</string>
+
+    <!-- ============================================================ Dangerous wet bulb notification -->
+    <string name="al_heat_safe">Yaş termometre şimdilik güvenli</string>
+    <!-- %1$s = temperature -->
+    <string name="al_heat_danger_now">Şu an tehlikeli yaş termometre: %1$s</string>
+    <!-- %1$s = time -->
+    <string name="al_heat_danger_from">%1$s itibarıyla tehlikeli yaş termometre</string>
+    <!-- %1$s = temperature, %2$s = cooling level (e.g. "Difficult"), %3$s = time, %4$s = guidance sentence -->
+    <string name="al_heat_text_at">Saat %3$s civarı yaş termometre en fazla %1$s (%2$s). %4$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level, %3$s = guidance sentence -->
+    <string name="al_heat_text">Yaş termometre en fazla %1$s (%2$s). %3$s</string>
+
+    <!-- ============================================================ Status bar weather (ongoing notification) -->
+    <!-- %1$s = feels-like temperature -->
+    <string name="al_ongoing_feels">Hissedilen %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high, %3$s = today's low -->
+    <string name="al_ongoing_feels_high_low">Hissedilen %1$s · ↑%2$s ↓%3$s</string>
+    <!-- %1$s = wind speed, %2$s = compass direction -->
+    <string name="al_ongoing_wind">Rüzgar %1$s %2$s</string>
+
+    <!-- ============================================================ Daily alerts -->
+    <string name="al_wardrobe_title_today">Bugün ne giymeli</string>
+    <string name="al_wardrobe_title_tomorrow">Yarın ne giymeli</string>
+    <string name="al_frost_title">Bu gece don uyarısı</string>
+    <string name="al_frost_none_title">Bu gece don beklenmiyor</string>
+    <!-- %1$s = temperature -->
+    <string name="al_frost_low">En düşük %1$s.</string>
+    <string name="al_frost_low_advice">En düşük %1$s. Bitkilerinizi ve borularınızı koruyun, arabanın buzunu çözmek için zaman ayırın.</string>
+    <!-- %1$d = UV index, %2$s = UV level (e.g. "High") -->
+    <string name="al_uv_title">UV indeksi: %1$d (%2$s)</string>
+    <!-- %1$s = time -->
+    <string name="al_uv_peaks">Saat %1$s civarı zirve yapacak.</string>
+    <!-- %1$s = peak time, %2$s = start time, %3$s = end time -->
+    <string name="al_uv_peaks_protect">Saat %1$s civarı zirve yapacak. %2$s ile %3$s arasında cildinizi koruyun.</string>
+    <!-- %1$s = air quality level, e.g. "Poor" -->
+    <string name="al_air_title">Hava kalitesi: %1$s</string>
+    <!-- %1$d = AQI value, %2$s = time -->
+    <string name="al_air_text">Saat %2$s civarı Avrupa AQI en fazla %1$d.</string>
+    <string name="al_air_text_advice">Saat %2$s civarı Avrupa AQI en fazla %1$d. Dışarıdaki yoğun aktiviteleri azaltmayı düşünün.</string>
+    <string name="al_tablet_title">Saman nezlesi hatırlatıcısı</string>
+    <string name="al_tablet_text">Günlük dozunuzun zamanı geldi.</string>
+
+    <!-- Pollen categories as modifiers ("tree pollen", "grass pollen", "weed pollen") -->
+    <string name="al_pollen_tree">ağaç</string>
+    <string name="al_pollen_grass">çimen</string>
+    <string name="al_pollen_weed">yabani ot</string>
+    <!-- Pollen categories as plural nouns (lists such as "trees, grass, weeds") -->
+    <string name="al_pollen_trees">ağaçlar</string>
+    <string name="al_pollen_grasses">çimenler</string>
+    <string name="al_pollen_weeds">yabani otlar</string>
+    <string name="al_pollen_low_title">Bugün polen düşük</string>
+    <!-- %1$s = list of pollen categories -->
+    <string name="al_pollen_low_text">Seviyeler %1$s için eşiğinizin altında.</string>
+    <!-- %1$s = pollen category modifier (e.g. "tree") -->
+    <string name="al_pollen_one_very_high_title">Bugün %1$s poleni çok yüksek</string>
+    <string name="al_pollen_one_high_title">Bugün %1$s poleni yüksek</string>
+    <string name="al_pollen_one_elevated_title">Bugün %1$s poleni artmış</string>
+    <!-- %1$s = pollen category modifier, capitalised (e.g. "Tree") -->
+    <string name="al_pollen_one_very_high_text">%1$s polen seviyeleri çok yüksek. Dışarı çıkmadan önce hazırlıklı olun.</string>
+    <string name="al_pollen_one_high_text">%1$s polen seviyeleri yüksek. Pencereleri kapalı tutmayı düşünün.</string>
+    <string name="al_pollen_one_elevated_text">%1$s poleni bugün artmış durumda.</string>
+    <string name="al_pollen_many_very_high_title">Bugün polen seviyeleri çok yüksek</string>
+    <string name="al_pollen_many_high_title">Bugün polen seviyeleri yüksek</string>
+    <string name="al_pollen_many_elevated_title">Bugün polen seviyeleri artmış</string>
+    <!-- %1$s = list of pollen categories (e.g. "tree, grass") -->
+    <string name="al_pollen_many_text">Artmış: %1$s. Pencereleri kapalı tutmayı düşünün.</string>
+
+    <!-- Results of "Send a test notification" -->
+    <string name="al_test_choose_place">Önce bir yer seçin</string>
+    <string name="al_test_load_failed">Tahmin yüklenemedi</string>
+    <string name="al_test_no_wet_bulb">Bu yer için yaş termometre verisi yok</string>
+    <string name="al_test_nothing_now">Şu anda bildirilecek bir şey yok</string>
+    <string name="al_test_nothing_title">Bildirilecek bir şey yok</string>
+    <string name="al_test_nothing_text">Önümüzdeki saatlerde koşullar eşiğinizin altında.</string>
+    <string name="al_test_sent">Gönderildi. Bildirimlerinizi kontrol edin.</string>
+
+    <!-- ============================================================ Briefings: comparison with yesterday (3 variants each) -->
+    <string name="al_cmp_same_1">Dünle hemen hemen aynı.</string>
+    <string name="al_cmp_same_2">Düne benzer.</string>
+    <string name="al_cmp_same_3">Dünle büyük ölçüde aynı.</string>
+    <string name="al_cmp_warmer_slight_1">Dünden bir tık daha sıcak.</string>
+    <string name="al_cmp_warmer_slight_2">Dünden biraz daha sıcak.</string>
+    <string name="al_cmp_warmer_slight_3">Dünden biraz daha ılık.</string>
+    <string name="al_cmp_cooler_slight_1">Dünden bir tık daha serin.</string>
+    <string name="al_cmp_cooler_slight_2">Dünden biraz daha serin.</string>
+    <string name="al_cmp_cooler_slight_3">Dünden azıcık daha serin.</string>
+    <string name="al_cmp_warmer_1">Dünden birkaç derece daha sıcak.</string>
+    <string name="al_cmp_warmer_2">Dünden belirgin şekilde daha sıcak.</string>
+    <string name="al_cmp_warmer_3">Dünden daha sıcak.</string>
+    <string name="al_cmp_cooler_1">Dünden birkaç derece daha serin.</string>
+    <string name="al_cmp_cooler_2">Dünden belirgin şekilde daha serin.</string>
+    <string name="al_cmp_cooler_3">Dünden daha serin.</string>
+    <string name="al_cmp_warmer_big_1">Dünden önemli ölçüde daha sıcak.</string>
+    <string name="al_cmp_warmer_big_2">Dünden çok daha sıcak.</string>
+    <string name="al_cmp_warmer_big_3">Düne göre sıcaklıkta büyük bir artış.</string>
+    <string name="al_cmp_colder_big_1">Dünden önemli ölçüde daha soğuk.</string>
+    <string name="al_cmp_colder_big_2">Dünden çok daha soğuk.</string>
+    <string name="al_cmp_colder_big_3">Düne göre sıcaklıkta büyük bir düşüş.</string>
+
+    <!-- Briefings: overall conditions of a day -->
+    <string name="al_cond_thunder">Gök gürültülü fırtına olası.</string>
+    <string name="al_cond_snow">Kar yağışı olası.</string>
+    <string name="al_cond_freezing">Dondurucu yağmur olası, adımlarınıza dikkat edin.</string>
+    <string name="al_cond_heavy_rain">Şiddetli yağmur bekleniyor, şemsiyenizi alın.</string>
+    <string name="al_cond_rain">Yağmur bekleniyor, şemsiyenizi alın.</string>
+    <string name="al_cond_drizzle">Hafif çisenti olası.</string>
+    <string name="al_cond_fog">Sisli, dikkatli sürün.</string>
+    <string name="al_cond_windy">Oldukça rüzgarlı bir gün, hamleler bekleyin.</string>
+    <string name="al_cond_cloudy">Günün büyük bölümünde kapalı.</string>
+    <string name="al_cond_partly">Biraz bulutlu, çoğunlukla güneşli.</string>
+    <string name="al_cond_clear">Açık hava bekleniyor.</string>
+    <string name="al_cond_mixed">Değişken hava bekleniyor.</string>
+
+    <!-- Briefings: rain timing. %1$s = start time, %2$s = end time, %3$d = chance in percent -->
+    <string name="al_timing_rain_until">%1$s – %2$s arası yağmur olası (%%%3$d).</string>
+    <string name="al_timing_snow_until">%1$s – %2$s arası kar olası (%%%3$d).</string>
+    <string name="al_timing_thunder_until">%1$s – %2$s arası gök gürültülü fırtına olası (%%%3$d).</string>
+    <string name="al_timing_drizzle_until">%1$s – %2$s arası çisenti olası (%%%3$d).</string>
+    <!-- %1$s = start time, %2$d = chance in percent -->
+    <string name="al_timing_rain">%1$s itibarıyla yağmur olası (%%%2$d).</string>
+    <string name="al_timing_snow">%1$s itibarıyla kar olası (%%%2$d).</string>
+    <string name="al_timing_thunder">%1$s itibarıyla gök gürültülü fırtına olası (%%%2$d).</string>
+    <string name="al_timing_drizzle">%1$s itibarıyla çisenti olası (%%%2$d).</string>
+
+    <!-- Briefings: morning / tomorrow -->
+    <!-- %1$s = wind speed -->
+    <string name="al_brief_gusts">%1$s hıza varan hamleler.</string>
+    <!-- %1$d = UV index, %2$s = UV level in lower case -->
+    <string name="al_brief_uv">Öğle saatlerinde UV %1$d (%2$s).</string>
+    <!-- %1$s = condition (e.g. "Partly cloudy"), %2$s = high, %3$s = low -->
+    <string name="al_brief_today_title">Bugün: %1$s, %2$s / %3$s</string>
+    <string name="al_brief_tomorrow_title">Yarın: %1$s, %2$s / %3$s</string>
+    <string name="al_tmr_unknown">Tam tahmin için uygulamaya göz atın.</string>
+    <string name="al_tmr_much_warmer">Yarın bugünden çok daha sıcak bir gün.</string>
+    <string name="al_tmr_warmer">Yarın bugünden biraz daha sıcak.</string>
+    <string name="al_tmr_much_colder">Yarın belirgin şekilde daha soğuk bir gün.</string>
+    <string name="al_tmr_colder">Yarın bugünden biraz daha soğuk.</string>
+    <string name="al_tmr_similar">Sıcaklıklar bugüne benzer.</string>
+    <!-- %1$s = low temperature -->
+    <string name="al_tmr_snow">Sıkı giyinin, en düşük sıcaklık %1$s civarı.</string>
+    <string name="al_tmr_umbrella_must">Şemsiye şart.</string>
+    <string name="al_tmr_umbrella_maybe">Şemsiye işinize yarayabilir.</string>
+    <string name="al_tmr_gusty">Şapkanıza sıkı tutunun, hamleli bir rüzgar olacak.</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_tmr_highs">En yüksek %1$s civarı, gece %2$s seviyesine düşecek.</string>
+
+    <!-- Wet-bulb cooling levels (how well the body can cool itself) and guidance -->
+    <string name="al_cool_critical">Kritik</string>
+    <string name="al_cool_critical_text">Tehlikeli koşullar. Dışarıda uzun süre kalmaktan kaçının ve klimalı mekânlara gidin.</string>
+    <string name="al_cool_very_difficult">Çok zor</string>
+    <string name="al_cool_very_difficult_text">Vücudunuz ciddi şekilde zorlanır. Yorucu aktivitelerden kaçının ve gölgede dinlenin.</string>
+    <string name="al_cool_difficult">Zor</string>
+    <string name="al_cool_difficult_text">Dışarıdaki yorucu aktiviteleri sınırlayın. Serin, gölgeli yerlerde dinlenin ve bol su için.</string>
+    <string name="al_cool_reduced">Azalmış</string>
+    <string name="al_cool_reduced_text">Günün en sıcak saatlerinde düzenli olarak gölgede mola verin ve bol su için.</string>
+    <string name="al_cool_good">İyi</string>
+    <string name="al_cool_good_text">Dış mekân aktiviteleri için rahat. Her zamanki gibi su içmeyi ihmal etmeyin.</string>
+    <string name="al_cool_normal">Normal</string>
+    <string name="al_cool_normal_text">Önlem gerekmiyor. Dış mekân aktivitelerinin keyfini çıkarın.</string>
+
+    <!-- European Air Quality Index levels -->
+    <string name="al_eaqi_good">İyi</string>
+    <string name="al_eaqi_fair">Makul</string>
+    <string name="al_eaqi_moderate">Orta</string>
+    <string name="al_eaqi_poor">Kötü</string>
+    <string name="al_eaqi_very_poor">Çok kötü</string>
+    <string name="al_eaqi_extremely_poor">Son derece kötü</string>
+
+    <!-- ============================================================ What to wear: clothing items -->
+    <string name="al_wear_winter_coat">Kışlık mont</string>
+    <string name="al_wear_hat_gloves">Bere ve eldiven</string>
+    <string name="al_wear_thermal_layers">Termal katmanlar</string>
+    <string name="al_wear_warm_sweater">Kalın kazak</string>
+    <string name="al_wear_light_jacket">İnce ceket</string>
+    <string name="al_wear_long_sleeve">Uzun kollu</string>
+    <string name="al_wear_light_top">İnce üst</string>
+    <string name="al_wear_layers">Kat kat giyinin</string>
+    <string name="al_wear_breathable_shoes">Nefes alan ayakkabı</string>
+    <string name="al_wear_snow_boots">Kar botu</string>
+    <string name="al_wear_raincoat">Yağmurluk</string>
+    <string name="al_wear_waterproof_shoes">Su geçirmez ayakkabı</string>
+    <string name="al_wear_rain_jacket">Yağmur ceketi</string>
+    <string name="al_wear_water_resistant_shoes">Suya dayanıklı ayakkabı</string>
+    <string name="al_wear_umbrella">Şemsiye</string>
+    <string name="al_wear_waterproof_hood">Su geçirmez kapüşon</string>
+    <string name="al_wear_windbreaker">Rüzgarlık</string>
+    <string name="al_wear_sun">Güneş gözlüğü ve güneş kremi</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_wear_summary">En yüksek %1$s, en düşük %2$s.</string>
+    <!-- Day choice on the "What to wear" card -->
+    <string name="al_day_today">Bugün</string>
+    <string name="al_day_tomorrow">Yarın</string>
+
+    <!-- ============================================================ Alerts screen -->
+    <string name="al_screen_title">Uyarılar</string>
+    <string name="al_screen_subtitle">Uyarılar, yağmur ve günlük planlarınız için bildirimler</string>
+    <!-- Alert on/off state -->
+    <string name="al_on">Açık</string>
+    <string name="al_off">Kapalı</string>
+    <!-- Alert row status. %1$s = start time, %2$s = end time -->
+    <string name="al_status_all_day">Tüm gün, %1$s–%2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_status_daily_at">Her gün %1$s</string>
+    <string name="al_status_always_on">Her zaman açık</string>
+    <plurals name="al_status_checks_every">
+        <item quantity="one">%1$d dakikada bir kontrol</item>
+        <item quantity="other">%1$d dakikada bir kontrol</item>
+    </plurals>
+    <string name="al_banner_notif_title">Bildirimler kapalı</string>
+    <string name="al_banner_notif_body">Uyarıların ve bildirimlerin size zamanında ulaşması için bildirimlere izin verin.</string>
+    <string name="al_banner_notif_action">Bildirimlere izin ver</string>
+    <string name="al_banner_exact_title">Tam zamanlama için</string>
+    <string name="al_banner_exact_body">Günlük uyarıların tam ayarladığınız saatte gelmesi için \"Alarmlar ve hatırlatıcılar\" iznini verin (aksi halde ~10 dakika içinde gelir).</string>
+    <string name="al_banner_exact_action">Ayarlar\'dan izin ver</string>
+    <string name="al_not_now">Şimdi değil</string>
+    <string name="al_active_warnings">Etkin uyarılar</string>
+    <!-- %1$s = place name -->
+    <string name="al_active_warnings_place">Etkin uyarılar · %1$s</string>
+    <string name="al_no_warnings">Yürürlükte uyarı yok</string>
+    <!-- %1$s = weather service name, e.g. "MeteoAlarm" -->
+    <string name="al_checked_with">Kontrol edilen kaynak: %1$s</string>
+    <string name="al_coverage">Resmi uyarılar ABD, Kanada ve 37 Avrupa ülkesini kapsar</string>
+    <string name="al_recent">Son bildirimler</string>
+    <!-- Button: clear notification history -->
+    <string name="al_clear">Temizle</string>
+    <string name="al_quiet_hours">Sessiz saatler</string>
+    <string name="al_quiet_hours_desc">Uyarılar gece sessizce gelir. Turuncu ve kırmızı uyarılar yine de sesli gelir.</string>
+    <!-- Time chips for the start/end of quiet hours -->
+    <string name="al_quiet_from">Başlangıç</string>
+    <string name="al_quiet_until">Bitiş</string>
+    <!-- Time picker dialog buttons -->
+    <string name="al_ok">Tamam</string>
+    <string name="al_cancel">İptal</string>
+
+    <!-- ============================================================ Alert detail screen -->
+    <string name="al_how_it_works">Nasıl çalışır</string>
+    <string name="al_active_hours">Etkin saatler</string>
+    <string name="al_notification_time">Bildirim saati</string>
+    <!-- Choice: how often the rain alert checks -->
+    <string name="al_check">Kontrol</string>
+    <string name="al_all_day">Tüm gün</string>
+    <string name="al_once_daily">Günde bir kez</string>
+    <!-- Time chips -->
+    <string name="al_start">Başlangıç</string>
+    <string name="al_end">Bitiş</string>
+    <string name="al_reminder_time">Hatırlatma saati</string>
+    <string name="al_alert_time">Uyarı saati</string>
+    <string name="al_location">Konum</string>
+    <string name="al_home_location">Ev konumu</string>
+    <string name="al_work_location">İş konumu</string>
+    <string name="al_checking_forecast">Tahmin kontrol ediliyor…</string>
+    <string name="al_send_test">Test bildirimi gönder</string>
+
+    <!-- Location picker -->
+    <string name="al_loc_not_set">Ayarlanmadı</string>
+    <string name="al_loc_not_set_sub">Tüm gün için ev konumunu kullan</string>
+    <string name="al_loc_auto">Uygulamayı takip et</string>
+    <string name="al_loc_auto_sub">Hangi yere bakıyorsanız</string>
+    <string name="al_loc_current">Mevcut konum</string>
+    <string name="al_loc_current_sub">Cihazınızın konumu</string>
+
+    <!-- Disclaimers at the bottom of the detail screen -->
+    <string name="al_disclaimer_warnings">Hava durumu uyarıları yalnızca bilgi amaçlıdır. Her zaman ulusal meteoroloji servisinizin ve yerel yetkililerin resmi önerilerine uyun.</string>
+    <string name="al_disclaimer_pollen">Polen verileri yalnızca bilgi amaçlıdır ve profesyonel tavsiyenin yerini tutmaz.</string>
+    <string name="al_disclaimer_health">Bu tıbbi tavsiye değildir. Sağlıkla ilgili endişeleriniz için bir sağlık uzmanına danışın.</string>
+    <string name="al_disclaimer_precip">Yağış tahminleri birer öngörüdür ve gerçek koşullardan farklı olabilir.</string>
+
+    <!-- Warning level legend -->
+    <string name="al_legend_yellow">Şiddetli hava olası. Dikkatli ve hazırlıklı olun.</string>
+    <string name="al_legend_amber">Şiddetli hava bekleniyor. Güvende kalmak için önlem alın.</string>
+    <string name="al_legend_red">Aşırı hava olayları. Hayati tehlike — hemen önlem alın.</string>
+
+    <!-- Options: warnings / friends -->
+    <string name="al_opt_alert_levels">Uyarı seviyeleri</string>
+    <string name="al_opt_notify_from">Şu seviyeden itibaren bildir</string>
+    <string name="al_opt_saved_locations">Kayıtlı konumlar</string>
+    <string name="al_opt_saved_locations_sub">Mevcut konumunuzdaki ve tüm kayıtlı yerlerdeki uyarılar için de bildir</string>
+    <string name="al_opt_manage_friends">Aile ve arkadaşları yönet</string>
+    <!-- Options: nowcast -->
+    <string name="al_opt_sensitivity">Hassasiyet</string>
+    <string name="al_opt_intensity">Şiddet</string>
+    <!-- Rain intensity choice -->
+    <string name="al_opt_intensity_any">Tümü</string>
+    <string name="al_opt_intensity_moderate">Orta+</string>
+    <string name="al_opt_intensity_heavy">Şiddetli</string>
+    <string name="al_opt_heads_up">Ön uyarı</string>
+    <plurals name="al_opt_min_before">
+        <item quantity="one">%1$d dk önce</item>
+        <item quantity="other">%1$d dk önce</item>
+    </plurals>
+    <string name="al_opt_include_snow">Karı dahil et</string>
+    <!-- Options: rain -->
+    <string name="al_opt_rain">Yağmur</string>
+    <string name="al_opt_lookahead_window">İleriye bakış aralığı</string>
+    <!-- Number of hours, short form, e.g. "4 h" -->
+    <string name="al_opt_hours_short">%1$d sa</string>
+    <string name="al_opt_chance_of_rain">Yağmur olasılığı</string>
+    <!-- %1$d = percent -->
+    <string name="al_opt_percent_or_more">%%%1$d veya üzeri</string>
+    <!-- Options: storm / frost / UV / heat / air -->
+    <string name="al_opt_thresholds">Eşikler</string>
+    <string name="al_opt_threshold">Eşik</string>
+    <string name="al_opt_gusts">Hamleler</string>
+    <string name="al_opt_look_ahead">İleriye bakış</string>
+    <string name="al_opt_frost_low">Gece en düşük sıcaklık bu değer veya altı</string>
+    <string name="al_opt_uv_above">UV indeksi şu değerin üzerinde</string>
+    <string name="al_opt_uv_caption">Uyarıyı tetikleyen en düşük UV seviyesini ayarlamak için kaydırıcıyı kullanın.</string>
+    <string name="al_opt_warn_from">Şu değerden itibaren uyar</string>
+    <string name="al_opt_heat_caption">Yaklaşık 31° yaş termometre sıcaklığında vücut, gölgede dinlenirken bile kendini serinletemez.</string>
+    <string name="al_opt_alert_from">Şu seviyeden itibaren uyar</string>
+    <!-- Options: pollen -->
+    <string name="al_opt_my_allergies">Alerjilerim</string>
+    <string name="al_opt_allergy_trees">Ağaçlar (kızılağaç, huş, zeytin)</string>
+    <string name="al_opt_allergy_grass">Çimenler</string>
+    <string name="al_opt_allergy_weeds">Yabani otlar (pelin, kanarya otu)</string>
+    <!-- Pollen sensitivity choice -->
+    <string name="al_opt_sens_low">Düşük</string>
+    <string name="al_opt_sens_moderate">Orta</string>
+    <string name="al_opt_sens_high">Yüksek</string>
+    <!-- Options: tablet -->
+    <string name="al_opt_options">Seçenekler</string>
+    <string name="al_opt_pollen_days">Yalnızca polenin yüksek olduğu günlerde</string>
+    <string name="al_opt_pollen_days_sub">Polen uyarısındaki alerjilerinizi ve hassasiyetinizi kullanır</string>
+    <!-- Options: pressure. %1$s = threshold number (hPa per 3 hours) -->
+    <string name="al_opt_drop_threshold">Düşüş eşiği</string>
+    <string name="al_opt_drop_low">Düşük (%1$s hPa/3 sa)</string>
+    <string name="al_opt_drop_medium">Orta (%1$s hPa/3 sa)</string>
+    <string name="al_opt_drop_high">Yüksek (%1$s hPa/3 sa)</string>
+    <string name="al_opt_drop_sub">Daha hassas uyarılar daha küçük düşüşleri de yakalar</string>
+    <!-- Options: what to wear -->
+    <string name="al_opt_you">Siz</string>
+    <string name="al_opt_commute">Günlük işe gidiş</string>
+    <string name="al_opt_commute_walk">Yürüyüş ve bisiklet</string>
+    <string name="al_opt_commute_transit">Toplu taşıma ve araba</string>
+    <string name="al_opt_commute_mixed">Karışık</string>
+    <string name="al_opt_commute_walk_sub">Rüzgara, sıçrayan suya ve soğuğa fazlasıyla maruz kalan aktif yolculuk</string>
+    <string name="al_opt_commute_transit_sub">Metro, otobüs veya araba; havadan çoğunlukla korunaklı</string>
+    <string name="al_opt_commute_mixed_sub">Toplu taşımaya yürüme, karışık ulaşım veya genel öneriler</string>
+    <string name="al_opt_temp_sensitivity">Sıcaklık hassasiyeti</string>
+    <string name="al_opt_feel_cold">Üşürüm</string>
+    <string name="al_opt_feel_normal">Normal</string>
+    <string name="al_opt_feel_warm">Sıcaklarım</string>
+    <string name="al_opt_temp_sensitivity_sub">Önerileri soğuğu veya sıcağı ne kadar kolay hissettiğinize göre ayarlar</string>
+
+    <!-- "How it works" explanations. Times like %1$s are clock times. -->
+    <string name="al_how_warnings">Uygulama yaklaşık 30 dakikada bir konumunuz için ulusal meteoroloji servisini kontrol eder. Her uyarı için bir kez, uyarı seviyesi yükseltilirse tekrar bildirim alırsınız. Turuncu ve kırmızı uyarılar sessiz saatlerde de gelir.</string>
+    <string name="al_how_warnings_saved">Uygulama yaklaşık 30 dakikada bir konumunuz ve kayıtlı yerleriniz için ulusal meteoroloji servisini kontrol eder. Her uyarı için bir kez, uyarı seviyesi yükseltilirse tekrar bildirim alırsınız. Turuncu ve kırmızı uyarılar sessiz saatlerde de gelir.</string>
+    <!-- What the nowcast watches for; used as %2$s in al_how_nowcast -->
+    <string name="al_how_nowcast_rain">yağmur</string>
+    <string name="al_how_nowcast_rain_snow">yağmur veya kar</string>
+    <string name="al_how_nowcast_moderate_rain">orta şiddette yağmur</string>
+    <string name="al_how_nowcast_moderate_rain_snow">orta şiddette yağmur veya kar</string>
+    <string name="al_how_nowcast_heavy_rain">şiddetli yağmur</string>
+    <string name="al_how_nowcast_heavy_rain_snow">şiddetli yağmur veya kar</string>
+    <!-- %1$d = minutes, %2$s = what is watched (e.g. "heavy rain or snow") -->
+    <plurals name="al_how_nowcast">
+        <item quantity="one">Uygulama her 15 dakikada bir 15 dakikalık anlık yağış tahminini kontrol eder. %1$d dakika içinde %2$s bekleniyorsa, başlayana kadar güncellenen ve ardından ne zaman dinmesi gerektiğini söyleyen canlı bir geri sayım alırsınız. Android 16\'da durum çubuğunda Canlı Güncelleme çipi olarak görünür.</item>
+        <item quantity="other">Uygulama her 15 dakikada bir 15 dakikalık anlık yağış tahminini kontrol eder. %1$d dakika içinde %2$s bekleniyorsa, başlayana kadar güncellenen ve ardından ne zaman dinmesi gerektiğini söyleyen canlı bir geri sayım alırsınız. Android 16\'da durum çubuğunda Canlı Güncelleme çipi olarak görünür.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = start time, %3$s = end time, %4$d = percent -->
+    <plurals name="al_how_rain_all_day">
+        <item quantity="one">Uygulama %2$s ile %3$s arasında yaklaşık 15 dakikada bir %1$d saat ilerisine bakar. Yağmur olasılığı %%%4$d değerine ulaştığında, en fazla 3 saatte bir olmak üzere haber alırsınız.</item>
+        <item quantity="other">Uygulama %2$s ile %3$s arasında yaklaşık 15 dakikada bir %1$d saat ilerisine bakar. Yağmur olasılığı %%%4$d değerine ulaştığında, en fazla 3 saatte bir olmak üzere haber alırsınız.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = time, %3$d = percent -->
+    <plurals name="al_how_rain_once">
+        <item quantity="one">Uygulama saat %2$s itibarıyla sonraki bir saati kontrol eder. Yağmur olasılığı %%%3$d değerine ulaşırsa, beklenen başlangıç saatiyle birlikte bildirim alırsınız.</item>
+        <item quantity="other">Uygulama saat %2$s itibarıyla sonraki %1$d saati kontrol eder. Yağmur olasılığı %%%3$d değerine ulaşırsa, beklenen başlangıç saatiyle birlikte bildirim alırsınız.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = wind speed -->
+    <plurals name="al_how_storm">
+        <item quantity="one">Uygulama her 30 dakikada bir %1$d saat ilerisine bakarak %2$s veya üzeri rüzgar hamlelerini ya da gök gürültülü fırtınaları arar. En fazla 8 saatte bir uyarı.</item>
+        <item quantity="other">Uygulama her 30 dakikada bir %1$d saat ilerisine bakarak %2$s veya üzeri rüzgar hamlelerini ya da gök gürültülü fırtınaları arar. En fazla 8 saatte bir uyarı.</item>
+    </plurals>
+    <string name="al_how_today">Saat %1$s itibarıyla kısa bir özet alırsınız: hava durumu, en yüksek ve en düşük sıcaklık, yağmurun olası zamanı, dikkat çeken rüzgar veya UV ve düne kıyasla durum.</string>
+    <string name="al_how_tomorrow">Saat %1$s itibarıyla uygulama yarının tahminine bakar ve neler beklendiğine, bugüne kıyasla nasıl olacağına dair kısa, okunması kolay bir özet gönderir.</string>
+    <string name="al_how_wardrobe">Saat %1$s itibarıyla (15:00\'ten sonraya ayarlanmışsa bir önceki akşam) uygulama dışarıda olduğunuz saatlere bakar, soğuğu nasıl hissettiğinize ve işe gidiş şeklinize göre ayarlama yapar ve ne giyip yanınıza ne almanızı önerir.</string>
+    <string name="al_how_wardrobe_work">09:00–17:00 arası için iş konumunuzun tahmini kullanılır.</string>
+    <!-- %1$s = time, %2$s = temperature -->
+    <string name="al_how_frost">Saat %1$s itibarıyla uygulama bu geceden yarın 10:00\'a kadarki en düşük sıcaklığı kontrol eder. %2$s veya altına inerse don uyarısı alırsınız.</string>
+    <!-- %1$s = time, %2$d = UV index -->
+    <string name="al_how_uv">Saat %1$s itibarıyla uygulama bugünün UV tahminini kontrol eder. UV %2$d değerini aşacaksa, zirve saati ve cildinizi ne zaman korumanız gerektiği size bildirilir.</string>
+    <!-- %1$d = hours, %2$s = temperature, %3$s = cooling level in lower case -->
+    <plurals name="al_how_heat">
+        <item quantity="one">Uygulama her 30 dakikada bir şu anki ve sonraki bir saatin yaş termometre sıcaklığını kontrol eder. Sıcaklık %2$s (%3$s) değerine ulaştığında hemen uyarılırsınız; aynı gün yalnızca durum kötüleşirse tekrar uyarılırsınız. Bu uyarılar sessiz saatlerde bile sesli gelir.</item>
+        <item quantity="other">Uygulama her 30 dakikada bir şu anki ve sonraki %1$d saatin yaş termometre sıcaklığını kontrol eder. Sıcaklık %2$s (%3$s) değerine ulaştığında hemen uyarılırsınız; aynı gün yalnızca durum kötüleşirse tekrar uyarılırsınız. Bu uyarılar sessiz saatlerde bile sesli gelir.</item>
+    </plurals>
+    <!-- %1$s = time, %2$s = air quality level in lower case -->
+    <string name="al_how_air">Saat %1$s itibarıyla uygulama sonraki 18 saat için Avrupa Hava Kalitesi İndeksini kontrol eder. Seviye %2$s veya daha kötü olursa uyarı alırsınız.</string>
+    <!-- %1$s = time, %2$s = list of allergens -->
+    <string name="al_how_pollen">Saat %1$s itibarıyla uygulama %2$s için polen tahminini kontrol eder.</string>
+    <string name="al_how_pollen_fallback">alerjenleriniz</string>
+    <string name="al_how_pollen_low">Düşük hassasiyette çok yüksek seviyelerden itibaren uyarılırsınız.</string>
+    <string name="al_how_pollen_moderate">Orta hassasiyette yüksek seviyelerden itibaren uyarılırsınız.</string>
+    <string name="al_how_pollen_high">Yüksek hassasiyette orta seviyelerden itibaren uyarılırsınız.</string>
+    <!-- %1$s = time -->
+    <string name="al_how_tablet">Her gün saat %1$s itibarıyla bir hatırlatma.</string>
+    <string name="al_how_tablet_pollen">Her gün saat %1$s itibarıyla, yalnızca polen uyarısı eşiğinizin aşıldığı günlerde bir hatırlatma.</string>
+    <!-- %1$d = pressure drop in hPa -->
+    <string name="al_how_pressure">Uygulama her 30 dakikada bir 12 saat ilerisine bakarak 3 saat içinde %1$d hPa veya daha fazla basınç düşüşü arar. En fazla 18 saatte bir uyarı.</string>
+    <!-- %1$s = warning colour level in lower case (e.g. "amber") -->
+    <string name="al_how_friends">Uygulama yaklaşık 40 dakikada bir Aile ve arkadaşlar listesindeki her yer için resmi uyarıları kontrol eder ve %1$s veya daha ciddi uyarılarda size haber verir.</string>
+    <string name="al_how_ongoing">Sessiz bir bildirim, mevcut sıcaklığı bugünün en yüksek ve en düşük değerleri, yağmurun zamanı ve önümüzdeki saatlerle birlikte durum çubuğunuzda tutar. Arka planda 15–30 dakikada bir yenilenir.</string>
+
+    <!-- ============================================================ Home cards & warnings screen -->
+    <plurals name="al_more_warnings">
+        <item quantity="one">+%1$d uyarı daha</item>
+        <item quantity="other">+%1$d uyarı daha</item>
+    </plurals>
+    <string name="al_warnings_title">Hava durumu uyarıları</string>
+    <!-- Icon button description -->
+    <string name="al_warning_notifications">Uyarı bildirimleri</string>
+    <string name="al_no_warnings_sentence">Yürürlükte uyarı yok.</string>
+    <!-- %1$s = place name -->
+    <string name="al_no_warnings_for">%1$s için yürürlükte uyarı yok.</string>
+    <string name="al_warnings_sources">Uyarılar her yerin ulusal meteoroloji servisinden gelir: NWS (ABD), Environment and Climate Change Canada, Deutscher Wetterdienst (Bright Sky aracılığıyla) ve 36 Avrupa ülkesi daha için MeteoAlarm/EUMETNET. Yalnızca bilgi amaçlıdır. Her zaman ulusal meteoroloji servisinizin ve yerel yetkililerin resmi önerilerine uyun.</string>
+    <string name="al_wardrobe_card_title">Ne giymeli</string>
+    <!-- Icon button description -->
+    <string name="al_wardrobe_settings">Giyim ayarları</string>
+    <string name="al_wardrobe_no_data">Dışarıda olduğunuz saatler için yeterli tahmin verisi yok.</string>
+</resources>

@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App icon picker (Settings > App icon): names of the launcher icon variants -->
+    <string name="d_icon_black">Černá</string>
+    <string name="d_icon_white">Bílá</string>
+    <string name="d_icon_color">Barevná</string>
+    <!-- Icon that changes with the current weather -->
+    <string name="d_icon_dynamic">Dynamická</string>
+    <string name="d_icon_sunny">Slunečno</string>
+    <string name="d_icon_clear_night">Jasná noc</string>
+    <string name="d_icon_partly">Polojasno</string>
+    <string name="d_icon_partly_night">Oblačná noc</string>
+    <string name="d_icon_cloudy">Oblačno</string>
+    <string name="d_icon_foggy">Mlha</string>
+    <string name="d_icon_rainy">Déšť</string>
+    <string name="d_icon_snowy">Sníh</string>
+    <string name="d_icon_stormy">Bouřka</string>
+
+    <!-- Astronomy: solstices/equinoxes by calendar month (hemisphere-neutral) -->
+    <string name="d_astro_march_equinox">Březnová rovnodennost</string>
+    <string name="d_astro_june_solstice">Červnový slunovrat</string>
+    <string name="d_astro_september_equinox">Zářijová rovnodennost</string>
+    <string name="d_astro_december_solstice">Prosincový slunovrat</string>
+    <!-- Astronomy: hemisphere-aware season event names -->
+    <string name="d_astro_spring_equinox">Jarní rovnodennost</string>
+    <string name="d_astro_summer_solstice">Letní slunovrat</string>
+    <string name="d_astro_autumn_equinox">Podzimní rovnodennost</string>
+    <string name="d_astro_winter_solstice">Zimní slunovrat</string>
+    <!-- Moon phase names -->
+    <string name="d_moon_new">Nov</string>
+    <string name="d_moon_waxing_crescent">Dorůstající srpek</string>
+    <string name="d_moon_first_quarter">První čtvrť</string>
+    <string name="d_moon_waxing_gibbous">Dorůstající měsíc</string>
+    <string name="d_moon_full">Úplněk</string>
+    <string name="d_moon_waning_gibbous">Ubývající měsíc</string>
+    <string name="d_moon_last_quarter">Poslední čtvrť</string>
+    <string name="d_moon_waning_crescent">Ubývající srpek</string>
+
+    <!-- Forecast model picker (Settings > Forecast model). Model and organisation names are brand names and stay untranslated. -->
+    <string name="d_model_auto_name">Automaticky (doporučeno)</string>
+    <!-- Region where the automatic model choice applies -->
+    <string name="d_model_auto_region">Všude</string>
+    <string name="d_model_auto_detail">Vybere nejlepší národní model s vysokým rozlišením pro vaši polohu a pro další dny přimíchá globální modely.</string>
+    <!-- Forecast models: region = where each model is strongest; detail = resolution · forecast range -->
+    <string name="d_model_ecmwf_ifs_region">Globální · často nejpřesnější globální model</string>
+    <string name="d_model_ecmwf_ifs_detail">9 km · 15 dní</string>
+    <string name="d_model_ecmwf_aifs025_single_region">Globální · model založený na AI</string>
+    <string name="d_model_ecmwf_aifs025_single_detail">25 km · 15 dní · bez UV, viditelnosti a šance na déšť</string>
+    <string name="d_model_dwd_icon_region">Střední Evropa (2 km), Evropa (7 km), globální</string>
+    <string name="d_model_dwd_icon_detail">2–13 km · 7,5 dne</string>
+    <string name="d_model_ncep_gfs_region">Spojené státy (HRRR 3 km), globální</string>
+    <string name="d_model_ncep_gfs_detail">3–25 km · 16 dní</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_ncep_gfs_licence">Volné dílo (vláda USA)</string>
+    <string name="d_model_meteofrance_region">Francie (1,3 km), Evropa, globální</string>
+    <string name="d_model_meteofrance_detail">1,3–25 km · 4 dny</string>
+    <string name="d_model_ukmo_region">Spojené království a Irsko (2 km), globální</string>
+    <string name="d_model_ukmo_detail">2–10 km · 7 dní</string>
+    <string name="d_model_knmi_region">Nizozemsko a Belgie (2 km), západní Evropa</string>
+    <string name="d_model_knmi_detail">2–5,5 km · 2,5 dne, pak ECMWF</string>
+    <string name="d_model_dmi_region">Dánsko, severní Evropa, Island, Grónsko</string>
+    <string name="d_model_dmi_detail">2 km · 2,5 dne, pak ECMWF</string>
+    <string name="d_model_metno_region">Norsko, Švédsko, Finsko, Dánsko, Pobaltí</string>
+    <string name="d_model_metno_detail">1 km · 2,5 dne, pak ECMWF</string>
+    <string name="d_model_meteoswiss_icon_region">Švýcarsko a Alpy</string>
+    <string name="d_model_meteoswiss_icon_detail">1–2 km · 5 dní, pak ECMWF</string>
+    <string name="d_model_geosphere_region">Rakousko a východní Alpy</string>
+    <string name="d_model_geosphere_detail">1–2,5 km · 2,5 dne, pak ECMWF</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_region">Itálie</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_detail">2,2 km · 3 dny</string>
+    <string name="d_model_cmc_gem_region">Kanada a Severní Amerika (2,5 km), globální</string>
+    <string name="d_model_cmc_gem_detail">2,5–15 km · 10 dní</string>
+    <string name="d_model_jma_region">Japonsko a východní Asie (5 km), globální</string>
+    <string name="d_model_jma_detail">5–55 km · 11 dní</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_jma_licence">Podmínky JMA (uvedení zdroje)</string>
+    <string name="d_model_cma_grapes_global_region">Globální · Čína</string>
+    <string name="d_model_cma_grapes_global_detail">15 km · 10 dní</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_cma_grapes_global_licence">Podmínky otevřených dat CMA</string>
+
+    <!-- Location labels (widget/notification location pickers, place names) -->
+    <!-- Follows whichever place is selected in the app -->
+    <string name="d_loc_selected_place">Vybrané místo</string>
+    <!-- The device's GPS location -->
+    <string name="d_loc_current_location">Aktuální poloha</string>
+    <string name="d_loc_saved_place">Uložené místo</string>
+
+    <!-- Settings > Layout: names of the main-screen sections that can be reordered or hidden -->
+    <string name="d_card_warnings">Výstrahy před počasím</string>
+    <string name="d_card_highlights">Přehled</string>
+    <string name="d_card_nowcast">Déšť v příštích hodinách</string>
+    <string name="d_card_radar">Srážkový radar</string>
+    <string name="d_card_hourly">Hodinová předpověď</string>
+    <string name="d_card_daily">Denní předpověď</string>
+    <string name="d_card_wardrobe">Co si obléct</string>
+    <string name="d_card_friends">Rodina a přátelé</string>
+    <string name="d_card_details">Dlaždice s detaily</string>
+
+    <!-- App updater errors (shown after "Update failed: ") -->
+    <string name="d_update_http_error">GitHub vrátil HTTP %1$d</string>
+    <string name="d_update_download_failed">Stahování se nezdařilo (HTTP %1$d)</string>
+
+    <!-- Weather condition names (WMO codes) -->
+    <string name="d_wx_sunny">Slunečno</string>
+    <string name="d_wx_clear">Jasno</string>
+    <string name="d_wx_mostly_sunny">Skoro slunečno</string>
+    <string name="d_wx_mostly_clear">Skoro jasno</string>
+    <string name="d_wx_partly_cloudy">Polojasno</string>
+    <string name="d_wx_overcast">Zataženo</string>
+    <string name="d_wx_fog">Mlha</string>
+    <string name="d_wx_freezing_fog">Mrznoucí mlha</string>
+    <string name="d_wx_light_drizzle">Slabé mrholení</string>
+    <string name="d_wx_drizzle">Mrholení</string>
+    <string name="d_wx_heavy_drizzle">Silné mrholení</string>
+    <string name="d_wx_freezing_drizzle">Mrznoucí mrholení</string>
+    <string name="d_wx_light_rain">Slabý déšť</string>
+    <string name="d_wx_rain">Déšť</string>
+    <string name="d_wx_heavy_rain">Silný déšť</string>
+    <string name="d_wx_freezing_rain">Mrznoucí déšť</string>
+    <string name="d_wx_light_snow">Slabé sněžení</string>
+    <string name="d_wx_snow">Sněžení</string>
+    <string name="d_wx_heavy_snow">Silné sněžení</string>
+    <string name="d_wx_snow_grains">Sněhová zrna</string>
+    <string name="d_wx_light_showers">Slabé přeháňky</string>
+    <string name="d_wx_showers">Přeháňky</string>
+    <string name="d_wx_violent_showers">Prudké přeháňky</string>
+    <string name="d_wx_snow_showers">Sněhové přeháňky</string>
+    <string name="d_wx_heavy_snow_showers">Silné sněhové přeháňky</string>
+    <string name="d_wx_thunderstorm">Bouřka</string>
+    <string name="d_wx_thunderstorm_with_hail">Bouřka s krupobitím</string>
+    <string name="d_wx_unknown">Neznámé</string>
+
+    <!-- Beaufort wind force names -->
+    <string name="d_bft_calm">Bezvětří</string>
+    <string name="d_bft_light_air">Vánek</string>
+    <string name="d_bft_light_breeze">Větřík</string>
+    <string name="d_bft_gentle_breeze">Slabý vítr</string>
+    <string name="d_bft_moderate_breeze">Mírný vítr</string>
+    <string name="d_bft_fresh_breeze">Čerstvý vítr</string>
+    <string name="d_bft_strong_breeze">Silný vítr</string>
+    <string name="d_bft_near_gale">Mírný vichr</string>
+    <string name="d_bft_gale">Čerstvý vichr</string>
+    <string name="d_bft_strong_gale">Silný vichr</string>
+    <string name="d_bft_storm">Plný vichr</string>
+    <string name="d_bft_violent_storm">Vichřice</string>
+    <string name="d_bft_hurricane_force">Orkán</string>
+
+    <!-- UV index levels -->
+    <string name="d_uv_low">Nízký</string>
+    <string name="d_uv_moderate">Střední</string>
+    <string name="d_uv_high">Vysoký</string>
+    <string name="d_uv_very_high">Velmi vysoký</string>
+    <string name="d_uv_extreme">Extrémní</string>
+
+    <!-- UV index advice -->
+    <string name="d_uv_advice_low">Ochrana není potřeba.</string>
+    <string name="d_uv_advice_moderate">Při delším pobytu venku použijte opalovací krém.</string>
+    <string name="d_uv_advice_high">Opalovací krém, klobouk a v poledne stín.</string>
+    <string name="d_uv_advice_very_high">Kolem poledne se vyhněte slunci.</string>
+
+    <!-- Visibility levels -->
+    <string name="d_vis_fog_very_poor">Mlha – velmi špatná</string>
+    <string name="d_vis_poor">Špatná</string>
+    <string name="d_vis_moderate">Střední</string>
+    <string name="d_vis_good">Dobrá</string>
+    <string name="d_vis_excellent">Výborná</string>
+
+    <!-- US air quality index (AQI) levels and advice -->
+    <string name="d_usaqi_good">Dobrá</string>
+    <string name="d_usaqi_good_advice">Kvalita ovzduší je skvělá pro venkovní aktivity.</string>
+    <string name="d_usaqi_moderate">Přijatelná</string>
+    <string name="d_usaqi_moderate_advice">Mimořádně citliví lidé by měli omezit dlouhou námahu.</string>
+    <string name="d_usaqi_sensitive">Nezdravá pro citlivé skupiny</string>
+    <string name="d_usaqi_sensitive_advice">Citlivé skupiny by měly omezit námahu venku.</string>
+    <string name="d_usaqi_unhealthy">Nezdravá</string>
+    <string name="d_usaqi_unhealthy_advice">Všichni by měli omezit dlouhodobou námahu venku.</string>
+    <string name="d_usaqi_very_unhealthy">Velmi nezdravá</string>
+    <string name="d_usaqi_very_unhealthy_advice">Vyhněte se dlouhodobé námaze venku.</string>
+    <string name="d_usaqi_hazardous">Nebezpečná</string>
+    <string name="d_usaqi_hazardous_advice">Zůstaňte uvnitř a omezte aktivitu.</string>
+
+    <!-- European air quality index levels -->
+    <string name="d_euaqi_good">Dobrá</string>
+    <string name="d_euaqi_fair">Uspokojivá</string>
+    <string name="d_euaqi_moderate">Přijatelná</string>
+    <string name="d_euaqi_poor">Špatná</string>
+    <string name="d_euaqi_very_poor">Velmi špatná</string>
+    <string name="d_euaqi_extremely_poor">Mimořádně špatná</string>
+
+    <!-- Pollen levels -->
+    <string name="d_pollen_none">Žádné</string>
+    <string name="d_pollen_low">Nízké</string>
+    <string name="d_pollen_moderate">Střední</string>
+    <string name="d_pollen_high">Vysoké</string>
+    <string name="d_pollen_very_high">Velmi vysoké</string>
+
+    <!-- 16-point compass direction abbreviations (wind direction) -->
+    <string name="d_dir_n">S</string>
+    <string name="d_dir_nne">SSV</string>
+    <string name="d_dir_ne">SV</string>
+    <string name="d_dir_ene">VSV</string>
+    <string name="d_dir_e">V</string>
+    <string name="d_dir_ese">VJV</string>
+    <string name="d_dir_se">JV</string>
+    <string name="d_dir_sse">JJV</string>
+    <string name="d_dir_s">J</string>
+    <string name="d_dir_ssw">JJZ</string>
+    <string name="d_dir_sw">JZ</string>
+    <string name="d_dir_wsw">ZJZ</string>
+    <string name="d_dir_w">Z</string>
+    <string name="d_dir_wnw">ZSZ</string>
+    <string name="d_dir_nw">SZ</string>
+    <string name="d_dir_nnw">SSZ</string>
+
+    <!-- Cooling comfort (how well sweat cools you, from wet-bulb temperature): level names and explanations -->
+    <string name="d_cool_normal">Normální</string>
+    <string name="d_cool_normal_text">Není dost teplo na to, aby na ochlazování záleželo.</string>
+    <string name="d_cool_good">Dobré</string>
+    <string name="d_cool_good_text">Pot se snadno odpařuje a tělo se dobře ochlazuje.</string>
+    <string name="d_cool_reduced">Snížené</string>
+    <string name="d_cool_reduced_text">Pocení vás chladí méně. Při cvičení zvolněte a pijte vodu.</string>
+    <string name="d_cool_difficult">Obtížné</string>
+    <string name="d_cool_difficult_text">Ochlazování je obtížné. V největším horku se vyhněte náročné aktivitě a vyhledejte stín a ventilátory.</string>
+    <string name="d_cool_very_difficult">Velmi obtížné</string>
+    <string name="d_cool_very_difficult_text">Ohrožené osoby pravděpodobně zažijí tepelný stres i v klidu. Zůstaňte v chladu.</string>
+    <string name="d_cool_critical">Kritické</string>
+    <string name="d_cool_critical_text">Blízko hranice lidského ochlazování. Zůstaňte v klimatizaci a zkontrolujte ostatní.</string>
+
+    <!-- Humidity comfort (from dew point): level names and explanations -->
+    <string name="d_humid_dry">Sucho</string>
+    <string name="d_humid_dry_text">Svěží vzduch; kůže a rty mohou být suché.</string>
+    <string name="d_humid_comfortable">Příjemně</string>
+    <string name="d_humid_comfortable_damp_text">Chladný, vlhký vzduch, ale vlhkost nebude nepříjemná.</string>
+    <string name="d_humid_comfortable_text">Příjemně, vlhkost nezaznamenáte.</string>
+    <string name="d_humid_noticeable">Mírně vlhko</string>
+    <string name="d_humid_noticeable_text">Vlhkost ve vzduchu začínáte cítit.</string>
+    <string name="d_humid_sticky">Lepkavo</string>
+    <string name="d_humid_sticky_text">Vlhko a lepko; cvičení je náročnější.</string>
+    <string name="d_humid_muggy">Dusno</string>
+    <string name="d_humid_muggy_text">Těžký vzduch, pro většinu lidí nepříjemný.</string>
+    <string name="d_humid_oppressive">Velmi dusno</string>
+    <string name="d_humid_oppressive_text">Velmi nepříjemné; nepřepínejte se.</string>
+
+    <!-- Fire weather danger levels and advice -->
+    <string name="d_fire_low">Nízké</string>
+    <string name="d_fire_low_text">Požáry se pravděpodobně nebudou šířit rychle.</string>
+    <string name="d_fire_moderate">Střední</string>
+    <string name="d_fire_moderate_text">V suché vegetaci může vzniknout a šířit se požár. Buďte opatrní s ohněm venku.</string>
+    <string name="d_fire_high">Vysoké</string>
+    <string name="d_fire_high_text">Požáry se mohou šířit rychle. Nerozdělávejte oheň ani negrilujte poblíž suché trávy.</string>
+    <string name="d_fire_very_high">Velmi vysoké</string>
+    <string name="d_fire_very_high_text">Požáry by se šířily velmi rychle a těžko by se zvládaly. Žádný otevřený oheň.</string>
+    <string name="d_fire_extreme">Extrémní</string>
+    <string name="d_fire_extreme_text">Extrémně požárové počasí. Dodržujte místní zákazy rozdělávání ohně a buďte připraveni odejít, pokud k tomu budete vyzváni.</string>
+
+    <!-- Pollutant value compared to the WHO guideline limit -->
+    <string name="d_who_well_below_limit">Hluboko pod limitem</string>
+    <string name="d_who_near_limit">Blízko limitu</string>
+    <string name="d_who_above_limit">Nad limitem</string>
+    <string name="d_who_well_above_limit">Vysoko nad limitem</string>
+
+    <!-- European air quality index: levels and health advice -->
+    <string name="d_euaqib_good">Dobrá</string>
+    <string name="d_euaqib_good_text">Kvalita ovzduší je dobrá. Užijte si obvyklé venkovní aktivity.</string>
+    <string name="d_euaqib_fair">Uspokojivá</string>
+    <string name="d_euaqib_fair_text">Užijte si obvyklé venkovní aktivity.</string>
+    <string name="d_euaqib_moderate">Přijatelná</string>
+    <string name="d_euaqib_moderate_text">Citliví lidé s příznaky by měli zvážit omezení náročné aktivity venku.</string>
+    <string name="d_euaqib_poor">Špatná</string>
+    <string name="d_euaqib_poor_text">Pokud máte příznaky jako pálení očí, kašel nebo bolest v krku, zvažte omezení náročných aktivit venku.</string>
+    <string name="d_euaqib_very_poor">Velmi špatná</string>
+    <string name="d_euaqib_very_poor_text">Omezte fyzickou aktivitu venku, zejména pokud máte příznaky.</string>
+    <string name="d_euaqib_extremely_poor">Mimořádně špatná</string>
+    <string name="d_euaqib_extremely_poor_text">Vyhněte se fyzické aktivitě venku; citlivé skupiny by měly zůstat uvnitř.</string>
+
+    <!-- US air quality index: levels and health advice -->
+    <string name="d_usaqib_good">Dobrá</string>
+    <string name="d_usaqib_good_text">Kvalita ovzduší je uspokojivá a nepředstavuje téměř žádné riziko.</string>
+    <string name="d_usaqib_moderate">Přijatelná</string>
+    <string name="d_usaqib_moderate_text">Přijatelná. Mimořádně citliví lidé by měli zvážit omezení dlouhodobé námahy.</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups">Nezdravá pro citlivé skupiny</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups_text">Děti, starší lidé a lidé s onemocněním srdce nebo plic by měli omezit dlouhodobou námahu.</string>
+    <string name="d_usaqib_unhealthy">Nezdravá</string>
+    <string name="d_usaqib_unhealthy_text">Účinky může začít pociťovat kdokoli; citlivé skupiny by se měly vyhnout dlouhodobé námaze.</string>
+    <string name="d_usaqib_very_unhealthy">Velmi nezdravá</string>
+    <string name="d_usaqib_very_unhealthy_text">Zdravotní výstraha: všichni by se měli vyhnout dlouhodobé námaze venku.</string>
+    <string name="d_usaqib_hazardous">Nebezpečná</string>
+    <string name="d_usaqib_hazardous_text">Mimořádná situace: zůstaňte uvnitř se zavřenými okny.</string>
+
+    <!-- Visibility rating: levels and descriptions -->
+    <string name="d_visr_dense_fog">Hustá mlha</string>
+    <string name="d_visr_dense_fog_text">Jeďte s mlhovkami a držte velký odstup.</string>
+    <string name="d_visr_fog">Mlha</string>
+    <string name="d_visr_fog_text">Na silnici zpomalte; orientační body rychle mizí.</string>
+    <string name="d_visr_poor">Špatná</string>
+    <string name="d_visr_poor_text">Kouřmo, opar nebo silné srážky.</string>
+    <string name="d_visr_moderate">Střední</string>
+    <string name="d_visr_moderate_text">Mírný opar; vzdálené kopce vypadají vybledle.</string>
+    <string name="d_visr_good">Dobrá</string>
+    <string name="d_visr_good_text">Čistý výhled přes celé město.</string>
+    <string name="d_visr_excellent">Výborná</string>
+    <string name="d_visr_excellent_text">Křišťálově čisto – i vzdálený obzor je ostrý.</string>
+
+    <!-- Explanations shown under the cooling comfort and fire weather details -->
+    <string name="d_cool_explainer">Tělo se ochlazuje pocením. Teplota vlhkého teploměru kombinuje teplo a vlhkost a ukazuje, jak dobře se pot může odpařovat: čím blíže je teplotě kůže (~35 °C), tím méně se ochladíte. Nad ~31 °C mají i zdraví lidé potíže zůstat dlouho v chladu.</string>
+    <string name="d_fire_explainer">Fosbergův index požárního počasí hodnotí, jak rychle by se mohl požár šířit pouze vlivem počasí: horko a suchý vzduch vysušují jemné palivo, jako je tráva, a vítr živí plameny. Nezná však, jak suchá byla půda v posledních týdnech, proto se vždy řiďte oficiálními stupni požárního nebezpečí a zákazy.</string>
+
+    <!-- Pressure trend (change over the last 3 hours): label and explanation -->
+    <string name="d_press_dropping_fast">Rychle klesá</string>
+    <string name="d_press_dropping_fast_text">Tlak rychle klesá – znamení blížící se bouře nebo silného větru.</string>
+    <string name="d_press_falling">Klesá</string>
+    <string name="d_press_falling_text">Klesající tlak často předchází oblačnosti, dešti a větru.</string>
+    <string name="d_press_rising_fast">Rychle stoupá</string>
+    <string name="d_press_rising_fast_text">Tlak rychle stoupá; počasí se vyjasňuje, ale může foukat.</string>
+    <string name="d_press_rising">Stoupá</string>
+    <string name="d_press_rising_text">Stoupající tlak obvykle znamená ustálené a sušší počasí.</string>
+    <string name="d_press_steady">Stálý</string>
+    <string name="d_press_steady_text">Podle tlaku žádná velká změna.</string>
+    <string name="d_press_headache_sharp">Riziko bolesti hlavy: prudký pokles tlaku může u citlivých lidí vyvolat bolesti hlavy a migrény.</string>
+    <!-- %1$d = pressure drop in hPa (5 or more) -->
+    <string name="d_press_headache_fall">Během příštího dne tlak klesne o %1$d hPa, což někteří lidé pociťují jako bolest hlavy nebo kloubů.</string>
+
+    <!-- Air pollutants: what each one is (chemical symbols like PM2.5, NO₂ stay as they are) -->
+    <!-- O₃ is the chemical symbol; translate only the word Ozone -->
+    <string name="d_pollutant_o3">O₃ Ozon</string>
+    <string name="d_pollutant_pm25_about">Jemné částice ze spalování a dopravy; pronikají hluboko do plic.</string>
+    <string name="d_pollutant_pm10_about">Hrubší částice: prach, pyl, stavební činnost a mořská sůl.</string>
+    <string name="d_pollutant_o3_about">Vzniká na slunci z emisí dopravy; vrcholí za horkých odpolední.</string>
+    <string name="d_pollutant_no2_about">Hlavně z výfukových plynů; nejvíce u rušných silnic.</string>
+    <string name="d_pollutant_so2_about">Ze spalování paliv obsahujících síru a z lodní dopravy.</string>
+    <string name="d_pollutant_co_about">Oxid uhelnatý z nedokonalého spalování.</string>
+
+    <!-- Cloud cover guidance (Clouds detail) -->
+    <string name="d_cloud_full_sun">Plné slunce – skvělé světlo, ale pamatujte na UV.</string>
+    <string name="d_cloud_clear_night">Jasná obloha: dobré pro pozorování hvězd a v noci se ochladí.</string>
+    <string name="d_cloud_mostly_sunny">Převážně slunečno s několika mraky.</string>
+    <string name="d_cloud_mostly_clear_night">Převážně jasná noc.</string>
+    <string name="d_cloud_mixed">Slunce a mraky se střídají.</string>
+    <string name="d_cloud_mostly_grey">Převážně šedivo s občasným vyjasněním.</string>
+    <string name="d_cloud_mostly_cloudy_night">Převážně oblačno, takže noc bude mírnější.</string>
+    <string name="d_cloud_overcast">Zataženo – ploché světlo a žádné přímé slunce.</string>
+    <string name="d_cloud_clearing">Během několika hodin se vyjasní.</string>
+    <string name="d_cloud_building">Během několika hodin přibude oblačnosti.</string>
+
+    <!-- Temperature comparisons ("than yesterday" = today's high vs yesterday's; "than today" = tomorrow's high vs today's). Each group has 3 variants picked at random for variety; they may be translated the same. -->
+    <string name="d_cmp_yday_same_1">Podobně jako včera.</string>
+    <string name="d_cmp_yday_same_2">Zhruba stejně jako včera.</string>
+    <string name="d_cmp_yday_same_3">Skoro jako včera.</string>
+    <string name="d_cmp_yday_little_warmer_1">O trochu tepleji než včera.</string>
+    <string name="d_cmp_yday_little_warmer_2">Mírně tepleji než včera.</string>
+    <string name="d_cmp_yday_little_warmer_3">Malinko tepleji než včera.</string>
+    <string name="d_cmp_yday_little_cooler_1">O trochu chladněji než včera.</string>
+    <string name="d_cmp_yday_little_cooler_2">Mírně chladněji než včera.</string>
+    <string name="d_cmp_yday_little_cooler_3">Malinko chladněji než včera.</string>
+    <string name="d_cmp_yday_little_colder_1">O trochu chladněji než včera.</string>
+    <string name="d_cmp_yday_little_colder_2">Mírně chladněji než včera.</string>
+    <string name="d_cmp_yday_little_colder_3">Malinko chladněji než včera.</string>
+    <string name="d_cmp_yday_few_warmer_1">O několik stupňů tepleji než včera.</string>
+    <string name="d_cmp_yday_few_warmer_2">Znatelně tepleji než včera.</string>
+    <string name="d_cmp_yday_few_warmer_3">Tepleji než včera.</string>
+    <string name="d_cmp_yday_few_cooler_1">O několik stupňů chladněji než včera.</string>
+    <string name="d_cmp_yday_few_cooler_2">Znatelně chladněji než včera.</string>
+    <string name="d_cmp_yday_few_cooler_3">Chladněji než včera.</string>
+    <string name="d_cmp_yday_few_colder_1">O několik stupňů chladněji než včera.</string>
+    <string name="d_cmp_yday_few_colder_2">Znatelně chladněji než včera.</string>
+    <string name="d_cmp_yday_few_colder_3">Chladněji než včera.</string>
+    <string name="d_cmp_yday_much_warmer_1">Mnohem tepleji než včera.</string>
+    <string name="d_cmp_yday_much_warmer_2">Výrazně tepleji než včera.</string>
+    <string name="d_cmp_yday_much_warmer_3">Daleko tepleji než včera.</string>
+    <string name="d_cmp_yday_much_cooler_1">Mnohem chladněji než včera.</string>
+    <string name="d_cmp_yday_much_cooler_2">Výrazně chladněji než včera.</string>
+    <string name="d_cmp_yday_much_cooler_3">Daleko chladněji než včera.</string>
+    <string name="d_cmp_yday_much_colder_1">Mnohem chladněji než včera.</string>
+    <string name="d_cmp_yday_much_colder_2">Výrazně chladněji než včera.</string>
+    <string name="d_cmp_yday_much_colder_3">Daleko chladněji než včera.</string>
+    <string name="d_cmp_today_same_1">Podobně jako dnes.</string>
+    <string name="d_cmp_today_same_2">Zhruba stejně jako dnes.</string>
+    <string name="d_cmp_today_same_3">Skoro jako dnes.</string>
+    <string name="d_cmp_today_little_warmer_1">O trochu tepleji než dnes.</string>
+    <string name="d_cmp_today_little_warmer_2">Mírně tepleji než dnes.</string>
+    <string name="d_cmp_today_little_warmer_3">Malinko tepleji než dnes.</string>
+    <string name="d_cmp_today_little_cooler_1">O trochu chladněji než dnes.</string>
+    <string name="d_cmp_today_little_cooler_2">Mírně chladněji než dnes.</string>
+    <string name="d_cmp_today_little_cooler_3">Malinko chladněji než dnes.</string>
+    <string name="d_cmp_today_little_colder_1">O trochu chladněji než dnes.</string>
+    <string name="d_cmp_today_little_colder_2">Mírně chladněji než dnes.</string>
+    <string name="d_cmp_today_little_colder_3">Malinko chladněji než dnes.</string>
+    <string name="d_cmp_today_few_warmer_1">O několik stupňů tepleji než dnes.</string>
+    <string name="d_cmp_today_few_warmer_2">Znatelně tepleji než dnes.</string>
+    <string name="d_cmp_today_few_warmer_3">Tepleji než dnes.</string>
+    <string name="d_cmp_today_few_cooler_1">O několik stupňů chladněji než dnes.</string>
+    <string name="d_cmp_today_few_cooler_2">Znatelně chladněji než dnes.</string>
+    <string name="d_cmp_today_few_cooler_3">Chladněji než dnes.</string>
+    <string name="d_cmp_today_few_colder_1">O několik stupňů chladněji než dnes.</string>
+    <string name="d_cmp_today_few_colder_2">Znatelně chladněji než dnes.</string>
+    <string name="d_cmp_today_few_colder_3">Chladněji než dnes.</string>
+    <string name="d_cmp_today_much_warmer_1">Mnohem tepleji než dnes.</string>
+    <string name="d_cmp_today_much_warmer_2">Výrazně tepleji než dnes.</string>
+    <string name="d_cmp_today_much_warmer_3">Daleko tepleji než dnes.</string>
+    <string name="d_cmp_today_much_cooler_1">Mnohem chladněji než dnes.</string>
+    <string name="d_cmp_today_much_cooler_2">Výrazně chladněji než dnes.</string>
+    <string name="d_cmp_today_much_cooler_3">Daleko chladněji než dnes.</string>
+    <string name="d_cmp_today_much_colder_1">Mnohem chladněji než dnes.</string>
+    <string name="d_cmp_today_much_colder_2">Výrazně chladněji než dnes.</string>
+    <string name="d_cmp_today_much_colder_3">Daleko chladněji než dnes.</string>
+
+    <!-- Precipitation today (Precipitation tile/detail) -->
+    <string name="d_prec_snowing_now">Právě sněží</string>
+    <string name="d_prec_falling_now">Právě padají</string>
+    <string name="d_prec_fell_earlier">Dnes už spadly</string>
+    <string name="d_prec_none_so_far">Dnes zatím žádné</string>
+    <string name="d_prec_drying_out">Po zbytek dne bude osychat.</string>
+    <string name="d_prec_staying_dry">Po zbytek dne zůstane sucho.</string>
+    <string name="d_prec_more_overnight">Další srážky se čekají v noci.</string>
+    <string name="d_prec_more_morning">Další srážky se čekají dopoledne.</string>
+    <string name="d_prec_more_afternoon">Další srážky se čekají odpoledne.</string>
+    <string name="d_prec_more_evening">Další srážky se čekají večer.</string>
+
+    <!-- Precipitation guidance for the next hours -->
+    <string name="d_precg_freezing">Možný mrznoucí déšť – silnice a chodníky se mohou změnit v náledí.</string>
+    <string name="d_precg_snow">Blíží se sníh. Počítejte s delší cestou.</string>
+    <string name="d_precg_heavy">V příštích hodinách silný déšť. Počítejte s kalužemi a vodní tříští na silnicích.</string>
+    <string name="d_precg_umbrella">Pokud jdete ven, vezměte si deštník.</string>
+    <string name="d_precg_shower">Možná přeháňka; stačí lehká bunda.</string>
+    <string name="d_precg_none">Příštích pár hodin deštník nepotřebujete.</string>
+
+    <!-- Humidity through the day. %1$s = humidity level name (e.g. Sticky, Muggy), %2$s = another level name -->
+    <string name="d_humday_dry">Celý den sucho</string>
+    <string name="d_humday_dry_text">Ve vzduchu je málo vlhkosti; kůže a rty mohou být suché.</string>
+    <string name="d_humday_comfortable">Celý den příjemně</string>
+    <string name="d_humday_comfortable_text">Vlhkost nebude znát.</string>
+    <!-- e.g. "Sticky all day" -->
+    <string name="d_humday_all_day">%1$s celý den</string>
+    <!-- e.g. "Sticky morning" -->
+    <string name="d_humday_morning">%1$s ráno</string>
+    <string name="d_humday_afternoon">%1$s odpoledne</string>
+    <string name="d_humday_evening">%1$s večer</string>
+    <string name="d_humday_night">%1$s v noci</string>
+    <!-- %1$s = a full sentence describing the worst period, %2$s = level name for the rest of the day, e.g. "Clammy; exercise feels harder. Comfortable at other times." -->
+    <string name="d_humday_other_times">%1$s Jindy: %2$s.</string>
+
+    <!-- Stargazing rating and forecast sentence -->
+    <string name="d_star_excellent">Výborné</string>
+    <string name="d_star_good">Dobré</string>
+    <string name="d_star_fair">Ucházející</string>
+    <string name="d_star_poor">Špatné</string>
+    <string name="d_star_fog">Mlha nebo nízká oblačnost dnes v noci zakryje většinu oblohy.</string>
+    <string name="d_star_cloudy">Mraky dnes v noci zakryjí většinu oblohy.</string>
+    <string name="d_star_clear_dark">Jasná obloha a tmavý měsíc – skvělá noc na slabé hvězdy a Mléčnou dráhu.</string>
+    <string name="d_star_mostly_clear_dark">Převážně jasná obloha a tmavý měsíc – skvělá noc na slabé hvězdy a Mléčnou dráhu.</string>
+    <string name="d_star_patchy_dark">Místy oblačno, ale měsíc je tmavý: hledejte mezery v mracích.</string>
+    <string name="d_star_clear_bright">Jasná obloha, ale jasný měsíc přezáří slabší hvězdy. Zato skvělé na pozorování Měsíce.</string>
+    <string name="d_star_mostly_clear_bright">Převážně jasná obloha, ale jasný měsíc přezáří slabší hvězdy. Zato skvělé na pozorování Měsíce.</string>
+    <string name="d_star_patchy_bright">Místy oblačno a jasný měsíc přezáří slabší hvězdy. Zato skvělé na pozorování Měsíce.</string>
+    <string name="d_star_clear_partmoon">Jasná obloha, měsíc bude nad obzorem jen část noci – vyčkejte, až zapadne.</string>
+    <string name="d_star_mostly_clear_partmoon">Převážně jasná obloha, měsíc bude nad obzorem jen část noci – vyčkejte, až zapadne.</string>
+    <string name="d_star_patchy_partmoon">Místy oblačno, měsíc bude nad obzorem jen část noci – vyčkejte, až zapadne.</string>
+    <string name="d_star_clear_some">Jasná obloha s trochou měsíčního světla; jasné hvězdy a planety budou stále dobře vidět.</string>
+    <string name="d_star_mostly_clear_some">Převážně jasná obloha s trochou měsíčního světla; jasné hvězdy a planety budou stále dobře vidět.</string>
+    <string name="d_star_patchy_some">Místy oblačno s trochou měsíčního světla; jasné hvězdy a planety budou stále dobře vidět.</string>
+
+    <!-- Sea: activity picker -->
+    <string name="d_sea_act_general">Obecně</string>
+    <string name="d_sea_act_swimming">Plavání</string>
+    <string name="d_sea_act_surfing">Surfování</string>
+    <string name="d_sea_act_sailing">Plachtění</string>
+
+    <!-- Sea state (Douglas scale from wave height): name and description -->
+    <string name="d_sea_state_calm">Klidné</string>
+    <string name="d_sea_state_calm_text">Hladká voda jako zrcadlo.</string>
+    <string name="d_sea_state_rippled">Zčeřené</string>
+    <string name="d_sea_state_rippled_text">Drobné vlnky bez lámajících se hřebenů.</string>
+    <string name="d_sea_state_slight">Mírně zvlněné</string>
+    <string name="d_sea_state_slight_text">Malé vlny; občas bílé čepičky.</string>
+    <string name="d_sea_state_moderate">Zvlněné</string>
+    <string name="d_sea_state_moderate_text">Delší vlny s mnoha bílými čepičkami.</string>
+    <string name="d_sea_state_rough">Rozbouřené</string>
+    <string name="d_sea_state_rough_text">Velké vlny, rozsáhlá pěna a tříšť.</string>
+    <string name="d_sea_state_very_rough">Velmi rozbouřené</string>
+    <string name="d_sea_state_very_rough_text">Navršené moře s pruhy pěny.</string>
+    <string name="d_sea_state_high">Vysoké</string>
+    <string name="d_sea_state_high_text">Vysoké vlny s hustou pěnou; nebezpečné.</string>
+    <string name="d_sea_state_very_high">Velmi vysoké</string>
+    <string name="d_sea_state_very_high_text">Velmi vysoké vlny s dlouhými lámajícími se hřebeny.</string>
+    <string name="d_sea_state_phenomenal">Mimořádné</string>
+    <string name="d_sea_state_phenomenal_text">Výjimečné, extrémně nebezpečné moře.</string>
+
+    <!-- Swell quality (surfing) -->
+    <string name="d_swell_short">Krátké, rozházené větrové vlny</string>
+    <string name="d_swell_mixed">Smíšené vlnobití průměrné kvality</string>
+    <string name="d_swell_clean">Čisté mrtvé vlnění</string>
+    <string name="d_swell_long">Dlouhoperiodické mrtvé vlnění se skutečnou silou</string>
+
+    <!-- Wave period explanation. %1$d = seconds between waves -->
+    <string name="d_period_short">Vlny přicházejí každých %1$d s: krátké a hrbolaté, vytvořené místním větrem.</string>
+    <string name="d_period_mixed">Vlny přicházejí každých %1$d s: směs místních vln a vlnění z větší dálky.</string>
+    <string name="d_period_long">Vlny přicházejí každých %1$d s: urazily dlouhou cestu a nesou víc energie, než naznačuje jejich výška.</string>
+
+    <!-- Wetsuit advice by sea temperature -->
+    <string name="d_wetsuit_none">Neopren není potřeba.</string>
+    <string name="d_wetsuit_rash">Lycrové tričko nebo tenký vršek 0,5–2 mm.</string>
+    <string name="d_wetsuit_shorty">2mm neopren s krátkými rukávy a nohavicemi.</string>
+    <string name="d_wetsuit_32">Celý neopren 3/2 mm.</string>
+    <string name="d_wetsuit_43">Celý neopren 4/3 mm; botičky volitelně.</string>
+    <string name="d_wetsuit_54">Neopren 5/4 mm s botičkami a rukavicemi.</string>
+    <string name="d_wetsuit_65">Neopren 5/4–6/5 mm s kuklou, botičkami a rukavicemi.</string>
+
+    <!-- How sea water feels, by temperature (short label) -->
+    <string name="d_water_bath">Teplá jako vana</string>
+    <string name="d_water_warm">Teplá</string>
+    <string name="d_water_pleasant">Příjemná</string>
+    <string name="d_water_fresh">Osvěžující</string>
+    <string name="d_water_cold">Studená</string>
+    <string name="d_water_very_cold">Velmi studená</string>
+
+    <!-- Ocean current strength: label and advice -->
+    <string name="d_current_weak">Slabý</string>
+    <string name="d_current_weak_text">Sotva znatelný unášivý proud.</string>
+    <string name="d_current_moderate">Mírný</string>
+    <string name="d_current_moderate_text">Pomalu vás bude unášet; snadno se proti němu plave.</string>
+    <string name="d_current_strong">Silný</string>
+    <string name="d_current_strong_text">Pozor, plavci: tak rychlý, jak umí plavat mnoho lidí. Držte se blízko břehu.</string>
+    <string name="d_current_very_strong">Velmi silný</string>
+    <string name="d_current_very_strong_text">Nebezpečné pro plavce: rychlejší, než umí plavat většina lidí.</string>
+
+    <!-- Sea guidance: general -->
+    <string name="d_seag_no_data">Pro toto místo nejsou data o vlnách.</string>
+    <string name="d_seag_calm">Klidná voda – dobrý čas na moře i u moře.</string>
+    <string name="d_seag_slight">Mírně zvlněné moře. Vhodné pro většinu aktivit; malé lodě se mohou trochu houpat.</string>
+    <string name="d_seag_moderate">Zvlněné moře. Na pláži počítejte s tříští a v malých lodích s houpáním.</string>
+    <string name="d_seag_rough">Rozbouřené moře. Držte se daleko od vlnolamů a okraje vody.</string>
+    <string name="d_seag_dangerous">Nebezpečné moře. Vyhněte se otevřenému pobřeží, molům a okrajům útesů.</string>
+
+    <!-- Sea guidance: swimming -->
+    <string name="d_seag_swim_no_data">Žádná data o vlnách.</string>
+    <string name="d_seag_swim_gentle">Klidná voda na plavání.</string>
+    <string name="d_seag_swim_some">Trochu vln; zůstaňte tam, kde stačíte.</string>
+    <string name="d_seag_swim_choppy">Rozházené vlny. Plavte jen na pláži s plavčíky.</string>
+    <string name="d_seag_swim_rough">Na plavání příliš rozbouřené – pravděpodobně silný příboj a trhavé proudy.</string>
+    <string name="d_seag_swim_cold">Studená voda: hrozí šok z chladu, vstupujte pomalu a plavte krátce.</string>
+    <!-- Sentence about the water temperature feel -->
+    <string name="d_seag_water_bath">Voda teplá jako vana.</string>
+    <string name="d_seag_water_warm">Voda je teplá.</string>
+    <string name="d_seag_water_pleasant">Voda je příjemná.</string>
+    <string name="d_seag_water_fresh">Voda je osvěžující.</string>
+    <string name="d_seag_water_cold">Voda je studená.</string>
+    <string name="d_seag_water_very_cold">Voda je velmi studená.</string>
+
+    <!-- Sea guidance: surfing -->
+    <string name="d_seag_surf_no_data">Žádná data o vlnění.</string>
+    <string name="d_seag_surf_flat">Bez vln. Není moc na čem jezdit.</string>
+    <string name="d_seag_surf_small_weak">Malé a slabé – jen pro longboardy a začátečníky.</string>
+    <string name="d_seag_surf_small_clean">Malé, ale čisté. Dobré pro longboardy a učení.</string>
+    <string name="d_seag_surf_good">Dobré, silné vlnění pro pokročilé surfaře.</string>
+    <string name="d_seag_surf_decent">Slušná velikost, ale krátká perioda a méně uspořádané.</string>
+    <string name="d_seag_surf_big">Velké vlnění – jen pro zkušené surfaře.</string>
+    <string name="d_seag_surf_chop">Na vlnění jsou větrové vlnky, takže počítejte s neuhlazenými vlnami.</string>
+
+    <!-- Sea guidance: sailing -->
+    <string name="d_seag_sail_no_data">Žádná data o větru.</string>
+    <string name="d_seag_sail_light">Velmi slabý vítr – pomalá plavba, možná jen unášení.</string>
+    <string name="d_seag_sail_good">Dobrý vítr na plachtění.</string>
+    <string name="d_seag_sail_fresh">Čerstvý až silný vítr. Refujte včas; pro zkušené posádky.</string>
+    <string name="d_seag_sail_strong">Silný vítr – malá plavidla by měla zůstat v přístavu.</string>
+    <string name="d_seag_sail_gusty">Nárazovitý vítr: počítejte s náhlými změnami směru.</string>
+
+    <!-- Sea detail disclaimer -->
+    <string name="d_sea_disclaimer">Jen orientační údaje z modelu, ne pro navigaci ani rozhodování o bezpečnosti. Podmínky na vaší pláži se mohou lišit – vždy sledujte místní výstrahy, vlajky a plavčíky.</string>
+
+    <!-- Forecast download error. %1$d = HTTP status code, %2$s = server message (technical, may be empty) -->
+    <string name="d_api_http_error">Server vrátil HTTP %1$d %2$s</string>
+    <!-- Pollen types (plants) -->
+    <string name="d_pollen_alder">Olše</string>
+    <string name="d_pollen_birch">Bříza</string>
+    <string name="d_pollen_grass">Trávy</string>
+    <string name="d_pollen_mugwort">Pelyněk</string>
+    <string name="d_pollen_olive">Olivovník</string>
+    <string name="d_pollen_ragweed">Ambrozie</string>
+
+    <!-- Family & friends: main-screen card and screen -->
+    <string name="d_fr_title">Rodina a přátelé</string>
+    <!-- Label for the user themself in the friends list/avatar -->
+    <string name="d_fr_you">Vy</string>
+    <!-- The user's own row. %1$s = their place name -->
+    <string name="d_fr_you_at">Vy · %1$s</string>
+    <string name="d_fr_card_empty">Sledujte počasí tam, kde žijí vaši blízcí, a dostávejte jejich výstrahy.</string>
+    <string name="d_fr_add_someone">Přidat někoho</string>
+    <string name="d_fr_similar">Všichni mají podobné počasí</string>
+    <!-- %1$s = name(s) of who is warmest, %2$s = name(s) of who is coldest -->
+    <string name="d_fr_warmest_coldest">Nejtepleji: %1$s · Nejchladněji: %2$s</string>
+    <!-- Two first names joined, e.g. "Anna and Ben" -->
+    <string name="d_fr_two_names">%1$s a %2$s</string>
+    <!-- Compare picker -->
+    <string name="d_fr_cmp_temp">Teplota</string>
+    <string name="d_fr_cmp_rain">Šance na déšť</string>
+    <string name="d_fr_cmp_uv">UV index</string>
+    <!-- Day picker -->
+    <string name="d_fr_now">Teď</string>
+    <string name="d_fr_today">Dnes</string>
+    <string name="d_fr_tomorrow">Zítra</string>
+    <!-- Button / action: add a person -->
+    <string name="d_fr_add">Přidat</string>
+    <string name="d_fr_intro_title">Počasí u rodiny a přátel</string>
+    <string name="d_fr_intro_compare">Porovnejte teplotu, déšť a UV se svými blízkými</string>
+    <string name="d_fr_intro_warnings">Dostávejte oficiální výstrahy před počasím pro jejich místa</string>
+    <string name="d_fr_intro_map">Uvidíte všechny na mapě počasí</string>
+    <string name="d_fr_privacy">Jména a fotky pocházejí z kontaktů, které vyberete, a zůstávají v tomto zařízení. Do meteorologické služby se odesílají jen souřadnice jejich místa.</string>
+    <string name="d_fr_see_on_map">Zobrazit všechny na mapě</string>
+    <!-- Remove dialog. %1$s = person's name -->
+    <string name="d_fr_remove_title">Odebrat: %1$s?</string>
+    <!-- %1$s = the person's place name -->
+    <string name="d_fr_remove_text">Už se nebude zobrazovat v sekci Rodina a přátelé a nebudete dostávat výstrahy pro místo %1$s.</string>
+    <string name="d_fr_remove">Odebrat</string>
+    <string name="d_fr_cancel">Zrušit</string>
+    <!-- Warning chip. %1$s = severity colour (e.g. Yellow), %2$s = hazard in lower case (e.g. wind) -->
+    <string name="d_fr_warning">Výstraha (%1$s): %2$s</string>
+    <!-- Button: open the person's contact card -->
+    <string name="d_fr_contact">Kontakt</string>
+    <!-- Add dialog -->
+    <string name="d_fr_add_title">Přidat rodinu nebo přítele</string>
+    <string name="d_fr_name">Jméno</string>
+    <string name="d_fr_pick_contact">Vybrat kontakt</string>
+    <string name="d_fr_where">Kde žije?</string>
+</resources>

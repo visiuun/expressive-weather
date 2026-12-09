@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Shared (detail screens) -->
+    <!-- Content description of the back button in the top bar -->
+    <string name="dt_back">뒤로</string>
+    <!-- Capitalised day words used as titles/labels -->
+    <string name="dt_today">오늘</string>
+    <string name="dt_tomorrow">내일</string>
+    <string name="dt_tonight">오늘 밤</string>
+    <!-- Label for the current hour in charts -->
+    <string name="dt_now">지금</string>
+    <!-- Lower-case day words used in the middle of a sentence, e.g. "Roughest tomorrow", "In 3 days" -->
+    <string name="dt_today_lc">오늘</string>
+    <string name="dt_tomorrow_lc">내일</string>
+    <!-- Used mid-sentence: "Roughest on Monday". %1$s = full weekday name -->
+    <string name="dt_on_weekday">%1$s에</string>
+    <!-- Generic "A · B" join of two values -->
+    <string name="dt_dot_pair">%1$s · %2$s</string>
+    <!-- Generic "label: value" -->
+    <string name="dt_label_value">%1$s: %2$s</string>
+    <!-- "<level> around <time>", e.g. "High around 15:00" -->
+    <string name="dt_label_around">%2$s경 %1$s</string>
+    <!-- Wave period / seconds value, e.g. "8 s" -->
+    <string name="dt_seconds_short">%1$d초</string>
+    <!-- Direction something comes from, e.g. "from SW" -->
+    <string name="dt_from_dir">%1$s에서</string>
+    <string name="dt_below_horizon">지평선 아래</string>
+
+    <!-- ============================================================ Formatting helpers -->
+    <!-- "Today 14:20" etc. %1$s = time -->
+    <string name="dt_when_today">오늘 %1$s</string>
+    <string name="dt_when_tomorrow">내일 %1$s</string>
+    <string name="dt_when_yesterday">어제 %1$s</string>
+    <!-- %1$s = short weekday, %2$s = time -->
+    <string name="dt_when_day">%1$s %2$s</string>
+    <!-- Relative day count, lower case, used mid-sentence and capitalised at start -->
+    <plurals name="dt_in_days">
+        <item quantity="other">%d일 후</item>
+    </plurals>
+    <!-- Signed durations, %1$s = sign (+ or −) -->
+    <string name="dt_signed_s">%1$s%2$d초</string>
+    <string name="dt_signed_h_min">%1$s%2$d시간 %3$d분</string>
+    <string name="dt_signed_min_s">%1$s%2$d분 %3$d초</string>
+    <!-- Signed pressure change in 3 hours: %1$s = sign, %2$s = number, %3$s = unit -->
+    <string name="dt_pressure_delta">3시간 동안 %1$s%2$s %3$s</string>
+
+    <!-- ============================================================ Data source line / observation badge -->
+    <!-- %1$s = station code (e.g. EHAM), %2$s = distance -->
+    <string name="dt_obs_label">현지 관측 확인 · %1$s %2$s</string>
+    <!-- %1$s station name, %2$s station code, %3$s distance, %4$s temperature, %5$d minutes, %6$s temperature correction -->
+    <plurals name="dt_obs_detail">
+        <item quantity="other">%1$s(%2$s), %3$s 거리, %5$d분 전 관측 기온 %4$s. 앞으로 몇 시간의 예보를 %6$s 보정했으며, 6시간에 걸쳐 모델 예보로 점차 돌아갑니다.</item>
+    </plurals>
+    <!-- %1$s = forecast model name -->
+    <string name="dt_src_forecast">예보: %1$s (Open-Meteo 제공)</string>
+    <string name="dt_src_best_model">최적 지역 모델</string>
+    <string name="dt_src_gaps">누락된 데이터 자동 보완</string>
+    <!-- %1$s = station code, %2$s = distance -->
+    <string name="dt_src_corrected">%1$s(%2$s) 관측으로 보정</string>
+    <string name="dt_src_sea">바다: Open-Meteo Marine</string>
+
+    <!-- ============================================================ Metric detail screen -->
+    <plurals name="dt_next_hours">
+        <item quantity="other">향후 %d시간</item>
+    </plurals>
+    <plurals name="dt_next_days">
+        <item quantity="other">향후 %d일</item>
+    </plurals>
+    <plurals name="dt_next_nights">
+        <item quantity="other">향후 %d일 밤</item>
+    </plurals>
+    <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
+    <string name="dt_about_metric">%1$s 정보</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">돌풍</string>
+    <!-- Chart legend: actual temperature (vs feels-like) -->
+    <string name="dt_actual">실제</string>
+
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">%1$s풍 · %2$s</string>
+    <string name="dt_wind_gusts_up_to">돌풍 최대 %1$s.</string>
+    <string name="dt_wind_compass_note">화살표는 바람이 부는 방향을 가리켜요. 휴대전화 나침반을 따라 움직이므로 실제 방향과 일치합니다.</string>
+    <string name="dt_wind_no_compass">이 기기에는 나침반이 없어서 위쪽이 북쪽입니다.</string>
+    <!-- Humidity hero -->
+    <string name="dt_hum_hero_sub">이슬점 %1$s. 휴대전화를 기울이거나 흔들어 보세요. 물이 함께 움직여요.</string>
+    <!-- Feels-like hero. %1$s = actual temperature -->
+    <string name="dt_feels_actual">실제 %1$s</string>
+    <string name="dt_feels_wind_chill">바람 때문에 더 춥게 느껴져요.</string>
+    <string name="dt_feels_colder">온도계보다 더 춥게 느껴져요.</string>
+    <string name="dt_feels_humid">습도 때문에 더 덥게 느껴져요.</string>
+    <string name="dt_feels_warmer">햇볕과 잔잔한 바람 때문에 더 따뜻하게 느껴져요.</string>
+    <string name="dt_feels_close">실제 기온과 비슷해요.</string>
+    <!-- Visibility hero -->
+    <string name="dt_vis_hero_sub">물체를 뚜렷하게 볼 수 있는 거리예요. 안개, 비, 눈, 연무가 있으면 짧아져요.</string>
+    <!-- Precipitation hero -->
+    <string name="dt_precip_hero_caption">향후 24시간 예상</string>
+    <string name="dt_precip_hero_chance">시간별 최고 확률 %1$d%%.</string>
+    <!-- Cloud hero -->
+    <string name="dt_cloud_hero_sub">하늘이 구름으로 덮인 비율이에요.</string>
+    <!-- Sun hero. %1$s = daylight duration, %2$s = sunshine duration -->
+    <string name="dt_sun_hero_sub">낮 길이 %1$s, 예상 일조 시간 %2$s.</string>
+    <!-- Air quality -->
+    <string name="dt_us_aqi">미국 AQI</string>
+    <string name="dt_eu_aqi">유럽 AQI</string>
+    <!-- Appended after US AQI advice. %1$d = value, %2$s = level -->
+    <string name="dt_air_eu_suffix">유럽 AQI %1$d(%2$s).</string>
+    <!-- Pollen -->
+    <string name="dt_pollen_unit">개/m³</string>
+    <string name="dt_pollen_grains">%1$d개/m³</string>
+    <string name="dt_pollen_none">꽃가루 데이터 없음</string>
+    <string name="dt_pollen_europe_only">Copernicus CAMS의 꽃가루 예보는 유럽 지역만 제공됩니다.</string>
+    <string name="dt_by_plant">식물별</string>
+    <!-- Pollen plant names (only the first 5 letters are shown under the chart) -->
+    <string name="dt_pollen_alder">오리나무</string>
+    <string name="dt_pollen_birch">자작나무</string>
+    <string name="dt_pollen_grass">잔디</string>
+    <string name="dt_pollen_mugwort">쑥</string>
+    <string name="dt_pollen_olive">올리브</string>
+    <string name="dt_pollen_ragweed">돼지풀</string>
+    <!-- Sun table -->
+    <string name="dt_sunrise_sunset">일출 및 일몰</string>
+    <!-- %1$s = sunshine duration -->
+    <string name="dt_sun_duration">일조 %1$s</string>
+
+    <!-- Cloud cover words (sky condition) -->
+    <string name="dt_cloud_clear">맑음</string>
+    <string name="dt_cloud_mostly_clear">대체로 맑음</string>
+    <string name="dt_cloud_partly">구름 조금</string>
+    <string name="dt_cloud_mostly_cloudy">구름 많음</string>
+    <string name="dt_cloud_overcast">흐림</string>
+
+    <!-- "About ..." explanations on the metric screen -->
+    <string name="dt_about_wind">풍속은 지상 10m 높이에서 10분 동안 측정한 평균값입니다. 돌풍은 짧게 부는 바람으로 평균 풍속보다 훨씬 강할 수 있어요. 풍향은 바람이 불어오는 방향입니다. 북풍은 북쪽에서 남쪽으로 붑니다.</string>
+    <string name="dt_about_humidity">상대 습도는 해당 기온에서 공기가 머금을 수 있는 최대 수증기량 대비 현재 수증기량의 비율입니다. 후텁지근함은 이슬점이 더 잘 나타내요. 이슬점이 높을수록 공기가 끈적하게 느껴집니다.</string>
+    <string name="dt_about_uv">자외선 지수는 피부를 태우는 자외선의 세기를 나타냅니다. 태양이 가장 높이 뜨는 정오 무렵에 가장 높고, 고지대나 물, 눈, 모래 근처에서 더 높아요. 구름이 자외선을 줄여 주지만 항상 많이 줄이지는 않습니다.</string>
+    <string name="dt_about_feels">체감 온도는 기온에 바람, 습도, 햇볕을 반영해 피부로 느끼는 날씨를 추정한 값입니다.</string>
+    <string name="dt_about_pressure">해면 기압입니다. 표준 기압은 1013 hPa이에요. 고기압은 대개 안정되고 맑은 날씨를, 저기압은 구름, 바람, 비를 가져옵니다. 기압이 빠르게 떨어지면 폭풍이 다가오고 있다는 신호예요.</string>
+    <string name="dt_about_visibility">물체를 뚜렷하게 볼 수 있는 수평 거리입니다. 1km 미만이면 안개이고, 10km 미만이면 대개 박무, 연무 또는 강수가 있다는 뜻입니다.</string>
+    <string name="dt_about_precip">시간당 비, 소나기, 눈(물로 환산)의 총량입니다. 퍼센트는 해당 시간에 0.1mm 이상 내릴 확률로, 여러 기상 모델을 종합해 계산합니다.</string>
+    <string name="dt_about_cloud">모든 고도의 구름이 하늘을 덮고 있는 비율입니다. 낮은 구름이 햇빛을 가장 많이 가리고, 높고 얇은 구름은 햇빛을 꽤 많이 통과시킬 수 있어요.</string>
+    <string name="dt_about_sun">일출과 일몰은 태양의 윗부분이 지평선에 닿는 시각입니다. 낮 길이는 일출부터 일몰까지의 시간이고, 일조 시간은 구름에 가리지 않고 햇빛이 직접 비치는 시간입니다.</string>
+    <string name="dt_about_moon">달은 29.5일마다 위상 주기를 한 번 거칩니다. 달의 위상은 기기에서 직접 계산하므로 오프라인에서도 확인할 수 있어요.</string>
+    <string name="dt_about_air">대기질 지수(AQI)는 오염 물질 농도를 하나의 숫자로 나타낸 값입니다. 현지 센서가 아닌 코페르니쿠스 대기 모니터링 서비스(CAMS) 모델을 기반으로 하므로 아주 국지적인 오염원은 반영되지 않을 수 있어요.</string>
+    <string name="dt_about_sea">파고는 유의 파고, 즉 가장 높은 1/3 파도의 평균 높이로, 숙련된 관측자가 눈으로 추정하는 높이와 비슷합니다. 개별 파도는 이보다 최대 두 배까지 높을 수 있어요. 너울은 먼 곳의 폭풍이, 풍랑은 현지 바람이 만듭니다. 데이터: Open-Meteo Marine(ECMWF, Météo-France, DWD 및 Copernicus Marine 파랑·해양 모델).</string>
+    <string name="dt_about_pollen">공기 1세제곱미터당 꽃가루 개수로, CAMS 유럽 꽃가루 모델에서 제공합니다. 민감한 사람은 잔디와 자작나무 꽃가루가 약 10–20개/m³만 되어도 증상을 느낄 수 있어요.</string>
+
+    <!-- Scale legends on the metric screen: label (range + level) and explanation -->
+    <!-- UV index scale -->
+    <string name="dt_scale_uv_low">0–2 낮음</string>
+    <string name="dt_scale_uv_low_text">보호 조치가 필요 없어요.</string>
+    <string name="dt_scale_uv_moderate">3–5 보통</string>
+    <string name="dt_scale_uv_moderate_text">한낮에는 그늘을 찾고 자외선 차단제를 바르세요.</string>
+    <string name="dt_scale_uv_high">6–7 높음</string>
+    <string name="dt_scale_uv_high_text">보호 조치가 꼭 필요하며, 한낮 햇볕을 줄이세요.</string>
+    <string name="dt_scale_uv_very_high">8–10 매우 높음</string>
+    <string name="dt_scale_uv_very_high_text">보호를 강화하고 한낮 햇볕을 피하세요.</string>
+    <string name="dt_scale_uv_extreme">11+ 위험</string>
+    <string name="dt_scale_uv_extreme_text">한낮에는 실내에 머무르세요.</string>
+    <!-- US AQI scale -->
+    <string name="dt_scale_aqi_good">0–50 좋음</string>
+    <string name="dt_scale_aqi_good_text">대기질이 양호해요.</string>
+    <string name="dt_scale_aqi_moderate">51–100 보통</string>
+    <string name="dt_scale_aqi_moderate_text">괜찮지만 특히 민감한 사람은 영향을 받을 수 있어요.</string>
+    <string name="dt_scale_aqi_sensitive">101–150 민감군에 나쁨</string>
+    <string name="dt_scale_aqi_sensitive_text">어린이, 노인, 폐 질환자는 무리한 활동을 줄이세요.</string>
+    <string name="dt_scale_aqi_unhealthy">151–200 나쁨</string>
+    <string name="dt_scale_aqi_unhealthy_text">누구나 영향을 느끼기 시작할 수 있어요.</string>
+    <string name="dt_scale_aqi_very_unhealthy">201–300 매우 나쁨</string>
+    <string name="dt_scale_aqi_very_unhealthy_text">건강 경보 수준입니다.</string>
+    <string name="dt_scale_aqi_hazardous">301+ 위험</string>
+    <string name="dt_scale_aqi_hazardous_text">비상 상황입니다.</string>
+    <!-- Humidity (dew point) scale -->
+    <string name="dt_scale_hum_dry">이슬점 &lt; 10°C · 건조</string>
+    <string name="dt_scale_hum_dry_text">공기가 상쾌해요.</string>
+    <string name="dt_scale_hum_comfortable">10–15°C · 쾌적</string>
+    <string name="dt_scale_hum_comfortable_text">습도가 거의 느껴지지 않아요.</string>
+    <string name="dt_scale_hum_noticeable">15–18°C · 약간 습함</string>
+    <string name="dt_scale_hum_noticeable_text">습기가 느껴지기 시작해요.</string>
+    <string name="dt_scale_hum_sticky">18–21°C · 끈적함</string>
+    <string name="dt_scale_hum_sticky_text">눅눅하고 운동하기 더 힘들어요.</string>
+    <string name="dt_scale_hum_muggy">21–24°C · 후텁지근함</string>
+    <string name="dt_scale_hum_muggy_text">대부분의 사람이 불쾌감을 느껴요.</string>
+    <string name="dt_scale_hum_oppressive">24°C+ · 숨 막힘</string>
+    <string name="dt_scale_hum_oppressive_text">매우 불쾌해요.</string>
+    <!-- Sea state scale (wave height) -->
+    <string name="dt_scale_sea_calm">&lt; 0.1 m · 고요</string>
+    <string name="dt_scale_sea_calm_text">거울처럼 잔잔한 바다.</string>
+    <string name="dt_scale_sea_rippled">0.1–0.5 m · 잔물결</string>
+    <string name="dt_scale_sea_rippled_text">작은 물결, 부서지는 파도 없음.</string>
+    <string name="dt_scale_sea_slight">0.5–1.25 m · 약간 거칢</string>
+    <string name="dt_scale_sea_slight_text">작은 파도, 흰 물결이 조금 보임.</string>
+    <string name="dt_scale_sea_moderate">1.25–2.5 m · 보통</string>
+    <string name="dt_scale_sea_moderate_text">흰 물결이 많음.</string>
+    <string name="dt_scale_sea_rough">2.5–4 m · 거칢</string>
+    <string name="dt_scale_sea_rough_text">큰 파도, 거품과 물보라.</string>
+    <string name="dt_scale_sea_very_rough">4–6 m · 매우 거칢</string>
+    <string name="dt_scale_sea_very_rough_text">파도가 높이 솟구치는 바다.</string>
+    <string name="dt_scale_sea_high">6 m+ · 높음</string>
+    <string name="dt_scale_sea_high_text">위험한 바다.</string>
+    <!-- Fire weather index scale -->
+    <string name="dt_scale_fire_low">0–14 낮음</string>
+    <string name="dt_scale_fire_low_text">불이 빠르게 번질 가능성이 낮아요.</string>
+    <string name="dt_scale_fire_moderate">15–29 보통</string>
+    <string name="dt_scale_fire_moderate_text">야외에서 불을 다룰 때 주의하세요.</string>
+    <string name="dt_scale_fire_high">30–49 높음</string>
+    <string name="dt_scale_fire_high_text">마른 풀 근처에서는 불을 피우지 마세요.</string>
+    <string name="dt_scale_fire_very_high">50–74 매우 높음</string>
+    <string name="dt_scale_fire_very_high_text">야외에서 불을 피우지 마세요.</string>
+    <string name="dt_scale_fire_extreme">75+ 극심</string>
+    <string name="dt_scale_fire_extreme_text">화기 금지 조치를 따르고 대피할 준비를 하세요.</string>
+    <!-- Wind speed scale (labels are just km/h ranges) -->
+    <string name="dt_scale_wind_light_text">약함: 나뭇잎이 바스락거리고 깃발이 펄럭여요.</string>
+    <string name="dt_scale_wind_moderate_text">보통~다소 강함: 작은 가지가 흔들리고 먼지가 날려요.</string>
+    <string name="dt_scale_wind_strong_text">강함: 큰 가지가 흔들리고 바람을 거슬러 걷기 힘들어요.</string>
+    <string name="dt_scale_wind_gale_text">강풍: 잔가지가 부러지고 구조물이 손상될 수 있어요.</string>
+
+    <!-- ============================================================ Humidity / cooling insight cards -->
+    <string name="dt_humidity_comfort">습도 쾌적도</string>
+    <!-- Short labels under the 6-step humidity comfort scale (keep very short) -->
+    <string name="dt_hum_lvl_dry">건조</string>
+    <string name="dt_hum_lvl_comfy">쾌적</string>
+    <string name="dt_hum_lvl_noticed">약간 습함</string>
+    <string name="dt_hum_lvl_sticky">끈적</string>
+    <string name="dt_hum_lvl_muggy">후텁지근</string>
+    <string name="dt_hum_lvl_heavy">답답</string>
+    <!-- %1$s = comfort level in lower case, %2$s = dew point -->
+    <string name="dt_hum_right_now">현재: %1$s, 이슬점 %2$s.</string>
+    <string name="dt_cooling_comfort">체온 조절 쾌적도</string>
+    <!-- %1$s = explanation of current level, %2$s = peak level, %3$s = time -->
+    <string name="dt_cooling_body_peak">%1$s %3$s경 %2$s.</string>
+    <string name="dt_wetbulb_now">현재 습구 온도</string>
+    <string name="dt_todays_peak">오늘 최고</string>
+    <string name="dt_feels_like">체감 온도</string>
+
+    <!-- ============================================================ Pressure insight cards -->
+    <string name="dt_pressure_trend_title">3시간 추세</string>
+    <string name="dt_week_ahead">이번 주 전망</string>
+    <string name="dt_pressure_steady">대체로 안정</string>
+    <string name="dt_pressure_dip_rise">하강 후 상승</string>
+    <string name="dt_pressure_rise_dip">상승 후 하강</string>
+    <!-- %1$s = pressure unit -->
+    <string name="dt_pressure_steady_body">이번 주 내내 기압 변화가 몇 %1$s 이내로 유지돼요. 기압만 보면 큰 날씨 변화는 없겠어요.</string>
+    <!-- %1$s lowest day (lower case), %2$s value, %3$s unit, %4$s highest day (lower case), %5$s value -->
+    <string name="dt_pressure_week_body">%1$s 가장 낮음(%2$s %3$s): 날씨가 불안정해요. %4$s 가장 높음(%5$s): 날씨가 안정될 가능성이 커요.</string>
+
+    <!-- ============================================================ Precipitation insight cards -->
+    <string name="dt_precip_so_far">지금까지 %1$s.</string>
+    <string name="dt_precip_more">%1$s 더 내릴 예정.</string>
+    <string name="dt_rain">비</string>
+    <string name="dt_rain_incl_showers">소나기 포함</string>
+    <string name="dt_snow">눈</string>
+    <string name="dt_fresh_snow">신적설</string>
+    <string name="dt_ice">얼음</string>
+    <string name="dt_freezing_rain">어는비</string>
+    <string name="dt_this_week">이번 주</string>
+    <string name="dt_dry_week">건조한 한 주</string>
+    <string name="dt_precip_in_7_days">7일간 %1$s</string>
+    <string name="dt_precip_no_wet_day">1mm 넘게 내리는 날은 없을 것으로 보여요.</string>
+    <string name="dt_precip_no_wet_day_in">1mm(0.04in) 넘게 내리는 날은 없을 것으로 보여요.</string>
+    <!-- %1$d wet days, %2$s wettest day (lower case), %3$s amount -->
+    <plurals name="dt_precip_wet_days">
+        <item quantity="other">비 오는 날 %1$d일, %2$s 가장 많이 내림(%3$s).</item>
+    </plurals>
+    <string name="dt_precip_snow_total">총 최대 %1$s의 눈.</string>
+
+    <!-- ============================================================ UV insight cards -->
+    <string name="dt_sun_protection">자외선 차단</string>
+    <string name="dt_uv_no_data">오늘 자외선 데이터 없음</string>
+    <string name="dt_uv_no_protection">오늘은 보호 조치 불필요</string>
+    <!-- %1$s start time, %2$s end time -->
+    <string name="dt_uv_protect">%1$s–%2$s 차단 필요</string>
+    <string name="dt_uv_low_body">자외선이 계속 낮아요. 그래도 햇빛이 강한 날이나 눈, 물 근처에서는 선글라스를 쓰는 게 좋아요.</string>
+    <!-- %1$s start, %2$s end, %3$d peak UV index, %4$s peak time -->
+    <string name="dt_uv_window_body">%1$s부터 %2$s까지는 햇볕에 있는 시간을 줄이세요. %4$s경 자외선 지수 최고 %3$d.</string>
+    <string name="dt_peak_today">오늘 최고</string>
+    <string name="dt_peak_tomorrow">내일 최고</string>
+
+    <!-- ============================================================ Air quality insight cards -->
+    <string name="dt_health">건강</string>
+    <string name="dt_eu_guidance">EU 권고: %1$s</string>
+    <string name="dt_pollutants_who">오염 물질과 WHO 기준</string>
+    <!-- %1$s = description of pollutant, %2$d = limit -->
+    <string name="dt_who_guideline">%1$s WHO 권고 기준 %2$d µg/m³.</string>
+
+    <!-- ============================================================ Clouds & visibility insight cards -->
+    <string name="dt_sky_outlook">하늘 전망</string>
+    <string name="dt_visibility">가시거리</string>
+    <string name="dt_sunshine_today">오늘 일조</string>
+    <!-- Hour with the least cloud -->
+    <string name="dt_clearest">가장 맑음</string>
+    <string name="dt_cloud_pct">구름 %1$d%%</string>
+    <string name="dt_visibility_rating">가시거리 등급</string>
+    <!-- %1$s time, %2$s distance, %3$s unit, %4$s rating in lower case -->
+    <string name="dt_vis_lowest">%1$s경 가장 낮음: %2$s %3$s(%4$s).</string>
+
+    <!-- ============================================================ Feels-like insight card -->
+    <string name="dt_compared_yesterday">어제와 비교</string>
+    <string name="dt_tomorrow_prefix">내일: %1$s</string>
+
+    <!-- ============================================================ Fire weather insight cards -->
+    <!-- Short labels under the 5-step fire danger scale (keep very short) -->
+    <string name="dt_fire_lvl_low">낮음</string>
+    <string name="dt_fire_lvl_moderate">보통</string>
+    <string name="dt_fire_lvl_high">높음</string>
+    <string name="dt_fire_lvl_very_high">매우 높음</string>
+    <string name="dt_fire_lvl_extreme">극심</string>
+    <string name="dt_temperature">기온</string>
+    <string name="dt_humidity">습도</string>
+    <string name="dt_very_dry">매우 건조</string>
+    <string name="dt_wind">바람</string>
+    <string name="dt_gusts_lc">돌풍 %1$s</string>
+
+    <!-- ============================================================ Sea detail -->
+    <!-- Under the big wave height number. %1$s = unit (m or ft) -->
+    <string name="dt_sea_unit_waves">%1$s 파도</string>
+    <!-- %1$s = compass direction -->
+    <string name="dt_sea_waves_from">%1$s쪽에서 밀려오는 파도.</string>
+    <string name="dt_sea_water_temp">수온 %1$s.</string>
+    <string name="dt_swell">너울</string>
+    <string name="dt_wind_waves">풍랑</string>
+    <string name="dt_wave_period">파도 주기</string>
+    <string name="dt_wave_similar">이번 주 내내 비슷</string>
+    <!-- %1$s = "today", "tomorrow" or "on Monday" -->
+    <string name="dt_wave_roughest">%1$s 가장 거침</string>
+    <string name="dt_wave_stay_around">파도가 %1$s 정도로 유지돼요.</string>
+    <!-- %1$s max height, %2$s sea state (lower case), %3$s calmest day ("today"/"on Monday"), %4$s height -->
+    <string name="dt_wave_outlook_body">최대 %1$s(%2$s). %3$s 가장 잔잔함(%4$s).</string>
+    <string name="dt_wave_outlook">파도 전망</string>
+    <plurals name="dt_wave_reach">
+        <item quantity="other">이 지역의 파도 예보는 %d일 후까지 제공돼요.</item>
+    </plurals>
+    <string name="dt_sea_temperature">해수 온도</string>
+    <!-- %1$s = wetsuit advice sentence -->
+    <string name="dt_sea_cold_shock">%1$s 냉수 쇼크가 올 수 있으니 천천히 들어가세요.</string>
+    <string name="dt_air_now">현재 기온</string>
+    <string name="dt_water_now">현재 수온</string>
+    <string name="dt_next_week">다음 주</string>
+    <!-- Sea temperature trend -->
+    <string name="dt_trend_steady">유지</string>
+    <string name="dt_trend_warming">상승 중</string>
+    <string name="dt_trend_cooling">하강 중</string>
+    <string name="dt_currents">해류</string>
+    <string name="dt_current_flow">%1$s쪽으로 흐름.</string>
+    <string name="dt_current_caution">수영할 때 주의하세요. 해류에 휩쓸리면 거슬러 헤엄치지 말고 해안과 나란히 헤엄친 뒤 다시 해안 쪽으로 돌아오세요.</string>
+    <string name="dt_tides">조석</string>
+    <!-- %1$s = time -->
+    <string name="dt_high_tide">만조 %1$s</string>
+    <string name="dt_low_tide">간조 %1$s</string>
+    <string name="dt_tide_coming_in">밀물이 들어오고 있어요.</string>
+    <string name="dt_tide_going_out">썰물이 빠지고 있어요.</string>
+    <string name="dt_tide_range">앞으로 이틀간 조차 약 %1$s. 모델의 폭풍 해일이 포함되어 있으며, 현지 조석표가 더 정확합니다.</string>
+    <!-- Tide chart labels. %1$s = height, e.g. "High +1.2 m" -->
+    <string name="dt_tide_high_short">만조 %1$s</string>
+    <string name="dt_tide_low_short">간조 %1$s</string>
+    <string name="dt_activities">활동</string>
+
+    <!-- ============================================================ Sun detail -->
+    <string name="dt_first_light">여명</string>
+    <string name="dt_sunrise">일출</string>
+    <string name="dt_sunset">일몰</string>
+    <string name="dt_last_light">박명 끝</string>
+    <string name="dt_sun_today">오늘의 태양</string>
+    <string name="dt_sunset_direction">일몰 방향</string>
+    <!-- %1$s rise compass direction, %2$s rise bearing in degrees, %3$s set compass direction -->
+    <string name="dt_sun_rises_in">%1$s쪽(%2$s°)에서 떠요. 일몰을 보려면 %3$s쪽을 바라보세요.</string>
+    <string name="dt_solar_noon">남중</string>
+    <string name="dt_sun_highest">태양이 가장 높은 시각</string>
+    <string name="dt_max_elevation">최대 고도</string>
+    <string name="dt_golden_hour">골든아워</string>
+    <string name="dt_before_sunset">일몰 전</string>
+    <string name="dt_midnight_sun">백야: 하루 종일 태양이 지평선 위에 있어요.</string>
+    <string name="dt_polar_night">극야: 오늘은 태양이 지평선 위로 떠오르지 않아요.</string>
+    <string name="dt_daylight">낮 길이</string>
+    <string name="dt_daylight_same">어제와 거의 같음</string>
+    <!-- %1$s = signed change, e.g. "+2 min 10 s" -->
+    <string name="dt_daylight_vs_yesterday">어제보다 %1$s</string>
+    <!-- %1$s = duration -->
+    <string name="dt_daylight_today">오늘 낮 길이는 %1$s예요.</string>
+    <string name="dt_daylight_barely">이번 주에는 낮 길이가 거의 변하지 않아요.</string>
+    <string name="dt_daylight_longer">낮이 길어지고 있어요. 지난주보다 %1$s.</string>
+    <string name="dt_daylight_shorter">낮이 짧아지고 있어요. 지난주보다 %1$s.</string>
+    <string name="dt_longest_day">낮이 가장 긴 날</string>
+    <string name="dt_shortest_day">낮이 가장 짧은 날</string>
+    <string name="dt_seasonal_highlights">계절 주요 일정</string>
+    <!-- %1$s = when (e.g. "Thu 14:20"), %2$s = daylight duration -->
+    <string name="dt_season_sub">%1$s · 낮 길이 %2$s</string>
+    <!-- Sun elevation at noon -->
+    <string name="dt_elev_very_low">매우 낮은 태양</string>
+    <string name="dt_elev_low">낮은 태양</string>
+    <string name="dt_elev_mid">중간 높이</string>
+    <string name="dt_elev_high">머리 위 높이</string>
+    <!-- One-letter compass points drawn on the small sun compass -->
+    <string name="dt_compass_n">북</string>
+    <string name="dt_compass_e">동</string>
+    <string name="dt_compass_s">남</string>
+    <string name="dt_compass_w">서</string>
+    <!-- 12-hour reference line on the daylight chart -->
+    <string name="dt_chart_12h">12시간</string>
+
+    <!-- ============================================================ Moon detail -->
+    <string name="dt_waxing">차오르는 중</string>
+    <string name="dt_waning">기우는 중</string>
+    <!-- %1$s illumination %, %2$s waxing/waning, %3$d altitude degrees, %4$s compass direction -->
+    <string name="dt_moon_line_up">%1$s 밝음 · %2$s · 지금 %4$s쪽 %3$d° 높이에 떠 있음</string>
+    <string name="dt_moon_line_down">%1$s 밝음 · %2$s · 지평선 아래</string>
+    <string name="dt_moonrise">월출</string>
+    <string name="dt_moonset">월몰</string>
+    <string name="dt_up_all_day">종일 떠 있음</string>
+    <string name="dt_down_all_day">종일 지평선 아래</string>
+    <string name="dt_stargazing_tonight">오늘 밤 별 보기</string>
+    <!-- Short labels under the 4-step stargazing scale -->
+    <string name="dt_star_lvl_poor">나쁨</string>
+    <string name="dt_star_lvl_fair">보통</string>
+    <string name="dt_star_lvl_good">좋음</string>
+    <string name="dt_star_lvl_excellent">최고</string>
+    <string name="dt_clouds">구름</string>
+    <string name="dt_average_tonight">오늘 밤 평균</string>
+    <string name="dt_moonlight">달빛</string>
+    <string name="dt_moon_down">달 없음</string>
+    <string name="dt_moon_up_pct">밤의 %1$d%% 동안 떠 있음</string>
+    <string name="dt_best_time">최적 시간</string>
+    <string name="dt_dark_from">%1$s부터 어두움</string>
+    <string name="dt_moon_facts">달 정보</string>
+    <string name="dt_next_full_moon">다음 보름달</string>
+    <string name="dt_next_new_moon">다음 삭</string>
+    <string name="dt_distance">거리</string>
+    <string name="dt_moon_perigee">근지점에 가까워서 달이 조금 더 크게 보여요</string>
+    <string name="dt_moon_perigee_super">근지점에 가까워서 달이 조금 더 크게 보여요. 슈퍼문!</string>
+    <string name="dt_moon_apogee">원지점에 가까워서 달이 조금 더 작게 보여요</string>
+    <string name="dt_moon_avg_distance">평균 거리 384,400km</string>
+    <string name="dt_position_now">현재 위치</string>
+    <string name="dt_alt_compass">고도 및 방위</string>
+
+    <!-- ============================================================ Day detail screen -->
+    <string name="dt_through_the_day">하루 동안</string>
+    <string name="dt_hour_by_hour">시간별</string>
+    <string name="dt_hourly_source">시간별 모델 데이터 · Open-Meteo.com</string>
+    <!-- %1$s max feels-like, %2$s min feels-like -->
+    <string name="dt_feels_like_range">체감 %1$s / %2$s</string>
+    <!-- Day summary. %1$s from hour, %2$s to hour, %3$s total amount -->
+    <string name="dt_day_precip_likely_total">%1$s–%2$s에 강수 가능성이 가장 높으며, 총 %3$s.</string>
+    <string name="dt_day_precip_likely">%1$s–%2$s에 강수 가능성이 가장 높아요.</string>
+    <string name="dt_day_dry">비 소식 없는 하루가 예상돼요.</string>
+    <string name="dt_day_warmest">%1$s경 가장 따뜻하고, %2$s경 가장 서늘해요.</string>
+    <!-- %1$s wind speed, %2$s compass direction, %3$s gust speed -->
+    <string name="dt_day_wind_gusts">%2$s풍 최대 %1$s, 돌풍 %3$s.</string>
+    <string name="dt_day_wind">%2$s풍 최대 %1$s.</string>
+    <!-- Stat tile titles -->
+    <string name="dt_precipitation">강수</string>
+    <string name="dt_uv_max">최대 자외선</string>
+    <string name="dt_sunshine">일조</string>
+    <string name="dt_dew_point">이슬점</string>
+    <string name="dt_pressure">기압</string>
+    <string name="dt_cloud_cover">운량</string>
+    <string name="dt_fire_weather">산불 기상</string>
+    <!-- Stat tile captions -->
+    <string name="dt_pct_chance">확률 %1$d%%</string>
+    <string name="dt_hours_of_rain">비 %1$d시간</string>
+    <string name="dt_amount_of_snow">눈 %1$s</string>
+    <!-- Wind tile caption: %1$s gusts, %2$s compass direction, %3$s Beaufort description -->
+    <string name="dt_day_wind_caption_gusts">돌풍 %1$s · %2$s\n%3$s</string>
+    <string name="dt_day_wind_caption">%1$s\n%2$s</string>
+    <!-- UV tile caption: %1$s UV level, %2$s advice / peak time -->
+    <string name="dt_day_uv_caption">%1$s. %2$s</string>
+    <string name="dt_day_uv_caption_peak">%1$s, 최고 %2$s. %3$s</string>
+    <string name="dt_day_uv_caption_protect">%1$s, 최고 %2$s. %3$s–%4$s 차단 필요.</string>
+    <!-- %1$d percent, %2$s daylight duration -->
+    <string name="dt_day_sunshine_pct">낮 길이 %2$s 중 %1$d%%</string>
+    <!-- %1$s min, %2$s max -->
+    <string name="dt_range">범위 %1$s–%2$s</string>
+    <string name="dt_lowest_of_day">하루 중 최저 · %1$s</string>
+    <string name="dt_average_over_day">하루 평균</string>
+    <string name="dt_feels_warmer_afternoon">오후에는 %1$s보다 따뜻하게 느껴짐</string>
+    <string name="dt_feels_colder_coldest">가장 추울 때 %1$s보다 춥게 느껴짐</string>
+    <string name="dt_feels_close_actual">실제 기온 %1$s–%2$s와 비슷함</string>
+    <!-- %1$s fire level, %2$s time -->
+    <string name="dt_fire_peak">%1$s, 최고 %2$s</string>
+    <!-- %1$s comfort level, %2$s time -->
+    <string name="dt_wetbulb_peak">%1$s · 습구 온도 최고 %2$s</string>
+    <string name="dt_sun_and_moon">해와 달</string>
+    <!-- %1$s first light, %2$s last light, %3$d elevation, %4$s solar noon time -->
+    <string name="dt_sun_line">여명 %1$s · 박명 끝 %2$s · %4$s에 태양 고도 %3$d°</string>
+    <string name="dt_pct_illuminated">%1$d%% 밝음</string>
+    <!-- Moon rise / set times -->
+    <string name="dt_moon_rise">월출 %1$s</string>
+    <string name="dt_moon_set">월몰 %1$s</string>
+    <!-- Hour row: %1$s wind speed, %2$s direction, %3$s relative humidity; RH = relative humidity -->
+    <string name="dt_hour_line">%1$s %2$s · 습도 %3$s</string>
+    <string name="dt_hour_line_snow">%1$s %2$s · 습도 %3$s · 눈 %4$s</string>
+    <string name="dt_hour_line_precip">%1$s %2$s · 습도 %3$s · %4$s</string>
+</resources>

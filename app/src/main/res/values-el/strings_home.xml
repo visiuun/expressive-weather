@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Customize home (Settings → Layout, and the button at the bottom of the main screen) -->
+    <string name="h_customize_home">Προσαρμογή αρχικής</string>
+    <string name="h_sections_hint">Σύρετε τις λαβές για να ταξινομήσετε τις ενότητες. Απενεργοποιήστε ό,τι δεν χρειάζεστε και πατήστε μια ενότητα για να τη ρυθμίσετε.</string>
+    <string name="h_customize_sub">Ταξινομήστε ενότητες και πλακίδια, κρύψτε ό,τι δεν χρειάζεστε</string>
+    <string name="h_drag_handle">Σύρετε για αλλαγή σειράς</string>
+    <string name="h_options">Επιλογές</string>
+    <!-- Subtitle of the weather warnings section, which can't be hidden -->
+    <string name="h_warnings_always">Εμφανίζεται όταν ισχύει προειδοποίηση</string>
+    <!-- Subtitle of the detail tiles section: "12 of 16 tiles" -->
+    <string name="h_tiles_shown">%1$d από %2$d πλακίδια</string>
+    <string name="h_tiles_hint">Επιλέξτε και ταξινομήστε τα πλακίδια. Ορισμένα εμφανίζονται μόνο όταν έχουν κάτι να δείξουν, όπως κίνδυνος πυρκαγιάς, θερμική άνεση, θάλασσα και γύρη.</string>
+    <!-- Marks a tile that spans the full width -->
+    <string name="h_tile_wide">Φαρδύ</string>
+    <!-- Detail tile: today\'s total precipitation -->
+    <string name="h_tile_today_precip">Υετός σήμερα</string>
+</resources>

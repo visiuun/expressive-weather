@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Shared words (used across the whole app) ===== -->
+    <!-- Day label in forecast lists for the current day -->
+    <string name="m_today">I dag</string>
+    <!-- Day label in forecast lists for the next day -->
+    <string name="m_tomorrow">I morgon</string>
+    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
+    <string name="m_duration_hm">%1$d h %2$d min</string>
+    <!-- Label for the current hour in hourly forecasts -->
+    <string name="m_now">Nu</string>
+    <string name="m_sunrise">Soluppgång</string>
+    <string name="m_sunset">Solnedgång</string>
+    <!-- Accessibility label of the back arrow in screen headers -->
+    <string name="m_back">Tillbaka</string>
+
+    <!-- ===== Bottom navigation ===== -->
+    <string name="m_nav_weather">Väder</string>
+    <!-- Bottom navigation: the weather map tab -->
+    <string name="m_nav_map">Karta</string>
+    <string name="m_nav_alerts">Varningar</string>
+    <!-- Shown on the map tab when no location has been chosen yet -->
+    <string name="m_choose_place_first">Välj en plats först</string>
+
+    <!-- ===== Main screen: top bar ===== -->
+    <string name="m_current_location">Nuvarande plats</string>
+    <string name="m_choose_place">Välj en plats</string>
+    <!-- Accessibility label of the settings button -->
+    <string name="m_settings">Inställningar</string>
+
+    <!-- ===== Main screen: hero (current conditions) ===== -->
+    <!-- %1$s = apparent temperature, e.g. "Feels 12°" -->
+    <string name="m_hero_feels">Känns som %1$s</string>
+    <!-- %1$s = wet-bulb temperature -->
+    <string name="m_hero_wet_bulb">Våttemperatur %1$s</string>
+
+    <!-- ===== Main screen: highlight strip (labels under the round number shapes) ===== -->
+    <!-- %1$s = wind unit (km/h, mph…), %2$s = compass direction, e.g. "km/h NW" -->
+    <string name="m_hl_wind">%1$s %2$s</string>
+    <string name="m_hl_humidity">Luftfuktighet</string>
+    <!-- Highest chance of rain within the next 12 hours -->
+    <string name="m_hl_rain_12h">Regn 12 h</string>
+    <!-- %1$s = UV level in lower case, e.g. "UV moderate" -->
+    <string name="m_hl_uv">UV %1$s</string>
+    <string name="m_hl_air">Luftkvalitet</string>
+    <!-- %1$s = distance unit (km or mi), e.g. "km visibility" -->
+    <string name="m_hl_visibility">%1$s sikt</string>
+
+    <!-- ===== Main screen: one-paragraph forecast summary ===== -->
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">Regn troligt runt %1$s.</string>
+    <string name="m_summary_snow_likely">Snö troligt runt %1$s.</string>
+    <string name="m_summary_thunder_likely">Åska trolig runt %1$s.</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">I dag: %1$s, max %2$s.</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">I morgon blir det varmare (%1$s).</string>
+    <string name="m_summary_cooler">I morgon blir det svalare (%1$s).</string>
+    <string name="m_summary_similar">Liknande temperaturer i morgon.</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">Kraftiga byar upp till %1$s.</string>
+
+    <!-- ===== Main screen: stale data banner and footer ===== -->
+    <!-- %1$s = error message (no trailing period), %2$s = time the data was fetched -->
+    <string name="m_error_showing_cached">%1$s. Visar data från %2$s.</string>
+    <string name="m_updated_just_now">Uppdaterat nyss</string>
+    <!-- %1$s = time of the last update -->
+    <string name="m_updated_at">Uppdaterat %1$s</string>
+    <string name="m_footer_credits">Väderdata från Open-Meteo.com (CC BY 4.0) · Luftkvalitet: Copernicus CAMS · Platser © OpenStreetMap-bidragsgivare</string>
+    <!-- %1$d = elevation in metres, %2$s = time-zone ID such as Europe/Berlin -->
+    <string name="m_footer_elevation">Höjd över havet %1$d m · %2$s</string>
+
+    <!-- ===== Main screen: loading / welcome / permission / error states ===== -->
+    <string name="m_loading">Hämtar prognosen…</string>
+    <string name="m_no_data_yet">Inga data än</string>
+    <string name="m_welcome_title">Hej, väder</string>
+    <string name="m_welcome_body">Detaljerade prognoser från öppna data. Använd din plats eller sök efter vilken plats som helst på jorden.</string>
+    <string name="m_use_my_location">Använd min plats</string>
+    <string name="m_search_place">Sök efter en plats</string>
+    <string name="m_permission_title">Platsåtkomst</string>
+    <string name="m_permission_body">Tillåt platsåtkomst för att få prognosen där du är. Ungefärlig plats räcker.</string>
+    <string name="m_allow_location">Tillåt plats</string>
+    <string name="m_open_app_settings">Öppna appinställningar</string>
+    <string name="m_search_instead">Sök i stället</string>
+    <string name="m_error_title">Det gick inte att läsa in vädret</string>
+    <string name="m_try_again">Försök igen</string>
+    <string name="m_choose_another_place">Välj en annan plats</string>
+
+    <!-- ===== Error / status messages ===== -->
+    <string name="m_err_no_internet">Ingen internetanslutning</string>
+    <string name="m_err_timeout">Vädertjänsten svarade inte i tid</string>
+    <string name="m_err_generic">Något gick fel</string>
+    <string name="m_err_location_off">Platstjänster är avstängda. Slå på dem eller sök efter en stad.</string>
+    <string name="m_err_location_failed">Det gick inte att hämta din plats. Försök igen eller sök efter en stad.</string>
+    <string name="m_err_permission_denied">Platsbehörighet nekades. Du kan söka efter en stad i stället.</string>
+    <string name="m_search_failed">Sökningen misslyckades – kontrollera anslutningen</string>
+    <!-- Toast. %1$s = name of the hidden theme that was unlocked -->
+    <string name="m_secret_theme_unlocked">Hemligt tema upplåst: %1$s</string>
+
+    <!-- ===== In-app updater ===== -->
+    <!-- %1$s = installed version number -->
+    <string name="m_update_latest">Du har den senaste versionen (%1$s)</string>
+    <!-- %1$s = new version number -->
+    <string name="m_update_available">Version %1$s finns tillgänglig</string>
+    <string name="m_update_check_failed">Det gick inte att söka efter uppdateringar</string>
+    <string name="m_update_allow_install">Tillåt installation av appar från Expressive Weather och tryck sedan på Uppdatera igen</string>
+    <!-- %1$s = version number being installed -->
+    <string name="m_update_installing">Installerar %1$s…</string>
+    <!-- %1$s = technical error message -->
+    <string name="m_update_failed">Uppdateringen misslyckades: %1$s</string>
+    <string name="m_unknown_error">okänt fel</string>
+
+    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
+    <string name="m_metric_wind">Vind</string>
+    <string name="m_metric_humidity">Luftfuktighet</string>
+    <string name="m_metric_uv">UV-index</string>
+    <string name="m_metric_feels">Känns som</string>
+    <!-- Air pressure -->
+    <string name="m_metric_pressure">Lufttryck</string>
+    <string name="m_metric_visibility">Sikt</string>
+    <string name="m_metric_precip">Nederbörd</string>
+    <string name="m_metric_cloud">Molnighet</string>
+    <string name="m_metric_sun">Sol</string>
+    <string name="m_metric_moon">Måne</string>
+    <string name="m_metric_air">Luftkvalitet</string>
+    <string name="m_metric_pollen">Pollen</string>
+    <string name="m_metric_sea">Havsförhållanden</string>
+    <string name="m_metric_fire">Brandrisk</string>
+
+    <!-- ===== Hourly / daily forecast cards ===== -->
+    <string name="m_next_48_hours">Närmaste 48 timmarna</string>
+    <!-- Hourly graph switcher: short tab labels, keep very short -->
+    <string name="m_hourly_temp">Temp</string>
+    <string name="m_hourly_rain">Regn</string>
+    <string name="m_hourly_wind">Vind</string>
+    <string name="m_hourly_uv">UV</string>
+    <!-- Daily forecast card title, e.g. "16-day forecast" -->
+    <plurals name="m_daily_forecast_title">
+        <item quantity="one">Prognos för %1$d dag</item>
+        <item quantity="other">Prognos för %1$d dagar</item>
+    </plurals>
+    <!-- Rain nowcast card title. %1$s = time -->
+    <string name="m_nowcast_stop">Nederbörden bör upphöra runt %1$s</string>
+    <string name="m_nowcast_continue">Nederbörden fortsätter i minst 3 timmar</string>
+    <!-- %1$s = time -->
+    <string name="m_nowcast_start">Nederbörd väntas från runt %1$s</string>
+
+    <!-- ===== Detail tiles (grid on the main screen) ===== -->
+    <!-- Letter marking real north on the wind compass -->
+    <string name="m_compass_north">N</string>
+    <!-- %1$s = compass direction the wind comes from, %2$s = gust speed number -->
+    <string name="m_wind_from_gusts">Från %1$s · byar %2$s</string>
+    <!-- %1$s = dew point temperature -->
+    <string name="m_dew_point">Daggpunkt %1$s</string>
+    <!-- %1$d = today's maximum UV index, %2$s = advice sentence -->
+    <string name="m_uv_today_max">Dagens max %1$d. %2$s</string>
+    <!-- %1$s = actual air temperature -->
+    <string name="m_feels_actual">Faktisk %1$s</string>
+    <string name="m_feels_wind_colder">Vinden gör att det känns kallare.</string>
+    <string name="m_feels_colder">Känns kallare än den faktiska temperaturen.</string>
+    <string name="m_feels_humid_warmer">Luftfuktigheten gör att det känns varmare.</string>
+    <string name="m_feels_warmer">Känns varmare än den faktiska temperaturen.</string>
+    <string name="m_feels_similar">Ungefär som den faktiska temperaturen.</string>
+    <string name="m_pressure_headache">Risk för huvudvärk för känsliga personer</string>
+    <!-- Shown under the pressure trend, e.g. "Rising slowly / over the last 3 hours" -->
+    <string name="m_pressure_last_3h">de senaste 3 timmarna</string>
+    <!-- Shown under the precipitation amount -->
+    <string name="m_precip_next_24h">väntas närmaste 24 h</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_last_24h">%1$s senaste 24 h</string>
+    <!-- %1$d = chance of precipitation in percent -->
+    <string name="m_precip_chance_today">Risk i dag %1$d%%</string>
+    <!-- Cloud cover levels -->
+    <string name="m_cloud_clear">Klart</string>
+    <string name="m_cloud_mostly_clear">Mestadels klart</string>
+    <string name="m_cloud_partly">Halvklart</string>
+    <string name="m_cloud_mostly_cloudy">Mestadels molnigt</string>
+    <string name="m_cloud_overcast">Mulet</string>
+    <!-- Title of the tile showing today's precipitation total -->
+    <string name="m_tile_today_precip">I dag</string>
+    <!-- %1$s = snow amount with unit -->
+    <string name="m_snow_today">Snö %1$s i dag</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_more_later">%1$s till senare</string>
+    <!-- %1$s = fire danger level, %2$s = time -->
+    <string name="m_fire_peak_by">%1$s kring %2$s</string>
+    <string name="m_fire_scale">Fosberg-index, 0–100</string>
+    <string name="m_tile_cooling">Avkylningskomfort</string>
+    <string name="m_wet_bulb_temp">Våttemperatur</string>
+    <!-- %1$s = comfort level, %2$s = time -->
+    <string name="m_cooling_peak_around">%1$s runt %2$s</string>
+    <!-- %1$s = sea water temperature -->
+    <string name="m_sea_water">Vatten %1$s</string>
+    <!-- %1$d = swell period in seconds -->
+    <string name="m_sea_swell">%1$d s dyning</string>
+    <!-- %1$s = compass direction the waves come from -->
+    <string name="m_sea_from">från %1$s</string>
+    <string name="m_next_24_hours">Närmaste 24 timmarna</string>
+    <!-- %1$s = time of the next high tide -->
+    <string name="m_tide_high">Högvatten %1$s</string>
+    <!-- %1$s = time of the next low tide -->
+    <string name="m_tide_low">Lågvatten %1$s</string>
+    <string name="m_sea_current_caution">Varning för badare: stark ström</string>
+    <!-- Length of the day (sunrise to sunset) -->
+    <string name="m_daylight">Dagsljus</string>
+    <!-- %1$s = duration, e.g. "6h 12m of sunshine expected today." -->
+    <string name="m_sunshine_today">%1$s solsken väntas i dag.</string>
+    <plurals name="m_daylight_longer">
+        <item quantity="one">I morgon är dagen %1$d min längre.</item>
+        <item quantity="other">I morgon är dagen %1$d min längre.</item>
+    </plurals>
+    <plurals name="m_daylight_shorter">
+        <item quantity="one">I morgon är dagen %1$d min kortare.</item>
+        <item quantity="other">I morgon är dagen %1$d min kortare.</item>
+    </plurals>
+    <string name="m_daylight_same">Dagsljuset i morgon är ungefär detsamma.</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="m_moon_illuminated">%1$d%% belyst</string>
+    <!-- %1$s = short date of the next full moon -->
+    <string name="m_moon_full_on">Fullmåne %1$s</string>
+    <!-- %1$s = short date of the next new moon -->
+    <string name="m_moon_new_on">Nymåne %1$s</string>
+    <string name="m_aqi_us">US AQI</string>
+    <!-- %1$d = European AQI value, %2$s = European AQI level name -->
+    <string name="m_aqi_us_eu">US AQI · Europeiskt AQI %1$d (%2$s)</string>
+    <string name="m_pollen_footer">korn/m³ · endast Europa</string>
+</resources>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_shape_label">Καιρός σε σχήμα</string>
+    <string name="widget_shape_desc">Θερμοκρασία και ουρανός μέσα σε ένα εκφραστικό σχήμα. Επιλέξτε σχήμα και χρώματα στις ρυθμίσεις του.</string>
+    <string name="widget_shape_config_title">Καιρός σε σχήμα</string>
+    <string name="widget_stack_label">Στοίβα πρόγνωσης</string>
+    <string name="widget_stack_desc">Τώρα, οι επόμενες ώρες και οι επόμενες ημέρες σε στοιβαγμένα πλαίσια.</string>
+    <string name="widget_tile_label">Πλακίδιο δεδομένων</string>
+    <string name="widget_tile_desc">Ένας αριθμός, μεγάλος: άνεμος, UV, ποιότητα αέρα, υγρασία, πίεση, βροχή, ήλιος, σελήνη και άλλα. Επιλέξτε τον στις ρυθμίσεις του γραφικού στοιχείου.</string>
+    <string name="widget_tile_config_title">Πλακίδιο δεδομένων</string>
+
+    <!-- Home screen widgets: shared empty / loading states -->
+    <string name="w_pick_location">Επιλέξτε τοποθεσία στην εφαρμογή</string>
+    <!-- %1$s = place name -->
+    <string name="w_loading_place">Φόρτωση: %1$s…</string>
+    <!-- %1$s = place name -->
+    <string name="w_tap_to_load_place">Πατήστε για φόρτωση: %1$s</string>
+    <!-- Short versions for the small "Weather shape" widget -->
+    <string name="w_pick_place">Επιλέξτε μέρος</string>
+    <string name="w_loading">Φόρτωση…</string>
+    <string name="w_tap_to_load">Πατήστε για φόρτωση</string>
+
+    <!-- Home screen widgets: common labels -->
+    <!-- First column of an hourly forecast: the current hour -->
+    <string name="w_now">Τώρα</string>
+    <!-- Accessibility: tapping the pin icon switches the widget to the next saved place -->
+    <string name="w_switch_location">Αλλαγή τοποθεσίας</string>
+    <!-- Accessibility: arrow showing where the wind blows from -->
+    <string name="w_wind_direction">Διεύθυνση ανέμου</string>
+    <!-- %1$s = feels-like temperature, e.g. "Feels 12°" -->
+    <string name="w_feels">Αίσθηση %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high and low ("↑14°  ↓6°") -->
+    <string name="w_feels_hilo">Αίσθηση %1$s · %2$s</string>
+    <!-- Accessibility: paging buttons in the hourly strip -->
+    <string name="w_earlier">Νωρίτερα</string>
+    <string name="w_later">Αργότερα</string>
+
+    <!-- Forecast widget tabs -->
+    <string name="w_tab_hourly">Ωριαία</string>
+    <string name="w_tab_daily">Ημερήσια</string>
+    <string name="w_tab_details">Λεπτομέρειες</string>
+
+    <!-- Metric names (widget tile titles and the Data tile picker) -->
+    <string name="w_metric_wind">Άνεμος</string>
+    <string name="w_metric_uv">Δείκτης UV</string>
+    <string name="w_metric_air">Ποιότητα αέρα</string>
+    <string name="w_metric_feels">Αισθητή θερμοκρασία</string>
+    <string name="w_metric_humidity">Υγρασία</string>
+    <string name="w_metric_pressure">Πίεση</string>
+    <string name="w_metric_rain">Πιθανότητα βροχής</string>
+    <string name="w_metric_sun">Ανατολή &amp; δύση</string>
+    <string name="w_metric_moon">Σελήνη</string>
+    <string name="w_metric_visibility">Ορατότητα</string>
+    <string name="w_metric_cloud">Νεφοκάλυψη</string>
+    <string name="w_sunrise">Ανατολή</string>
+    <string name="w_sunset">Δύση</string>
+
+    <!-- Small notes under metric values. %1$s is a formatted value (temperature, time, amount) -->
+    <!-- %1$s = actual air temperature -->
+    <string name="w_note_actual">Πραγματική %1$s</string>
+    <!-- Short form of "dew point", space is tight -->
+    <string name="w_note_dew">Δρόσος %1$s</string>
+    <string name="w_note_dew_point">Σημείο δρόσου %1$s</string>
+    <!-- %1$s = compass direction, e.g. "From NW" -->
+    <string name="w_note_from">Από %1$s</string>
+    <!-- %1$s = today's total precipitation, e.g. "Today 3 mm" -->
+    <string name="w_note_today_precip">Σήμερα %1$s</string>
+    <!-- %1$s = sunset time, short for "sunset" -->
+    <string name="w_note_set">Δύση %1$s</string>
+    <!-- %1$s = sunrise time -->
+    <string name="w_note_sunrise_at">Ανατολή %1$s</string>
+    <!-- %1$s = sunset time -->
+    <string name="w_note_sunset_at">Δύση %1$s</string>
+
+    <!-- Data tile widget -->
+    <!-- %1$s = compass direction the wind comes from, e.g. "Wind from NW" -->
+    <string name="w_tile_wind_from">Άνεμος από %1$s</string>
+    <!-- %1$s = gust speed with unit -->
+    <string name="w_tile_gusts">Ριπές %1$s</string>
+    <!-- %1$d = today's highest UV index -->
+    <string name="w_tile_uv_max">Μέγιστος σήμερα %1$d</string>
+    <string name="w_unavailable_here">Μη διαθέσιμο εδώ</string>
+    <string name="w_tile_feels_colder">Πιο κρύο από την πραγματική</string>
+    <string name="w_tile_feels_warmer">Πιο ζεστό από την πραγματική</string>
+    <string name="w_tile_feels_close">Κοντά στην πραγματική</string>
+    <!-- Humidity comfort levels (based on dew point) -->
+    <string name="w_tile_humidity_dry">Ξηρή</string>
+    <string name="w_tile_humidity_comfortable">Άνετη</string>
+    <string name="w_tile_humidity_humid">Υγρή</string>
+    <string name="w_tile_humidity_muggy">Πνιγηρή</string>
+    <!-- Pressure trend -->
+    <string name="w_tile_pressure_rising">Ανεβαίνει</string>
+    <string name="w_tile_pressure_falling">Πέφτει</string>
+    <string name="w_tile_pressure_steady">Σταθερή</string>
+    <string name="w_tile_pressure_note">Τις τελευταίες 3 ώρες</string>
+    <!-- Rain chance; %1$s = hour, e.g. "Likely at 3 PM" -->
+    <string name="w_tile_rain_likely_at">Πιθανή στις %1$s</string>
+    <string name="w_tile_rain_possible">Πιθανή</string>
+    <string name="w_tile_rain_unlikely">Απίθανη</string>
+    <!-- %1$s = total precipitation over the next 12 hours -->
+    <string name="w_tile_rain_note">Επόμενες 12 ώρες · %1$s</string>
+    <!-- %1$s = length of daylight, e.g. "12 h 5 min daylight" -->
+    <string name="w_tile_daylight">%1$s φως ημέρας</string>
+    <!-- Moon -->
+    <string name="w_tile_moon_full_tonight">Πανσέληνος απόψε</string>
+    <!-- %1$d = days until full moon; "d" = days -->
+    <plurals name="w_tile_moon_full_in">
+        <item quantity="one">Πανσέληνος σε %1$d ημ.</item>
+        <item quantity="other">Πανσέληνος σε %1$d ημ.</item>
+    </plurals>
+    <!-- Shown under the moon's illuminated percentage -->
+    <string name="w_tile_moon_illuminated">Φωτισμένη</string>
+
+    <!-- Rain widget -->
+    <!-- Under the biggest rain chance of the next 12 hours -->
+    <string name="w_rain_max_chance">μέγ. πιθανότητα</string>
+    <string name="w_rain_next_2h">Βροχή για τουλάχιστον τις επόμενες 2 ώρες</string>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_stopping">
+        <item quantity="one">Η βροχή σταματά σε ~%1$d λεπτό</item>
+        <item quantity="other">Η βροχή σταματά σε ~%1$d λεπτά</item>
+    </plurals>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_starting">
+        <item quantity="one">Βροχή σε ~%1$d λεπτό</item>
+        <item quantity="other">Βροχή σε ~%1$d λεπτά</item>
+    </plurals>
+    <!-- %1$s = hour -->
+    <string name="w_rain_likely_around">Πιθανή βροχή γύρω στις %1$s</string>
+    <string name="w_rain_slight_chance">Μικρή πιθανότητα βροχής τις επόμενες 12 ώρες</string>
+    <string name="w_rain_none">Δεν αναμένεται βροχή τις επόμενες 12 ώρες</string>
+
+    <!-- Sun & moon widget -->
+    <!-- %1$s = length of daylight -->
+    <string name="w_sun_of_daylight">%1$s φως ημέρας</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="w_moon_full_tonight">%1$d%% · πανσέληνος απόψε</string>
+    <!-- %1$d = illuminated percentage, %2$d = days until full moon ("d" = days) -->
+    <plurals name="w_moon_full_in">
+        <item quantity="one">%1$d%% · πανσέληνος σε %2$d ημ.</item>
+        <item quantity="other">%1$d%% · πανσέληνος σε %2$d ημ.</item>
+    </plurals>
+
+    <!-- Air quality widget -->
+    <!-- %1$s = pollen type (e.g. Grass), %2$s = level in lower case (e.g. high) -->
+    <string name="w_air_pollen">%1$s: %2$s</string>
+    <!-- Short US AQI levels that fit a pill -->
+    <string name="w_aqi_good">Καλή</string>
+    <string name="w_aqi_moderate">Μέτρια</string>
+    <string name="w_aqi_sensitive">Ανθυγιεινή για κάποιους</string>
+    <string name="w_aqi_unhealthy">Ανθυγιεινή</string>
+    <string name="w_aqi_very_unhealthy">Πολύ ανθυγιεινή</string>
+    <string name="w_aqi_hazardous">Επικίνδυνη</string>
+
+    <!-- Widget settings screens (Data tile and Weather shape) -->
+    <string name="w_cfg_cancel">Ακύρωση</string>
+    <string name="w_cfg_save">Αποθήκευση</string>
+    <!-- Section header: what the widget shows -->
+    <string name="w_cfg_show">Εμφάνιση</string>
+    <string name="w_cfg_location">Τοποθεσία</string>
+    <string name="w_cfg_follow_app">Όπως στην εφαρμογή</string>
+    <string name="w_cfg_follow_app_desc">Δείχνει το μέρος που είναι ανοιχτό στην εφαρμογή</string>
+    <string name="w_cfg_your_location">Η τοποθεσία σας</string>
+    <!-- Weather shape settings -->
+    <string name="w_cfg_shape">Σχήμα</string>
+    <string name="w_cfg_colours">Χρώματα</string>
+    <string name="w_cfg_colour">Χρώμα</string>
+    <!-- Colour mode name on Android 11 and older (no wallpaper colours) -->
+    <string name="w_cfg_app_colours">Χρώματα εφαρμογής</string>
+    <!-- Slider for the shape's background opacity -->
+    <string name="w_cfg_background_opacity">Φόντο</string>
+    <string name="w_cfg_background_caption">Μειώστε το για να φαίνεται η ταπετσαρία μέσα από το σχήμα.</string>
+    <string name="w_cfg_hilo">Μέγιστη &amp; ελάχιστη</string>
+    <string name="w_cfg_hilo_desc">Το εύρος της ημέρας, όταν το γραφικό στοιχείο είναι αρκετά μεγάλο</string>
+    <string name="w_cfg_place_name">Όνομα μέρους</string>
+    <string name="w_cfg_place_name_desc">Εμφανίζεται στα μεγαλύτερα γραφικά στοιχεία</string>
+    <!-- Caption under the preview, which shows the widget on a dark / light wallpaper -->
+    <string name="w_cfg_dark_home">Σκούρα αρχική οθόνη</string>
+    <string name="w_cfg_light_home">Φωτεινή αρχική οθόνη</string>
+
+    <!-- Weather shape widget: shape names (Material 3 Expressive shapes). The number is the count of bumps / leaves. -->
+    <string name="w_shape_cookie_9">Μπισκότο 9</string>
+    <string name="w_shape_circle">Κύκλος</string>
+    <string name="w_shape_square">Τετράγωνο</string>
+    <string name="w_shape_pill">Κάψουλα</string>
+    <string name="w_shape_cookie_4">Μπισκότο 4</string>
+    <string name="w_shape_cookie_6">Μπισκότο 6</string>
+    <string name="w_shape_cookie_7">Μπισκότο 7</string>
+    <string name="w_shape_cookie_12">Μπισκότο 12</string>
+    <string name="w_shape_clover_4">Τριφύλλι 4</string>
+    <string name="w_shape_clover_8">Τριφύλλι 8</string>
+    <!-- Sun-like shape with rays -->
+    <string name="w_shape_sunny">Ηλιόλουστο</string>
+    <string name="w_shape_very_sunny">Πολύ ηλιόλουστο</string>
+    <string name="w_shape_soft_burst">Απαλή έκρηξη</string>
+    <string name="w_shape_soft_boom">Απαλό μπουμ</string>
+    <string name="w_shape_flower">Λουλούδι</string>
+    <string name="w_shape_pixel_circle">Κύκλος pixel</string>
+    <string name="w_shape_gem">Πετράδι</string>
+    <string name="w_shape_pentagon">Πεντάγωνο</string>
+    <string name="w_shape_diamond">Ρόμβος</string>
+    <string name="w_shape_slanted">Πλάγιο</string>
+    <string name="w_shape_bun">Ψωμάκι</string>
+    <string name="w_shape_ghost">Φάντασμα</string>
+    <string name="w_shape_arch">Αψίδα</string>
+    <string name="w_shape_clamshell">Όστρακο</string>
+    <string name="w_shape_oval">Οβάλ</string>
+    <string name="w_shape_heart">Καρδιά</string>
+
+    <!-- Weather shape widget: colour choices -->
+    <!-- Colours taken from the wallpaper (Material You) -->
+    <string name="w_color_wallpaper">Ταπετσαρία</string>
+    <!-- A gradient following the current sky -->
+    <string name="w_color_sky">Ουρανός</string>
+    <string name="w_color_black">Μαύρο</string>
+    <string name="w_color_white">Λευκό</string>
+    <string name="w_color_coral">Κοραλλί</string>
+    <string name="w_color_amber">Κεχριμπαρί</string>
+    <string name="w_color_mint">Μέντα</string>
+    <string name="w_color_sky_blue">Γαλάζιο</string>
+    <string name="w_color_rose">Τριανταφυλλί</string>
+    <string name="w_color_slate">Σχιστόλιθος</string>
+</resources>

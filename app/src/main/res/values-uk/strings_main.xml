@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Shared words (used across the whole app) ===== -->
+    <!-- Day label in forecast lists for the current day -->
+    <string name="m_today">Сьогодні</string>
+    <!-- Day label in forecast lists for the next day -->
+    <string name="m_tomorrow">Завтра</string>
+    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
+    <string name="m_duration_hm">%1$d год %2$d хв</string>
+    <!-- Label for the current hour in hourly forecasts -->
+    <string name="m_now">Зараз</string>
+    <string name="m_sunrise">Схід сонця</string>
+    <string name="m_sunset">Захід сонця</string>
+    <!-- Accessibility label of the back arrow in screen headers -->
+    <string name="m_back">Назад</string>
+
+    <!-- ===== Bottom navigation ===== -->
+    <string name="m_nav_weather">Погода</string>
+    <!-- Bottom navigation: the weather map tab -->
+    <string name="m_nav_map">Мапа</string>
+    <string name="m_nav_alerts">Попередження</string>
+    <!-- Shown on the map tab when no location has been chosen yet -->
+    <string name="m_choose_place_first">Спершу виберіть місце</string>
+
+    <!-- ===== Main screen: top bar ===== -->
+    <string name="m_current_location">Поточне місцезнаходження</string>
+    <string name="m_choose_place">Виберіть місце</string>
+    <!-- Accessibility label of the settings button -->
+    <string name="m_settings">Налаштування</string>
+
+    <!-- ===== Main screen: hero (current conditions) ===== -->
+    <!-- %1$s = apparent temperature, e.g. "Feels 12°" -->
+    <string name="m_hero_feels">Відчувається як %1$s</string>
+    <!-- %1$s = wet-bulb temperature -->
+    <string name="m_hero_wet_bulb">Вологий термометр %1$s</string>
+
+    <!-- ===== Main screen: highlight strip (labels under the round number shapes) ===== -->
+    <!-- %1$s = wind unit (km/h, mph…), %2$s = compass direction, e.g. "km/h NW" -->
+    <string name="m_hl_wind">%1$s %2$s</string>
+    <string name="m_hl_humidity">Вологість</string>
+    <!-- Highest chance of rain within the next 12 hours -->
+    <string name="m_hl_rain_12h">Дощ за 12 год</string>
+    <!-- %1$s = UV level in lower case, e.g. "UV moderate" -->
+    <string name="m_hl_uv">УФ %1$s</string>
+    <string name="m_hl_air">Якість повітря</string>
+    <!-- %1$s = distance unit (km or mi), e.g. "km visibility" -->
+    <string name="m_hl_visibility">%1$s видимості</string>
+
+    <!-- ===== Main screen: one-paragraph forecast summary ===== -->
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">Ймовірний дощ близько %1$s.</string>
+    <string name="m_summary_snow_likely">Ймовірний сніг близько %1$s.</string>
+    <string name="m_summary_thunder_likely">Ймовірні грози близько %1$s.</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">Сьогодні: %1$s, до %2$s.</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">Завтра буде тепліше (%1$s).</string>
+    <string name="m_summary_cooler">Завтра буде прохолодніше (%1$s).</string>
+    <string name="m_summary_similar">Завтра температура буде схожою.</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">Сильні пориви до %1$s.</string>
+
+    <!-- ===== Main screen: stale data banner and footer ===== -->
+    <!-- %1$s = error message (no trailing period), %2$s = time the data was fetched -->
+    <string name="m_error_showing_cached">%1$s. Показано дані станом на %2$s.</string>
+    <string name="m_updated_just_now">Щойно оновлено</string>
+    <!-- %1$s = time of the last update -->
+    <string name="m_updated_at">Оновлено %1$s</string>
+    <string name="m_footer_credits">Дані про погоду: Open-Meteo.com (CC BY 4.0) · Якість повітря: Copernicus CAMS · Місця © учасники OpenStreetMap</string>
+    <!-- %1$d = elevation in metres, %2$s = time-zone ID such as Europe/Berlin -->
+    <string name="m_footer_elevation">Висота %1$d м · %2$s</string>
+
+    <!-- ===== Main screen: loading / welcome / permission / error states ===== -->
+    <string name="m_loading">Завантаження прогнозу…</string>
+    <string name="m_no_data_yet">Ще немає даних</string>
+    <string name="m_welcome_title">Привіт, погодо</string>
+    <string name="m_welcome_body">Детальні прогнози на основі відкритих даних. Використовуйте своє місцезнаходження або знайдіть будь-яке місце на Землі.</string>
+    <string name="m_use_my_location">Моє місцезнаходження</string>
+    <string name="m_search_place">Знайти місце</string>
+    <string name="m_permission_title">Доступ до геоданих</string>
+    <string name="m_permission_body">Дозвольте доступ до геоданих, щоб отримувати прогноз там, де ви є. Приблизного місцезнаходження достатньо.</string>
+    <string name="m_allow_location">Дозволити доступ</string>
+    <string name="m_open_app_settings">Відкрити налаштування додатка</string>
+    <string name="m_search_instead">Знайти вручну</string>
+    <string name="m_error_title">Не вдалося завантажити погоду</string>
+    <string name="m_try_again">Повторити</string>
+    <string name="m_choose_another_place">Вибрати інше місце</string>
+
+    <!-- ===== Error / status messages ===== -->
+    <string name="m_err_no_internet">Немає підключення до Інтернету</string>
+    <string name="m_err_timeout">Сервіс погоди не відповідає</string>
+    <string name="m_err_generic">Щось пішло не так</string>
+    <string name="m_err_location_off">Геолокацію вимкнено. Увімкніть її або знайдіть місто.</string>
+    <string name="m_err_location_failed">Не вдалося визначити ваше місцезнаходження. Спробуйте ще раз або знайдіть місто.</string>
+    <string name="m_err_permission_denied">Доступ до геоданих заборонено. Ви можете знайти місто вручну.</string>
+    <string name="m_search_failed">Помилка пошуку — перевірте з\'єднання</string>
+    <!-- Toast. %1$s = name of the hidden theme that was unlocked -->
+    <string name="m_secret_theme_unlocked">Відкрито секретну тему: %1$s</string>
+
+    <!-- ===== In-app updater ===== -->
+    <!-- %1$s = installed version number -->
+    <string name="m_update_latest">У вас остання версія (%1$s)</string>
+    <!-- %1$s = new version number -->
+    <string name="m_update_available">Доступна версія %1$s</string>
+    <string name="m_update_check_failed">Не вдалося перевірити оновлення</string>
+    <string name="m_update_allow_install">Дозвольте Expressive Weather встановлювати додатки, а потім знову натисніть «Оновити»</string>
+    <!-- %1$s = version number being installed -->
+    <string name="m_update_installing">Встановлення %1$s…</string>
+    <!-- %1$s = technical error message -->
+    <string name="m_update_failed">Помилка оновлення: %1$s</string>
+    <string name="m_unknown_error">невідома помилка</string>
+
+    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
+    <string name="m_metric_wind">Вітер</string>
+    <string name="m_metric_humidity">Вологість</string>
+    <string name="m_metric_uv">УФ-індекс</string>
+    <string name="m_metric_feels">Відчувається як</string>
+    <!-- Air pressure -->
+    <string name="m_metric_pressure">Тиск</string>
+    <string name="m_metric_visibility">Видимість</string>
+    <string name="m_metric_precip">Опади</string>
+    <string name="m_metric_cloud">Хмарність</string>
+    <string name="m_metric_sun">Сонце</string>
+    <string name="m_metric_moon">Місяць</string>
+    <string name="m_metric_air">Якість повітря</string>
+    <string name="m_metric_pollen">Пилок</string>
+    <string name="m_metric_sea">Стан моря</string>
+    <string name="m_metric_fire">Пожежна небезпека</string>
+
+    <!-- ===== Hourly / daily forecast cards ===== -->
+    <string name="m_next_48_hours">Наступні 48 годин</string>
+    <!-- Hourly graph switcher: short tab labels, keep very short -->
+    <string name="m_hourly_temp">Темп.</string>
+    <string name="m_hourly_rain">Дощ</string>
+    <string name="m_hourly_wind">Вітер</string>
+    <string name="m_hourly_uv">УФ</string>
+    <!-- Daily forecast card title, e.g. "16-day forecast" -->
+    <plurals name="m_daily_forecast_title">
+        <item quantity="one">Прогноз на %1$d день</item>
+        <item quantity="few">Прогноз на %1$d дні</item>
+        <item quantity="many">Прогноз на %1$d днів</item>
+        <item quantity="other">Прогноз на %1$d дня</item>
+    </plurals>
+    <!-- Rain nowcast card title. %1$s = time -->
+    <string name="m_nowcast_stop">Опади мають припинитися близько %1$s</string>
+    <string name="m_nowcast_continue">Опади триватимуть щонайменше 3 години</string>
+    <!-- %1$s = time -->
+    <string name="m_nowcast_start">Опади очікуються приблизно з %1$s</string>
+
+    <!-- ===== Detail tiles (grid on the main screen) ===== -->
+    <!-- Letter marking real north on the wind compass -->
+    <string name="m_compass_north">Пн</string>
+    <!-- %1$s = compass direction the wind comes from, %2$s = gust speed number -->
+    <string name="m_wind_from_gusts">%1$s · пориви %2$s</string>
+    <!-- %1$s = dew point temperature -->
+    <string name="m_dew_point">Точка роси %1$s</string>
+    <!-- %1$d = today's maximum UV index, %2$s = advice sentence -->
+    <string name="m_uv_today_max">Сьогодні макс. %1$d. %2$s</string>
+    <!-- %1$s = actual air temperature -->
+    <string name="m_feels_actual">Фактично %1$s</string>
+    <string name="m_feels_wind_colder">Через вітер відчувається холодніше.</string>
+    <string name="m_feels_colder">Відчувається холодніше, ніж є насправді.</string>
+    <string name="m_feels_humid_warmer">Через вологість відчувається тепліше.</string>
+    <string name="m_feels_warmer">Відчувається тепліше, ніж є насправді.</string>
+    <string name="m_feels_similar">Близько до фактичної температури.</string>
+    <string name="m_pressure_headache">Ризик головного болю для чутливих людей</string>
+    <!-- Shown under the pressure trend, e.g. "Rising slowly / over the last 3 hours" -->
+    <string name="m_pressure_last_3h">за останні 3 години</string>
+    <!-- Shown under the precipitation amount -->
+    <string name="m_precip_next_24h">очікується за 24 год</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_last_24h">%1$s за останні 24 год</string>
+    <!-- %1$d = chance of precipitation in percent -->
+    <string name="m_precip_chance_today">Імовірність сьогодні %1$d%%</string>
+    <!-- Cloud cover levels -->
+    <string name="m_cloud_clear">Ясно</string>
+    <string name="m_cloud_mostly_clear">Переважно ясно</string>
+    <string name="m_cloud_partly">Мінлива хмарність</string>
+    <string name="m_cloud_mostly_cloudy">Переважно хмарно</string>
+    <string name="m_cloud_overcast">Похмуро</string>
+    <!-- Title of the tile showing today's precipitation total -->
+    <string name="m_tile_today_precip">Сьогодні</string>
+    <!-- %1$s = snow amount with unit -->
+    <string name="m_snow_today">Сніг сьогодні: %1$s</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_more_later">Ще %1$s пізніше</string>
+    <!-- %1$s = fire danger level, %2$s = time -->
+    <string name="m_fire_peak_by">%1$s до %2$s</string>
+    <string name="m_fire_scale">Індекс Фосберга, 0–100</string>
+    <string name="m_tile_cooling">Охолодження тіла</string>
+    <string name="m_wet_bulb_temp">Температура вологого термометра</string>
+    <!-- %1$s = comfort level, %2$s = time -->
+    <string name="m_cooling_peak_around">%1$s близько %2$s</string>
+    <!-- %1$s = sea water temperature -->
+    <string name="m_sea_water">Вода %1$s</string>
+    <!-- %1$d = swell period in seconds -->
+    <string name="m_sea_swell">Зиб %1$d с</string>
+    <!-- %1$s = compass direction the waves come from -->
+    <string name="m_sea_from">з напрямку %1$s</string>
+    <string name="m_next_24_hours">Наступні 24 години</string>
+    <!-- %1$s = time of the next high tide -->
+    <string name="m_tide_high">Приплив %1$s</string>
+    <!-- %1$s = time of the next low tide -->
+    <string name="m_tide_low">Відплив %1$s</string>
+    <string name="m_sea_current_caution">Обережно, плавці: сильна течія</string>
+    <!-- Length of the day (sunrise to sunset) -->
+    <string name="m_daylight">Світловий день</string>
+    <!-- %1$s = duration, e.g. "6h 12m of sunshine expected today." -->
+    <string name="m_sunshine_today">Сьогодні очікується %1$s сонця.</string>
+    <plurals name="m_daylight_longer">
+        <item quantity="one">Завтра день довший на %1$d хв.</item>
+        <item quantity="few">Завтра день довший на %1$d хв.</item>
+        <item quantity="many">Завтра день довший на %1$d хв.</item>
+        <item quantity="other">Завтра день довший на %1$d хв.</item>
+    </plurals>
+    <plurals name="m_daylight_shorter">
+        <item quantity="one">Завтра день коротший на %1$d хв.</item>
+        <item quantity="few">Завтра день коротший на %1$d хв.</item>
+        <item quantity="many">Завтра день коротший на %1$d хв.</item>
+        <item quantity="other">Завтра день коротший на %1$d хв.</item>
+    </plurals>
+    <string name="m_daylight_same">Завтра тривалість дня майже така сама.</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="m_moon_illuminated">Освітлено %1$d%%</string>
+    <!-- %1$s = short date of the next full moon -->
+    <string name="m_moon_full_on">Повня %1$s</string>
+    <!-- %1$s = short date of the next new moon -->
+    <string name="m_moon_new_on">Молодик %1$s</string>
+    <string name="m_aqi_us">US AQI</string>
+    <!-- %1$d = European AQI value, %2$s = European AQI level name -->
+    <string name="m_aqi_us_eu">US AQI · Європейський AQI %1$d (%2$s)</string>
+    <string name="m_pollen_footer">зерен/м³ · лише Європа</string>
+</resources>

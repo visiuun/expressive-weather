@@ -1,0 +1,654 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Alert groups (section headers on the Alerts screen) -->
+    <string name="al_group_safety">Výstrahy a déšť</string>
+    <string name="al_group_daily">Denní přehledy</string>
+    <string name="al_group_health">Zdraví a pohodlí</string>
+    <string name="al_group_more">Další</string>
+
+    <!-- ============================================================ Alert types: title, one-line subtitle, long description -->
+    <string name="al_type_warnings_title">Výstrahy před počasím</string>
+    <string name="al_type_warnings_subtitle">Oficiální žluté, oranžové a červené výstrahy</string>
+    <string name="al_type_warnings_desc">Dostanete upozornění, jakmile národní meteorologická služba vydá výstrahu pro vaši polohu, a také když ji zvýší. Pokrývá USA (NWS), Kanadu (ECCC), Německo (DWD) a 36 dalších evropských zemí (MeteoAlarm).</string>
+
+    <string name="al_type_nowcast_title">Blížící se déšť a sníh</string>
+    <string name="al_type_nowcast_subtitle">Pár minut předtím, než začne pršet nebo sněžit</string>
+    <string name="al_type_nowcast_desc">Upozornění krátce před příchodem deště nebo sněhu s živým odpočtem, který se aktualizuje až do začátku a pak řekne, kdy skončí. Využívá 15minutovou krátkodobou předpověď, která v Evropě a Severní Americe vychází z radarových dat s vysokým rozlišením.</string>
+
+    <string name="al_type_rain_title">Upozornění na déšť</string>
+    <string name="al_type_rain_subtitle">Déšť v předpovědi na příštích pár hodin</string>
+    <string name="al_type_rain_desc">Vezměte si deštník: dostanete upozornění, když bude v příštích hodinách pravděpodobně pršet. Kontrola jednou v nastavený čas, nebo celý den ve vámi zvolených hodinách.</string>
+
+    <string name="al_type_storm_title">Upozornění na vítr a bouřky</string>
+    <string name="al_type_storm_subtitle">Silné nárazy větru nebo bouřky na obzoru</string>
+    <string name="al_type_storm_desc">Dostanete upozornění, když jsou na příštích 12 hodin předpovídány nárazy větru nad vaším limitem nebo bouřky, i když nebyla vydána žádná oficiální výstraha.</string>
+
+    <string name="al_type_today_title">Ranní přehled</string>
+    <string name="al_type_today_subtitle">Počasí na celý den v kostce</string>
+    <string name="al_type_today_desc">Každé ráno krátké shrnutí: počasí, nejvyšší a nejnižší teplota, kdy bude pršet, vítr a vše podstatné, ve srovnání se včerejškem.</string>
+
+    <string name="al_type_tomorrow_title">Počasí na zítřek</string>
+    <string name="al_type_tomorrow_subtitle">Večerní shrnutí zítřka</string>
+    <string name="al_type_tomorrow_desc">Každý večer přehledné shrnutí zítřka, abyste mohli plánovat dopředu: srovnání s dneškem, déšť, vítr a sníh.</string>
+
+    <string name="al_type_wardrobe_title">Co si obléct</string>
+    <string name="al_type_wardrobe_subtitle">Rady k oblečení a co vzít s sebou</string>
+    <string name="al_type_wardrobe_desc">Denní rady, co si obléct a vzít s sebou, přizpůsobené vaší cestě do práce, tomu, jak snášíte chlad, a počasí doma i v práci.</string>
+
+    <string name="al_type_frost_title">Upozornění na mráz</string>
+    <string name="al_type_frost_subtitle">Noční teploty na bodu mrazu nebo pod ním</string>
+    <string name="al_type_frost_desc">Upozornění večer předem, když má noční teplota klesnout na váš práh, abyste mohli ochránit rostliny, potrubí i zvířata a počítat s časem na odmrazení auta.</string>
+
+    <string name="al_type_uv_title">Upozornění na UV</string>
+    <string name="al_type_uv_subtitle">UV index nad vaším prahem</string>
+    <string name="al_type_uv_desc">Každé ráno připomínka, abyste chránili pokožku, když UV index překročí váš práh, včetně hodin, kdy je ochrana potřeba.</string>
+
+    <string name="al_type_heat_title">Nebezpečná vlhká teplota</string>
+    <string name="al_type_heat_subtitle">Když jsou horko a vlhkost nebezpečné</string>
+    <string name="al_type_heat_desc">Teplota vlhkého teploměru spojuje horko a vlhkost do jednoho čísla, které říká, jak dobře vás může ochladit pot. Dostanete varování, jakmile má dosáhnout nebezpečné úrovně, abyste mohli omezit námahu, najít stín nebo chladný vzduch a dostatečně pít.</string>
+
+    <string name="al_type_air_title">Upozornění na kvalitu ovzduší</string>
+    <string name="al_type_air_subtitle">Kvalita ovzduší na vašem prahu nebo horší</string>
+    <string name="al_type_air_desc">V nastavený čas zkontroluje předpověď evropského indexu kvality ovzduší. Pokud dosáhne vašeho prahu nebo bude horší, upozorní vás, abyste omezili námahu venku.</string>
+
+    <string name="al_type_pollen_title">Upozornění na pyl</string>
+    <string name="al_type_pollen_subtitle">Zvýšený pyl pro vaše alergie</string>
+    <string name="al_type_pollen_desc">Každé ráno zkontroluje pylovou předpověď pro zvolené alergeny a dá vám vědět, když hodnoty překročí vaši citlivost. Pylová předpověď pokrývá Evropu.</string>
+
+    <string name="al_type_tablet_title">Připomínka tablety na alergii</string>
+    <string name="al_type_tablet_subtitle">Denní připomínka, abyste si vzali tabletu</string>
+    <string name="al_type_tablet_desc">Jednoduchá denní připomínka ve zvolený čas. Volitelně jen ve dnech, kdy je dosažen práh upozornění na pyl.</string>
+
+    <string name="al_type_pressure_title">Upozornění na pokles tlaku</string>
+    <string name="al_type_pressure_subtitle">Rychlé poklesy atmosférického tlaku</string>
+    <string name="al_type_pressure_desc">Rychlý pokles tlaku často předchází bouřlivému počasí a u některých lidí může vyvolat bolest hlavy nebo migrénu. Dostanete upozornění, když má tlak během 3 hodin rychle klesnout.</string>
+
+    <string name="al_type_friends_title">Rodina a přátelé</string>
+    <string name="al_type_friends_subtitle">Výstrahy tam, kde jsou vaši blízcí</string>
+    <string name="al_type_friends_desc">Dostanete upozornění, když je vydána oficiální výstraha pro místo někoho z vašeho seznamu Rodina a přátelé.</string>
+
+    <string name="al_type_ongoing_title">Počasí ve stavovém řádku</string>
+    <string name="al_type_ongoing_subtitle">Aktuální teplota vždy na očích</string>
+    <string name="al_type_ongoing_desc">Zobrazuje aktuální teplotu ve stavovém řádku a tiché oznámení s dnešní předpovědí, které se obnovuje na pozadí.</string>
+
+    <!-- ============================================================ Notification channels (shown in Android system settings) -->
+    <string name="al_channel_warnings_title">Výstrahy před počasím</string>
+    <string name="al_channel_warnings_desc">Oficiální výstrahy před nebezpečným počasím</string>
+    <string name="al_channel_nowcast_title">Blížící se déšť a sníh</string>
+    <string name="al_channel_nowcast_desc">Déšť nebo sníh do hodiny</string>
+    <string name="al_channel_alerts_title">Upozornění na počasí</string>
+    <string name="al_channel_alerts_desc">Upozornění na déšť, vítr, mráz, UV, kvalitu ovzduší, pyl a tlak</string>
+    <string name="al_channel_daily_title">Denní přehledy</string>
+    <string name="al_channel_daily_desc">Ranní přehled, počasí na zítřek a co si obléct</string>
+    <string name="al_channel_reminders_title">Připomínky</string>
+    <string name="al_channel_reminders_desc">Připomínka tablety na alergii</string>
+    <string name="al_channel_friends_title">Rodina a přátelé</string>
+    <string name="al_channel_friends_desc">Výstrahy v místech vaší rodiny a přátel</string>
+    <string name="al_channel_ongoing_title">Počasí ve stavovém řádku</string>
+    <string name="al_channel_ongoing_desc">Aktuální počasí, vždy viditelné</string>
+
+    <!-- Silent notification shown while a daily alert is being prepared (older Android versions) -->
+    <string name="al_checking_weather">Kontrola počasí…</string>
+
+    <!-- ============================================================ Official warnings -->
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">Nízká</string>
+    <string name="al_severity_moderate">Střední</string>
+    <string name="al_severity_severe">Vysoká</string>
+    <string name="al_severity_extreme">Extrémní</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning). Czech: feminine forms, they agree with "výstraha" -->
+    <string name="al_level_blue">Modrá</string>
+    <string name="al_level_yellow">Žlutá</string>
+    <string name="al_level_amber">Oranžová</string>
+    <string name="al_level_red">Červená</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">Bouřky</string>
+    <string name="al_hazard_wind">Vítr</string>
+    <string name="al_hazard_rain">Déšť</string>
+    <string name="al_hazard_flood">Povodně</string>
+    <string name="al_hazard_snow_ice">Sníh a led</string>
+    <string name="al_hazard_fog">Mlha</string>
+    <string name="al_hazard_heat">Vedro</string>
+    <string name="al_hazard_cold">Mráz</string>
+    <string name="al_hazard_coastal">Pobřežní jevy</string>
+    <string name="al_hazard_fire">Požáry</string>
+    <string name="al_hazard_avalanche">Laviny</string>
+    <string name="al_hazard_tornado">Tornádo</string>
+    <string name="al_hazard_hurricane">Hurikán</string>
+    <string name="al_hazard_dust">Prach</string>
+    <string name="al_hazard_weather">Počasí</string>
+
+    <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
+    <string name="al_warning_title">%1$s výstraha: %2$s</string>
+    <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
+    <string name="al_warning_title_friend">%1$s: %2$s výstraha – %3$s</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">Od %1$s do %2$s</string>
+    <string name="al_warning_until">Do %1$s</string>
+    <!-- %1$s = issuing weather service -->
+    <string name="al_warning_issued_by">Vydal(a): %1$s</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">Vydal(a): %1$s · přes %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s výstraha · %2$s</string>
+    <string name="al_warning_what_to_do">Co dělat</string>
+
+    <!-- Test warning notification (sent by "Send a test notification") -->
+    <string name="al_test_warning_event">Žlutá výstraha: vítr</string>
+    <string name="al_test_warning_headline">Toto je test oznámení o výstrahách před počasím.</string>
+    <!-- %1$s = place name -->
+    <string name="al_test_warning_desc">Pro místo %1$s teď neplatí žádná výstraha. Skutečné výstrahy vypadají takto.</string>
+    <string name="al_test_source">Test</string>
+
+    <!-- ============================================================ Imminent rain & snow (nowcast) notifications -->
+    <!-- Short status bar chip text while it is raining / snowing -->
+    <string name="al_nowcast_chip_rain">Déšť</string>
+    <string name="al_nowcast_chip_snow">Sníh</string>
+    <!-- Short status bar chip: minutes until rain starts, e.g. "20m" -->
+    <string name="al_nowcast_chip_minutes">%1$d min</string>
+    <string name="al_nowcast_raining_now">Právě prší</string>
+    <string name="al_nowcast_snowing_now">Právě sněží</string>
+    <!-- %1$s = place name -->
+    <string name="al_nowcast_raining_now_in">Právě prší: %1$s</string>
+    <string name="al_nowcast_snowing_now_in">Právě sněží: %1$s</string>
+    <plurals name="al_nowcast_ending_in">
+        <item quantity="one">Skončí asi za %1$d min</item>
+        <item quantity="few">Skončí asi za %1$d min</item>
+        <item quantity="many">Skončí asi za %1$d min</item>
+        <item quantity="other">Skončí asi za %1$d min</item>
+    </plurals>
+    <string name="al_nowcast_continuing">Ještě nějakou dobu potrvá</string>
+    <!-- Kind of precipitation approaching; used as %1$s in al_nowcast_approaching -->
+    <string name="al_nowcast_kind_light_rain">Slabý déšť</string>
+    <string name="al_nowcast_kind_rain">Déšť</string>
+    <string name="al_nowcast_kind_heavy_rain">Silný déšť</string>
+    <string name="al_nowcast_kind_light_snow">Slabé sněžení</string>
+    <string name="al_nowcast_kind_snow">Sněžení</string>
+    <string name="al_nowcast_kind_heavy_snow">Silné sněžení</string>
+    <!-- %1$s = kind, e.g. "Heavy rain" -->
+    <string name="al_nowcast_approaching">Blíží se: %1$s</string>
+    <!-- %1$s = kind, e.g. "Heavy rain", %2$s = place name -->
+    <string name="al_nowcast_approaching_place">%1$s se blíží (%2$s)</string>
+    <string name="al_nowcast_rain_any_moment">Každou chvíli začne pršet</string>
+    <string name="al_nowcast_snow_any_moment">Každou chvíli začne sněžit</string>
+    <plurals name="al_nowcast_starting_in">
+        <item quantity="one">Začne asi za %1$d min</item>
+        <item quantity="few">Začne asi za %1$d min</item>
+        <item quantity="many">Začne asi za %1$d min</item>
+        <item quantity="other">Začne asi za %1$d min</item>
+    </plurals>
+    <string name="al_nowcast_test_title">Blíží se déšť (test)</string>
+
+    <!-- ============================================================ Rain alert notification -->
+    <!-- %1$s = time -->
+    <string name="al_rain_expected_at">Déšť se očekává v %1$s</string>
+    <string name="al_snow_expected_at">Sněžení se očekává v %1$s</string>
+    <string name="al_rain_advice">Než vyrazíte, vezměte si deštník.</string>
+    <string name="al_snow_advice">Oblečte se teple a počítejte s delší cestou.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent, %3$s = amount (e.g. "3 mm"), %4$d = hours -->
+    <string name="al_rain_big_amount">%1$s Pravděpodobnost %2$d %%, během příštích %4$d h asi %3$s.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent -->
+    <string name="al_rain_big">%1$s Pravděpodobnost %2$d %%.</string>
+    <string name="al_no_rain_title">Déšť se neočekává</string>
+    <plurals name="al_no_rain_text">
+        <item quantity="one">Příští hodinu bude sucho. Kdyby hrozil déšť, dozvíte se to tady.</item>
+        <item quantity="few">Příští %1$d hodiny bude sucho. Kdyby hrozil déšť, dozvíte se to tady.</item>
+        <item quantity="many">Příštích %1$d hodiny bude sucho. Kdyby hrozil déšť, dozvíte se to tady.</item>
+        <item quantity="other">Příštích %1$d hodin bude sucho. Kdyby hrozil déšť, dozvíte se to tady.</item>
+    </plurals>
+
+    <!-- ============================================================ Wind & storm notification -->
+    <!-- %1$s = time -->
+    <string name="al_storm_thunder_title">Od %1$s možné bouřky</string>
+    <string name="al_storm_thunder_text">Hrozí blesky, prudké lijáky a silné nárazy větru. Plánujte pobyt pod střechou.</string>
+    <!-- %1$s = wind speed, %2$s = time -->
+    <string name="al_storm_gust_title">Nárazy větru až %1$s kolem %2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_storm_gust_text">Od %1$s větrno. Zajistěte volně ležící předměty a dávejte pozor na kole a ve vysokých vozidlech.</string>
+
+    <!-- ============================================================ Pressure drop notification -->
+    <!-- %1$s = amount with unit, e.g. "5 hPa" -->
+    <string name="al_pressure_rapid">Rychlý pokles tlaku (−%1$s)</string>
+    <string name="al_pressure_significant">Výrazný pokles tlaku (−%1$s)</string>
+    <string name="al_pressure_moderate">Mírný pokles tlaku (−%1$s)</string>
+    <!-- %1$s = amount with unit, %2$s = time -->
+    <string name="al_pressure_text">Od %2$s má tlak během 3 hodin klesnout o %1$s. Možná budete chtít den naplánovat podle toho.</string>
+
+    <!-- ============================================================ Dangerous wet bulb notification -->
+    <string name="al_heat_safe">Vlhká teplota je zatím bezpečná</string>
+    <!-- %1$s = temperature -->
+    <string name="al_heat_danger_now">Nebezpečná vlhká teplota: %1$s</string>
+    <!-- %1$s = time -->
+    <string name="al_heat_danger_from">Nebezpečná vlhká teplota od %1$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level (e.g. "Difficult"), %3$s = time, %4$s = guidance sentence -->
+    <string name="al_heat_text_at">Vlhká teplota až %1$s (%2$s) kolem %3$s. %4$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level, %3$s = guidance sentence -->
+    <string name="al_heat_text">Vlhká teplota až %1$s (%2$s). %3$s</string>
+
+    <!-- ============================================================ Status bar weather (ongoing notification) -->
+    <!-- %1$s = feels-like temperature -->
+    <string name="al_ongoing_feels">Pocitově %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high, %3$s = today's low -->
+    <string name="al_ongoing_feels_high_low">Pocitově %1$s · ↑%2$s ↓%3$s</string>
+    <!-- %1$s = wind speed, %2$s = compass direction -->
+    <string name="al_ongoing_wind">Vítr %1$s %2$s</string>
+
+    <!-- ============================================================ Daily alerts -->
+    <string name="al_wardrobe_title_today">Co si dnes obléct</string>
+    <string name="al_wardrobe_title_tomorrow">Co si zítra obléct</string>
+    <string name="al_frost_title">Dnes v noci mráz</string>
+    <string name="al_frost_none_title">Dnes v noci se mráz neočekává</string>
+    <!-- %1$s = temperature -->
+    <string name="al_frost_low">Minimum %1$s.</string>
+    <string name="al_frost_low_advice">Minimum %1$s. Chraňte rostliny a potrubí a počítejte s časem na odmrazení auta.</string>
+    <!-- %1$d = UV index, %2$s = UV level (e.g. "High") -->
+    <string name="al_uv_title">UV index: %1$d (%2$s)</string>
+    <!-- %1$s = time -->
+    <string name="al_uv_peaks">Vrchol kolem %1$s.</string>
+    <!-- %1$s = peak time, %2$s = start time, %3$s = end time -->
+    <string name="al_uv_peaks_protect">Vrchol kolem %1$s. Mezi %2$s a %3$s chraňte pokožku.</string>
+    <!-- %1$s = air quality level, e.g. "Poor" -->
+    <string name="al_air_title">Kvalita ovzduší: %1$s</string>
+    <!-- %1$d = AQI value, %2$s = time -->
+    <string name="al_air_text">Evropský AQI až %1$d kolem %2$s.</string>
+    <string name="al_air_text_advice">Evropský AQI až %1$d kolem %2$s. Zvažte omezení náročných aktivit venku.</string>
+    <string name="al_tablet_title">Připomínka alergie</string>
+    <string name="al_tablet_text">Čas na denní dávku.</string>
+
+    <!-- Pollen categories as modifiers ("tree pollen", "grass pollen", "weed pollen").
+         Czech: adjectives agreeing with "pyl" (stromový pyl, travní pyl, plevelový pyl) -->
+    <string name="al_pollen_tree">stromový</string>
+    <string name="al_pollen_grass">travní</string>
+    <string name="al_pollen_weed">plevelový</string>
+    <!-- Pollen categories as plural nouns (lists such as "trees, grass, weeds") -->
+    <string name="al_pollen_trees">stromy</string>
+    <string name="al_pollen_grasses">trávy</string>
+    <string name="al_pollen_weeds">plevele</string>
+    <string name="al_pollen_low_title">Dnes je pylu málo</string>
+    <!-- %1$s = list of pollen categories -->
+    <string name="al_pollen_low_text">Hodnoty pro %1$s jsou pod vaším prahem.</string>
+    <!-- %1$s = pollen category modifier (e.g. "tree") -->
+    <string name="al_pollen_one_very_high_title">Dnes velmi vysoká koncentrace: %1$s pyl</string>
+    <string name="al_pollen_one_high_title">Dnes vysoká koncentrace: %1$s pyl</string>
+    <string name="al_pollen_one_elevated_title">Dnes zvýšená koncentrace: %1$s pyl</string>
+    <!-- %1$s = pollen category modifier, capitalised (e.g. "Tree") -->
+    <string name="al_pollen_one_very_high_text">%1$s pyl má velmi vysokou koncentraci. Než vyrazíte ven, připravte se.</string>
+    <string name="al_pollen_one_high_text">%1$s pyl má vysokou koncentraci. Zvažte zavřená okna.</string>
+    <string name="al_pollen_one_elevated_text">%1$s pyl má dnes zvýšenou koncentraci.</string>
+    <string name="al_pollen_many_very_high_title">Dnes velmi vysoká koncentrace pylu</string>
+    <string name="al_pollen_many_high_title">Dnes vysoká koncentrace pylu</string>
+    <string name="al_pollen_many_elevated_title">Dnes zvýšená koncentrace pylu</string>
+    <!-- %1$s = list of pollen categories (e.g. "tree, grass") -->
+    <string name="al_pollen_many_text">Zvýšené: %1$s. Zvažte zavřená okna.</string>
+
+    <!-- Results of "Send a test notification" -->
+    <string name="al_test_choose_place">Nejdříve vyberte místo</string>
+    <string name="al_test_load_failed">Předpověď se nepodařilo načíst</string>
+    <string name="al_test_no_wet_bulb">Pro toto místo chybí data o vlhké teplotě</string>
+    <string name="al_test_nothing_now">Momentálně není co hlásit</string>
+    <string name="al_test_nothing_title">Není co hlásit</string>
+    <string name="al_test_nothing_text">Podmínky v příštích hodinách jsou pod vaším prahem.</string>
+    <string name="al_test_sent">Odesláno. Podívejte se do oznámení.</string>
+
+    <!-- ============================================================ Briefings: comparison with yesterday (3 variants each) -->
+    <string name="al_cmp_same_1">Zhruba stejně jako včera.</string>
+    <string name="al_cmp_same_2">Podobně jako včera.</string>
+    <string name="al_cmp_same_3">Skoro stejně jako včera.</string>
+    <string name="al_cmp_warmer_slight_1">O chlup tepleji než včera.</string>
+    <string name="al_cmp_warmer_slight_2">Mírně tepleji než včera.</string>
+    <string name="al_cmp_warmer_slight_3">O něco mírněji než včera.</string>
+    <string name="al_cmp_cooler_slight_1">O chlup chladněji než včera.</string>
+    <string name="al_cmp_cooler_slight_2">Mírně chladněji než včera.</string>
+    <string name="al_cmp_cooler_slight_3">O něco chladněji než včera.</string>
+    <string name="al_cmp_warmer_1">O pár stupňů tepleji než včera.</string>
+    <string name="al_cmp_warmer_2">Znatelně tepleji než včera.</string>
+    <string name="al_cmp_warmer_3">Tepleji než včera.</string>
+    <string name="al_cmp_cooler_1">O pár stupňů chladněji než včera.</string>
+    <string name="al_cmp_cooler_2">Znatelně chladněji než včera.</string>
+    <string name="al_cmp_cooler_3">Chladněji než včera.</string>
+    <string name="al_cmp_warmer_big_1">Výrazně tepleji než včera.</string>
+    <string name="al_cmp_warmer_big_2">Mnohem tepleji než včera.</string>
+    <string name="al_cmp_warmer_big_3">Oproti včerejšku velký skok teplot nahoru.</string>
+    <string name="al_cmp_colder_big_1">Výrazně chladněji než včera.</string>
+    <string name="al_cmp_colder_big_2">Mnohem chladněji než včera.</string>
+    <string name="al_cmp_colder_big_3">Oproti včerejšku velký pokles teplot.</string>
+
+    <!-- Briefings: overall conditions of a day -->
+    <string name="al_cond_thunder">Možné bouřky.</string>
+    <string name="al_cond_snow">Pravděpodobně bude sněžit.</string>
+    <string name="al_cond_freezing">Možný mrznoucí déšť, dávejte pozor, kam šlapete.</string>
+    <string name="al_cond_heavy_rain">Očekává se silný déšť, vezměte si deštník.</string>
+    <string name="al_cond_rain">Očekává se déšť, vezměte si deštník.</string>
+    <string name="al_cond_drizzle">Pravděpodobně slabé mrholení.</string>
+    <string name="al_cond_fog">Mlhavo, jezděte opatrně.</string>
+    <string name="al_cond_windy">Výrazně větrný den, počítejte s nárazy větru.</string>
+    <string name="al_cond_cloudy">Většinu dne zataženo.</string>
+    <string name="al_cond_partly">Převážně slunečno s občasnou oblačností.</string>
+    <string name="al_cond_clear">Očekává se jasná obloha.</string>
+    <string name="al_cond_mixed">Očekává se proměnlivé počasí.</string>
+
+    <!-- Briefings: rain timing. %1$s = start time, %2$s = end time, %3$d = chance in percent -->
+    <string name="al_timing_rain_until">Déšť pravděpodobně od %1$s do %2$s (%3$d %%).</string>
+    <string name="al_timing_snow_until">Sněžení pravděpodobně od %1$s do %2$s (%3$d %%).</string>
+    <string name="al_timing_thunder_until">Bouřky pravděpodobně od %1$s do %2$s (%3$d %%).</string>
+    <string name="al_timing_drizzle_until">Mrholení pravděpodobně od %1$s do %2$s (%3$d %%).</string>
+    <!-- %1$s = start time, %2$d = chance in percent -->
+    <string name="al_timing_rain">Déšť pravděpodobně od %1$s (%2$d %%).</string>
+    <string name="al_timing_snow">Sněžení pravděpodobně od %1$s (%2$d %%).</string>
+    <string name="al_timing_thunder">Bouřky pravděpodobně od %1$s (%2$d %%).</string>
+    <string name="al_timing_drizzle">Mrholení pravděpodobně od %1$s (%2$d %%).</string>
+
+    <!-- Briefings: morning / tomorrow -->
+    <!-- %1$s = wind speed -->
+    <string name="al_brief_gusts">Nárazy větru až %1$s.</string>
+    <!-- %1$d = UV index, %2$s = UV level in lower case -->
+    <string name="al_brief_uv">UV %1$d (%2$s) kolem poledne.</string>
+    <!-- %1$s = condition (e.g. "Partly cloudy"), %2$s = high, %3$s = low -->
+    <string name="al_brief_today_title">Dnes: %1$s, %2$s / %3$s</string>
+    <string name="al_brief_tomorrow_title">Zítra: %1$s, %2$s / %3$s</string>
+    <string name="al_tmr_unknown">Celou předpověď najdete v aplikaci.</string>
+    <string name="al_tmr_much_warmer">Zítra bude mnohem tepleji než dnes.</string>
+    <string name="al_tmr_warmer">Zítra bude o něco tepleji než dnes.</string>
+    <string name="al_tmr_much_colder">Zítra bude znatelně chladněji.</string>
+    <string name="al_tmr_colder">Zítra bude o něco chladněji než dnes.</string>
+    <string name="al_tmr_similar">Teploty podobné jako dnes.</string>
+    <!-- %1$s = low temperature -->
+    <string name="al_tmr_snow">Oblečte se teple, minima kolem %1$s.</string>
+    <string name="al_tmr_umbrella_must">Deštník je nutnost.</string>
+    <string name="al_tmr_umbrella_maybe">Deštník se může hodit.</string>
+    <string name="al_tmr_gusty">Držte si klobouk, bude foukat v nárazech.</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_tmr_highs">Maxima kolem %1$s, v noci pokles na %2$s.</string>
+
+    <!-- Wet-bulb cooling levels (how well the body can cool itself) and guidance -->
+    <string name="al_cool_critical">Kritické</string>
+    <string name="al_cool_critical_text">Nebezpečné podmínky. Nezdržujte se dlouho venku a vyhledejte klimatizované prostory.</string>
+    <string name="al_cool_very_difficult">Velmi obtížné</string>
+    <string name="al_cool_very_difficult_text">Velká zátěž pro tělo. Vyhněte se namáhavé činnosti a odpočívejte ve stínu.</string>
+    <string name="al_cool_difficult">Obtížné</string>
+    <string name="al_cool_difficult_text">Omezte namáhavou činnost venku. Odpočívejte v chladu a ve stínu a pijte hodně vody.</string>
+    <string name="al_cool_reduced">Snížené</string>
+    <string name="al_cool_reduced_text">V nejteplejších hodinách si pravidelně dávejte pauzu ve stínu a dostatečně pijte.</string>
+    <string name="al_cool_good">Dobré</string>
+    <string name="al_cool_good_text">Příjemné pro aktivity venku. Pijte jako obvykle.</string>
+    <string name="al_cool_normal">Normální</string>
+    <string name="al_cool_normal_text">Žádná opatření nejsou potřeba. Užijte si pobyt venku.</string>
+
+    <!-- European Air Quality Index levels -->
+    <string name="al_eaqi_good">Dobrá</string>
+    <string name="al_eaqi_fair">Uspokojivá</string>
+    <string name="al_eaqi_moderate">Střední</string>
+    <string name="al_eaqi_poor">Špatná</string>
+    <string name="al_eaqi_very_poor">Velmi špatná</string>
+    <string name="al_eaqi_extremely_poor">Extrémně špatná</string>
+
+    <!-- ============================================================ What to wear: clothing items -->
+    <string name="al_wear_winter_coat">Zimní kabát</string>
+    <string name="al_wear_hat_gloves">Čepice a rukavice</string>
+    <string name="al_wear_thermal_layers">Termoprádlo</string>
+    <string name="al_wear_warm_sweater">Teplý svetr</string>
+    <string name="al_wear_light_jacket">Lehká bunda</string>
+    <string name="al_wear_long_sleeve">Dlouhý rukáv</string>
+    <string name="al_wear_light_top">Lehké triko</string>
+    <string name="al_wear_layers">Vrstvy</string>
+    <string name="al_wear_breathable_shoes">Prodyšné boty</string>
+    <string name="al_wear_snow_boots">Sněhule</string>
+    <string name="al_wear_raincoat">Pláštěnka</string>
+    <string name="al_wear_waterproof_shoes">Nepromokavé boty</string>
+    <string name="al_wear_rain_jacket">Bunda do deště</string>
+    <string name="al_wear_water_resistant_shoes">Voděodolné boty</string>
+    <string name="al_wear_umbrella">Deštník</string>
+    <string name="al_wear_waterproof_hood">Nepromokavá kapuce</string>
+    <string name="al_wear_windbreaker">Větrovka</string>
+    <string name="al_wear_sun">Sluneční brýle a SPF</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_wear_summary">Max. %1$s, min. %2$s.</string>
+    <!-- Day choice on the "What to wear" card -->
+    <string name="al_day_today">Dnes</string>
+    <string name="al_day_tomorrow">Zítra</string>
+
+    <!-- ============================================================ Alerts screen -->
+    <string name="al_screen_title">Upozornění</string>
+    <string name="al_screen_subtitle">Oznámení o výstrahách, dešti a vašich denních plánech</string>
+    <!-- Alert on/off state -->
+    <string name="al_on">Zapnuto</string>
+    <string name="al_off">Vypnuto</string>
+    <!-- Alert row status. %1$s = start time, %2$s = end time -->
+    <string name="al_status_all_day">Celý den, %1$s–%2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_status_daily_at">Denně v %1$s</string>
+    <string name="al_status_always_on">Vždy zapnuto</string>
+    <plurals name="al_status_checks_every">
+        <item quantity="one">Kontrola každou %1$d min</item>
+        <item quantity="few">Kontrola každé %1$d min</item>
+        <item quantity="many">Kontrola každých %1$d min</item>
+        <item quantity="other">Kontrola každých %1$d min</item>
+    </plurals>
+    <string name="al_banner_notif_title">Oznámení jsou vypnutá</string>
+    <string name="al_banner_notif_body">Povolte oznámení, aby vás výstrahy a upozornění zastihly včas.</string>
+    <string name="al_banner_notif_action">Povolit oznámení</string>
+    <string name="al_banner_exact_title">Pro přesné načasování</string>
+    <string name="al_banner_exact_body">Udělte oprávnění „Budíky a připomínky“, aby denní upozornění přišla přesně v nastavený čas (jinak do ~10 minut).</string>
+    <string name="al_banner_exact_action">Udělit v Nastavení</string>
+    <string name="al_not_now">Teď ne</string>
+    <string name="al_active_warnings">Platné výstrahy</string>
+    <!-- %1$s = place name -->
+    <string name="al_active_warnings_place">Platné výstrahy · %1$s</string>
+    <string name="al_no_warnings">Žádné platné výstrahy</string>
+    <!-- %1$s = weather service name, e.g. "MeteoAlarm" -->
+    <string name="al_checked_with">Ověřeno u: %1$s</string>
+    <string name="al_coverage">Oficiální výstrahy pokrývají USA, Kanadu a 37 evropských zemí</string>
+    <string name="al_recent">Nedávná oznámení</string>
+    <!-- Button: clear notification history -->
+    <string name="al_clear">Vymazat</string>
+    <string name="al_quiet_hours">Doba klidu</string>
+    <string name="al_quiet_hours_desc">V noci přicházejí upozornění potichu. Oranžové a červené výstrahy stále zazvoní.</string>
+    <!-- Time chips for the start/end of quiet hours -->
+    <string name="al_quiet_from">Od</string>
+    <string name="al_quiet_until">Do</string>
+    <!-- Time picker dialog buttons -->
+    <string name="al_ok">OK</string>
+    <string name="al_cancel">Zrušit</string>
+
+    <!-- ============================================================ Alert detail screen -->
+    <string name="al_how_it_works">Jak to funguje</string>
+    <string name="al_active_hours">Aktivní hodiny</string>
+    <string name="al_notification_time">Čas oznámení</string>
+    <!-- Choice: how often the rain alert checks -->
+    <string name="al_check">Kontrola</string>
+    <string name="al_all_day">Celý den</string>
+    <string name="al_once_daily">Jednou denně</string>
+    <!-- Time chips -->
+    <string name="al_start">Začátek</string>
+    <string name="al_end">Konec</string>
+    <string name="al_reminder_time">Čas připomínky</string>
+    <string name="al_alert_time">Čas upozornění</string>
+    <string name="al_location">Poloha</string>
+    <string name="al_home_location">Domov</string>
+    <string name="al_work_location">Práce</string>
+    <string name="al_checking_forecast">Kontrola předpovědi…</string>
+    <string name="al_send_test">Odeslat testovací oznámení</string>
+
+    <!-- Location picker -->
+    <string name="al_loc_not_set">Nenastaveno</string>
+    <string name="al_loc_not_set_sub">Celý den používat domov</string>
+    <string name="al_loc_auto">Podle aplikace</string>
+    <string name="al_loc_auto_sub">Místo, které si právě prohlížíte</string>
+    <string name="al_loc_current">Aktuální poloha</string>
+    <string name="al_loc_current_sub">Poloha vašeho zařízení</string>
+
+    <!-- Disclaimers at the bottom of the detail screen -->
+    <string name="al_disclaimer_warnings">Výstrahy před počasím slouží jen pro orientaci. Vždy se řiďte oficiálními pokyny národní meteorologické služby a místních úřadů.</string>
+    <string name="al_disclaimer_pollen">Pylová data slouží jen pro orientaci a nenahrazují odbornou radu.</string>
+    <string name="al_disclaimer_health">Nejde o lékařskou radu. Se zdravotními potížemi se obraťte na lékaře.</string>
+    <string name="al_disclaimer_precip">Předpovědi srážek jsou odhady a od skutečnosti se mohou lišit.</string>
+
+    <!-- Warning level legend -->
+    <string name="al_legend_yellow">Možné nebezpečné počasí. Buďte ve střehu a připraveni.</string>
+    <string name="al_legend_amber">Nebezpečné počasí je pravděpodobné. Udělejte opatření pro svou bezpečnost.</string>
+    <string name="al_legend_red">Extrémní počasí. Ohrožení života – jednejte okamžitě.</string>
+
+    <!-- Options: warnings / friends -->
+    <string name="al_opt_alert_levels">Stupně výstrah</string>
+    <string name="al_opt_notify_from">Upozornit od</string>
+    <string name="al_opt_saved_locations">Uložená místa</string>
+    <string name="al_opt_saved_locations_sub">Upozorňovat i na výstrahy v aktuální poloze a na všech uložených místech</string>
+    <string name="al_opt_manage_friends">Spravovat rodinu a přátele</string>
+    <!-- Options: nowcast -->
+    <string name="al_opt_sensitivity">Citlivost</string>
+    <string name="al_opt_intensity">Intenzita</string>
+    <!-- Rain intensity choice -->
+    <string name="al_opt_intensity_any">Jakákoli</string>
+    <string name="al_opt_intensity_moderate">Mírná+</string>
+    <string name="al_opt_intensity_heavy">Silná</string>
+    <string name="al_opt_heads_up">Předstih</string>
+    <plurals name="al_opt_min_before">
+        <item quantity="one">%1$d min předem</item>
+        <item quantity="few">%1$d min předem</item>
+        <item quantity="many">%1$d min předem</item>
+        <item quantity="other">%1$d min předem</item>
+    </plurals>
+    <string name="al_opt_include_snow">Včetně sněhu</string>
+    <!-- Options: rain -->
+    <string name="al_opt_rain">Déšť</string>
+    <string name="al_opt_lookahead_window">Výhled dopředu</string>
+    <!-- Number of hours, short form, e.g. "4 h" -->
+    <string name="al_opt_hours_short">%1$d h</string>
+    <string name="al_opt_chance_of_rain">Pravděpodobnost deště</string>
+    <!-- %1$d = percent -->
+    <string name="al_opt_percent_or_more">%1$d %% a více</string>
+    <!-- Options: storm / frost / UV / heat / air -->
+    <string name="al_opt_thresholds">Prahy</string>
+    <string name="al_opt_threshold">Práh</string>
+    <string name="al_opt_gusts">Nárazy větru</string>
+    <string name="al_opt_look_ahead">Výhled</string>
+    <string name="al_opt_frost_low">Noční minimum nejvýše</string>
+    <string name="al_opt_uv_above">UV index nad</string>
+    <string name="al_opt_uv_caption">Posuvníkem nastavte minimální úroveň UV, která spustí upozornění.</string>
+    <string name="al_opt_warn_from">Varovat od</string>
+    <string name="al_opt_heat_caption">Zhruba od 31° vlhké teploty se tělo už nedokáže ochladit, ani v klidu ve stínu.</string>
+    <string name="al_opt_alert_from">Upozornit od</string>
+    <!-- Options: pollen -->
+    <string name="al_opt_my_allergies">Moje alergie</string>
+    <string name="al_opt_allergy_trees">Stromy (olše, bříza, olivovník)</string>
+    <string name="al_opt_allergy_grass">Trávy</string>
+    <string name="al_opt_allergy_weeds">Plevele (pelyněk, ambrózie)</string>
+    <!-- Pollen sensitivity choice -->
+    <string name="al_opt_sens_low">Nízká</string>
+    <string name="al_opt_sens_moderate">Střední</string>
+    <string name="al_opt_sens_high">Vysoká</string>
+    <!-- Options: tablet -->
+    <string name="al_opt_options">Možnosti</string>
+    <string name="al_opt_pollen_days">Jen ve dnech s vysokým pylem</string>
+    <string name="al_opt_pollen_days_sub">Použije alergie a citlivost z upozornění na pyl</string>
+    <!-- Options: pressure. %1$s = threshold number (hPa per 3 hours) -->
+    <string name="al_opt_drop_threshold">Práh poklesu</string>
+    <string name="al_opt_drop_low">Nízký (%1$s hPa/3 h)</string>
+    <string name="al_opt_drop_medium">Střední (%1$s hPa/3 h)</string>
+    <string name="al_opt_drop_high">Vysoký (%1$s hPa/3 h)</string>
+    <string name="al_opt_drop_sub">Citlivější upozornění při menších poklesech</string>
+    <!-- Options: what to wear -->
+    <string name="al_opt_you">Vy</string>
+    <string name="al_opt_commute">Cesta do práce</string>
+    <string name="al_opt_commute_walk">Pěšky a na kole</string>
+    <string name="al_opt_commute_transit">MHD a auto</string>
+    <string name="al_opt_commute_mixed">Kombinace</string>
+    <string name="al_opt_commute_walk_sub">Aktivní cesta, kde jste hodně vystaveni větru, vodní tříšti a chladu</string>
+    <string name="al_opt_commute_transit_sub">Metro, autobus nebo auto, většinou v suchu a teple</string>
+    <string name="al_opt_commute_mixed_sub">Pěšky na zastávku, kombinovaná cesta nebo obecné rady</string>
+    <string name="al_opt_temp_sensitivity">Citlivost na teplotu</string>
+    <string name="al_opt_feel_cold">Je mi zima</string>
+    <string name="al_opt_feel_normal">Normální</string>
+    <string name="al_opt_feel_warm">Je mi teplo</string>
+    <string name="al_opt_temp_sensitivity_sub">Přizpůsobí rady tomu, jak snadno je vám zima nebo horko</string>
+
+    <!-- "How it works" explanations. Times like %1$s are clock times. -->
+    <string name="al_how_warnings">Zhruba každých 30 minut aplikace zkontroluje národní meteorologickou službu pro vaši polohu. Na každou výstrahu vás upozorní jednou a znovu, pokud se zvýší. Oranžové a červené výstrahy proniknou i dobou klidu.</string>
+    <string name="al_how_warnings_saved">Zhruba každých 30 minut aplikace zkontroluje národní meteorologickou službu pro vaši polohu a uložená místa. Na každou výstrahu vás upozorní jednou a znovu, pokud se zvýší. Oranžové a červené výstrahy proniknou i dobou klidu.</string>
+    <!-- What the nowcast watches for; used as %2$s in al_how_nowcast -->
+    <string name="al_how_nowcast_rain">déšť</string>
+    <string name="al_how_nowcast_rain_snow">déšť nebo sníh</string>
+    <string name="al_how_nowcast_moderate_rain">mírný déšť</string>
+    <string name="al_how_nowcast_moderate_rain_snow">mírný déšť nebo sníh</string>
+    <string name="al_how_nowcast_heavy_rain">silný déšť</string>
+    <string name="al_how_nowcast_heavy_rain_snow">silný déšť nebo sníh</string>
+    <!-- %1$d = minutes, %2$s = what is watched (e.g. "heavy rain or snow") -->
+    <plurals name="al_how_nowcast">
+        <item quantity="one">Každých 15 minut aplikace kontroluje 15minutovou krátkodobou předpověď srážek. Když se do %1$d minuty očekává %2$s, dostanete živý odpočet, který se aktualizuje až do začátku a pak řekne, kdy by měl skončit. V Androidu 16 se zobrazí jako čip živé aktualizace ve stavovém řádku.</item>
+        <item quantity="few">Každých 15 minut aplikace kontroluje 15minutovou krátkodobou předpověď srážek. Když se do %1$d minut očekává %2$s, dostanete živý odpočet, který se aktualizuje až do začátku a pak řekne, kdy by měl skončit. V Androidu 16 se zobrazí jako čip živé aktualizace ve stavovém řádku.</item>
+        <item quantity="many">Každých 15 minut aplikace kontroluje 15minutovou krátkodobou předpověď srážek. Když se do %1$d minuty očekává %2$s, dostanete živý odpočet, který se aktualizuje až do začátku a pak řekne, kdy by měl skončit. V Androidu 16 se zobrazí jako čip živé aktualizace ve stavovém řádku.</item>
+        <item quantity="other">Každých 15 minut aplikace kontroluje 15minutovou krátkodobou předpověď srážek. Když se do %1$d minut očekává %2$s, dostanete živý odpočet, který se aktualizuje až do začátku a pak řekne, kdy by měl skončit. V Androidu 16 se zobrazí jako čip živé aktualizace ve stavovém řádku.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = start time, %3$s = end time, %4$d = percent -->
+    <plurals name="al_how_rain_all_day">
+        <item quantity="one">Zhruba každých 15 minut mezi %2$s a %3$s se aplikace podívá %1$d hodinu dopředu. Když pravděpodobnost deště dosáhne %4$d %%, dostanete upozornění, nejvýše jednou za 3 hodiny.</item>
+        <item quantity="few">Zhruba každých 15 minut mezi %2$s a %3$s se aplikace podívá %1$d hodiny dopředu. Když pravděpodobnost deště dosáhne %4$d %%, dostanete upozornění, nejvýše jednou za 3 hodiny.</item>
+        <item quantity="many">Zhruba každých 15 minut mezi %2$s a %3$s se aplikace podívá %1$d hodiny dopředu. Když pravděpodobnost deště dosáhne %4$d %%, dostanete upozornění, nejvýše jednou za 3 hodiny.</item>
+        <item quantity="other">Zhruba každých 15 minut mezi %2$s a %3$s se aplikace podívá %1$d hodin dopředu. Když pravděpodobnost deště dosáhne %4$d %%, dostanete upozornění, nejvýše jednou za 3 hodiny.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = time, %3$d = percent -->
+    <plurals name="al_how_rain_once">
+        <item quantity="one">V %2$s aplikace zkontroluje příští hodinu. Pokud pravděpodobnost deště dosáhne %3$d %%, dostanete oznámení s očekávaným začátkem.</item>
+        <item quantity="few">V %2$s aplikace zkontroluje příští %1$d hodiny. Pokud pravděpodobnost deště dosáhne %3$d %%, dostanete oznámení s očekávaným začátkem.</item>
+        <item quantity="many">V %2$s aplikace zkontroluje příštích %1$d hodiny. Pokud pravděpodobnost deště dosáhne %3$d %%, dostanete oznámení s očekávaným začátkem.</item>
+        <item quantity="other">V %2$s aplikace zkontroluje příštích %1$d hodin. Pokud pravděpodobnost deště dosáhne %3$d %%, dostanete oznámení s očekávaným začátkem.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = wind speed -->
+    <plurals name="al_how_storm">
+        <item quantity="one">Každých 30 minut aplikace hledá %1$d hodinu dopředu nárazy větru %2$s a více nebo bouřky. Nejvýše jedno upozornění za 8 hodin.</item>
+        <item quantity="few">Každých 30 minut aplikace hledá %1$d hodiny dopředu nárazy větru %2$s a více nebo bouřky. Nejvýše jedno upozornění za 8 hodin.</item>
+        <item quantity="many">Každých 30 minut aplikace hledá %1$d hodiny dopředu nárazy větru %2$s a více nebo bouřky. Nejvýše jedno upozornění za 8 hodin.</item>
+        <item quantity="other">Každých 30 minut aplikace hledá %1$d hodin dopředu nárazy větru %2$s a více nebo bouřky. Nejvýše jedno upozornění za 8 hodin.</item>
+    </plurals>
+    <string name="al_how_today">V %1$s dostanete krátký přehled: počasí, nejvyšší a nejnižší teplotu, kdy bude pravděpodobně pršet, výrazný vítr nebo UV a srovnání se včerejškem.</string>
+    <string name="al_how_tomorrow">V %1$s se aplikace podívá na zítřejší předpověď a pošle krátké, přehledné shrnutí toho, co čekat, a srovnání s dneškem.</string>
+    <string name="al_how_wardrobe">V %1$s (nebo večer předem, pokud je čas nastaven po 15:00) se aplikace podívá na hodiny, kdy jste venku, zohlední, jak snášíte chlad a jak cestujete, a navrhne, co si obléct a vzít s sebou.</string>
+    <string name="al_how_wardrobe_work">Pro 09:00–17:00 se použije předpověď pro vaše pracoviště.</string>
+    <!-- %1$s = time, %2$s = temperature -->
+    <string name="al_how_frost">V %1$s aplikace zkontroluje nejnižší teplotu dnešní noci do zítřka 10:00. Pokud klesne na %2$s nebo níž, dostanete upozornění na mráz.</string>
+    <!-- %1$s = time, %2$d = UV index -->
+    <string name="al_how_uv">V %1$s aplikace zkontroluje dnešní předpověď UV. Pokud překročí %2$d, dozvíte se, kdy bude vrchol a kdy chránit pokožku.</string>
+    <!-- %1$d = hours, %2$s = temperature, %3$s = cooling level in lower case -->
+    <plurals name="al_how_heat">
+        <item quantity="one">Každých 30 minut aplikace kontroluje teplotu vlhkého teploměru teď a na příští hodinu. Když dosáhne %2$s (%3$s), dostanete varování hned a týž den znovu jen tehdy, pokud se situace zhorší. Tato upozornění zazní i v době klidu.</item>
+        <item quantity="few">Každých 30 minut aplikace kontroluje teplotu vlhkého teploměru teď a na příští %1$d hodiny. Když dosáhne %2$s (%3$s), dostanete varování hned a týž den znovu jen tehdy, pokud se situace zhorší. Tato upozornění zazní i v době klidu.</item>
+        <item quantity="many">Každých 30 minut aplikace kontroluje teplotu vlhkého teploměru teď a na příštích %1$d hodiny. Když dosáhne %2$s (%3$s), dostanete varování hned a týž den znovu jen tehdy, pokud se situace zhorší. Tato upozornění zazní i v době klidu.</item>
+        <item quantity="other">Každých 30 minut aplikace kontroluje teplotu vlhkého teploměru teď a na příštích %1$d hodin. Když dosáhne %2$s (%3$s), dostanete varování hned a týž den znovu jen tehdy, pokud se situace zhorší. Tato upozornění zazní i v době klidu.</item>
+    </plurals>
+    <!-- %1$s = time, %2$s = air quality level in lower case -->
+    <string name="al_how_air">V %1$s aplikace zkontroluje evropský index kvality ovzduší na příštích 18 hodin. Pokud dosáhne úrovně „%2$s“ nebo horší, dostanete upozornění.</string>
+    <!-- %1$s = time, %2$s = list of allergens -->
+    <string name="al_how_pollen">V %1$s aplikace zkontroluje pylovou předpověď pro %2$s.</string>
+    <string name="al_how_pollen_fallback">vaše alergeny</string>
+    <string name="al_how_pollen_low">Při nízké citlivosti vás upozorní od velmi vysokých hodnot.</string>
+    <string name="al_how_pollen_moderate">Při střední citlivosti vás upozorní od vysokých hodnot.</string>
+    <string name="al_how_pollen_high">Při vysoké citlivosti vás upozorní už od středních hodnot.</string>
+    <!-- %1$s = time -->
+    <string name="al_how_tablet">Denní připomínka v %1$s.</string>
+    <string name="al_how_tablet_pollen">Denní připomínka v %1$s, jen ve dnech, kdy je dosažen práh upozornění na pyl.</string>
+    <!-- %1$d = pressure drop in hPa -->
+    <string name="al_how_pressure">Každých 30 minut aplikace hledá 12 hodin dopředu pokles tlaku o %1$d hPa a více během 3 hodin. Nejvýše jedno upozornění za 18 hodin.</string>
+    <!-- %1$s = warning colour level in lower case (e.g. "amber") -->
+    <string name="al_how_friends">Zhruba každých 40 minut aplikace zkontroluje oficiální výstrahy na místech ze seznamu Rodina a přátelé a dá vám vědět o výstrahách stupně „%1$s“ a vyšších.</string>
+    <string name="al_how_ongoing">Tiché oznámení drží aktuální teplotu ve stavovém řádku spolu s dnešním maximem a minimem, časem deště a příštími hodinami. Na pozadí se obnovuje každých 15–30 minut.</string>
+
+    <!-- ============================================================ Home cards & warnings screen -->
+    <plurals name="al_more_warnings">
+        <item quantity="one">+%1$d další výstraha</item>
+        <item quantity="few">+%1$d další výstrahy</item>
+        <item quantity="many">+%1$d další výstrahy</item>
+        <item quantity="other">+%1$d dalších výstrah</item>
+    </plurals>
+    <string name="al_warnings_title">Výstrahy před počasím</string>
+    <!-- Icon button description -->
+    <string name="al_warning_notifications">Oznámení o výstrahách</string>
+    <string name="al_no_warnings_sentence">Neplatí žádné výstrahy.</string>
+    <!-- %1$s = place name -->
+    <string name="al_no_warnings_for">Pro místo %1$s neplatí žádné výstrahy.</string>
+    <string name="al_warnings_sources">Výstrahy pocházejí z národní meteorologické služby pro každé místo: NWS (USA), Environment and Climate Change Canada, Deutscher Wetterdienst (přes Bright Sky) a MeteoAlarm/EUMETNET pro 36 dalších evropských zemí. Slouží jen pro orientaci. Vždy se řiďte oficiálními pokyny národní meteorologické služby a místních úřadů.</string>
+    <string name="al_wardrobe_card_title">Co si obléct</string>
+    <!-- Icon button description -->
+    <string name="al_wardrobe_settings">Nastavení oblečení</string>
+    <string name="al_wardrobe_no_data">Na hodiny, kdy jste venku, není dost dat z předpovědi.</string>
+</resources>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_shape_label">Väderform</string>
+    <string name="widget_shape_desc">Temperatur och himmel i en uttrycksfull form. Välj form och färger i inställningarna.</string>
+    <string name="widget_shape_config_title">Väderform</string>
+    <string name="widget_stack_label">Prognosstapel</string>
+    <string name="widget_stack_desc">Nu, de närmaste timmarna och de kommande dagarna som staplade paneler.</string>
+    <string name="widget_tile_label">Dataruta</string>
+    <string name="widget_tile_desc">Ett stort värde: vind, UV, luftkvalitet, luftfuktighet, lufttryck, regn, sol, måne med mera. Välj i widgetens inställningar.</string>
+    <string name="widget_tile_config_title">Dataruta</string>
+
+    <!-- Home screen widgets: shared empty / loading states -->
+    <string name="w_pick_location">Välj en plats i appen</string>
+    <!-- %1$s = place name -->
+    <string name="w_loading_place">Läser in %1$s…</string>
+    <!-- %1$s = place name -->
+    <string name="w_tap_to_load_place">Tryck för att läsa in %1$s</string>
+    <!-- Short versions for the small "Weather shape" widget -->
+    <string name="w_pick_place">Välj plats</string>
+    <string name="w_loading">Läser in…</string>
+    <string name="w_tap_to_load">Tryck för att läsa in</string>
+
+    <!-- Home screen widgets: common labels -->
+    <!-- First column of an hourly forecast: the current hour -->
+    <string name="w_now">Nu</string>
+    <!-- Accessibility: tapping the pin icon switches the widget to the next saved place -->
+    <string name="w_switch_location">Byt plats</string>
+    <!-- Accessibility: arrow showing where the wind blows from -->
+    <string name="w_wind_direction">Vindriktning</string>
+    <!-- %1$s = feels-like temperature, e.g. "Feels 12°" -->
+    <string name="w_feels">Känns %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high and low ("↑14°  ↓6°") -->
+    <string name="w_feels_hilo">Känns %1$s · %2$s</string>
+    <!-- Accessibility: paging buttons in the hourly strip -->
+    <string name="w_earlier">Tidigare</string>
+    <string name="w_later">Senare</string>
+
+    <!-- Forecast widget tabs -->
+    <string name="w_tab_hourly">Timme</string>
+    <string name="w_tab_daily">Dag</string>
+    <string name="w_tab_details">Detaljer</string>
+
+    <!-- Metric names (widget tile titles and the Data tile picker) -->
+    <string name="w_metric_wind">Vind</string>
+    <string name="w_metric_uv">UV-index</string>
+    <string name="w_metric_air">Luftkvalitet</string>
+    <string name="w_metric_feels">Känns som</string>
+    <string name="w_metric_humidity">Luftfuktighet</string>
+    <string name="w_metric_pressure">Lufttryck</string>
+    <string name="w_metric_rain">Regnrisk</string>
+    <string name="w_metric_sun">Soluppgång och solnedgång</string>
+    <string name="w_metric_moon">Måne</string>
+    <string name="w_metric_visibility">Sikt</string>
+    <string name="w_metric_cloud">Molnighet</string>
+    <string name="w_sunrise">Soluppgång</string>
+    <string name="w_sunset">Solnedgång</string>
+
+    <!-- Small notes under metric values. %1$s is a formatted value (temperature, time, amount) -->
+    <!-- %1$s = actual air temperature -->
+    <string name="w_note_actual">Faktisk %1$s</string>
+    <!-- Short form of "dew point", space is tight -->
+    <string name="w_note_dew">Daggp. %1$s</string>
+    <string name="w_note_dew_point">Daggpunkt %1$s</string>
+    <!-- %1$s = compass direction, e.g. "From NW" -->
+    <string name="w_note_from">Från %1$s</string>
+    <!-- %1$s = today's total precipitation, e.g. "Today 3 mm" -->
+    <string name="w_note_today_precip">Idag %1$s</string>
+    <!-- %1$s = sunset time, short for "sunset" -->
+    <string name="w_note_set">Ned %1$s</string>
+    <!-- %1$s = sunrise time -->
+    <string name="w_note_sunrise_at">Soluppgång %1$s</string>
+    <!-- %1$s = sunset time -->
+    <string name="w_note_sunset_at">Solnedgång %1$s</string>
+
+    <!-- Data tile widget -->
+    <!-- %1$s = compass direction the wind comes from, e.g. "Wind from NW" -->
+    <string name="w_tile_wind_from">Vind från %1$s</string>
+    <!-- %1$s = gust speed with unit -->
+    <string name="w_tile_gusts">Byar %1$s</string>
+    <!-- %1$d = today's highest UV index -->
+    <string name="w_tile_uv_max">Dagens max %1$d</string>
+    <string name="w_unavailable_here">Inte tillgängligt här</string>
+    <string name="w_tile_feels_colder">Kallare än faktisk</string>
+    <string name="w_tile_feels_warmer">Varmare än faktisk</string>
+    <string name="w_tile_feels_close">Nära faktisk</string>
+    <!-- Humidity comfort levels (based on dew point) -->
+    <string name="w_tile_humidity_dry">Torrt</string>
+    <string name="w_tile_humidity_comfortable">Behagligt</string>
+    <string name="w_tile_humidity_humid">Fuktigt</string>
+    <string name="w_tile_humidity_muggy">Kvavt</string>
+    <!-- Pressure trend -->
+    <string name="w_tile_pressure_rising">Stiger</string>
+    <string name="w_tile_pressure_falling">Sjunker</string>
+    <string name="w_tile_pressure_steady">Stabilt</string>
+    <string name="w_tile_pressure_note">Senaste 3 h</string>
+    <!-- Rain chance; %1$s = hour, e.g. "Likely at 3 PM" -->
+    <string name="w_tile_rain_likely_at">Troligt kl. %1$s</string>
+    <string name="w_tile_rain_possible">Möjligt</string>
+    <string name="w_tile_rain_unlikely">Osannolikt</string>
+    <!-- %1$s = total precipitation over the next 12 hours -->
+    <string name="w_tile_rain_note">Närmaste 12 h · %1$s</string>
+    <!-- %1$s = length of daylight, e.g. "12 h 5 min daylight" -->
+    <string name="w_tile_daylight">%1$s dagsljus</string>
+    <!-- Moon -->
+    <string name="w_tile_moon_full_tonight">Full i natt</string>
+    <!-- %1$d = days until full moon; "d" = days -->
+    <plurals name="w_tile_moon_full_in">
+        <item quantity="one">Full om %1$d d</item>
+        <item quantity="other">Full om %1$d d</item>
+    </plurals>
+    <!-- Shown under the moon's illuminated percentage -->
+    <string name="w_tile_moon_illuminated">Belyst</string>
+
+    <!-- Rain widget -->
+    <!-- Under the biggest rain chance of the next 12 hours -->
+    <string name="w_rain_max_chance">högsta risk</string>
+    <string name="w_rain_next_2h">Regn minst de närmaste 2 timmarna</string>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_stopping">
+        <item quantity="one">Regnet upphör om ~%1$d min</item>
+        <item quantity="other">Regnet upphör om ~%1$d min</item>
+    </plurals>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_starting">
+        <item quantity="one">Regn börjar om ~%1$d min</item>
+        <item quantity="other">Regn börjar om ~%1$d min</item>
+    </plurals>
+    <!-- %1$s = hour -->
+    <string name="w_rain_likely_around">Regn troligt runt %1$s</string>
+    <string name="w_rain_slight_chance">Liten risk för regn de närmaste 12 h</string>
+    <string name="w_rain_none">Inget regn väntas de närmaste 12 h</string>
+
+    <!-- Sun & moon widget -->
+    <!-- %1$s = length of daylight -->
+    <string name="w_sun_of_daylight">%1$s dagsljus</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="w_moon_full_tonight">%1$d %% · full i natt</string>
+    <!-- %1$d = illuminated percentage, %2$d = days until full moon ("d" = days) -->
+    <plurals name="w_moon_full_in">
+        <item quantity="one">%1$d %% · full om %2$d d</item>
+        <item quantity="other">%1$d %% · full om %2$d d</item>
+    </plurals>
+
+    <!-- Air quality widget -->
+    <!-- %1$s = pollen type (e.g. Grass), %2$s = level in lower case (e.g. high) -->
+    <string name="w_air_pollen">%1$s: %2$s</string>
+    <!-- Short US AQI levels that fit a pill -->
+    <string name="w_aqi_good">Bra</string>
+    <string name="w_aqi_moderate">Måttlig</string>
+    <string name="w_aqi_sensitive">Ohälsosam för vissa</string>
+    <string name="w_aqi_unhealthy">Ohälsosam</string>
+    <string name="w_aqi_very_unhealthy">Mycket ohälsosam</string>
+    <string name="w_aqi_hazardous">Farlig</string>
+
+    <!-- Widget settings screens (Data tile and Weather shape) -->
+    <string name="w_cfg_cancel">Avbryt</string>
+    <string name="w_cfg_save">Spara</string>
+    <!-- Section header: what the widget shows -->
+    <string name="w_cfg_show">Visa</string>
+    <string name="w_cfg_location">Plats</string>
+    <string name="w_cfg_follow_app">Följ appen</string>
+    <string name="w_cfg_follow_app_desc">Visar platsen som är öppen i appen</string>
+    <string name="w_cfg_your_location">Din plats</string>
+    <!-- Weather shape settings -->
+    <string name="w_cfg_shape">Form</string>
+    <string name="w_cfg_colours">Färger</string>
+    <string name="w_cfg_colour">Färg</string>
+    <!-- Colour mode name on Android 11 and older (no wallpaper colours) -->
+    <string name="w_cfg_app_colours">Appens färger</string>
+    <!-- Slider for the shape's background opacity -->
+    <string name="w_cfg_background_opacity">Bakgrund</string>
+    <string name="w_cfg_background_caption">Sänk för att låta bakgrundsbilden synas genom formen.</string>
+    <string name="w_cfg_hilo">Högsta och lägsta</string>
+    <string name="w_cfg_hilo_desc">Dagens spann, när widgeten är tillräckligt stor</string>
+    <string name="w_cfg_place_name">Platsnamn</string>
+    <string name="w_cfg_place_name_desc">Visas på större widgetar</string>
+    <!-- Caption under the preview, which shows the widget on a dark / light wallpaper -->
+    <string name="w_cfg_dark_home">Mörk startskärm</string>
+    <string name="w_cfg_light_home">Ljus startskärm</string>
+
+    <!-- Weather shape widget: shape names (Material 3 Expressive shapes). The number is the count of bumps / leaves. -->
+    <string name="w_shape_cookie_9">Kaka 9</string>
+    <string name="w_shape_circle">Cirkel</string>
+    <string name="w_shape_square">Kvadrat</string>
+    <string name="w_shape_pill">Piller</string>
+    <string name="w_shape_cookie_4">Kaka 4</string>
+    <string name="w_shape_cookie_6">Kaka 6</string>
+    <string name="w_shape_cookie_7">Kaka 7</string>
+    <string name="w_shape_cookie_12">Kaka 12</string>
+    <string name="w_shape_clover_4">Klöver 4</string>
+    <string name="w_shape_clover_8">Klöver 8</string>
+    <!-- Sun-like shape with rays -->
+    <string name="w_shape_sunny">Sol</string>
+    <string name="w_shape_very_sunny">Strålande sol</string>
+    <string name="w_shape_soft_burst">Mjuk stjärna</string>
+    <string name="w_shape_soft_boom">Mjuk smäll</string>
+    <string name="w_shape_flower">Blomma</string>
+    <string name="w_shape_pixel_circle">Pixelcirkel</string>
+    <string name="w_shape_gem">Ädelsten</string>
+    <string name="w_shape_pentagon">Femhörning</string>
+    <string name="w_shape_diamond">Romb</string>
+    <string name="w_shape_slanted">Lutande</string>
+    <string name="w_shape_bun">Bulle</string>
+    <string name="w_shape_ghost">Spöke</string>
+    <string name="w_shape_arch">Valv</string>
+    <string name="w_shape_clamshell">Mussla</string>
+    <string name="w_shape_oval">Oval</string>
+    <string name="w_shape_heart">Hjärta</string>
+
+    <!-- Weather shape widget: colour choices -->
+    <!-- Colours taken from the wallpaper (Material You) -->
+    <string name="w_color_wallpaper">Bakgrundsbild</string>
+    <!-- A gradient following the current sky -->
+    <string name="w_color_sky">Himmel</string>
+    <string name="w_color_black">Svart</string>
+    <string name="w_color_white">Vit</string>
+    <string name="w_color_coral">Korall</string>
+    <string name="w_color_amber">Bärnsten</string>
+    <string name="w_color_mint">Mint</string>
+    <string name="w_color_sky_blue">Himmelsblå</string>
+    <string name="w_color_rose">Rosa</string>
+    <string name="w_color_slate">Skiffer</string>
+</resources>

@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Alert groups (section headers on the Alerts screen) -->
+    <string name="al_group_safety">Varningar &amp; regn</string>
+    <string name="al_group_daily">Dagliga sammanfattningar</string>
+    <string name="al_group_health">Hälsa &amp; komfort</string>
+    <string name="al_group_more">Mer</string>
+
+    <!-- ============================================================ Alert types: title, one-line subtitle, long description -->
+    <string name="al_type_warnings_title">Vädervarningar</string>
+    <string name="al_type_warnings_subtitle">Officiella gula, orange &amp; röda varningar</string>
+    <string name="al_type_warnings_desc">Få en avisering så snart en nationell vädertjänst utfärdar en varning för din plats, och när den skärps. Täcker USA (NWS), Kanada (ECCC), Tyskland (DWD) och 36 andra europeiska länder (MeteoAlarm).</string>
+
+    <string name="al_type_nowcast_title">Regn &amp; snö på väg</string>
+    <string name="al_type_nowcast_subtitle">Minuter innan regn eller snö börjar</string>
+    <string name="al_type_nowcast_desc">En förvarning strax innan regn eller snö kommer, med en live-nedräkning som uppdateras tills det börjar och berättar när det slutar. Använder korttidsprognosen per 15 minuter, som bygger på högupplöst radardata i Europa och Nordamerika.</string>
+
+    <string name="al_type_rain_title">Regnavisering</string>
+    <string name="al_type_rain_subtitle">Regn väntas de närmaste timmarna</string>
+    <string name="al_type_rain_desc">Ta med paraplyet: få en avisering när regn är troligt de kommande timmarna. Kontrollera en gång vid en vald tid, eller hela dagen under de timmar du väljer.</string>
+
+    <string name="al_type_storm_title">Vind- &amp; stormavisering</string>
+    <string name="al_type_storm_subtitle">Kraftiga byar eller åska på väg</string>
+    <string name="al_type_storm_desc">Få en avisering när byar över din gräns eller åska väntas inom 12 timmar, även när ingen officiell varning har utfärdats.</string>
+
+    <string name="al_type_today_title">Morgonsammanfattning</string>
+    <string name="al_type_today_subtitle">Dagens väder i korthet</string>
+    <string name="al_type_today_desc">En kort sammanfattning varje morgon: väder, högsta och lägsta temperatur, när det regnar, vind och annat värt att veta, jämfört med i går.</string>
+
+    <string name="al_type_tomorrow_title">Vädret i morgon</string>
+    <string name="al_type_tomorrow_subtitle">Kvällssammanfattning av morgondagen</string>
+    <string name="al_type_tomorrow_desc">Varje kväll en lättläst sammanfattning av morgondagen så att du kan planera: hur den står sig mot i dag, regn, vind och snö.</string>
+
+    <string name="al_type_wardrobe_title">Vad ska jag ha på mig?</string>
+    <string name="al_type_wardrobe_subtitle">Tips om kläder och vad du ska ta med</string>
+    <string name="al_type_wardrobe_desc">Dagliga tips om vad du ska ha på dig och ta med, anpassade efter din pendling, hur lätt du fryser och vädret hemma och på jobbet.</string>
+
+    <string name="al_type_frost_title">Frostavisering</string>
+    <string name="al_type_frost_subtitle">Nattemperaturer på eller under noll</string>
+    <string name="al_type_frost_desc">Få en avisering kvällen innan när nattemperaturen väntas sjunka till din gräns, så att du kan skydda växter, rör och husdjur och hinna skrapa bilen.</string>
+
+    <string name="al_type_uv_title">UV-avisering</string>
+    <string name="al_type_uv_subtitle">UV-index över din gräns</string>
+    <string name="al_type_uv_desc">Varje morgon en påminnelse om att skydda huden när UV-index kommer att överstiga din gräns, med de timmar då skydd behövs.</string>
+
+    <string name="al_type_heat_title">Farlig våttemperatur</string>
+    <string name="al_type_heat_subtitle">När värme och fukt blir farliga</string>
+    <string name="al_type_heat_desc">Våttemperaturen kombinerar värme och luftfuktighet till ett mått på hur bra svetten kan kyla dig. Få en varning så snart den väntas nå en farlig nivå, så att du kan dra ner på ansträngningen, söka skugga eller sval luft och dricka ordentligt.</string>
+
+    <string name="al_type_air_title">Luftkvalitetsavisering</string>
+    <string name="al_type_air_subtitle">Luftkvalitet på eller sämre än din gräns</string>
+    <string name="al_type_air_desc">Vid din aviseringstid kontrolleras prognosen för det europeiska luftkvalitetsindexet. Om den når din gräns eller sämre får du en förvarning om att dra ner på ansträngning utomhus.</string>
+
+    <string name="al_type_pollen_title">Pollenavisering</string>
+    <string name="al_type_pollen_subtitle">Förhöjda pollenhalter för dina allergier</string>
+    <string name="al_type_pollen_desc">Varje morgon kontrolleras pollenprognosen för de allergener du väljer, och du får veta när halterna överstiger din känslighet. Pollenprognoserna täcker Europa.</string>
+
+    <string name="al_type_tablet_title">Påminnelse om allergitablett</string>
+    <string name="al_type_tablet_subtitle">En daglig påminnelse om att ta din tablett</string>
+    <string name="al_type_tablet_desc">En enkel daglig påminnelse vid den tid du väljer. Om du vill bara de dagar då gränsen för din pollenavisering nås.</string>
+
+    <string name="al_type_pressure_title">Avisering om tryckfall</string>
+    <string name="al_type_pressure_subtitle">Snabba fall i lufttrycket</string>
+    <string name="al_type_pressure_desc">Snabba tryckfall kommer ofta före stormigt väder och kan utlösa huvudvärk eller migrän hos vissa. Få en avisering när trycket väntas falla snabbt under 3 timmar.</string>
+
+    <string name="al_type_friends_title">Familj &amp; vänner</string>
+    <string name="al_type_friends_subtitle">Varningar där dina nära finns</string>
+    <string name="al_type_friends_desc">Få en avisering när en officiell varning utfärdas på platsen för någon i din lista Familj &amp; vänner.</string>
+
+    <string name="al_type_ongoing_title">Väder i statusfältet</string>
+    <string name="al_type_ongoing_subtitle">Aktuell temperatur alltid synlig</string>
+    <string name="al_type_ongoing_desc">Visar aktuell temperatur i statusfältet och en tyst avisering med dagens prognos, som uppdateras i bakgrunden.</string>
+
+    <!-- ============================================================ Notification channels (shown in Android system settings) -->
+    <string name="al_channel_warnings_title">Vädervarningar</string>
+    <string name="al_channel_warnings_desc">Officiella varningar för svårt väder</string>
+    <string name="al_channel_nowcast_title">Regn &amp; snö på väg</string>
+    <string name="al_channel_nowcast_desc">Regn eller snö som börjar inom en timme</string>
+    <string name="al_channel_alerts_title">Väderaviseringar</string>
+    <string name="al_channel_alerts_desc">Aviseringar om regn, vind, frost, UV, luftkvalitet, pollen och lufttryck</string>
+    <string name="al_channel_daily_title">Dagliga sammanfattningar</string>
+    <string name="al_channel_daily_desc">Morgonsammanfattning, vädret i morgon och vad du ska ha på dig</string>
+    <string name="al_channel_reminders_title">Påminnelser</string>
+    <string name="al_channel_reminders_desc">Påminnelse om allergitablett</string>
+    <string name="al_channel_friends_title">Familj &amp; vänner</string>
+    <string name="al_channel_friends_desc">Varningar på familjens och vännernas platser</string>
+    <string name="al_channel_ongoing_title">Väder i statusfältet</string>
+    <string name="al_channel_ongoing_desc">Aktuellt väder, alltid synligt</string>
+
+    <!-- Silent notification shown while a daily alert is being prepared (older Android versions) -->
+    <string name="al_checking_weather">Kollar vädret…</string>
+
+    <!-- ============================================================ Official warnings -->
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">Lindrig</string>
+    <string name="al_severity_moderate">Måttlig</string>
+    <string name="al_severity_severe">Allvarlig</string>
+    <string name="al_severity_extreme">Extrem</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">Blå</string>
+    <string name="al_level_yellow">Gul</string>
+    <string name="al_level_amber">Orange</string>
+    <string name="al_level_red">Röd</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">Åska</string>
+    <string name="al_hazard_wind">Vind</string>
+    <string name="al_hazard_rain">Regn</string>
+    <string name="al_hazard_flood">Översvämning</string>
+    <string name="al_hazard_snow_ice">Snö &amp; is</string>
+    <string name="al_hazard_fog">Dimma</string>
+    <string name="al_hazard_heat">Värme</string>
+    <string name="al_hazard_cold">Kyla</string>
+    <string name="al_hazard_coastal">Kustväder</string>
+    <string name="al_hazard_fire">Brandrisk</string>
+    <string name="al_hazard_avalanche">Lavin</string>
+    <string name="al_hazard_tornado">Tornado</string>
+    <string name="al_hazard_hurricane">Orkan</string>
+    <string name="al_hazard_dust">Damm</string>
+    <string name="al_hazard_weather">Väder</string>
+
+    <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
+    <string name="al_warning_title">%1$s varning för %2$s</string>
+    <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
+    <string name="al_warning_title_friend">%1$s: %2$s varning för %3$s</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">Från %1$s till %2$s</string>
+    <string name="al_warning_until">Till %1$s</string>
+    <!-- %1$s = issuing weather service -->
+    <string name="al_warning_issued_by">Utfärdad av %1$s</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">Utfärdad av %1$s · via %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s varning · %2$s</string>
+    <string name="al_warning_what_to_do">Vad du bör göra</string>
+
+    <!-- Test warning notification (sent by "Send a test notification") -->
+    <string name="al_test_warning_event">Gul varning för vind</string>
+    <string name="al_test_warning_headline">Det här är ett test av aviseringar om vädervarningar.</string>
+    <!-- %1$s = place name -->
+    <string name="al_test_warning_desc">Ingen varning gäller för %1$s just nu. Riktiga varningar ser ut så här.</string>
+    <string name="al_test_source">Test</string>
+
+    <!-- ============================================================ Imminent rain & snow (nowcast) notifications -->
+    <!-- Short status bar chip text while it is raining / snowing -->
+    <string name="al_nowcast_chip_rain">Regn</string>
+    <string name="al_nowcast_chip_snow">Snö</string>
+    <!-- Short status bar chip: minutes until rain starts, e.g. "20m" -->
+    <string name="al_nowcast_chip_minutes">%1$d min</string>
+    <string name="al_nowcast_raining_now">Det regnar nu</string>
+    <string name="al_nowcast_snowing_now">Det snöar nu</string>
+    <!-- %1$s = place name -->
+    <string name="al_nowcast_raining_now_in">Det regnar nu i %1$s</string>
+    <string name="al_nowcast_snowing_now_in">Det snöar nu i %1$s</string>
+    <plurals name="al_nowcast_ending_in">
+        <item quantity="one">Slutar om ca %1$d min</item>
+        <item quantity="other">Slutar om ca %1$d min</item>
+    </plurals>
+    <string name="al_nowcast_continuing">Ser ut att fortsätta ett tag</string>
+    <!-- Kind of precipitation approaching; used as %1$s in al_nowcast_approaching -->
+    <string name="al_nowcast_kind_light_rain">Lätt regn</string>
+    <string name="al_nowcast_kind_rain">Regn</string>
+    <string name="al_nowcast_kind_heavy_rain">Kraftigt regn</string>
+    <string name="al_nowcast_kind_light_snow">Lätt snöfall</string>
+    <string name="al_nowcast_kind_snow">Snö</string>
+    <string name="al_nowcast_kind_heavy_snow">Kraftigt snöfall</string>
+    <!-- %1$s = kind, e.g. "Heavy rain" -->
+    <string name="al_nowcast_approaching">%1$s på väg</string>
+    <!-- %1$s = kind, e.g. "Heavy rain", %2$s = place name -->
+    <string name="al_nowcast_approaching_place">%1$s på väg mot %2$s</string>
+    <string name="al_nowcast_rain_any_moment">Regnet kan börja när som helst</string>
+    <string name="al_nowcast_snow_any_moment">Snön kan börja falla när som helst</string>
+    <plurals name="al_nowcast_starting_in">
+        <item quantity="one">Börjar om ca %1$d min</item>
+        <item quantity="other">Börjar om ca %1$d min</item>
+    </plurals>
+    <string name="al_nowcast_test_title">Regn på väg (test)</string>
+
+    <!-- ============================================================ Rain alert notification -->
+    <!-- %1$s = time -->
+    <string name="al_rain_expected_at">Regn väntas kl. %1$s</string>
+    <string name="al_snow_expected_at">Snö väntas kl. %1$s</string>
+    <string name="al_rain_advice">Ta med paraply när du går ut.</string>
+    <string name="al_snow_advice">Klä dig varmt och räkna med längre restid.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent, %3$s = amount (e.g. "3 mm"), %4$d = hours -->
+    <string name="al_rain_big_amount">%1$s %2$d %% risk, cirka %3$s de närmaste %4$d h.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent -->
+    <string name="al_rain_big">%1$s %2$d %% risk.</string>
+    <string name="al_no_rain_title">Inget regn väntas</string>
+    <plurals name="al_no_rain_text">
+        <item quantity="one">Uppehåll den närmaste timmen. Du får en avisering här om regn blir troligt.</item>
+        <item quantity="other">Uppehåll de närmaste %1$d timmarna. Du får en avisering här om regn blir troligt.</item>
+    </plurals>
+
+    <!-- ============================================================ Wind & storm notification -->
+    <!-- %1$s = time -->
+    <string name="al_storm_thunder_title">Risk för åska från kl. %1$s</string>
+    <string name="al_storm_thunder_text">Blixtar, kraftiga skurar och hårda vindbyar kan förekomma. Planera för att vara inomhus.</string>
+    <!-- %1$s = wind speed, %2$s = time -->
+    <string name="al_storm_gust_title">Byar upp till %1$s runt kl. %2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_storm_gust_text">Blåsigt från kl. %1$s. Säkra lösa föremål och var försiktig på cykel och med höga fordon.</string>
+
+    <!-- ============================================================ Pressure drop notification -->
+    <!-- %1$s = amount with unit, e.g. "5 hPa" -->
+    <string name="al_pressure_rapid">Snabbt tryckfall (−%1$s)</string>
+    <string name="al_pressure_significant">Betydande tryckfall (−%1$s)</string>
+    <string name="al_pressure_moderate">Måttligt tryckfall (−%1$s)</string>
+    <!-- %1$s = amount with unit, %2$s = time -->
+    <string name="al_pressure_text">Lufttrycket väntas falla %1$s under 3 timmar från kl. %2$s. Du kanske vill planera dagen därefter.</string>
+
+    <!-- ============================================================ Dangerous wet bulb notification -->
+    <string name="al_heat_safe">Våttemperaturen är ofarlig just nu</string>
+    <!-- %1$s = temperature -->
+    <string name="al_heat_danger_now">Farlig våttemperatur nu: %1$s</string>
+    <!-- %1$s = time -->
+    <string name="al_heat_danger_from">Farlig våttemperatur från kl. %1$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level (e.g. "Difficult"), %3$s = time, %4$s = guidance sentence -->
+    <string name="al_heat_text_at">Våttemperatur upp till %1$s (%2$s) runt kl. %3$s. %4$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level, %3$s = guidance sentence -->
+    <string name="al_heat_text">Våttemperatur upp till %1$s (%2$s). %3$s</string>
+
+    <!-- ============================================================ Status bar weather (ongoing notification) -->
+    <!-- %1$s = feels-like temperature -->
+    <string name="al_ongoing_feels">Känns som %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high, %3$s = today's low -->
+    <string name="al_ongoing_feels_high_low">Känns som %1$s · ↑%2$s ↓%3$s</string>
+    <!-- %1$s = wind speed, %2$s = compass direction -->
+    <string name="al_ongoing_wind">Vind %1$s %2$s</string>
+
+    <!-- ============================================================ Daily alerts -->
+    <string name="al_wardrobe_title_today">Vad du ska ha på dig i dag</string>
+    <string name="al_wardrobe_title_tomorrow">Vad du ska ha på dig i morgon</string>
+    <string name="al_frost_title">Frostvarning i natt</string>
+    <string name="al_frost_none_title">Ingen frost väntas i natt</string>
+    <!-- %1$s = temperature -->
+    <string name="al_frost_low">Lägst %1$s.</string>
+    <string name="al_frost_low_advice">Lägst %1$s. Skydda växter och rör, och ge dig tid att skrapa bilen.</string>
+    <!-- %1$d = UV index, %2$s = UV level (e.g. "High") -->
+    <string name="al_uv_title">UV-index: %1$d (%2$s)</string>
+    <!-- %1$s = time -->
+    <string name="al_uv_peaks">Som högst runt kl. %1$s.</string>
+    <!-- %1$s = peak time, %2$s = start time, %3$s = end time -->
+    <string name="al_uv_peaks_protect">Som högst runt kl. %1$s. Skydda huden mellan %2$s och %3$s.</string>
+    <!-- %1$s = air quality level, e.g. "Poor" -->
+    <string name="al_air_title">Luftkvalitet: %1$s</string>
+    <!-- %1$d = AQI value, %2$s = time -->
+    <string name="al_air_text">Europeiskt AQI upp till %1$d runt kl. %2$s.</string>
+    <string name="al_air_text_advice">Europeiskt AQI upp till %1$d runt kl. %2$s. Överväg att dra ner på intensiv aktivitet utomhus.</string>
+    <string name="al_tablet_title">Allergipåminnelse</string>
+    <string name="al_tablet_text">Dags för din dagliga dos.</string>
+
+    <!-- Pollen categories as modifiers ("tree pollen", "grass pollen", "weed pollen").
+         Swedish: used as the first part of a compound word (trädpollen, gräspollen, ogräspollen). -->
+    <string name="al_pollen_tree">träd</string>
+    <string name="al_pollen_grass">gräs</string>
+    <string name="al_pollen_weed">ogräs</string>
+    <!-- Pollen categories as plural nouns (lists such as "trees, grass, weeds") -->
+    <string name="al_pollen_trees">träd</string>
+    <string name="al_pollen_grasses">gräs</string>
+    <string name="al_pollen_weeds">ogräs</string>
+    <string name="al_pollen_low_title">Låga pollenhalter i dag</string>
+    <!-- %1$s = list of pollen categories -->
+    <string name="al_pollen_low_text">Halterna ligger under din gräns för %1$s.</string>
+    <!-- %1$s = pollen category modifier (e.g. "tree") -->
+    <string name="al_pollen_one_very_high_title">Mycket höga halter av %1$spollen i dag</string>
+    <string name="al_pollen_one_high_title">Höga halter av %1$spollen i dag</string>
+    <string name="al_pollen_one_elevated_title">Förhöjda halter av %1$spollen i dag</string>
+    <!-- %1$s = pollen category modifier, capitalised (e.g. "Tree") -->
+    <string name="al_pollen_one_very_high_text">%1$spollenhalterna är mycket höga. Var förberedd innan du går ut.</string>
+    <string name="al_pollen_one_high_text">%1$spollenhalterna är höga. Överväg att hålla fönstren stängda.</string>
+    <string name="al_pollen_one_elevated_text">%1$spollenhalterna är förhöjda i dag.</string>
+    <string name="al_pollen_many_very_high_title">Mycket höga pollenhalter i dag</string>
+    <string name="al_pollen_many_high_title">Höga pollenhalter i dag</string>
+    <string name="al_pollen_many_elevated_title">Förhöjda pollenhalter i dag</string>
+    <!-- %1$s = list of pollen categories (e.g. "tree, grass") -->
+    <string name="al_pollen_many_text">Förhöjt: %1$s. Överväg att hålla fönstren stängda.</string>
+
+    <!-- Results of "Send a test notification" -->
+    <string name="al_test_choose_place">Välj en plats först</string>
+    <string name="al_test_load_failed">Det gick inte att läsa in prognosen</string>
+    <string name="al_test_no_wet_bulb">Ingen data om våttemperatur för den här platsen</string>
+    <string name="al_test_nothing_now">Inget att rapportera just nu</string>
+    <string name="al_test_nothing_title">Inget att rapportera</string>
+    <string name="al_test_nothing_text">Förhållandena ligger under din gräns de närmaste timmarna.</string>
+    <string name="al_test_sent">Skickat. Kolla dina aviseringar.</string>
+
+    <!-- ============================================================ Briefings: comparison with yesterday (3 variants each) -->
+    <string name="al_cmp_same_1">Ungefär som i går.</string>
+    <string name="al_cmp_same_2">Liknande som i går.</string>
+    <string name="al_cmp_same_3">I stort sett som i går.</string>
+    <string name="al_cmp_warmer_slight_1">En aning varmare än i går.</string>
+    <string name="al_cmp_warmer_slight_2">Lite varmare än i går.</string>
+    <string name="al_cmp_warmer_slight_3">Något mildare än i går.</string>
+    <string name="al_cmp_cooler_slight_1">En aning svalare än i går.</string>
+    <string name="al_cmp_cooler_slight_2">Lite svalare än i går.</string>
+    <string name="al_cmp_cooler_slight_3">Något svalare än i går.</string>
+    <string name="al_cmp_warmer_1">Några grader varmare än i går.</string>
+    <string name="al_cmp_warmer_2">Märkbart varmare än i går.</string>
+    <string name="al_cmp_warmer_3">Varmare än i går.</string>
+    <string name="al_cmp_cooler_1">Några grader svalare än i går.</string>
+    <string name="al_cmp_cooler_2">Märkbart svalare än i går.</string>
+    <string name="al_cmp_cooler_3">Svalare än i går.</string>
+    <string name="al_cmp_warmer_big_1">Betydligt varmare än i går.</string>
+    <string name="al_cmp_warmer_big_2">Mycket varmare än i går.</string>
+    <string name="al_cmp_warmer_big_3">Ett rejält temperaturlyft sedan i går.</string>
+    <string name="al_cmp_colder_big_1">Betydligt kallare än i går.</string>
+    <string name="al_cmp_colder_big_2">Mycket kallare än i går.</string>
+    <string name="al_cmp_colder_big_3">Ett rejält temperaturfall sedan i går.</string>
+
+    <!-- Briefings: overall conditions of a day -->
+    <string name="al_cond_thunder">Risk för åska.</string>
+    <string name="al_cond_snow">Snö är troligt.</string>
+    <string name="al_cond_freezing">Risk för underkylt regn, se upp för halka.</string>
+    <string name="al_cond_heavy_rain">Kraftigt regn väntas, ta med paraply.</string>
+    <string name="al_cond_rain">Regn väntas, ta med paraply.</string>
+    <string name="al_cond_drizzle">Troligen lätt duggregn.</string>
+    <string name="al_cond_fog">Dimmigt, så kör försiktigt.</string>
+    <string name="al_cond_windy">En påtagligt blåsig dag, räkna med vindbyar.</string>
+    <string name="al_cond_cloudy">Mulet större delen av dagen.</string>
+    <string name="al_cond_partly">Mestadels soligt med en del moln.</string>
+    <string name="al_cond_clear">Klar himmel väntas.</string>
+    <string name="al_cond_mixed">Växlande väder väntas.</string>
+
+    <!-- Briefings: rain timing. %1$s = start time, %2$s = end time, %3$d = chance in percent -->
+    <string name="al_timing_rain_until">Troligen regn från %1$s till %2$s (%3$d %%).</string>
+    <string name="al_timing_snow_until">Troligen snö från %1$s till %2$s (%3$d %%).</string>
+    <string name="al_timing_thunder_until">Troligen åska från %1$s till %2$s (%3$d %%).</string>
+    <string name="al_timing_drizzle_until">Troligen duggregn från %1$s till %2$s (%3$d %%).</string>
+    <!-- %1$s = start time, %2$d = chance in percent -->
+    <string name="al_timing_rain">Troligen regn från %1$s (%2$d %%).</string>
+    <string name="al_timing_snow">Troligen snö från %1$s (%2$d %%).</string>
+    <string name="al_timing_thunder">Troligen åska från %1$s (%2$d %%).</string>
+    <string name="al_timing_drizzle">Troligen duggregn från %1$s (%2$d %%).</string>
+
+    <!-- Briefings: morning / tomorrow -->
+    <!-- %1$s = wind speed -->
+    <string name="al_brief_gusts">Byar upp till %1$s.</string>
+    <!-- %1$d = UV index, %2$s = UV level in lower case -->
+    <string name="al_brief_uv">UV %1$d (%2$s) mitt på dagen.</string>
+    <!-- %1$s = condition (e.g. "Partly cloudy"), %2$s = high, %3$s = low -->
+    <string name="al_brief_today_title">I dag: %1$s, %2$s / %3$s</string>
+    <string name="al_brief_tomorrow_title">I morgon: %1$s, %2$s / %3$s</string>
+    <string name="al_tmr_unknown">Se hela prognosen i appen.</string>
+    <string name="al_tmr_much_warmer">En mycket varmare dag i morgon än i dag.</string>
+    <string name="al_tmr_warmer">Lite varmare i morgon än i dag.</string>
+    <string name="al_tmr_much_colder">En märkbart kallare dag i morgon.</string>
+    <string name="al_tmr_colder">Lite kallare i morgon än i dag.</string>
+    <string name="al_tmr_similar">Liknande temperaturer som i dag.</string>
+    <!-- %1$s = low temperature -->
+    <string name="al_tmr_snow">Klä dig varmt, ner mot %1$s.</string>
+    <string name="al_tmr_umbrella_must">Paraply är ett måste.</string>
+    <string name="al_tmr_umbrella_maybe">Ett paraply kan komma väl till pass.</string>
+    <string name="al_tmr_gusty">Håll i hatten, det blir byigt.</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_tmr_highs">Upp mot %1$s, ner till %2$s under natten.</string>
+
+    <!-- Wet-bulb cooling levels (how well the body can cool itself) and guidance -->
+    <string name="al_cool_critical">Kritisk</string>
+    <string name="al_cool_critical_text">Farliga förhållanden. Undvik att vara ute länge och sök dig till luftkonditionerade lokaler.</string>
+    <string name="al_cool_very_difficult">Mycket svår</string>
+    <string name="al_cool_very_difficult_text">Stor påfrestning på kroppen. Undvik ansträngande aktivitet och vila i skuggan.</string>
+    <string name="al_cool_difficult">Svår</string>
+    <string name="al_cool_difficult_text">Begränsa ansträngande aktivitet utomhus. Vila på svala, skuggiga platser och drick mycket vatten.</string>
+    <string name="al_cool_reduced">Nedsatt</string>
+    <string name="al_cool_reduced_text">Ta regelbundna pauser i skuggan och drick ordentligt under de varmaste timmarna.</string>
+    <string name="al_cool_good">God</string>
+    <string name="al_cool_good_text">Behagligt för aktiviteter utomhus. Drick som vanligt.</string>
+    <string name="al_cool_normal">Normal</string>
+    <string name="al_cool_normal_text">Inga försiktighetsåtgärder behövs. Njut av aktiviteter utomhus.</string>
+
+    <!-- European Air Quality Index levels -->
+    <string name="al_eaqi_good">Bra</string>
+    <string name="al_eaqi_fair">Godtagbar</string>
+    <string name="al_eaqi_moderate">Måttlig</string>
+    <string name="al_eaqi_poor">Dålig</string>
+    <string name="al_eaqi_very_poor">Mycket dålig</string>
+    <string name="al_eaqi_extremely_poor">Extremt dålig</string>
+
+    <!-- ============================================================ What to wear: clothing items -->
+    <string name="al_wear_winter_coat">Vinterjacka</string>
+    <string name="al_wear_hat_gloves">Mössa &amp; handskar</string>
+    <string name="al_wear_thermal_layers">Underställ</string>
+    <string name="al_wear_warm_sweater">Varm tröja</string>
+    <string name="al_wear_light_jacket">Tunn jacka</string>
+    <string name="al_wear_long_sleeve">Långärmat</string>
+    <string name="al_wear_light_top">Tunn överdel</string>
+    <string name="al_wear_layers">Lager på lager</string>
+    <string name="al_wear_breathable_shoes">Luftiga skor</string>
+    <string name="al_wear_snow_boots">Vinterkängor</string>
+    <string name="al_wear_raincoat">Regnrock</string>
+    <string name="al_wear_waterproof_shoes">Vattentäta skor</string>
+    <string name="al_wear_rain_jacket">Regnjacka</string>
+    <string name="al_wear_water_resistant_shoes">Vattenavvisande skor</string>
+    <string name="al_wear_umbrella">Paraply</string>
+    <string name="al_wear_waterproof_hood">Vattentät huva</string>
+    <string name="al_wear_windbreaker">Vindjacka</string>
+    <string name="al_wear_sun">Solglasögon &amp; solskydd</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_wear_summary">Högst %1$s, lägst %2$s.</string>
+    <!-- Day choice on the "What to wear" card -->
+    <string name="al_day_today">I dag</string>
+    <string name="al_day_tomorrow">I morgon</string>
+
+    <!-- ============================================================ Alerts screen -->
+    <string name="al_screen_title">Aviseringar</string>
+    <string name="al_screen_subtitle">Aviseringar om varningar, regn och dina dagliga planer</string>
+    <!-- Alert on/off state -->
+    <string name="al_on">På</string>
+    <string name="al_off">Av</string>
+    <!-- Alert row status. %1$s = start time, %2$s = end time -->
+    <string name="al_status_all_day">Hela dagen, %1$s–%2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_status_daily_at">Dagligen kl. %1$s</string>
+    <string name="al_status_always_on">Alltid på</string>
+    <plurals name="al_status_checks_every">
+        <item quantity="one">Kollar var %1$d:e min</item>
+        <item quantity="other">Kollar var %1$d:e min</item>
+    </plurals>
+    <string name="al_banner_notif_title">Aviseringar är avstängda</string>
+    <string name="al_banner_notif_body">Tillåt aviseringar så att varningar och aviseringar når dig i tid.</string>
+    <string name="al_banner_notif_action">Tillåt aviseringar</string>
+    <string name="al_banner_exact_title">För exakt tidpunkt</string>
+    <string name="al_banner_exact_body">Ge behörigheten \"Alarm och påminnelser\" så att dagliga aviseringar kommer exakt på den tid du har valt (annars inom ca 10 minuter).</string>
+    <string name="al_banner_exact_action">Ge behörighet i Inställningar</string>
+    <string name="al_not_now">Inte nu</string>
+    <string name="al_active_warnings">Aktiva varningar</string>
+    <!-- %1$s = place name -->
+    <string name="al_active_warnings_place">Aktiva varningar · %1$s</string>
+    <string name="al_no_warnings">Inga varningar gäller</string>
+    <!-- %1$s = weather service name, e.g. "MeteoAlarm" -->
+    <string name="al_checked_with">Kontrollerat hos %1$s</string>
+    <string name="al_coverage">Officiella varningar täcker USA, Kanada och 37 europeiska länder</string>
+    <string name="al_recent">Senaste aviseringar</string>
+    <!-- Button: clear notification history -->
+    <string name="al_clear">Rensa</string>
+    <string name="al_quiet_hours">Tysta timmar</string>
+    <string name="al_quiet_hours_desc">Aviseringar kommer ljudlöst under natten. Orange och röda varningar hörs ändå.</string>
+    <!-- Time chips for the start/end of quiet hours -->
+    <string name="al_quiet_from">Från</string>
+    <string name="al_quiet_until">Till</string>
+    <!-- Time picker dialog buttons -->
+    <string name="al_ok">OK</string>
+    <string name="al_cancel">Avbryt</string>
+
+    <!-- ============================================================ Alert detail screen -->
+    <string name="al_how_it_works">Så fungerar det</string>
+    <string name="al_active_hours">Aktiva timmar</string>
+    <string name="al_notification_time">Aviseringstid</string>
+    <!-- Choice: how often the rain alert checks -->
+    <string name="al_check">Kontroll</string>
+    <string name="al_all_day">Hela dagen</string>
+    <string name="al_once_daily">En gång om dagen</string>
+    <!-- Time chips -->
+    <string name="al_start">Start</string>
+    <string name="al_end">Slut</string>
+    <string name="al_reminder_time">Påminnelsetid</string>
+    <string name="al_alert_time">Aviseringstid</string>
+    <string name="al_location">Plats</string>
+    <string name="al_home_location">Hemplats</string>
+    <string name="al_work_location">Jobbplats</string>
+    <string name="al_checking_forecast">Kollar prognosen…</string>
+    <string name="al_send_test">Skicka en testavisering</string>
+
+    <!-- Location picker -->
+    <string name="al_loc_not_set">Inte angiven</string>
+    <string name="al_loc_not_set_sub">Använd hemplatsen hela dagen</string>
+    <string name="al_loc_auto">Följ appen</string>
+    <string name="al_loc_auto_sub">Den plats du tittar på</string>
+    <string name="al_loc_current">Nuvarande plats</string>
+    <string name="al_loc_current_sub">Enhetens plats</string>
+
+    <!-- Disclaimers at the bottom of the detail screen -->
+    <string name="al_disclaimer_warnings">Vädervarningar är endast vägledande. Följ alltid officiella råd från din nationella vädertjänst och lokala myndigheter.</string>
+    <string name="al_disclaimer_pollen">Pollendata är endast vägledande och ersätter inte professionell rådgivning.</string>
+    <string name="al_disclaimer_health">Detta är inte medicinsk rådgivning. Kontakta vården vid hälsofrågor.</string>
+    <string name="al_disclaimer_precip">Nederbördsprognoser är uppskattningar och kan skilja sig från det faktiska vädret.</string>
+
+    <!-- Warning level legend -->
+    <string name="al_legend_yellow">Risk för svårt väder. Var uppmärksam och förberedd.</string>
+    <string name="al_legend_amber">Svårt väder är troligt. Vidta åtgärder för att hålla dig säker.</string>
+    <string name="al_legend_red">Extremt väder. Fara för liv — agera omedelbart.</string>
+
+    <!-- Options: warnings / friends -->
+    <string name="al_opt_alert_levels">Varningsnivåer</string>
+    <string name="al_opt_notify_from">Avisera mig från</string>
+    <string name="al_opt_saved_locations">Sparade platser</string>
+    <string name="al_opt_saved_locations_sub">Avisera även om varningar på din nuvarande plats och alla sparade platser</string>
+    <string name="al_opt_manage_friends">Hantera familj &amp; vänner</string>
+    <!-- Options: nowcast -->
+    <string name="al_opt_sensitivity">Känslighet</string>
+    <string name="al_opt_intensity">Intensitet</string>
+    <!-- Rain intensity choice -->
+    <string name="al_opt_intensity_any">Alla</string>
+    <string name="al_opt_intensity_moderate">Måttligt+</string>
+    <string name="al_opt_intensity_heavy">Kraftigt</string>
+    <string name="al_opt_heads_up">Förvarning</string>
+    <plurals name="al_opt_min_before">
+        <item quantity="one">%1$d min innan</item>
+        <item quantity="other">%1$d min innan</item>
+    </plurals>
+    <string name="al_opt_include_snow">Inkludera snö</string>
+    <!-- Options: rain -->
+    <string name="al_opt_rain">Regn</string>
+    <string name="al_opt_lookahead_window">Tidsfönster framåt</string>
+    <!-- Number of hours, short form, e.g. "4 h" -->
+    <string name="al_opt_hours_short">%1$d h</string>
+    <string name="al_opt_chance_of_rain">Risk för regn</string>
+    <!-- %1$d = percent -->
+    <string name="al_opt_percent_or_more">%1$d %% eller mer</string>
+    <!-- Options: storm / frost / UV / heat / air -->
+    <string name="al_opt_thresholds">Gränsvärden</string>
+    <string name="al_opt_threshold">Gränsvärde</string>
+    <string name="al_opt_gusts">Byar</string>
+    <string name="al_opt_look_ahead">Titta framåt</string>
+    <string name="al_opt_frost_low">Nattens lägsta på eller under</string>
+    <string name="al_opt_uv_above">UV-index över</string>
+    <string name="al_opt_uv_caption">Justera reglaget för att ange den lägsta UV-nivå som utlöser en avisering.</string>
+    <string name="al_opt_warn_from">Varna mig från</string>
+    <string name="al_opt_heat_caption">Vid runt 31° våttemperatur kan kroppen inte längre kyla sig själv, inte ens i vila i skuggan.</string>
+    <string name="al_opt_alert_from">Avisera från</string>
+    <!-- Options: pollen -->
+    <string name="al_opt_my_allergies">Mina allergier</string>
+    <string name="al_opt_allergy_trees">Träd (al, björk, olivträd)</string>
+    <string name="al_opt_allergy_grass">Gräs</string>
+    <string name="al_opt_allergy_weeds">Ogräs (gråbo, ambrosia)</string>
+    <!-- Pollen sensitivity choice -->
+    <string name="al_opt_sens_low">Låg</string>
+    <string name="al_opt_sens_moderate">Måttlig</string>
+    <string name="al_opt_sens_high">Hög</string>
+    <!-- Options: tablet -->
+    <string name="al_opt_options">Alternativ</string>
+    <string name="al_opt_pollen_days">Bara dagar med höga pollenhalter</string>
+    <string name="al_opt_pollen_days_sub">Använder allergierna och känsligheten från din pollenavisering</string>
+    <!-- Options: pressure. %1$s = threshold number (hPa per 3 hours) -->
+    <string name="al_opt_drop_threshold">Gräns för tryckfall</string>
+    <string name="al_opt_drop_low">Låg (%1$s hPa/3 h)</string>
+    <string name="al_opt_drop_medium">Medel (%1$s hPa/3 h)</string>
+    <string name="al_opt_drop_high">Hög (%1$s hPa/3 h)</string>
+    <string name="al_opt_drop_sub">Känsligare aviseringar för mindre tryckfall</string>
+    <!-- Options: what to wear -->
+    <string name="al_opt_you">Du</string>
+    <string name="al_opt_commute">Daglig pendling</string>
+    <string name="al_opt_commute_walk">Gång &amp; cykel</string>
+    <string name="al_opt_commute_transit">Kollektivt &amp; bil</string>
+    <string name="al_opt_commute_mixed">Blandat</string>
+    <string name="al_opt_commute_walk_sub">Aktiv pendling, mycket utsatt för vind, stänk och kyla</string>
+    <string name="al_opt_commute_transit_sub">Tunnelbana, buss eller bil, mest skyddad från vädret</string>
+    <string name="al_opt_commute_mixed_sub">Promenad till kollektivtrafik, blandat resande eller allmänna råd</string>
+    <string name="al_opt_temp_sensitivity">Temperaturkänslighet</string>
+    <string name="al_opt_feel_cold">Fryser lätt</string>
+    <string name="al_opt_feel_normal">Normal</string>
+    <string name="al_opt_feel_warm">Blir lätt varm</string>
+    <string name="al_opt_temp_sensitivity_sub">Anpassar tipsen efter hur lätt du fryser eller blir varm</string>
+
+    <!-- "How it works" explanations. Times like %1$s are clock times. -->
+    <string name="al_how_warnings">Ungefär var 30:e minut kontrollerar appen den nationella vädertjänsten för din plats. Du får en avisering per varning, och en till om den skärps. Orange och röda varningar hörs även under tysta timmar.</string>
+    <string name="al_how_warnings_saved">Ungefär var 30:e minut kontrollerar appen den nationella vädertjänsten för din plats och dina sparade platser. Du får en avisering per varning, och en till om den skärps. Orange och röda varningar hörs även under tysta timmar.</string>
+    <!-- What the nowcast watches for; used as %2$s in al_how_nowcast -->
+    <string name="al_how_nowcast_rain">regn</string>
+    <string name="al_how_nowcast_rain_snow">regn eller snö</string>
+    <string name="al_how_nowcast_moderate_rain">måttligt regn</string>
+    <string name="al_how_nowcast_moderate_rain_snow">måttligt regn eller snö</string>
+    <string name="al_how_nowcast_heavy_rain">kraftigt regn</string>
+    <string name="al_how_nowcast_heavy_rain_snow">kraftigt regn eller snö</string>
+    <!-- %1$d = minutes, %2$s = what is watched (e.g. "heavy rain or snow") -->
+    <plurals name="al_how_nowcast">
+        <item quantity="one">Var 15:e minut kontrollerar appen korttidsprognosen för nederbörd per 15 minuter. När %2$s väntas inom %1$d minut får du en live-nedräkning som uppdateras tills det börjar och sedan berättar när det bör sluta. På Android 16 visas den som en Live Update-chip i statusfältet.</item>
+        <item quantity="other">Var 15:e minut kontrollerar appen korttidsprognosen för nederbörd per 15 minuter. När %2$s väntas inom %1$d minuter får du en live-nedräkning som uppdateras tills det börjar och sedan berättar när det bör sluta. På Android 16 visas den som en Live Update-chip i statusfältet.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = start time, %3$s = end time, %4$d = percent -->
+    <plurals name="al_how_rain_all_day">
+        <item quantity="one">Ungefär var 15:e minut mellan %2$s och %3$s tittar appen %1$d timme framåt. När risken för regn når %4$d %% får du en förvarning, högst en gång var 3:e timme.</item>
+        <item quantity="other">Ungefär var 15:e minut mellan %2$s och %3$s tittar appen %1$d timmar framåt. När risken för regn når %4$d %% får du en förvarning, högst en gång var 3:e timme.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = time, %3$d = percent -->
+    <plurals name="al_how_rain_once">
+        <item quantity="one">Kl. %2$s kontrollerar appen den närmaste timmen. Om risken för regn når %3$d %% får du en avisering med väntad starttid.</item>
+        <item quantity="other">Kl. %2$s kontrollerar appen de närmaste %1$d timmarna. Om risken för regn når %3$d %% får du en avisering med väntad starttid.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = wind speed -->
+    <plurals name="al_how_storm">
+        <item quantity="one">Var 30:e minut tittar appen %1$d timme framåt efter byar på %2$s eller mer, eller åska. Högst en avisering var 8:e timme.</item>
+        <item quantity="other">Var 30:e minut tittar appen %1$d timmar framåt efter byar på %2$s eller mer, eller åska. Högst en avisering var 8:e timme.</item>
+    </plurals>
+    <string name="al_how_today">Kl. %1$s får du en kort sammanfattning: väder, högsta och lägsta temperatur, när regn är troligt, påtaglig vind eller UV, och hur dagen står sig mot i går.</string>
+    <string name="al_how_tomorrow">Kl. %1$s tittar appen på morgondagens prognos och skickar en kort, lättläst sammanfattning av vad du kan vänta dig och hur den står sig mot i dag.</string>
+    <string name="al_how_wardrobe">Kl. %1$s (eller kvällen innan om tiden är efter 15:00) tittar appen på de timmar du är ute, tar hänsyn till hur lätt du fryser och din pendling, och föreslår vad du ska ha på dig och ta med.</string>
+    <string name="al_how_wardrobe_work">Prognosen för din jobbplats används för 09:00–17:00.</string>
+    <!-- %1$s = time, %2$s = temperature -->
+    <string name="al_how_frost">Kl. %1$s kontrollerar appen nattens lägsta temperatur fram till kl. 10:00 i morgon. Om den når %2$s eller lägre får du en frostvarning.</string>
+    <!-- %1$s = time, %2$d = UV index -->
+    <string name="al_how_uv">Kl. %1$s kontrollerar appen dagens UV-prognos. Om den kommer att överstiga %2$d får du veta när UV är som högst och när du bör skydda huden.</string>
+    <!-- %1$d = hours, %2$s = temperature, %3$s = cooling level in lower case -->
+    <plurals name="al_how_heat">
+        <item quantity="one">Var 30:e minut kontrollerar appen våttemperaturen nu och för den närmaste timmen. När den når %2$s (%3$s) varnas du direkt, och igen samma dag bara om det blir värre. Dessa aviseringar hörs även under tysta timmar.</item>
+        <item quantity="other">Var 30:e minut kontrollerar appen våttemperaturen nu och för de närmaste %1$d timmarna. När den når %2$s (%3$s) varnas du direkt, och igen samma dag bara om det blir värre. Dessa aviseringar hörs även under tysta timmar.</item>
+    </plurals>
+    <!-- %1$s = time, %2$s = air quality level in lower case -->
+    <string name="al_how_air">Kl. %1$s kontrollerar appen det europeiska luftkvalitetsindexet för de kommande 18 timmarna. Om det når %2$s eller sämre får du en avisering.</string>
+    <!-- %1$s = time, %2$s = list of allergens -->
+    <string name="al_how_pollen">Kl. %1$s kontrollerar appen pollenprognosen för %2$s.</string>
+    <string name="al_how_pollen_fallback">dina allergener</string>
+    <string name="al_how_pollen_low">Med låg känslighet aviseras du från mycket höga halter.</string>
+    <string name="al_how_pollen_moderate">Med måttlig känslighet aviseras du från höga halter.</string>
+    <string name="al_how_pollen_high">Med hög känslighet aviseras du från måttliga halter.</string>
+    <!-- %1$s = time -->
+    <string name="al_how_tablet">En daglig påminnelse kl. %1$s.</string>
+    <string name="al_how_tablet_pollen">En daglig påminnelse kl. %1$s, bara de dagar då gränsen för din pollenavisering nås.</string>
+    <!-- %1$d = pressure drop in hPa -->
+    <string name="al_how_pressure">Var 30:e minut tittar appen 12 timmar framåt efter ett tryckfall på %1$d hPa eller mer inom 3 timmar. Högst en avisering var 18:e timme.</string>
+    <!-- %1$s = warning colour level in lower case (e.g. "amber") -->
+    <string name="al_how_friends">Ungefär var 40:e minut kontrollerar appen officiella varningar på varje plats i Familj &amp; vänner och meddelar dig om %1$s varningar eller allvarligare.</string>
+    <string name="al_how_ongoing">En tyst avisering håller aktuell temperatur i statusfältet, med dagens högsta och lägsta, när det regnar och de kommande timmarna. Den uppdateras i bakgrunden var 15–30:e minut.</string>
+
+    <!-- ============================================================ Home cards & warnings screen -->
+    <plurals name="al_more_warnings">
+        <item quantity="one">+%1$d varning till</item>
+        <item quantity="other">+%1$d varningar till</item>
+    </plurals>
+    <string name="al_warnings_title">Vädervarningar</string>
+    <!-- Icon button description -->
+    <string name="al_warning_notifications">Aviseringar om varningar</string>
+    <string name="al_no_warnings_sentence">Inga varningar gäller.</string>
+    <!-- %1$s = place name -->
+    <string name="al_no_warnings_for">Inga varningar gäller för %1$s.</string>
+    <string name="al_warnings_sources">Varningarna kommer från den nationella vädertjänsten för varje plats: NWS (USA), Environment and Climate Change Canada, Deutscher Wetterdienst (via Bright Sky) och MeteoAlarm/EUMETNET för 36 andra europeiska länder. De är endast vägledande. Följ alltid officiella råd från din nationella vädertjänst och lokala myndigheter.</string>
+    <string name="al_wardrobe_card_title">Vad ska jag ha på mig?</string>
+    <!-- Icon button description -->
+    <string name="al_wardrobe_settings">Klädinställningar</string>
+    <string name="al_wardrobe_no_data">Inte tillräckligt med prognosdata för de timmar du är ute.</string>
+</resources>

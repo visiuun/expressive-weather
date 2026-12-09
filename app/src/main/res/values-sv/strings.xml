@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Expressive Weather</string>
+
+    <string name="widget_now_label">Nu</string>
+    <string name="widget_now_desc">Aktuellt väder. Gör den mindre till en pill eller större för att visa timprognos.</string>
+    <string name="widget_hourly_label">Timvis</string>
+    <string name="widget_hourly_desc">De kommande 48 timmarna, bläddra mellan sidorna med pilarna.</string>
+    <string name="widget_daily_label">16-dagarsprognos</string>
+    <string name="widget_daily_desc">Rullningsbar dygnsprognos med staplar för temperaturspannet.</string>
+    <string name="widget_forecast_label">Prognosnav</string>
+    <string name="widget_forecast_desc">Interaktiv: växla mellan flikarna timvis, dagvis och detaljer.</string>
+    <string name="widget_clock_label">Klocka &amp; väder</string>
+    <string name="widget_clock_desc">Stor klocka och datum med aktuellt väder. Tryck på tiden för alarm.</string>
+    <string name="widget_details_label">Detaljer</string>
+    <string name="widget_details_desc">Känns som, vind, luftfuktighet, UV, luftkvalitet med mera. Tryck på en ruta för detaljer.</string>
+    <string name="widget_rain_label">Regn</string>
+    <string name="widget_rain_desc">Korttidsprognos för regn och nederbördsrisk de närmaste timmarna.</string>
+    <string name="widget_sunmoon_label">Sol &amp; måne</string>
+    <string name="widget_sunmoon_desc">Solens position, soluppgång, solnedgång och månfas.</string>
+    <string name="widget_air_label">Luftkvalitet</string>
+    <string name="widget_air_desc">Amerikanskt AQI med nivå, partiklar och pollen.</string>
+
+    <string name="shortcut_map">Karta</string>
+    <string name="shortcut_map_long">Väderkarta &amp; radar</string>
+    <string name="shortcut_alerts">Aviseringar</string>
+    <string name="shortcut_alerts_long">Aviseringar &amp; varningar</string>
+    <string name="shortcut_friends">Vänner</string>
+    <string name="shortcut_friends_long">Familj &amp; vänner</string>
+
+    <string name="radar_title">Regnradar</string>
+    <string name="radar_open_map">Karta</string>
+    <string name="radar_forecast">Prognos</string>
+    <string name="radar_unavailable">Radarn är inte tillgänglig just nu</string>
+    <string name="radar_credit">Radar © RainViewer · Karta © OpenStreetMap-bidragsgivare, © CARTO</string>
+    <string name="graph_wind_legend">Vind (%1$s)</string>
+    <string name="graph_gust_legend">Byar</string>
+</resources>

@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared settings words -->
+    <string name="s_back">뒤로</string>
+    <string name="s_apply">적용</string>
+    <string name="s_cancel">취소</string>
+    <!-- Accessibility label for the tick on the selected item -->
+    <string name="s_selected">선택됨</string>
+    <string name="s_move_up">위로 이동</string>
+    <string name="s_move_down">아래로 이동</string>
+    <!-- Accessibility label for the "open in browser" icon next to a data source -->
+    <string name="s_open_website">웹사이트 열기</string>
+
+    <!-- Settings main screen -->
+    <string name="s_settings_title">설정</string>
+    <string name="s_group_look">디자인</string>
+    <string name="s_appearance">모양</string>
+    <string name="s_appearance_sub">색상, 테마, 글꼴, 날씨 효과</string>
+    <!-- Settings page title: arrangement of the forecast screen -->
+    <string name="s_layout">레이아웃</string>
+    <string name="s_app_icon">앱 아이콘</string>
+    <string name="s_app_icon_sub">고정 또는 날씨에 따라 변경</string>
+    <string name="s_widgets">위젯</string>
+    <string name="s_widgets_sub">홈 화면에 위젯 추가</string>
+    <!-- Row that opens the system per-app language page -->
+    <string name="s_language">언어</string>
+    <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
+    <string name="s_language_sub">%1$s · 휴대전화 언어를 따름</string>
+    <!-- Settings group header: weather-related settings -->
+    <string name="s_group_weather">날씨</string>
+    <string name="s_alerts">특보 및 알림</string>
+    <string name="s_alerts_sub">기상 특보, 비 소식, 일일 브리핑 등</string>
+    <string name="s_friends">가족 및 친구</string>
+    <string name="s_friends_sub">소중한 사람들이 있는 곳의 날씨</string>
+    <string name="s_units">단위</string>
+    <string name="s_units_sub">미터법, 야드파운드법, 시계</string>
+    <string name="s_data">데이터 및 정확도</string>
+    <string name="s_data_sub">예보 모델, 현지 보정, 데이터 출처</string>
+    <string name="s_activity">내 활동</string>
+    <string name="s_activity_sub">연속 기록, 최고 기록, 경험한 날씨</string>
+    <string name="s_group_updates">업데이트</string>
+    <string name="s_auto_update">자동으로 업데이트 확인</string>
+    <string name="s_auto_update_sub">앱을 시작할 때 GitHub에서 새 버전을 확인합니다</string>
+    <!-- %1$d = download progress in percent -->
+    <string name="s_update_downloading">다운로드 중… %1$d%%</string>
+    <string name="s_update_checking">확인 중…</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_installed">설치된 버전 %1$s</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_install">버전 %1$s 설치</string>
+    <string name="s_update_check">업데이트 확인</string>
+    <string name="s_group_about">정보</string>
+    <string name="s_about_open_data">공개 데이터, 추적 없음</string>
+    <string name="s_about_open_data_body">계정, 광고, 분석 도구, Google Play 서비스를 사용하지 않습니다. 예보는 각국 기상청 데이터를 바탕으로 Open-Meteo.com(CC BY 4.0)에서, 기상 특보는 NWS, ECCC, DWD, MeteoAlarm에서, 레이더는 RainViewer에서 제공합니다. 지도 © OpenStreetMap 기여자 © CARTO. 모든 출처는 데이터 및 정확도에서 확인하세요.</string>
+    <!-- %1$s = app version number -->
+    <string name="s_about_version">버전 %1$s · Material 3 Expressive</string>
+    <string name="s_source_code">소스 코드</string>
+    <string name="s_report_bug">버그 신고</string>
+    <string name="s_report_bug_sub">GitHub에서 새 이슈를 엽니다</string>
+
+    <!-- Settings > Widgets: list of home screen widgets with a short description each -->
+    <string name="s_widgets_tap_to_add">탭하여 홈 화면에 추가</string>
+    <string name="s_widgets_add_from_picker">홈 화면의 위젯 선택 도구에서 추가하세요</string>
+    <string name="s_widgets_location">위치</string>
+    <string name="s_widgets_follow_location">내 위치 따라가기</string>
+    <string name="s_widgets_follow_location_desc">내 위치로 설정된 위젯은 앱이 닫혀 있어도 업데이트됩니다. 위치 액세스를 ‘항상 허용’으로 설정해야 해요.</string>
+    <string name="s_widgets_hint">위젯을 길게 누른 다음 핸들을 드래그해 크기를 조절하세요. 위젯의 장소 이름을 탭하면 저장된 다음 장소로 전환됩니다.</string>
+    <!-- Widget name: current conditions -->
+    <string name="s_widget_now">현재</string>
+    <string name="s_widget_now_desc">슬림한 알약형부터 대시보드까지, 현재 날씨</string>
+    <string name="s_widget_hourly">시간별</string>
+    <string name="s_widget_hourly_desc">향후 48시간, 페이지별 보기</string>
+    <string name="s_widget_daily">16일 예보</string>
+    <string name="s_widget_daily_desc">기온 범위 막대가 있는 스크롤형 일별 목록</string>
+    <string name="s_widget_hub">예보 허브</string>
+    <string name="s_widget_hub_desc">시간별, 일별, 세부정보 탭</string>
+    <string name="s_widget_clock">시계 및 날씨</string>
+    <string name="s_widget_clock_desc">날씨 옆에 큰 시계와 날짜</string>
+    <string name="s_widget_details">세부정보</string>
+    <string name="s_widget_details_desc">체감 온도, 바람, 습도, 자외선, 대기질 등</string>
+    <string name="s_widget_rain">비</string>
+    <string name="s_widget_rain_desc">초단기 예보와 강수 확률 차트</string>
+    <string name="s_widget_sunmoon">해와 달</string>
+    <string name="s_widget_sunmoon_desc">태양 위치와 달의 위상</string>
+    <string name="s_widget_air">대기질</string>
+    <string name="s_widget_air_desc">큰 AQI, 등급, 미세먼지, 꽃가루</string>
+    <string name="s_widget_shape">날씨 도형</string>
+    <string name="s_widget_shape_desc">원하는 개성 있는 도형에 기온 표시</string>
+    <string name="s_widget_stack">예보 스택</string>
+    <string name="s_widget_stack_desc">현재, 시간별, 일별을 겹쳐진 창으로</string>
+    <string name="s_widget_tile">데이터 타일</string>
+    <string name="s_widget_tile_desc">지표 하나를 크게: 바람, 자외선, 대기질, 태양, 달 등</string>
+
+    <!-- Settings > Layout -->
+    <!-- Hourly forecast style option: a temperature graph -->
+    <string name="s_layout_hourly_graph">그래프</string>
+    <string name="s_layout_hourly_compact">간단히</string>
+    <string name="s_layout_hourly_cards">카드</string>
+    <!-- Number of days shown in the daily forecast -->
+    <plurals name="s_layout_days">
+        <item quantity="other">%1$d일</item>
+    </plurals>
+    <!-- "Wet bulb" temperature: a heat-stress measure combining heat and humidity -->
+    <string name="s_wetbulb_group">습구 온도</string>
+    <string name="s_wetbulb_show">습구 온도 표시</string>
+    <string name="s_wetbulb_show_sub">\"체감 온도\" 옆에 표시: 현재 더위와 습도에서 땀으로 몸이 얼마나 잘 식는지 보여 줍니다</string>
+    <string name="s_wetbulb_warn">위험해지면 알림</string>
+    <string name="s_wetbulb_warn_sub">습구 온도가 위험 수준에 도달할 것으로 예보되면 바로 알림을 보냅니다</string>
+    <string name="s_layout_group_screen">날씨 화면</string>
+    <string name="s_layout_reset_order">순서 초기화</string>
+
+    <!-- Settings > Units -->
+    <string name="s_units_temperature">기온</string>
+    <string name="s_units_wind">풍속</string>
+    <string name="s_units_precip">강수량</string>
+    <string name="s_units_pressure">기압</string>
+    <string name="s_units_distance">거리</string>
+    <string name="s_units_24h">24시간제</string>
+    <string name="s_units_presets">빠른 설정</string>
+    <string name="s_units_preset_metric">미터법</string>
+    <string name="s_units_preset_imperial">야드파운드법</string>
+    <!-- Unit preset as used in the United Kingdom (°C, mph, miles) -->
+    <string name="s_units_preset_uk">영국식</string>
+
+    <!-- Settings > Appearance -->
+    <string name="s_ap_group_theme">테마</string>
+    <string name="s_ap_theme">테마</string>
+    <!-- Theme mode: follow the system light/dark setting -->
+    <string name="s_ap_theme_system">시스템</string>
+    <!-- Theme mode: light (not dark) colours -->
+    <string name="s_ap_theme_light">밝게</string>
+    <!-- Theme mode: dark colours -->
+    <string name="s_ap_theme_dark">어둡게</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_dark_only">%1$s 테마는 어두운 모드 전용입니다</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_light_only">%1$s 테마는 밝은 모드 전용입니다</string>
+    <string name="s_ap_oled">OLED 블랙</string>
+    <string name="s_ap_oled_sub">어두운 테마에서 완전한 검은색 배경을 사용해 OLED 화면의 배터리를 절약합니다</string>
+    <string name="s_ap_group_colour">색상</string>
+    <string name="s_ap_colour_source">색상 소스</string>
+    <!-- Colour source option: colours follow the current weather -->
+    <string name="s_ap_source_weather">날씨</string>
+    <!-- Colour source option: Material You colours from the wallpaper -->
+    <string name="s_ap_source_wallpaper">배경화면</string>
+    <!-- Colour source option: a colour the user picks -->
+    <string name="s_ap_source_custom">맞춤</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_source_overridden">비밀 테마 %1$s 적용 중</string>
+    <string name="s_ap_source_weather_sub">하늘에 따라 바뀌어요: 황금빛 태양, 회색 구름, 짙은 파란색 밤</string>
+    <string name="s_ap_source_wallpaper_sub">Material You: 배경화면에서 가져온 색상</string>
+    <string name="s_ap_source_custom_sub">아래에서 직접 고른 색상</string>
+    <string name="s_ap_custom_colour_action">맞춤 색상…</string>
+    <string name="s_ap_palette">팔레트 스타일</string>
+    <string name="s_ap_palette_balanced">균형</string>
+    <string name="s_ap_palette_vibrant">선명</string>
+    <string name="s_ap_palette_expressive">표현력</string>
+    <string name="s_ap_palette_sub">날씨 테마와 맞춤 테마의 색감 정도</string>
+    <string name="s_ap_group_secret">비밀 테마</string>
+    <!-- %1$d = themes found, %2$d = total number of secret themes -->
+    <string name="s_ap_secret_found">%2$d개 중 %1$d개 발견</string>
+    <string name="s_ap_secret_hint">더 많은 테마가 숨어 있어요. 도시 검색창에 흥미로운 단어를 입력해 보세요.</string>
+    <!-- The normal (non-secret) theme -->
+    <string name="s_ap_secret_default">기본</string>
+    <string name="s_ap_group_text">텍스트</string>
+    <string name="s_ap_font_style">글꼴 스타일</string>
+    <!-- Font style option: the standard font -->
+    <string name="s_ap_font_default">기본</string>
+    <!-- Font style option: wide and heavy letters -->
+    <string name="s_ap_font_chunky">굵게</string>
+    <!-- Font style option: narrow, tall letters -->
+    <string name="s_ap_font_tall">길쭉하게</string>
+    <string name="s_ap_font_replaced">읽기 글꼴로 대체됨</string>
+    <!-- Letter corner style -->
+    <string name="s_ap_edges">모서리</string>
+    <string name="s_ap_edges_sharp">각지게</string>
+    <string name="s_ap_edges_rounded">둥글게</string>
+    <string name="s_ap_reading_font">읽기 글꼴</string>
+    <!-- Reading font option: no special reading font -->
+    <string name="s_ap_reading_none">없음</string>
+    <!-- Reading font option: short for the OpenDyslexic font -->
+    <string name="s_ap_reading_dyslexic">난독증용</string>
+    <string name="s_ap_reading_sub">Lexend와 OpenDyslexic은 더 쉽게 읽을 수 있도록 디자인된 글꼴입니다</string>
+    <string name="s_ap_hero">상단 배경</string>
+    <string name="s_ap_hero_sub">현재 날씨 뒤에 색상 카드 표시</string>
+    <string name="s_ap_card_style">카드 스타일</string>
+    <string name="s_ap_card_filled">채우기</string>
+    <string name="s_ap_card_outlined">윤곽선</string>
+    <!-- Card style option: no card background -->
+    <string name="s_ap_card_none">없음</string>
+    <string name="s_ap_icons">날씨 아이콘</string>
+    <string name="s_ap_icons_mono">흑백</string>
+    <!-- Weather icon option: coloured icons -->
+    <string name="s_ap_icons_colour">컬러</string>
+    <string name="s_ap_group_effects">날씨 효과</string>
+    <string name="s_ap_animations">애니메이션</string>
+    <string name="s_ap_animations_sub">예보 뒤로 비, 눈, 안개, 별, 번개가 실시간으로 움직여요</string>
+    <string name="s_ap_battery_saver">절전 모드에서 일시중지</string>
+    <string name="s_ap_battery_saver_sub">절전 모드가 켜져 있으면 정지된 하늘을 표시합니다</string>
+    <string name="s_ap_haptics">햅틱 반응</string>
+    <string name="s_ap_haptics_sub">천둥이 울리고 빗방울이 떨어지는 느낌을 진동으로 전해요</string>
+    <!-- Live preview chip, %1$s = sample temperature like "21°" -->
+    <string name="s_ap_preview_feels">체감 %1$s</string>
+    <string name="s_ap_weather_map">테마 날씨 지도</string>
+    <string name="s_ap_weather_map_sub">하늘을 탭하면 위에서 미리 볼 수 있어요</string>
+    <string name="s_ap_presets">기본 색상</string>
+    <!-- Font sample: example weather condition -->
+    <string name="s_ap_sample_condition">구름 조금</string>
+    <!-- Font sample: %1$s = sample temperature like "21°" -->
+    <string name="s_ap_sample_detail">체감 %1$s · 남실바람</string>
+    <!-- Custom colour dialog -->
+    <string name="s_ap_custom_colour">맞춤 색상</string>
+    <!-- Preview chip: sunny weather -->
+    <string name="s_ap_sample_sunny">맑음</string>
+    <string name="s_ap_sample_wind">바람</string>
+    <string name="s_ap_hue">색조</string>
+    <string name="s_ap_saturation">채도</string>
+    <string name="s_ap_brightness">밝기</string>
+    <!-- Hexadecimal colour code field -->
+    <string name="s_ap_hex">16진수</string>
+
+    <!-- Sky looks used for theme previews (Appearance > Theme weather map) -->
+    <string name="s_sky_clear_day">맑음</string>
+    <string name="s_sky_clear_night">맑은 밤</string>
+    <string name="s_sky_partly_day">구름 조금</string>
+    <string name="s_sky_partly_night">구름 낀 밤</string>
+    <string name="s_sky_cloudy_day">흐림</string>
+    <string name="s_sky_cloudy_night">흐린 밤</string>
+    <string name="s_sky_fog_day">안개</string>
+    <string name="s_sky_fog_night">밤안개</string>
+    <string name="s_sky_drizzle_day">이슬비</string>
+    <string name="s_sky_drizzle_night">밤 이슬비</string>
+    <string name="s_sky_rain_day">비</string>
+    <string name="s_sky_rain_night">밤비</string>
+    <string name="s_sky_freezing_day">어는비</string>
+    <string name="s_sky_freezing_night">밤 결빙</string>
+    <string name="s_sky_snow_day">눈</string>
+    <string name="s_sky_snow_night">밤눈</string>
+    <string name="s_sky_thunder_day">뇌우</string>
+    <string name="s_sky_thunder_night">밤 뇌우</string>
+
+    <!-- Secret themes: hidden colour themes. Names and descriptions only; the unlock words are not translated. -->
+    <string name="s_secret_terminal">터미널</string>
+    <string name="s_secret_terminal_blurb">완전한 검은색 위의 형광 녹색. 당신 안의 루트 사용자를 위해.</string>
+    <string name="s_secret_ember">잉걸불</string>
+    <string name="s_secret_ember_blurb">무광 검정과 뜨겁게 타오르는 붉은 숯 하나.</string>
+    <string name="s_secret_glacier">빙하</string>
+    <string name="s_secret_glacier_blurb">푸른 얼음, 하얀 빛, 아주 차가운 공기.</string>
+    <string name="s_secret_sakura">벚꽃</string>
+    <string name="s_secret_sakura_blurb">벚꽃 분홍과 싱그러운 봄 잎사귀.</string>
+    <string name="s_secret_neon_dusk">네온 황혼</string>
+    <string name="s_secret_neon_dusk_blurb">한밤의 도시 위로 펼쳐진 핫핑크와 일렉트릭 시안.</string>
+    <string name="s_secret_brass">황동</string>
+    <string name="s_secret_brass_blurb">윤기 나는 황동, 푸른 녹, 가스등 불빛.</string>
+    <string name="s_secret_moss">이끼</string>
+    <string name="s_secret_moss_blurb">숲 바닥의 초록빛과 늦은 오후의 황금빛.</string>
+    <string name="s_secret_paper">종이</string>
+    <string name="s_secret_paper_blurb">종이 위의 잉크. 색도, 방해 요소도 없이.</string>
+    <string name="s_secret_lagoon">석호</string>
+    <string name="s_secret_lagoon_blurb">청록빛 얕은 바다와 산호초.</string>
+
+    <!-- Settings > App icon -->
+    <!-- Icon mode that changes with the current weather -->
+    <string name="s_icon_dynamic">다이내믹</string>
+    <string name="s_icon_dynamic_sub">날씨에 따라 변경</string>
+    <!-- Group of weather-themed app icons -->
+    <string name="s_icon_group_weather">날씨</string>
+    <!-- Group of the classic app icons -->
+    <string name="s_icon_group_classic">클래식</string>
+    <string name="s_icon_hint">아이콘은 앱을 나갈 때 바뀌며, 일부 런처에서는 시간이 조금 걸릴 수 있어요.</string>
+    <string name="s_icon_hero_dynamic">다이내믹 · 지금 날씨에 맞춤</string>
+    <string name="s_icon_hero_fixed">고정 아이콘</string>
+    <!-- Accessibility label: badge marking the icon the dynamic mode shows right now -->
+    <string name="s_icon_now_cd">현재</string>
+
+    <!-- Settings > Data & accuracy -->
+    <string name="s_data_title">데이터</string>
+    <string name="s_data_intro">예보 데이터의 출처</string>
+    <string name="s_data_intro_body">Expressive Weather는 각국 기상청의 무료 공개 데이터를 사용합니다. 계정, API 키, 추적이 없으며, 보고 있는 위치 정보만 아래 서비스로 전송됩니다.</string>
+    <string name="s_data_group_model">예보 모델</string>
+    <string name="s_data_about_models">모델 정보</string>
+    <string name="s_data_about_models_body">자동 모드는 지역에 맞는 가장 정밀한 모델(예: 독일의 ICON-D2, 프랑스의 AROME, 미국의 HRRR, 네덜란드의 Harmonie)을 선택하고, 이후 날짜에는 ECMWF와 GFS를 혼합합니다. 모델을 직접 선택하면 비교해 보기 좋아요. 선택한 모델에 일부 데이터(자외선, 가시거리, 강수 확률, 이후 날짜)가 없으면 자동 예보로 채워집니다.</string>
+    <string name="s_data_group_accuracy">정확도</string>
+    <string name="s_data_local_correction">현지 보정</string>
+    <!-- %1$d = search radius in km -->
+    <string name="s_data_local_correction_sub">가장 가까운 공항 기상 관측소(METAR, %1$dkm 이내)의 관측값과 예보를 비교해 향후 6시간 예보를 실제 측정값에 가깝게 조정합니다. 개인정보 보호: 정확한 위치가 아닌 주변의 대략적인 영역(약 70km 범위, 반올림)만 NOAA의 aviationweather.gov로 전송됩니다.</string>
+    <string name="s_data_show_source">데이터 출처 표시</string>
+    <string name="s_data_show_source_sub">예보 하단에 사용된 모델과 관측소를 표시합니다.</string>
+    <string name="s_data_group_sources">데이터 출처</string>
+    <!-- Data sources list: what each provider is used for, and its licence -->
+    <string name="s_src_openmeteo_use">예보, 대기질(Copernicus CAMS), 해양, 장소 검색</string>
+    <string name="s_src_national">각국 기상청</string>
+    <string name="s_src_national_use">자동 모드에서 사용하는 모델: DWD, NOAA, ECMWF, Météo-France, Met Office, KNMI, DMI, MET Norway, MeteoSwiss, ECCC, JMA 등</string>
+    <string name="s_src_national_licence">공개 데이터, 대부분 CC BY 4.0</string>
+    <!-- %1$s = forecast model name -->
+    <string name="s_src_model_use">예보 모델: %1$s</string>
+    <string name="s_src_cams_use">대기질 및 꽃가루 모델(Open-Meteo 경유)</string>
+    <string name="s_src_cams_licence">Copernicus 라이선스</string>
+    <string name="s_src_marine_use">파도, 너울, 해수 온도, 해류, 조석</string>
+    <string name="s_src_awc_use">현지 보정을 위한 실시간 공항 관측(METAR)</string>
+    <string name="s_src_public_domain">퍼블릭 도메인</string>
+    <string name="s_src_nominatim_use">현재 위치의 이름</string>
+    <string name="s_src_nominatim_licence">ODbL, © OpenStreetMap 기여자</string>
+    <string name="s_src_rainviewer_use">강수 레이더 이미지</string>
+    <string name="s_src_rainviewer_licence">무료 API, 출처 표시</string>
+    <string name="s_src_carto_use">레이더 아래 지도 타일</string>
+    <string name="s_src_carto_licence">© CARTO, © OpenStreetMap 기여자</string>
+    <string name="s_src_nhc_use">열대 폭풍 및 허리케인 경로</string>
+    <string name="s_src_nws_use">미국 기상 특보</string>
+    <string name="s_src_meteoalarm_use">유럽 전역 기상 경보</string>
+    <string name="s_src_dwd_use">독일 기상 경보</string>
+    <string name="s_src_dwd_licence">DWD 공개 데이터, CC BY 4.0</string>
+    <string name="s_src_eccc_use">캐나다 기상 특보</string>
+    <string name="s_src_eccc_licence">ECCC 공개 데이터 라이선스</string>
+    <string name="s_src_github_use">앱 업데이트</string>
+    <string name="s_src_github_licence">GitHub 약관</string>
+
+    <!-- Settings > Your activity (usage stats) -->
+    <string name="s_stats_streak">현재 연속 기록</string>
+    <string name="s_stats_best_streak">최고 연속 기록</string>
+    <!-- Unit shown under a streak number (the number itself is shown separately above) -->
+    <plurals name="s_stats_days_unit">
+        <item quantity="other">일</item>
+    </plurals>
+    <string name="s_stats_hottest">최고 기온 기록</string>
+    <string name="s_stats_coldest">최저 기온 기록</string>
+    <string name="s_stats_days_checked_in">확인한 날</string>
+    <!-- %1$s = date, e.g. "3 Mar 2026" -->
+    <string name="s_stats_since">%1$s부터</string>
+    <string name="s_stats_places">둘러본 장소</string>
+    <!-- %1$d = conditions seen, %2$d = total number of conditions -->
+    <string name="s_stats_conditions">경험한 날씨 · %2$d개 중 %1$d개</string>
+    <string name="s_stats_privacy">이 기기에만 저장되며 어디에도 업로드되지 않습니다.</string>
+    <!-- Weather conditions collected in "Your activity" -->
+    <string name="s_stats_sky_clear">맑음</string>
+    <string name="s_stats_sky_partly">구름 조금</string>
+    <string name="s_stats_sky_cloudy">흐림</string>
+    <string name="s_stats_sky_fog">안개</string>
+    <string name="s_stats_sky_drizzle">이슬비</string>
+    <string name="s_stats_sky_rain">비</string>
+    <string name="s_stats_sky_freezing">결빙</string>
+    <string name="s_stats_sky_snow">눈</string>
+    <string name="s_stats_sky_thunder">뇌우</string>
+
+    <!-- Places screen (search and saved places) -->
+    <string name="s_loc_search_hint">도시 및 장소 검색</string>
+    <!-- Accessibility label: clear the search field -->
+    <string name="s_loc_clear">지우기</string>
+    <!-- %1$s = what the user typed -->
+    <string name="s_loc_no_results">‘%1$s’에 대한 검색 결과가 없습니다</string>
+    <string name="s_loc_your_location">내 위치</string>
+    <string name="s_loc_current">현재 위치</string>
+    <string name="s_loc_current_sub">GPS/네트워크 위치 사용</string>
+    <string name="s_loc_saved">저장된 장소</string>
+    <string name="s_loc_empty">위에서 검색하여 장소를 추가하세요.</string>
+    <!-- Accessibility label, %1$s = place name -->
+    <string name="s_loc_remove">%1$s 삭제</string>
+
+    <!-- App update dialog -->
+    <string name="s_upd_title">업데이트 가능</string>
+    <!-- %1$s = new version, %2$s = installed version -->
+    <string name="s_upd_body">버전 %1$s이(가) 출시되었습니다(현재 %2$s).</string>
+    <!-- Button while downloading, %1$d = percent -->
+    <string name="s_upd_downloading">다운로드 중 %1$d%%</string>
+    <!-- Button: install the update -->
+    <string name="s_upd_update">업데이트</string>
+    <string name="s_upd_later">나중에</string>
+
+    <!-- Drop Dash: hidden mini game (you steer a raindrop) -->
+    <string name="s_game_exit">나가기</string>
+    <!-- %1$d = current score, %2$d = best score -->
+    <string name="s_game_score_best">%1$d   ·   최고 %2$d</string>
+    <!-- Shown when the raindrop is lost (game over) -->
+    <string name="s_game_over">증발했어요!</string>
+    <string name="s_game_title">Drop Dash</string>
+    <!-- %1$d = final score -->
+    <string name="s_game_score">점수 %1$d</string>
+    <!-- %1$d = final score, which is a new personal best -->
+    <string name="s_game_score_new_best">점수 %1$d · 최고 기록 경신!</string>
+    <string name="s_game_intro">드래그해서 빗방울을 조종하세요.\n물방울을 모으고 태양 플레어와 번개를 피하세요.</string>
+    <string name="s_game_play_again">다시 하기</string>
+    <string name="s_game_start">시작</string>
+</resources>

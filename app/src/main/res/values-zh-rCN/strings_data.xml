@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App icon picker (Settings > App icon): names of the launcher icon variants -->
+    <string name="d_icon_black">黑色</string>
+    <string name="d_icon_white">白色</string>
+    <string name="d_icon_color">彩色</string>
+    <!-- Icon that changes with the current weather -->
+    <string name="d_icon_dynamic">动态</string>
+    <string name="d_icon_sunny">晴</string>
+    <string name="d_icon_clear_night">晴朗夜晚</string>
+    <string name="d_icon_partly">局部多云</string>
+    <string name="d_icon_partly_night">多云夜晚</string>
+    <string name="d_icon_cloudy">多云</string>
+    <string name="d_icon_foggy">雾</string>
+    <string name="d_icon_rainy">雨</string>
+    <string name="d_icon_snowy">雪</string>
+    <string name="d_icon_stormy">雷暴</string>
+
+    <!-- Astronomy: solstices/equinoxes by calendar month (hemisphere-neutral) -->
+    <string name="d_astro_march_equinox">三月分点</string>
+    <string name="d_astro_june_solstice">六月至点</string>
+    <string name="d_astro_september_equinox">九月分点</string>
+    <string name="d_astro_december_solstice">十二月至点</string>
+    <!-- Astronomy: hemisphere-aware season event names -->
+    <string name="d_astro_spring_equinox">春分</string>
+    <string name="d_astro_summer_solstice">夏至</string>
+    <string name="d_astro_autumn_equinox">秋分</string>
+    <string name="d_astro_winter_solstice">冬至</string>
+    <!-- Moon phase names -->
+    <string name="d_moon_new">新月</string>
+    <string name="d_moon_waxing_crescent">蛾眉月</string>
+    <string name="d_moon_first_quarter">上弦月</string>
+    <string name="d_moon_waxing_gibbous">盈凸月</string>
+    <string name="d_moon_full">满月</string>
+    <string name="d_moon_waning_gibbous">亏凸月</string>
+    <string name="d_moon_last_quarter">下弦月</string>
+    <string name="d_moon_waning_crescent">残月</string>
+
+    <!-- Forecast model picker (Settings > Forecast model). Model and organisation names are brand names and stay untranslated. -->
+    <string name="d_model_auto_name">自动（推荐）</string>
+    <!-- Region where the automatic model choice applies -->
+    <string name="d_model_auto_region">全球各地</string>
+    <string name="d_model_auto_detail">为你的位置挑选最佳的高分辨率国家模式，较远的日期则融合全球模式。</string>
+    <!-- Forecast models: region = where each model is strongest; detail = resolution · forecast range -->
+    <string name="d_model_ecmwf_ifs_region">全球 · 通常是最准确的全球模式</string>
+    <string name="d_model_ecmwf_ifs_detail">9 km · 15 天</string>
+    <string name="d_model_ecmwf_aifs025_single_region">全球 · AI 驱动的模式</string>
+    <string name="d_model_ecmwf_aifs025_single_detail">25 km · 15 天 · 无紫外线、能见度和降水概率</string>
+    <string name="d_model_dwd_icon_region">中欧（2 km）、欧洲（7 km）、全球</string>
+    <string name="d_model_dwd_icon_detail">2–13 km · 7.5 天</string>
+    <string name="d_model_ncep_gfs_region">美国（HRRR 3 km）、全球</string>
+    <string name="d_model_ncep_gfs_detail">3–25 km · 16 天</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_ncep_gfs_licence">公有领域（美国政府）</string>
+    <string name="d_model_meteofrance_region">法国（1.3 km）、欧洲、全球</string>
+    <string name="d_model_meteofrance_detail">1.3–25 km · 4 天</string>
+    <string name="d_model_ukmo_region">英国和爱尔兰（2 km）、全球</string>
+    <string name="d_model_ukmo_detail">2–10 km · 7 天</string>
+    <string name="d_model_knmi_region">荷兰和比利时（2 km）、西欧</string>
+    <string name="d_model_knmi_detail">2–5.5 km · 2.5 天，之后使用 ECMWF</string>
+    <string name="d_model_dmi_region">丹麦、北欧、冰岛、格陵兰</string>
+    <string name="d_model_dmi_detail">2 km · 2.5 天，之后使用 ECMWF</string>
+    <string name="d_model_metno_region">挪威、瑞典、芬兰、丹麦、波罗的海国家</string>
+    <string name="d_model_metno_detail">1 km · 2.5 天，之后使用 ECMWF</string>
+    <string name="d_model_meteoswiss_icon_region">瑞士和阿尔卑斯山区</string>
+    <string name="d_model_meteoswiss_icon_detail">1–2 km · 5 天，之后使用 ECMWF</string>
+    <string name="d_model_geosphere_region">奥地利和东阿尔卑斯山区</string>
+    <string name="d_model_geosphere_detail">1–2.5 km · 2.5 天，之后使用 ECMWF</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_region">意大利</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_detail">2.2 km · 3 天</string>
+    <string name="d_model_cmc_gem_region">加拿大和北美（2.5 km）、全球</string>
+    <string name="d_model_cmc_gem_detail">2.5–15 km · 10 天</string>
+    <string name="d_model_jma_region">日本和东亚（5 km）、全球</string>
+    <string name="d_model_jma_detail">5–55 km · 11 天</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_jma_licence">JMA 使用条款（需署名）</string>
+    <string name="d_model_cma_grapes_global_region">全球 · 中国</string>
+    <string name="d_model_cma_grapes_global_detail">15 km · 10 天</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_cma_grapes_global_licence">CMA 开放数据条款</string>
+
+    <!-- Location labels (widget/notification location pickers, place names) -->
+    <!-- Follows whichever place is selected in the app -->
+    <string name="d_loc_selected_place">所选地点</string>
+    <!-- The device's GPS location -->
+    <string name="d_loc_current_location">当前位置</string>
+    <string name="d_loc_saved_place">已保存的地点</string>
+
+    <!-- Settings > Layout: names of the main-screen sections that can be reordered or hidden -->
+    <string name="d_card_warnings">天气预警</string>
+    <string name="d_card_highlights">今日要点</string>
+    <string name="d_card_nowcast">未来几小时降雨</string>
+    <string name="d_card_radar">降雨雷达</string>
+    <string name="d_card_hourly">逐小时预报</string>
+    <string name="d_card_daily">逐日预报</string>
+    <string name="d_card_wardrobe">穿衣建议</string>
+    <string name="d_card_friends">亲友</string>
+    <string name="d_card_details">详情卡片</string>
+
+    <!-- App updater errors (shown after "Update failed: ") -->
+    <string name="d_update_http_error">GitHub 返回 HTTP %1$d</string>
+    <string name="d_update_download_failed">下载失败（HTTP %1$d）</string>
+
+    <!-- Weather condition names (WMO codes) -->
+    <string name="d_wx_sunny">晴</string>
+    <string name="d_wx_clear">晴</string>
+    <string name="d_wx_mostly_sunny">晴间少云</string>
+    <string name="d_wx_mostly_clear">大致晴朗</string>
+    <string name="d_wx_partly_cloudy">局部多云</string>
+    <string name="d_wx_overcast">阴</string>
+    <string name="d_wx_fog">雾</string>
+    <string name="d_wx_freezing_fog">冻雾</string>
+    <string name="d_wx_light_drizzle">小毛毛雨</string>
+    <string name="d_wx_drizzle">毛毛雨</string>
+    <string name="d_wx_heavy_drizzle">大毛毛雨</string>
+    <string name="d_wx_freezing_drizzle">冻毛毛雨</string>
+    <string name="d_wx_light_rain">小雨</string>
+    <string name="d_wx_rain">中雨</string>
+    <string name="d_wx_heavy_rain">大雨</string>
+    <string name="d_wx_freezing_rain">冻雨</string>
+    <string name="d_wx_light_snow">小雪</string>
+    <string name="d_wx_snow">中雪</string>
+    <string name="d_wx_heavy_snow">大雪</string>
+    <string name="d_wx_snow_grains">米雪</string>
+    <string name="d_wx_light_showers">小阵雨</string>
+    <string name="d_wx_showers">阵雨</string>
+    <string name="d_wx_violent_showers">强阵雨</string>
+    <string name="d_wx_snow_showers">阵雪</string>
+    <string name="d_wx_heavy_snow_showers">强阵雪</string>
+    <string name="d_wx_thunderstorm">雷暴</string>
+    <string name="d_wx_thunderstorm_with_hail">雷暴伴有冰雹</string>
+    <string name="d_wx_unknown">未知</string>
+
+    <!-- Beaufort wind force names -->
+    <string name="d_bft_calm">无风</string>
+    <string name="d_bft_light_air">软风</string>
+    <string name="d_bft_light_breeze">轻风</string>
+    <string name="d_bft_gentle_breeze">微风</string>
+    <string name="d_bft_moderate_breeze">和风</string>
+    <string name="d_bft_fresh_breeze">清劲风</string>
+    <string name="d_bft_strong_breeze">强风</string>
+    <string name="d_bft_near_gale">疾风</string>
+    <string name="d_bft_gale">大风</string>
+    <string name="d_bft_strong_gale">烈风</string>
+    <string name="d_bft_storm">狂风</string>
+    <string name="d_bft_violent_storm">暴风</string>
+    <string name="d_bft_hurricane_force">飓风</string>
+
+    <!-- UV index levels -->
+    <string name="d_uv_low">低</string>
+    <string name="d_uv_moderate">中等</string>
+    <string name="d_uv_high">高</string>
+    <string name="d_uv_very_high">很高</string>
+    <string name="d_uv_extreme">极高</string>
+
+    <!-- UV index advice -->
+    <string name="d_uv_advice_low">无需防护。</string>
+    <string name="d_uv_advice_moderate">长时间待在户外请涂防晒霜。</string>
+    <string name="d_uv_advice_high">中午前后涂防晒霜、戴帽子并待在阴凉处。</string>
+    <string name="d_uv_advice_very_high">中午前后避免晒太阳。</string>
+
+    <!-- Visibility levels -->
+    <string name="d_vis_fog_very_poor">有雾 — 很差</string>
+    <string name="d_vis_poor">差</string>
+    <string name="d_vis_moderate">一般</string>
+    <string name="d_vis_good">良好</string>
+    <string name="d_vis_excellent">极佳</string>
+
+    <!-- US air quality index (AQI) levels and advice -->
+    <string name="d_usaqi_good">优</string>
+    <string name="d_usaqi_good_advice">空气质量很好，适合户外活动。</string>
+    <string name="d_usaqi_moderate">中等</string>
+    <string name="d_usaqi_moderate_advice">极少数异常敏感人群应减少长时间剧烈活动。</string>
+    <string name="d_usaqi_sensitive">对敏感人群不健康</string>
+    <string name="d_usaqi_sensitive_advice">敏感人群应减少户外剧烈活动。</string>
+    <string name="d_usaqi_unhealthy">不健康</string>
+    <string name="d_usaqi_unhealthy_advice">所有人都应减少长时间户外剧烈活动。</string>
+    <string name="d_usaqi_very_unhealthy">非常不健康</string>
+    <string name="d_usaqi_very_unhealthy_advice">避免长时间户外剧烈活动。</string>
+    <string name="d_usaqi_hazardous">危险</string>
+    <string name="d_usaqi_hazardous_advice">请待在室内，尽量减少活动。</string>
+
+    <!-- European air quality index levels -->
+    <string name="d_euaqi_good">优</string>
+    <string name="d_euaqi_fair">良</string>
+    <string name="d_euaqi_moderate">中等</string>
+    <string name="d_euaqi_poor">差</string>
+    <string name="d_euaqi_very_poor">很差</string>
+    <string name="d_euaqi_extremely_poor">极差</string>
+
+    <!-- Pollen levels -->
+    <string name="d_pollen_none">无</string>
+    <string name="d_pollen_low">低</string>
+    <string name="d_pollen_moderate">中等</string>
+    <string name="d_pollen_high">高</string>
+    <string name="d_pollen_very_high">很高</string>
+
+    <!-- 16-point compass direction abbreviations (wind direction) -->
+    <string name="d_dir_n">北</string>
+    <string name="d_dir_nne">北东北</string>
+    <string name="d_dir_ne">东北</string>
+    <string name="d_dir_ene">东东北</string>
+    <string name="d_dir_e">东</string>
+    <string name="d_dir_ese">东东南</string>
+    <string name="d_dir_se">东南</string>
+    <string name="d_dir_sse">南东南</string>
+    <string name="d_dir_s">南</string>
+    <string name="d_dir_ssw">南西南</string>
+    <string name="d_dir_sw">西南</string>
+    <string name="d_dir_wsw">西西南</string>
+    <string name="d_dir_w">西</string>
+    <string name="d_dir_wnw">西西北</string>
+    <string name="d_dir_nw">西北</string>
+    <string name="d_dir_nnw">北西北</string>
+
+    <!-- Cooling comfort (how well sweat cools you, from wet-bulb temperature): level names and explanations -->
+    <string name="d_cool_normal">正常</string>
+    <string name="d_cool_normal_text">气温不高，散热不成问题。</string>
+    <string name="d_cool_good">良好</string>
+    <string name="d_cool_good_text">汗水容易蒸发，身体散热良好。</string>
+    <string name="d_cool_reduced">减弱</string>
+    <string name="d_cool_reduced_text">出汗的降温效果变差。运动时放慢节奏并多喝水。</string>
+    <string name="d_cool_difficult">困难</string>
+    <string name="d_cool_difficult_text">身体难以散热。一天中最热的时段避免剧烈活动，找阴凉处或开风扇。</string>
+    <string name="d_cool_very_difficult">非常困难</string>
+    <string name="d_cool_very_difficult_text">体弱人群即使静止不动也可能出现热应激。请待在凉爽的地方。</string>
+    <string name="d_cool_critical">危急</string>
+    <string name="d_cool_critical_text">已接近人体散热极限。请待在有空调的地方，并留意他人状况。</string>
+
+    <!-- Humidity comfort (from dew point): level names and explanations -->
+    <string name="d_humid_dry">干燥</string>
+    <string name="d_humid_dry_text">空气清爽，皮肤和嘴唇可能感觉干燥。</string>
+    <string name="d_humid_comfortable">舒适</string>
+    <string name="d_humid_comfortable_damp_text">空气凉爽潮湿，但湿度不会让人不适。</string>
+    <string name="d_humid_comfortable_text">宜人，感觉不到湿度。</string>
+    <string name="d_humid_noticeable">略潮</string>
+    <string name="d_humid_noticeable_text">开始能感觉到空气中的湿气。</string>
+    <string name="d_humid_sticky">黏腻</string>
+    <string name="d_humid_sticky_text">潮湿黏身，运动会更吃力。</string>
+    <string name="d_humid_muggy">闷热</string>
+    <string name="d_humid_muggy_text">空气沉闷，大多数人会感到不适。</string>
+    <string name="d_humid_oppressive">极闷</string>
+    <string name="d_humid_oppressive_text">非常不适，请放慢节奏。</string>
+
+    <!-- Fire weather danger levels and advice -->
+    <string name="d_fire_low">低</string>
+    <string name="d_fire_low_text">火势不太可能迅速蔓延。</string>
+    <string name="d_fire_moderate">中等</string>
+    <string name="d_fire_moderate_text">干燥植被中可能起火并蔓延。户外用火请小心。</string>
+    <string name="d_fire_high">高</string>
+    <string name="d_fire_high_text">火势可能迅速蔓延。避免在干草附近明火或烧烤。</string>
+    <string name="d_fire_very_high">很高</string>
+    <string name="d_fire_very_high_text">火势会迅速蔓延且难以控制。禁止明火。</string>
+    <string name="d_fire_extreme">极高</string>
+    <string name="d_fire_extreme_text">极易引发爆发性火灾。请遵守当地禁火令，并做好接到通知后撤离的准备。</string>
+
+    <!-- Pollutant value compared to the WHO guideline limit -->
+    <string name="d_who_well_below_limit">远低于限值</string>
+    <string name="d_who_near_limit">接近限值</string>
+    <string name="d_who_above_limit">超过限值</string>
+    <string name="d_who_well_above_limit">远超限值</string>
+
+    <!-- European air quality index: levels and health advice -->
+    <string name="d_euaqib_good">优</string>
+    <string name="d_euaqib_good_text">空气质量良好。可照常进行户外活动。</string>
+    <string name="d_euaqib_fair">良</string>
+    <string name="d_euaqib_fair_text">可照常进行户外活动。</string>
+    <string name="d_euaqib_moderate">中等</string>
+    <string name="d_euaqib_moderate_text">敏感人群如有症状，应考虑减少户外剧烈活动。</string>
+    <string name="d_euaqib_poor">差</string>
+    <string name="d_euaqib_poor_text">如出现眼睛酸痛、咳嗽或喉咙痛等症状，请考虑减少户外剧烈活动。</string>
+    <string name="d_euaqib_very_poor">很差</string>
+    <string name="d_euaqib_very_poor_text">减少户外体力活动，尤其是在出现症状时。</string>
+    <string name="d_euaqib_extremely_poor">极差</string>
+    <string name="d_euaqib_extremely_poor_text">避免户外体力活动；敏感人群应留在室内。</string>
+
+    <!-- US air quality index: levels and health advice -->
+    <string name="d_usaqib_good">优</string>
+    <string name="d_usaqib_good_text">空气质量令人满意，基本无风险。</string>
+    <string name="d_usaqib_moderate">中等</string>
+    <string name="d_usaqib_moderate_text">可以接受。极少数异常敏感人群应考虑减少长时间剧烈活动。</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups">对敏感人群不健康</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups_text">儿童、老年人以及心脏病或肺病患者应减少长时间剧烈活动。</string>
+    <string name="d_usaqib_unhealthy">不健康</string>
+    <string name="d_usaqib_unhealthy_text">所有人都可能开始受到影响；敏感人群应避免长时间剧烈活动。</string>
+    <string name="d_usaqib_very_unhealthy">非常不健康</string>
+    <string name="d_usaqib_very_unhealthy_text">健康警报：所有人都应避免长时间户外剧烈活动。</string>
+    <string name="d_usaqib_hazardous">危险</string>
+    <string name="d_usaqib_hazardous_text">紧急状况：请待在室内并关好门窗。</string>
+
+    <!-- Visibility rating: levels and descriptions -->
+    <string name="d_visr_dense_fog">浓雾</string>
+    <string name="d_visr_dense_fog_text">开车请打开雾灯，并保持较大车距。</string>
+    <string name="d_visr_fog">雾</string>
+    <string name="d_visr_fog_text">路上请减速，远处地标很快就看不见了。</string>
+    <string name="d_visr_poor">差</string>
+    <string name="d_visr_poor_text">有轻雾、霾或强降水。</string>
+    <string name="d_visr_moderate">一般</string>
+    <string name="d_visr_moderate_text">有些霾，远山看起来朦胧。</string>
+    <string name="d_visr_good">良好</string>
+    <string name="d_visr_good_text">可清楚看到城镇另一端。</string>
+    <string name="d_visr_excellent">极佳</string>
+    <string name="d_visr_excellent_text">清澈透亮 — 远方地平线清晰可见。</string>
+
+    <!-- Explanations shown under the cooling comfort and fire weather details -->
+    <string name="d_cool_explainer">人体靠出汗散热。湿球温度综合了气温和湿度，反映汗水蒸发的难易程度：越接近皮肤温度（约 35 °C），散热效果就越差。超过约 31 °C 时，即使是健康的人也难以长时间保持凉爽。</string>
+    <string name="d_fire_explainer">Fosberg 火险天气指数仅根据天气评估火势蔓延的速度：高温和干燥空气会让草等细小可燃物变干，风则助长火焰。它无法得知近几周地面有多干燥，因此请始终以官方火险等级和禁火令为准。</string>
+
+    <!-- Pressure trend (change over the last 3 hours): label and explanation -->
+    <string name="d_press_dropping_fast">快速下降</string>
+    <string name="d_press_dropping_fast_text">气压正在快速下降 — 预示风暴或强风即将来临。</string>
+    <string name="d_press_falling">下降</string>
+    <string name="d_press_falling_text">气压下降之后往往会出现云、雨和风。</string>
+    <string name="d_press_rising_fast">快速上升</string>
+    <string name="d_press_rising_fast_text">气压正在快速上升；天气转好，但可能有风。</string>
+    <string name="d_press_rising">上升</string>
+    <string name="d_press_rising_text">气压上升通常意味着天气趋于稳定、干燥。</string>
+    <string name="d_press_steady">平稳</string>
+    <string name="d_press_steady_text">仅从气压看，天气不会有大变化。</string>
+    <string name="d_press_headache_sharp">头痛风险：气压骤降可能诱发敏感人群头痛和偏头痛。</string>
+    <!-- %1$d = pressure drop in hPa (5 or more) -->
+    <string name="d_press_headache_fall">未来一天气压将下降 %1$d hPa，部分人可能会感到头痛或关节痛。</string>
+
+    <!-- Air pollutants: what each one is (chemical symbols like PM2.5, NO₂ stay as they are) -->
+    <!-- O₃ is the chemical symbol; translate only the word Ozone -->
+    <string name="d_pollutant_o3">O₃ 臭氧</string>
+    <string name="d_pollutant_pm25_about">来自燃烧和交通的细颗粒物，可深入肺部。</string>
+    <string name="d_pollutant_pm10_about">较粗的颗粒物：尘土、花粉、建筑扬尘和海盐。</string>
+    <string name="d_pollutant_o3_about">由交通排放物在阳光下生成，炎热的午后浓度最高。</string>
+    <string name="d_pollutant_no2_about">主要来自汽车尾气，繁忙道路附近浓度最高。</string>
+    <string name="d_pollutant_so2_about">来自含硫燃料的燃烧和船舶航运。</string>
+    <string name="d_pollutant_co_about">一氧化碳，来自不完全燃烧。</string>
+
+    <!-- Cloud cover guidance (Clouds detail) -->
+    <string name="d_cloud_full_sun">阳光充足 — 光线很好，但别忘了防晒。</string>
+    <string name="d_cloud_clear_night">晴空：适合观星，夜间会更冷。</string>
+    <string name="d_cloud_mostly_sunny">大致晴朗，有少量云。</string>
+    <string name="d_cloud_mostly_clear_night">夜间大致晴朗。</string>
+    <string name="d_cloud_mixed">晴云交替。</string>
+    <string name="d_cloud_mostly_grey">大多阴沉，偶有转亮。</string>
+    <string name="d_cloud_mostly_cloudy_night">大部多云，夜间会温和一些。</string>
+    <string name="d_cloud_overcast">阴天 — 光线平淡，没有直射阳光。</string>
+    <string name="d_cloud_clearing">未来几小时云层将散去。</string>
+    <string name="d_cloud_building">未来几小时云量将增多。</string>
+
+    <!-- Temperature comparisons ("than yesterday" = today's high vs yesterday's; "than today" = tomorrow's high vs today's). Each group has 3 variants picked at random for variety; they may be translated the same. -->
+    <string name="d_cmp_yday_same_1">与昨天相近。</string>
+    <string name="d_cmp_yday_same_2">和昨天差不多。</string>
+    <string name="d_cmp_yday_same_3">跟昨天大致一样。</string>
+    <string name="d_cmp_yday_little_warmer_1">比昨天暖和一点。</string>
+    <string name="d_cmp_yday_little_warmer_2">比昨天稍暖。</string>
+    <string name="d_cmp_yday_little_warmer_3">比昨天略暖一些。</string>
+    <string name="d_cmp_yday_little_cooler_1">比昨天凉快一点。</string>
+    <string name="d_cmp_yday_little_cooler_2">比昨天稍凉。</string>
+    <string name="d_cmp_yday_little_cooler_3">比昨天略凉一些。</string>
+    <string name="d_cmp_yday_little_colder_1">比昨天冷一点。</string>
+    <string name="d_cmp_yday_little_colder_2">比昨天稍冷。</string>
+    <string name="d_cmp_yday_little_colder_3">比昨天略冷一些。</string>
+    <string name="d_cmp_yday_few_warmer_1">比昨天暖和几度。</string>
+    <string name="d_cmp_yday_few_warmer_2">明显比昨天暖和。</string>
+    <string name="d_cmp_yday_few_warmer_3">比昨天暖和。</string>
+    <string name="d_cmp_yday_few_cooler_1">比昨天凉快几度。</string>
+    <string name="d_cmp_yday_few_cooler_2">明显比昨天凉快。</string>
+    <string name="d_cmp_yday_few_cooler_3">比昨天凉快。</string>
+    <string name="d_cmp_yday_few_colder_1">比昨天冷几度。</string>
+    <string name="d_cmp_yday_few_colder_2">明显比昨天冷。</string>
+    <string name="d_cmp_yday_few_colder_3">比昨天冷。</string>
+    <string name="d_cmp_yday_much_warmer_1">比昨天暖和得多。</string>
+    <string name="d_cmp_yday_much_warmer_2">比昨天暖和不少。</string>
+    <string name="d_cmp_yday_much_warmer_3">比昨天暖和很多。</string>
+    <string name="d_cmp_yday_much_cooler_1">比昨天凉快得多。</string>
+    <string name="d_cmp_yday_much_cooler_2">比昨天凉快不少。</string>
+    <string name="d_cmp_yday_much_cooler_3">比昨天凉快很多。</string>
+    <string name="d_cmp_yday_much_colder_1">比昨天冷得多。</string>
+    <string name="d_cmp_yday_much_colder_2">比昨天冷不少。</string>
+    <string name="d_cmp_yday_much_colder_3">比昨天冷很多。</string>
+    <string name="d_cmp_today_same_1">与今天相近。</string>
+    <string name="d_cmp_today_same_2">和今天差不多。</string>
+    <string name="d_cmp_today_same_3">跟今天大致一样。</string>
+    <string name="d_cmp_today_little_warmer_1">比今天暖和一点。</string>
+    <string name="d_cmp_today_little_warmer_2">比今天稍暖。</string>
+    <string name="d_cmp_today_little_warmer_3">比今天略暖一些。</string>
+    <string name="d_cmp_today_little_cooler_1">比今天凉快一点。</string>
+    <string name="d_cmp_today_little_cooler_2">比今天稍凉。</string>
+    <string name="d_cmp_today_little_cooler_3">比今天略凉一些。</string>
+    <string name="d_cmp_today_little_colder_1">比今天冷一点。</string>
+    <string name="d_cmp_today_little_colder_2">比今天稍冷。</string>
+    <string name="d_cmp_today_little_colder_3">比今天略冷一些。</string>
+    <string name="d_cmp_today_few_warmer_1">比今天暖和几度。</string>
+    <string name="d_cmp_today_few_warmer_2">明显比今天暖和。</string>
+    <string name="d_cmp_today_few_warmer_3">比今天暖和。</string>
+    <string name="d_cmp_today_few_cooler_1">比今天凉快几度。</string>
+    <string name="d_cmp_today_few_cooler_2">明显比今天凉快。</string>
+    <string name="d_cmp_today_few_cooler_3">比今天凉快。</string>
+    <string name="d_cmp_today_few_colder_1">比今天冷几度。</string>
+    <string name="d_cmp_today_few_colder_2">明显比今天冷。</string>
+    <string name="d_cmp_today_few_colder_3">比今天冷。</string>
+    <string name="d_cmp_today_much_warmer_1">比今天暖和得多。</string>
+    <string name="d_cmp_today_much_warmer_2">比今天暖和不少。</string>
+    <string name="d_cmp_today_much_warmer_3">比今天暖和很多。</string>
+    <string name="d_cmp_today_much_cooler_1">比今天凉快得多。</string>
+    <string name="d_cmp_today_much_cooler_2">比今天凉快不少。</string>
+    <string name="d_cmp_today_much_cooler_3">比今天凉快很多。</string>
+    <string name="d_cmp_today_much_colder_1">比今天冷得多。</string>
+    <string name="d_cmp_today_much_colder_2">比今天冷不少。</string>
+    <string name="d_cmp_today_much_colder_3">比今天冷很多。</string>
+
+    <!-- Precipitation today (Precipitation tile/detail) -->
+    <string name="d_prec_snowing_now">正在下雪</string>
+    <string name="d_prec_falling_now">正在降水</string>
+    <string name="d_prec_fell_earlier">今天早些时候有降水</string>
+    <string name="d_prec_none_so_far">今天目前无降水</string>
+    <string name="d_prec_drying_out">今天余下时间将逐渐转干。</string>
+    <string name="d_prec_staying_dry">今天余下时间不会下雨。</string>
+    <string name="d_prec_more_overnight">预计夜间还有降水。</string>
+    <string name="d_prec_more_morning">预计今天上午还有降水。</string>
+    <string name="d_prec_more_afternoon">预计今天下午还有降水。</string>
+    <string name="d_prec_more_evening">预计今天傍晚还有降水。</string>
+
+    <!-- Precipitation guidance for the next hours -->
+    <string name="d_precg_freezing">可能有冻雨 — 道路和人行道可能结冰。</string>
+    <string name="d_precg_snow">即将下雪。出行请预留更多时间。</string>
+    <string name="d_precg_heavy">未来几小时有大雨。路面会有积水和水花。</string>
+    <string name="d_precg_umbrella">出门记得带伞。</string>
+    <string name="d_precg_shower">可能有阵雨，穿件薄外套就够了。</string>
+    <string name="d_precg_none">未来几小时无需带伞。</string>
+
+    <!-- Humidity through the day. %1$s = humidity level name (e.g. Sticky, Muggy), %2$s = another level name -->
+    <string name="d_humday_dry">全天干燥</string>
+    <string name="d_humday_dry_text">空气湿度低，皮肤和嘴唇可能感觉干燥。</string>
+    <string name="d_humday_comfortable">全天舒适</string>
+    <string name="d_humday_comfortable_text">感觉不到湿度。</string>
+    <!-- e.g. "Sticky all day" -->
+    <string name="d_humday_all_day">全天%1$s</string>
+    <!-- e.g. "Sticky morning" -->
+    <string name="d_humday_morning">上午%1$s</string>
+    <string name="d_humday_afternoon">下午%1$s</string>
+    <string name="d_humday_evening">傍晚%1$s</string>
+    <string name="d_humday_night">夜间%1$s</string>
+    <!-- %1$s = a full sentence describing the worst period, %2$s = level name for the rest of the day, e.g. "Clammy; exercise feels harder. Comfortable at other times." -->
+    <string name="d_humday_other_times">%1$s其他时段%2$s。</string>
+
+    <!-- Stargazing rating and forecast sentence -->
+    <string name="d_star_excellent">极佳</string>
+    <string name="d_star_good">良好</string>
+    <string name="d_star_fair">一般</string>
+    <string name="d_star_poor">差</string>
+    <string name="d_star_fog">今晚雾或低云将遮住大部分天空。</string>
+    <string name="d_star_cloudy">今晚云层将遮住大部分天空。</string>
+    <string name="d_star_clear_dark">晴空无月 — 很适合寻找暗星和银河。</string>
+    <string name="d_star_mostly_clear_dark">大致晴朗且无月光 — 很适合寻找暗星和银河。</string>
+    <string name="d_star_patchy_dark">有零星云，但没有月光：留意云层间的空隙。</string>
+    <string name="d_star_clear_bright">晴空，但明亮的月光会掩盖较暗的星星。不过很适合赏月。</string>
+    <string name="d_star_mostly_clear_bright">大致晴朗，但明亮的月光会掩盖较暗的星星。不过很适合赏月。</string>
+    <string name="d_star_patchy_bright">有零星云，明亮的月光会掩盖较暗的星星。不过很适合赏月。</string>
+    <string name="d_star_clear_partmoon">晴空，月亮会在夜里部分时间出现 — 最好趁月落后观星。</string>
+    <string name="d_star_mostly_clear_partmoon">大致晴朗，月亮会在夜里部分时间出现 — 最好趁月落后观星。</string>
+    <string name="d_star_patchy_partmoon">有零星云，月亮会在夜里部分时间出现 — 最好趁月落后观星。</string>
+    <string name="d_star_clear_some">晴空，有些月光；亮星和行星依然醒目。</string>
+    <string name="d_star_mostly_clear_some">大致晴朗，有些月光；亮星和行星依然醒目。</string>
+    <string name="d_star_patchy_some">有零星云和些许月光；亮星和行星依然醒目。</string>
+
+    <!-- Sea: activity picker -->
+    <string name="d_sea_act_general">常规</string>
+    <string name="d_sea_act_swimming">游泳</string>
+    <string name="d_sea_act_surfing">冲浪</string>
+    <string name="d_sea_act_sailing">帆船</string>
+
+    <!-- Sea state (Douglas scale from wave height): name and description -->
+    <string name="d_sea_state_calm">无浪</string>
+    <string name="d_sea_state_calm_text">海面平静如镜。</string>
+    <string name="d_sea_state_rippled">微浪</string>
+    <string name="d_sea_state_rippled_text">细小波纹，没有破碎的浪尖。</string>
+    <string name="d_sea_state_slight">小浪</string>
+    <string name="d_sea_state_slight_text">小浪，偶见白浪花。</string>
+    <string name="d_sea_state_moderate">中浪</string>
+    <string name="d_sea_state_moderate_text">波浪较长，白浪花很多。</string>
+    <string name="d_sea_state_rough">大浪</string>
+    <string name="d_sea_state_rough_text">大浪，大片泡沫和浪花飞溅。</string>
+    <string name="d_sea_state_very_rough">巨浪</string>
+    <string name="d_sea_state_very_rough_text">海浪堆积，泡沫成条。</string>
+    <string name="d_sea_state_high">狂浪</string>
+    <string name="d_sea_state_high_text">高浪伴有浓密泡沫，危险。</string>
+    <string name="d_sea_state_very_high">狂涛</string>
+    <string name="d_sea_state_very_high_text">极高的浪，浪尖长距离翻卷破碎。</string>
+    <string name="d_sea_state_phenomenal">怒涛</string>
+    <string name="d_sea_state_phenomenal_text">异常凶猛，极其危险的海况。</string>
+
+    <!-- Swell quality (surfing) -->
+    <string name="d_swell_short">短促杂乱的风浪</string>
+    <string name="d_swell_mixed">质量一般的混合涌浪</string>
+    <string name="d_swell_clean">干净的长涌</string>
+    <string name="d_swell_long">长周期涌浪，力量十足</string>
+
+    <!-- Wave period explanation. %1$d = seconds between waves -->
+    <string name="d_period_short">每 %1$d 秒一个浪：周期短、颠簸，由本地风形成。</string>
+    <string name="d_period_mixed">每 %1$d 秒一个浪：本地碎浪与远方涌浪混合。</string>
+    <string name="d_period_long">每 %1$d 秒一个浪：从远方传来，能量比浪高看起来更大。</string>
+
+    <!-- Wetsuit advice by sea temperature -->
+    <string name="d_wetsuit_none">无需潜水服。</string>
+    <string name="d_wetsuit_rash">防晒衣或 0.5–2 mm 薄上衣。</string>
+    <string name="d_wetsuit_shorty">2 mm 短袖短裤或春季湿衣。</string>
+    <string name="d_wetsuit_32">3/2 mm 全身湿衣。</string>
+    <string name="d_wetsuit_43">4/3 mm 全身湿衣，可选潜水靴。</string>
+    <string name="d_wetsuit_54">5/4 mm 湿衣，配潜水靴和手套。</string>
+    <string name="d_wetsuit_65">5/4–6/5 mm 湿衣，配头套、潜水靴和手套。</string>
+
+    <!-- How sea water feels, by temperature (short label) -->
+    <string name="d_water_bath">温热如浴</string>
+    <string name="d_water_warm">温暖</string>
+    <string name="d_water_pleasant">舒适</string>
+    <string name="d_water_fresh">清凉</string>
+    <string name="d_water_cold">冷</string>
+    <string name="d_water_very_cold">很冷</string>
+
+    <!-- Ocean current strength: label and advice -->
+    <string name="d_current_weak">弱</string>
+    <string name="d_current_weak_text">几乎察觉不到漂流。</string>
+    <string name="d_current_moderate">中等</string>
+    <string name="d_current_moderate_text">会缓慢漂移，逆流游泳很轻松。</string>
+    <string name="d_current_strong">强</string>
+    <string name="d_current_strong_text">游泳者请注意：流速相当于许多人的游泳速度。请靠近岸边。</string>
+    <string name="d_current_very_strong">很强</string>
+    <string name="d_current_very_strong_text">对游泳者危险：流速超过大多数人的游泳速度。</string>
+
+    <!-- Sea guidance: general -->
+    <string name="d_seag_no_data">此处没有海浪数据。</string>
+    <string name="d_seag_calm">海面平静 — 很适合出海或去海边。</string>
+    <string name="d_seag_slight">海况轻微。适合大多数活动，小船可能有些摇晃。</string>
+    <string name="d_seag_moderate">海况中等。海滩会有浪花飞溅，小船会比较颠簸。</string>
+    <string name="d_seag_rough">海况恶劣。请远离防波堤和水边。</string>
+    <string name="d_seag_dangerous">海况危险。请远离开阔海岸、码头和悬崖边。</string>
+
+    <!-- Sea guidance: swimming -->
+    <string name="d_seag_swim_no_data">无海浪数据。</string>
+    <string name="d_seag_swim_gentle">水面平缓，适合游泳。</string>
+    <string name="d_seag_swim_some">有些浪，请勿游到够不着底的地方。</string>
+    <string name="d_seag_swim_choppy">浪较乱。仅在有救生员的海滩游泳。</string>
+    <string name="d_seag_swim_rough">浪太大，不宜游泳 — 可能有强浪和离岸流。</string>
+    <string name="d_seag_swim_cold">水温低：有冷休克风险，请缓慢入水并缩短游泳时间。</string>
+    <!-- Sentence about the water temperature feel -->
+    <string name="d_seag_water_bath">水温温热如浴。</string>
+    <string name="d_seag_water_warm">水温温暖。</string>
+    <string name="d_seag_water_pleasant">水温舒适。</string>
+    <string name="d_seag_water_fresh">水温清凉。</string>
+    <string name="d_seag_water_cold">水温冷。</string>
+    <string name="d_seag_water_very_cold">水温很冷。</string>
+
+    <!-- Sea guidance: surfing -->
+    <string name="d_seag_surf_no_data">无涌浪数据。</string>
+    <string name="d_seag_surf_flat">海面平坦，没什么浪可冲。</string>
+    <string name="d_seag_surf_small_weak">浪小且弱 — 仅适合长板和新手。</string>
+    <string name="d_seag_surf_small_clean">浪小但干净。适合长板和练习。</string>
+    <string name="d_seag_surf_good">涌浪好且有力，适合中级冲浪者。</string>
+    <string name="d_seag_surf_decent">浪的大小不错，但周期短、不够整齐。</string>
+    <string name="d_seag_surf_big">涌浪大 — 仅限有经验的冲浪者。</string>
+    <string name="d_seag_surf_chop">涌浪上叠加了风浪，浪面会比较乱。</string>
+
+    <!-- Sea guidance: sailing -->
+    <string name="d_seag_sail_no_data">无风力数据。</string>
+    <string name="d_seag_sail_light">风很小 — 航行缓慢，可能只能漂着。</string>
+    <string name="d_seag_sail_good">风况适合航行。</string>
+    <string name="d_seag_sail_fresh">风力清劲到强。请尽早缩帆，适合有经验的船员。</string>
+    <string name="d_seag_sail_strong">风力强劲 — 小型船只应留在港内。</string>
+    <string name="d_seag_sail_gusty">阵风明显：风向可能突然变化。</string>
+
+    <!-- Sea detail disclaimer -->
+    <string name="d_sea_disclaimer">仅为模式预报参考，不可用于导航或安全决策。你所在海滩的实际情况可能不同 — 请随时留意当地预警、旗帜信号和救生员指示。</string>
+
+    <!-- Forecast download error. %1$d = HTTP status code, %2$s = server message (technical, may be empty) -->
+    <string name="d_api_http_error">服务器返回 HTTP %1$d %2$s</string>
+    <!-- Pollen types (plants) -->
+    <string name="d_pollen_alder">桤木</string>
+    <string name="d_pollen_birch">桦树</string>
+    <string name="d_pollen_grass">禾草</string>
+    <string name="d_pollen_mugwort">艾草</string>
+    <string name="d_pollen_olive">橄榄</string>
+    <string name="d_pollen_ragweed">豚草</string>
+
+    <!-- Family & friends: main-screen card and screen -->
+    <string name="d_fr_title">亲友</string>
+    <!-- Label for the user themself in the friends list/avatar -->
+    <string name="d_fr_you">你</string>
+    <!-- The user's own row. %1$s = their place name -->
+    <string name="d_fr_you_at">你 · %1$s</string>
+    <string name="d_fr_card_empty">查看你关心的人所在地的天气，并接收他们那里的预警。</string>
+    <string name="d_fr_add_someone">添加联系人</string>
+    <string name="d_fr_similar">大家的天气差不多</string>
+    <!-- %1$s = name(s) of who is warmest, %2$s = name(s) of who is coldest -->
+    <string name="d_fr_warmest_coldest">最暖：%1$s · 最冷：%2$s</string>
+    <!-- Two first names joined, e.g. "Anna and Ben" -->
+    <string name="d_fr_two_names">%1$s和%2$s</string>
+    <!-- Compare picker -->
+    <string name="d_fr_cmp_temp">温度</string>
+    <string name="d_fr_cmp_rain">降水概率</string>
+    <string name="d_fr_cmp_uv">紫外线指数</string>
+    <!-- Day picker -->
+    <string name="d_fr_now">现在</string>
+    <string name="d_fr_today">今天</string>
+    <string name="d_fr_tomorrow">明天</string>
+    <!-- Button / action: add a person -->
+    <string name="d_fr_add">添加</string>
+    <string name="d_fr_intro_title">亲友天气</string>
+    <string name="d_fr_intro_compare">与你关心的人比较温度、降雨和紫外线</string>
+    <string name="d_fr_intro_warnings">接收他们所在地的官方天气预警</string>
+    <string name="d_fr_intro_map">在天气地图上查看所有人</string>
+    <string name="d_fr_privacy">姓名和照片来自你选择的联系人，仅保存在此设备上。除了将他们所在地的坐标发送给天气服务外，不会上传任何内容。</string>
+    <string name="d_fr_see_on_map">在地图上查看所有人</string>
+    <!-- Remove dialog. %1$s = person's name -->
+    <string name="d_fr_remove_title">要移除%1$s吗？</string>
+    <!-- %1$s = the person's place name -->
+    <string name="d_fr_remove_text">对方将不再显示在“亲友”中，你也不会再收到%1$s的预警。</string>
+    <string name="d_fr_remove">移除</string>
+    <string name="d_fr_cancel">取消</string>
+    <!-- Warning chip. %1$s = severity colour (e.g. Yellow), %2$s = hazard in lower case (e.g. wind) -->
+    <string name="d_fr_warning">%1$s%2$s预警</string>
+    <!-- Button: open the person's contact card -->
+    <string name="d_fr_contact">联系人</string>
+    <!-- Add dialog -->
+    <string name="d_fr_add_title">添加家人或朋友</string>
+    <string name="d_fr_name">姓名</string>
+    <string name="d_fr_pick_contact">选择联系人</string>
+    <string name="d_fr_where">对方住在哪里？</string>
+</resources>

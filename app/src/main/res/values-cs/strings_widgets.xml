@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_shape_label">Počasí ve tvaru</string>
+    <string name="widget_shape_desc">Teplota a obloha v expresivním tvaru. Tvar a barvy vyberete v nastavení widgetu.</string>
+    <string name="widget_shape_config_title">Počasí ve tvaru</string>
+    <string name="widget_stack_label">Předpověď v panelech</string>
+    <string name="widget_stack_desc">Teď, příští hodiny a další dny v panelech nad sebou.</string>
+    <string name="widget_tile_label">Datová dlaždice</string>
+    <string name="widget_tile_desc">Jedno velké číslo: vítr, UV, kvalita ovzduší, vlhkost, tlak, déšť, slunce, měsíc a další. Vyberte ho v nastavení widgetu.</string>
+    <string name="widget_tile_config_title">Datová dlaždice</string>
+
+    <!-- Home screen widgets: shared empty / loading states -->
+    <string name="w_pick_location">Vyberte místo v aplikaci</string>
+    <!-- %1$s = place name -->
+    <string name="w_loading_place">Načítání: %1$s…</string>
+    <!-- %1$s = place name -->
+    <string name="w_tap_to_load_place">Klepnutím načtete %1$s</string>
+    <!-- Short versions for the small "Weather shape" widget -->
+    <string name="w_pick_place">Vyberte místo</string>
+    <string name="w_loading">Načítání…</string>
+    <string name="w_tap_to_load">Klepnutím načtete</string>
+
+    <!-- Home screen widgets: common labels -->
+    <!-- First column of an hourly forecast: the current hour -->
+    <string name="w_now">Teď</string>
+    <!-- Accessibility: tapping the pin icon switches the widget to the next saved place -->
+    <string name="w_switch_location">Přepnout místo</string>
+    <!-- Accessibility: arrow showing where the wind blows from -->
+    <string name="w_wind_direction">Směr větru</string>
+    <!-- %1$s = feels-like temperature, e.g. "Feels 12°" -->
+    <string name="w_feels">Pocitově %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high and low ("↑14°  ↓6°") -->
+    <string name="w_feels_hilo">Pocitově %1$s · %2$s</string>
+    <!-- Accessibility: paging buttons in the hourly strip -->
+    <string name="w_earlier">Dříve</string>
+    <string name="w_later">Později</string>
+
+    <!-- Forecast widget tabs -->
+    <string name="w_tab_hourly">Hodiny</string>
+    <string name="w_tab_daily">Dny</string>
+    <string name="w_tab_details">Podrobnosti</string>
+
+    <!-- Metric names (widget tile titles and the Data tile picker) -->
+    <string name="w_metric_wind">Vítr</string>
+    <string name="w_metric_uv">UV index</string>
+    <string name="w_metric_air">Kvalita ovzduší</string>
+    <string name="w_metric_feels">Pocitová teplota</string>
+    <string name="w_metric_humidity">Vlhkost</string>
+    <string name="w_metric_pressure">Tlak</string>
+    <string name="w_metric_rain">Šance na déšť</string>
+    <string name="w_metric_sun">Východ a západ slunce</string>
+    <string name="w_metric_moon">Měsíc</string>
+    <string name="w_metric_visibility">Viditelnost</string>
+    <string name="w_metric_cloud">Oblačnost</string>
+    <string name="w_sunrise">Východ slunce</string>
+    <string name="w_sunset">Západ slunce</string>
+
+    <!-- Small notes under metric values. %1$s is a formatted value (temperature, time, amount) -->
+    <!-- %1$s = actual air temperature -->
+    <string name="w_note_actual">Skutečná %1$s</string>
+    <!-- Short form of "dew point", space is tight -->
+    <string name="w_note_dew">Ros. bod %1$s</string>
+    <string name="w_note_dew_point">Rosný bod %1$s</string>
+    <!-- %1$s = compass direction, e.g. "From NW" -->
+    <string name="w_note_from">Od %1$s</string>
+    <!-- %1$s = today's total precipitation, e.g. "Today 3 mm" -->
+    <string name="w_note_today_precip">Dnes %1$s</string>
+    <!-- %1$s = sunset time, short for "sunset" -->
+    <string name="w_note_set">Západ %1$s</string>
+    <!-- %1$s = sunrise time -->
+    <string name="w_note_sunrise_at">Východ %1$s</string>
+    <!-- %1$s = sunset time -->
+    <string name="w_note_sunset_at">Západ %1$s</string>
+
+    <!-- Data tile widget -->
+    <!-- %1$s = compass direction the wind comes from, e.g. "Wind from NW" -->
+    <string name="w_tile_wind_from">Vítr od %1$s</string>
+    <!-- %1$s = gust speed with unit -->
+    <string name="w_tile_gusts">Nárazy %1$s</string>
+    <!-- %1$d = today's highest UV index -->
+    <string name="w_tile_uv_max">Dnes max. %1$d</string>
+    <string name="w_unavailable_here">Zde nedostupné</string>
+    <string name="w_tile_feels_colder">Chladněji než ve skutečnosti</string>
+    <string name="w_tile_feels_warmer">Tepleji než ve skutečnosti</string>
+    <string name="w_tile_feels_close">Blízko skutečné</string>
+    <!-- Humidity comfort levels (based on dew point) -->
+    <string name="w_tile_humidity_dry">Sucho</string>
+    <string name="w_tile_humidity_comfortable">Příjemně</string>
+    <string name="w_tile_humidity_humid">Vlhko</string>
+    <string name="w_tile_humidity_muggy">Dusno</string>
+    <!-- Pressure trend -->
+    <string name="w_tile_pressure_rising">Stoupá</string>
+    <string name="w_tile_pressure_falling">Klesá</string>
+    <string name="w_tile_pressure_steady">Stálý</string>
+    <string name="w_tile_pressure_note">Za poslední 3 h</string>
+    <!-- Rain chance; %1$s = hour, e.g. "Likely at 3 PM" -->
+    <string name="w_tile_rain_likely_at">Pravděpodobně v %1$s</string>
+    <string name="w_tile_rain_possible">Možný</string>
+    <string name="w_tile_rain_unlikely">Nepravděpodobný</string>
+    <!-- %1$s = total precipitation over the next 12 hours -->
+    <string name="w_tile_rain_note">Příštích 12 h · %1$s</string>
+    <!-- %1$s = length of daylight, e.g. "12 h 5 min daylight" -->
+    <string name="w_tile_daylight">%1$s denního světla</string>
+    <!-- Moon -->
+    <string name="w_tile_moon_full_tonight">Úplněk dnes v noci</string>
+    <!-- %1$d = days until full moon; "d" = days -->
+    <plurals name="w_tile_moon_full_in">
+        <item quantity="one">Úplněk za %1$d d</item>
+        <item quantity="few">Úplněk za %1$d d</item>
+        <item quantity="many">Úplněk za %1$d d</item>
+        <item quantity="other">Úplněk za %1$d d</item>
+    </plurals>
+    <!-- Shown under the moon's illuminated percentage -->
+    <string name="w_tile_moon_illuminated">Osvětleno</string>
+
+    <!-- Rain widget -->
+    <!-- Under the biggest rain chance of the next 12 hours -->
+    <string name="w_rain_max_chance">max. šance</string>
+    <string name="w_rain_next_2h">Déšť nejméně další 2 hodiny</string>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_stopping">
+        <item quantity="one">Déšť ustane asi za %1$d min</item>
+        <item quantity="few">Déšť ustane asi za %1$d min</item>
+        <item quantity="many">Déšť ustane asi za %1$d min</item>
+        <item quantity="other">Déšť ustane asi za %1$d min</item>
+    </plurals>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_starting">
+        <item quantity="one">Déšť začne asi za %1$d min</item>
+        <item quantity="few">Déšť začne asi za %1$d min</item>
+        <item quantity="many">Déšť začne asi za %1$d min</item>
+        <item quantity="other">Déšť začne asi za %1$d min</item>
+    </plurals>
+    <!-- %1$s = hour -->
+    <string name="w_rain_likely_around">Déšť pravděpodobně kolem %1$s</string>
+    <string name="w_rain_slight_chance">Malá šance na déšť v příštích 12 h</string>
+    <string name="w_rain_none">V příštích 12 h se déšť neočekává</string>
+
+    <!-- Sun & moon widget -->
+    <!-- %1$s = length of daylight -->
+    <string name="w_sun_of_daylight">%1$s denního světla</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="w_moon_full_tonight">%1$d %% · úplněk dnes v noci</string>
+    <!-- %1$d = illuminated percentage, %2$d = days until full moon ("d" = days) -->
+    <plurals name="w_moon_full_in">
+        <item quantity="one">%1$d %% · úplněk za %2$d d</item>
+        <item quantity="few">%1$d %% · úplněk za %2$d d</item>
+        <item quantity="many">%1$d %% · úplněk za %2$d d</item>
+        <item quantity="other">%1$d %% · úplněk za %2$d d</item>
+    </plurals>
+
+    <!-- Air quality widget -->
+    <!-- %1$s = pollen type (e.g. Grass), %2$s = level in lower case (e.g. high) -->
+    <string name="w_air_pollen">%1$s: %2$s</string>
+    <!-- Short US AQI levels that fit a pill -->
+    <string name="w_aqi_good">Dobrá</string>
+    <string name="w_aqi_moderate">Přijatelná</string>
+    <string name="w_aqi_sensitive">Nezdravá pro citlivé</string>
+    <string name="w_aqi_unhealthy">Nezdravá</string>
+    <string name="w_aqi_very_unhealthy">Velmi nezdravá</string>
+    <string name="w_aqi_hazardous">Nebezpečná</string>
+
+    <!-- Widget settings screens (Data tile and Weather shape) -->
+    <string name="w_cfg_cancel">Zrušit</string>
+    <string name="w_cfg_save">Uložit</string>
+    <!-- Section header: what the widget shows -->
+    <string name="w_cfg_show">Zobrazit</string>
+    <string name="w_cfg_location">Místo</string>
+    <string name="w_cfg_follow_app">Podle aplikace</string>
+    <string name="w_cfg_follow_app_desc">Zobrazí místo otevřené v aplikaci</string>
+    <string name="w_cfg_your_location">Vaše poloha</string>
+    <!-- Weather shape settings -->
+    <string name="w_cfg_shape">Tvar</string>
+    <string name="w_cfg_colours">Barvy</string>
+    <string name="w_cfg_colour">Barva</string>
+    <!-- Colour mode name on Android 11 and older (no wallpaper colours) -->
+    <string name="w_cfg_app_colours">Barvy aplikace</string>
+    <!-- Slider for the shape's background opacity -->
+    <string name="w_cfg_background_opacity">Pozadí</string>
+    <string name="w_cfg_background_caption">Snižte, aby tvarem prosvítala tapeta.</string>
+    <string name="w_cfg_hilo">Max. a min.</string>
+    <string name="w_cfg_hilo_desc">Dnešní rozsah teplot, pokud je widget dost velký</string>
+    <string name="w_cfg_place_name">Název místa</string>
+    <string name="w_cfg_place_name_desc">Zobrazuje se na větších widgetech</string>
+    <!-- Caption under the preview, which shows the widget on a dark / light wallpaper -->
+    <string name="w_cfg_dark_home">Tmavá plocha</string>
+    <string name="w_cfg_light_home">Světlá plocha</string>
+
+    <!-- Weather shape widget: shape names (Material 3 Expressive shapes). The number is the count of bumps / leaves. -->
+    <string name="w_shape_cookie_9">Sušenka 9</string>
+    <string name="w_shape_circle">Kruh</string>
+    <string name="w_shape_square">Čtverec</string>
+    <string name="w_shape_pill">Pilulka</string>
+    <string name="w_shape_cookie_4">Sušenka 4</string>
+    <string name="w_shape_cookie_6">Sušenka 6</string>
+    <string name="w_shape_cookie_7">Sušenka 7</string>
+    <string name="w_shape_cookie_12">Sušenka 12</string>
+    <string name="w_shape_clover_4">Jetel 4</string>
+    <string name="w_shape_clover_8">Jetel 8</string>
+    <!-- Sun-like shape with rays -->
+    <string name="w_shape_sunny">Slunce</string>
+    <string name="w_shape_very_sunny">Velké slunce</string>
+    <string name="w_shape_soft_burst">Měkký výbuch</string>
+    <string name="w_shape_soft_boom">Měkký třesk</string>
+    <string name="w_shape_flower">Květ</string>
+    <string name="w_shape_pixel_circle">Pixelový kruh</string>
+    <string name="w_shape_gem">Drahokam</string>
+    <string name="w_shape_pentagon">Pětiúhelník</string>
+    <string name="w_shape_diamond">Kosočtverec</string>
+    <string name="w_shape_slanted">Zkosený</string>
+    <string name="w_shape_bun">Bulka</string>
+    <string name="w_shape_ghost">Duch</string>
+    <string name="w_shape_arch">Oblouk</string>
+    <string name="w_shape_clamshell">Mušle</string>
+    <string name="w_shape_oval">Ovál</string>
+    <string name="w_shape_heart">Srdce</string>
+
+    <!-- Weather shape widget: colour choices -->
+    <!-- Colours taken from the wallpaper (Material You) -->
+    <string name="w_color_wallpaper">Tapeta</string>
+    <!-- A gradient following the current sky -->
+    <string name="w_color_sky">Obloha</string>
+    <string name="w_color_black">Černá</string>
+    <string name="w_color_white">Bílá</string>
+    <string name="w_color_coral">Korálová</string>
+    <string name="w_color_amber">Jantarová</string>
+    <string name="w_color_mint">Mátová</string>
+    <string name="w_color_sky_blue">Blankytná</string>
+    <string name="w_color_rose">Růžová</string>
+    <string name="w_color_slate">Břidlicová</string>
+</resources>

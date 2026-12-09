@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_shape_label">Погодна фігура</string>
+    <string name="widget_shape_desc">Температура й небо всередині виразної фігури. Форму й кольори виберіть у налаштуваннях віджета.</string>
+    <string name="widget_shape_config_title">Погодна фігура</string>
+    <string name="widget_stack_label">Стос прогнозів</string>
+    <string name="widget_stack_desc">Зараз, найближчі години й наступні дні у вигляді панелей одна над одною.</string>
+    <string name="widget_tile_label">Плитка даних</string>
+    <string name="widget_tile_desc">Одне велике число: вітер, UV, якість повітря, вологість, тиск, дощ, сонце, місяць тощо. Виберіть його в налаштуваннях віджета.</string>
+    <string name="widget_tile_config_title">Плитка даних</string>
+
+    <!-- Home screen widgets: shared empty / loading states -->
+    <string name="w_pick_location">Виберіть місце в застосунку</string>
+    <!-- %1$s = place name -->
+    <string name="w_loading_place">Завантаження: %1$s…</string>
+    <!-- %1$s = place name -->
+    <string name="w_tap_to_load_place">Торкніться, щоб завантажити: %1$s</string>
+    <!-- Short versions for the small "Weather shape" widget -->
+    <string name="w_pick_place">Виберіть місце</string>
+    <string name="w_loading">Завантаження…</string>
+    <string name="w_tap_to_load">Торкніться, щоб завантажити</string>
+
+    <!-- Home screen widgets: common labels -->
+    <!-- First column of an hourly forecast: the current hour -->
+    <string name="w_now">Зараз</string>
+    <!-- Accessibility: tapping the pin icon switches the widget to the next saved place -->
+    <string name="w_switch_location">Змінити місце</string>
+    <!-- Accessibility: arrow showing where the wind blows from -->
+    <string name="w_wind_direction">Напрямок вітру</string>
+    <!-- %1$s = feels-like temperature, e.g. "Feels 12°" -->
+    <string name="w_feels">Відчув. %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high and low ("↑14°  ↓6°") -->
+    <string name="w_feels_hilo">Відчув. %1$s · %2$s</string>
+    <!-- Accessibility: paging buttons in the hourly strip -->
+    <string name="w_earlier">Раніше</string>
+    <string name="w_later">Пізніше</string>
+
+    <!-- Forecast widget tabs -->
+    <string name="w_tab_hourly">Погодинно</string>
+    <string name="w_tab_daily">На дні</string>
+    <string name="w_tab_details">Деталі</string>
+
+    <!-- Metric names (widget tile titles and the Data tile picker) -->
+    <string name="w_metric_wind">Вітер</string>
+    <string name="w_metric_uv">UV-індекс</string>
+    <string name="w_metric_air">Якість повітря</string>
+    <string name="w_metric_feels">Відчувається як</string>
+    <string name="w_metric_humidity">Вологість</string>
+    <string name="w_metric_pressure">Тиск</string>
+    <string name="w_metric_rain">Імовірність дощу</string>
+    <string name="w_metric_sun">Схід і захід сонця</string>
+    <string name="w_metric_moon">Місяць</string>
+    <string name="w_metric_visibility">Видимість</string>
+    <string name="w_metric_cloud">Хмарність</string>
+    <string name="w_sunrise">Схід сонця</string>
+    <string name="w_sunset">Захід сонця</string>
+
+    <!-- Small notes under metric values. %1$s is a formatted value (temperature, time, amount) -->
+    <!-- %1$s = actual air temperature -->
+    <string name="w_note_actual">Фактично %1$s</string>
+    <!-- Short form of "dew point", space is tight -->
+    <string name="w_note_dew">Роса %1$s</string>
+    <string name="w_note_dew_point">Точка роси %1$s</string>
+    <!-- %1$s = compass direction, e.g. "From NW" -->
+    <string name="w_note_from">Напрям: %1$s</string>
+    <!-- %1$s = today's total precipitation, e.g. "Today 3 mm" -->
+    <string name="w_note_today_precip">Сьогодні %1$s</string>
+    <!-- %1$s = sunset time, short for "sunset" -->
+    <string name="w_note_set">Захід %1$s</string>
+    <!-- %1$s = sunrise time -->
+    <string name="w_note_sunrise_at">Схід сонця %1$s</string>
+    <!-- %1$s = sunset time -->
+    <string name="w_note_sunset_at">Захід сонця %1$s</string>
+
+    <!-- Data tile widget -->
+    <!-- %1$s = compass direction the wind comes from, e.g. "Wind from NW" -->
+    <string name="w_tile_wind_from">Вітер: %1$s</string>
+    <!-- %1$s = gust speed with unit -->
+    <string name="w_tile_gusts">Пориви %1$s</string>
+    <!-- %1$d = today's highest UV index -->
+    <string name="w_tile_uv_max">Сьогодні макс. %1$d</string>
+    <string name="w_unavailable_here">Тут недоступно</string>
+    <string name="w_tile_feels_colder">Холодніше, ніж насправді</string>
+    <string name="w_tile_feels_warmer">Тепліше, ніж насправді</string>
+    <string name="w_tile_feels_close">Майже як насправді</string>
+    <!-- Humidity comfort levels (based on dew point) -->
+    <string name="w_tile_humidity_dry">Сухо</string>
+    <string name="w_tile_humidity_comfortable">Комфортно</string>
+    <string name="w_tile_humidity_humid">Волого</string>
+    <string name="w_tile_humidity_muggy">Задушливо</string>
+    <!-- Pressure trend -->
+    <string name="w_tile_pressure_rising">Зростає</string>
+    <string name="w_tile_pressure_falling">Падає</string>
+    <string name="w_tile_pressure_steady">Стабільний</string>
+    <string name="w_tile_pressure_note">За останні 3 год</string>
+    <!-- Rain chance; %1$s = hour, e.g. "Likely at 3 PM" -->
+    <string name="w_tile_rain_likely_at">Імовірно о %1$s</string>
+    <string name="w_tile_rain_possible">Можливий</string>
+    <string name="w_tile_rain_unlikely">Малоймовірний</string>
+    <!-- %1$s = total precipitation over the next 12 hours -->
+    <string name="w_tile_rain_note">Наступні 12 год · %1$s</string>
+    <!-- %1$s = length of daylight, e.g. "12 h 5 min daylight" -->
+    <string name="w_tile_daylight">Світловий день %1$s</string>
+    <!-- Moon -->
+    <string name="w_tile_moon_full_tonight">Повня сьогодні</string>
+    <!-- %1$d = days until full moon; "d" = days -->
+    <plurals name="w_tile_moon_full_in">
+        <item quantity="one">Повня через %1$d дн.</item>
+        <item quantity="few">Повня через %1$d дн.</item>
+        <item quantity="many">Повня через %1$d дн.</item>
+        <item quantity="other">Повня через %1$d дн.</item>
+    </plurals>
+    <!-- Shown under the moon's illuminated percentage -->
+    <string name="w_tile_moon_illuminated">Освітлено</string>
+
+    <!-- Rain widget -->
+    <!-- Under the biggest rain chance of the next 12 hours -->
+    <string name="w_rain_max_chance">макс. імовірність</string>
+    <string name="w_rain_next_2h">Дощ щонайменше найближчі 2 години</string>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_stopping">
+        <item quantity="one">Дощ припиниться через ~%1$d хв</item>
+        <item quantity="few">Дощ припиниться через ~%1$d хв</item>
+        <item quantity="many">Дощ припиниться через ~%1$d хв</item>
+        <item quantity="other">Дощ припиниться через ~%1$d хв</item>
+    </plurals>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_starting">
+        <item quantity="one">Дощ почнеться через ~%1$d хв</item>
+        <item quantity="few">Дощ почнеться через ~%1$d хв</item>
+        <item quantity="many">Дощ почнеться через ~%1$d хв</item>
+        <item quantity="other">Дощ почнеться через ~%1$d хв</item>
+    </plurals>
+    <!-- %1$s = hour -->
+    <string name="w_rain_likely_around">Дощ імовірний близько %1$s</string>
+    <string name="w_rain_slight_chance">Невелика ймовірність дощу протягом 12 год</string>
+    <string name="w_rain_none">Дощу не очікується протягом 12 год</string>
+
+    <!-- Sun & moon widget -->
+    <!-- %1$s = length of daylight -->
+    <string name="w_sun_of_daylight">Світловий день %1$s</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="w_moon_full_tonight">%1$d%% · повня сьогодні</string>
+    <!-- %1$d = illuminated percentage, %2$d = days until full moon ("d" = days) -->
+    <plurals name="w_moon_full_in">
+        <item quantity="one">%1$d%% · повня через %2$d дн.</item>
+        <item quantity="few">%1$d%% · повня через %2$d дн.</item>
+        <item quantity="many">%1$d%% · повня через %2$d дн.</item>
+        <item quantity="other">%1$d%% · повня через %2$d дн.</item>
+    </plurals>
+
+    <!-- Air quality widget -->
+    <!-- %1$s = pollen type (e.g. Grass), %2$s = level in lower case (e.g. high) -->
+    <string name="w_air_pollen">%1$s: %2$s</string>
+    <!-- Short US AQI levels that fit a pill -->
+    <string name="w_aqi_good">Добра</string>
+    <string name="w_aqi_moderate">Помірна</string>
+    <string name="w_aqi_sensitive">Шкідлива для деяких</string>
+    <string name="w_aqi_unhealthy">Шкідлива</string>
+    <string name="w_aqi_very_unhealthy">Дуже шкідлива</string>
+    <string name="w_aqi_hazardous">Небезпечна</string>
+
+    <!-- Widget settings screens (Data tile and Weather shape) -->
+    <string name="w_cfg_cancel">Скасувати</string>
+    <string name="w_cfg_save">Зберегти</string>
+    <!-- Section header: what the widget shows -->
+    <string name="w_cfg_show">Показувати</string>
+    <string name="w_cfg_location">Місце</string>
+    <string name="w_cfg_follow_app">Як у застосунку</string>
+    <string name="w_cfg_follow_app_desc">Показує місце, відкрите в застосунку</string>
+    <string name="w_cfg_your_location">Ваше місцезнаходження</string>
+    <!-- Weather shape settings -->
+    <string name="w_cfg_shape">Фігура</string>
+    <string name="w_cfg_colours">Кольори</string>
+    <string name="w_cfg_colour">Колір</string>
+    <!-- Colour mode name on Android 11 and older (no wallpaper colours) -->
+    <string name="w_cfg_app_colours">Кольори застосунку</string>
+    <!-- Slider for the shape's background opacity -->
+    <string name="w_cfg_background_opacity">Фон</string>
+    <string name="w_cfg_background_caption">Зменште, щоб крізь фігуру проглядали шпалери.</string>
+    <string name="w_cfg_hilo">Макс. і мін.</string>
+    <string name="w_cfg_hilo_desc">Діапазон на сьогодні, якщо віджет достатньо великий</string>
+    <string name="w_cfg_place_name">Назва місця</string>
+    <string name="w_cfg_place_name_desc">Показується на більших віджетах</string>
+    <!-- Caption under the preview, which shows the widget on a dark / light wallpaper -->
+    <string name="w_cfg_dark_home">Темний головний екран</string>
+    <string name="w_cfg_light_home">Світлий головний екран</string>
+
+    <!-- Weather shape widget: shape names (Material 3 Expressive shapes). The number is the count of bumps / leaves. -->
+    <string name="w_shape_cookie_9">Печиво 9</string>
+    <string name="w_shape_circle">Коло</string>
+    <string name="w_shape_square">Квадрат</string>
+    <string name="w_shape_pill">Пігулка</string>
+    <string name="w_shape_cookie_4">Печиво 4</string>
+    <string name="w_shape_cookie_6">Печиво 6</string>
+    <string name="w_shape_cookie_7">Печиво 7</string>
+    <string name="w_shape_cookie_12">Печиво 12</string>
+    <string name="w_shape_clover_4">Конюшина 4</string>
+    <string name="w_shape_clover_8">Конюшина 8</string>
+    <!-- Sun-like shape with rays -->
+    <string name="w_shape_sunny">Сонечко</string>
+    <string name="w_shape_very_sunny">Яскраве сонечко</string>
+    <string name="w_shape_soft_burst">М\'який спалах</string>
+    <string name="w_shape_soft_boom">М\'який вибух</string>
+    <string name="w_shape_flower">Квітка</string>
+    <string name="w_shape_pixel_circle">Піксельне коло</string>
+    <string name="w_shape_gem">Самоцвіт</string>
+    <string name="w_shape_pentagon">П\'ятикутник</string>
+    <string name="w_shape_diamond">Ромб</string>
+    <string name="w_shape_slanted">Скошена</string>
+    <string name="w_shape_bun">Булочка</string>
+    <string name="w_shape_ghost">Привид</string>
+    <string name="w_shape_arch">Арка</string>
+    <string name="w_shape_clamshell">Мушля</string>
+    <string name="w_shape_oval">Овал</string>
+    <string name="w_shape_heart">Серце</string>
+
+    <!-- Weather shape widget: colour choices -->
+    <!-- Colours taken from the wallpaper (Material You) -->
+    <string name="w_color_wallpaper">Шпалери</string>
+    <!-- A gradient following the current sky -->
+    <string name="w_color_sky">Небо</string>
+    <string name="w_color_black">Чорний</string>
+    <string name="w_color_white">Білий</string>
+    <string name="w_color_coral">Кораловий</string>
+    <string name="w_color_amber">Бурштиновий</string>
+    <string name="w_color_mint">М\'ятний</string>
+    <string name="w_color_sky_blue">Блакитний</string>
+    <string name="w_color_rose">Рожевий</string>
+    <string name="w_color_slate">Сланцевий</string>
+</resources>

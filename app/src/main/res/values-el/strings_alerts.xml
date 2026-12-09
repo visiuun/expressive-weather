@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Alert groups (section headers on the Alerts screen) -->
+    <string name="al_group_safety">Προειδοποιήσεις &amp; βροχή</string>
+    <string name="al_group_daily">Ημερήσιες ενημερώσεις</string>
+    <string name="al_group_health">Υγεία &amp; άνεση</string>
+    <string name="al_group_more">Περισσότερα</string>
+
+    <!-- ============================================================ Alert types: title, one-line subtitle, long description -->
+    <string name="al_type_warnings_title">Προειδοποιήσεις καιρού</string>
+    <string name="al_type_warnings_subtitle">Επίσημες κίτρινες, πορτοκαλί &amp; κόκκινες προειδοποιήσεις</string>
+    <string name="al_type_warnings_desc">Λάβετε ειδοποίηση μόλις μια εθνική μετεωρολογική υπηρεσία εκδώσει προειδοποίηση για την τοποθεσία σας, καθώς και όταν αυτή αναβαθμιστεί. Καλύπτει τις ΗΠΑ (NWS), τον Καναδά (ECCC), τη Γερμανία (DWD) και 36 ακόμη ευρωπαϊκές χώρες (MeteoAlarm).</string>
+
+    <string name="al_type_nowcast_title">Επικείμενη βροχή &amp; χιόνι</string>
+    <string name="al_type_nowcast_subtitle">Λίγα λεπτά πριν αρχίσει βροχή ή χιόνι</string>
+    <string name="al_type_nowcast_desc">Ειδοποίηση λίγο πριν φτάσει βροχή ή χιόνι, με ζωντανή αντίστροφη μέτρηση που ενημερώνεται μέχρι να αρχίσει και σας λέει πότε θα σταματήσει. Χρησιμοποιεί τη βραχυπρόθεσμη πρόγνωση 15 λεπτών, με δεδομένα υψηλής ανάλυσης από ραντάρ σε Ευρώπη και Βόρεια Αμερική.</string>
+
+    <string name="al_type_rain_title">Ειδοποίηση βροχής</string>
+    <string name="al_type_rain_subtitle">Πρόγνωση βροχής για τις επόμενες ώρες</string>
+    <string name="al_type_rain_desc">Πάρτε ομπρέλα: λάβετε ειδοποίηση όταν είναι πιθανή βροχή τις επόμενες ώρες. Έλεγχος μία φορά σε συγκεκριμένη ώρα ή όλη μέρα, τις ώρες που επιλέγετε.</string>
+
+    <string name="al_type_storm_title">Ειδοποίηση ανέμου &amp; καταιγίδας</string>
+    <string name="al_type_storm_subtitle">Ισχυρές ριπές ή καταιγίδες στον ορίζοντα</string>
+    <string name="al_type_storm_desc">Λάβετε ειδοποίηση όταν προβλέπονται ριπές πάνω από το όριό σας ή καταιγίδες τις επόμενες 12 ώρες, ακόμη κι αν δεν έχει εκδοθεί επίσημη προειδοποίηση.</string>
+
+    <string name="al_type_today_title">Πρωινή ενημέρωση</string>
+    <string name="al_type_today_subtitle">Ο καιρός της ημέρας με μια ματιά</string>
+    <string name="al_type_today_desc">Μια σύντομη σύνοψη κάθε πρωί: συνθήκες, μέγιστη και ελάχιστη, πότε θα βρέξει, άνεμος και ό,τι αξιοσημείωτο, σε σύγκριση με χθες.</string>
+
+    <string name="al_type_tomorrow_title">Ο καιρός αύριο</string>
+    <string name="al_type_tomorrow_subtitle">Βραδινή σύνοψη για αύριο</string>
+    <string name="al_type_tomorrow_desc">Κάθε βράδυ, μια ευανάγνωστη σύνοψη για αύριο για να προγραμματίσετε: σύγκριση με σήμερα, βροχή, άνεμος και χιόνι.</string>
+
+    <string name="al_type_wardrobe_title">Τι να φορέσω</string>
+    <string name="al_type_wardrobe_subtitle">Συμβουλές για ρούχα και τι να πάρετε μαζί</string>
+    <string name="al_type_wardrobe_desc">Καθημερινές συμβουλές για το τι να φορέσετε και να πάρετε μαζί, προσαρμοσμένες στη μετακίνησή σας, στο πόσο κρυώνετε και στον καιρό στο σπίτι και στη δουλειά.</string>
+
+    <string name="al_type_frost_title">Ειδοποίηση παγετού</string>
+    <string name="al_type_frost_subtitle">Νυχτερινές θερμοκρασίες στο μηδέν ή χαμηλότερα</string>
+    <string name="al_type_frost_desc">Λάβετε ειδοποίηση το προηγούμενο βράδυ όταν η νυχτερινή θερμοκρασία προβλέπεται να πέσει στο όριό σας, ώστε να προστατέψετε φυτά, σωλήνες και κατοικίδια και να έχετε χρόνο να ξεπαγώσετε το αυτοκίνητο.</string>
+
+    <string name="al_type_uv_title">Ειδοποίηση UV</string>
+    <string name="al_type_uv_subtitle">Δείκτης UV πάνω από το όριό σας</string>
+    <string name="al_type_uv_desc">Κάθε πρωί, υπενθύμιση να προστατέψετε το δέρμα σας όταν ο δείκτης UV θα ξεπεράσει το όριό σας, με τις ώρες που χρειάζεται προστασία.</string>
+
+    <string name="al_type_heat_title">Επικίνδυνο υγρό θερμόμετρο</string>
+    <string name="al_type_heat_subtitle">Όταν η ζέστη και η υγρασία γίνονται επικίνδυνες</string>
+    <string name="al_type_heat_desc">Η θερμοκρασία υγρού θερμομέτρου συνδυάζει ζέστη και υγρασία και δείχνει πόσο καλά μπορεί ο ιδρώτας να σας δροσίσει. Λάβετε προειδοποίηση μόλις προβλεφθεί επικίνδυνο επίπεδο, ώστε να περιορίσετε την κόπωση, να βρείτε σκιά ή δροσιά και να ενυδατώνεστε.</string>
+
+    <string name="al_type_air_title">Ειδοποίηση ποιότητας αέρα</string>
+    <string name="al_type_air_subtitle">Ποιότητα αέρα στο όριό σας ή χειρότερη</string>
+    <string name="al_type_air_desc">Την ώρα ειδοποίησης ελέγχεται η πρόγνωση του Ευρωπαϊκού Δείκτη Ποιότητας Αέρα. Αν φτάσει το όριό σας ή χειρότερα, θα ειδοποιηθείτε να περιορίσετε την έντονη δραστηριότητα σε εξωτερικούς χώρους.</string>
+
+    <string name="al_type_pollen_title">Ειδοποίηση γύρης</string>
+    <string name="al_type_pollen_subtitle">Αυξημένη γύρη για τις αλλεργίες σας</string>
+    <string name="al_type_pollen_desc">Κάθε πρωί ελέγχεται η πρόγνωση γύρης για τα αλλεργιογόνα που επιλέγετε και σας ενημερώνει όταν τα επίπεδα ξεπερνούν την ευαισθησία σας. Οι προγνώσεις γύρης καλύπτουν την Ευρώπη.</string>
+
+    <string name="al_type_tablet_title">Υπενθύμιση αντιαλλεργικού</string>
+    <string name="al_type_tablet_subtitle">Καθημερινή υπενθύμιση για το χάπι σας</string>
+    <string name="al_type_tablet_desc">Μια απλή καθημερινή υπενθύμιση την ώρα που επιλέγετε. Προαιρετικά μόνο τις ημέρες που φτάνει το όριο της ειδοποίησης γύρης.</string>
+
+    <string name="al_type_pressure_title">Ειδοποίηση πτώσης πίεσης</string>
+    <string name="al_type_pressure_subtitle">Γρήγορη πτώση της βαρομετρικής πίεσης</string>
+    <string name="al_type_pressure_desc">Οι γρήγορες πτώσεις πίεσης συχνά προηγούνται της κακοκαιρίας και σε κάποιους μπορεί να προκαλέσουν πονοκέφαλο ή ημικρανία. Λάβετε ειδοποίηση όταν η πίεση προβλέπεται να πέσει γρήγορα μέσα σε 3 ώρες.</string>
+
+    <string name="al_type_friends_title">Οικογένεια &amp; φίλοι</string>
+    <string name="al_type_friends_subtitle">Προειδοποιήσεις εκεί που βρίσκονται οι δικοί σας</string>
+    <string name="al_type_friends_desc">Λάβετε ειδοποίηση όταν εκδίδεται επίσημη προειδοποίηση στην τοποθεσία κάποιου από τη λίστα Οικογένεια &amp; φίλοι.</string>
+
+    <string name="al_type_ongoing_title">Καιρός στη γραμμή κατάστασης</string>
+    <string name="al_type_ongoing_subtitle">Η τρέχουσα θερμοκρασία πάντα σε προβολή</string>
+    <string name="al_type_ongoing_desc">Εμφανίζει την τρέχουσα θερμοκρασία στη γραμμή κατάστασης και μια αθόρυβη ειδοποίηση με τη σημερινή πρόγνωση, που ανανεώνεται στο παρασκήνιο.</string>
+
+    <!-- ============================================================ Notification channels (shown in Android system settings) -->
+    <string name="al_channel_warnings_title">Προειδοποιήσεις καιρού</string>
+    <string name="al_channel_warnings_desc">Επίσημες προειδοποιήσεις για έντονα καιρικά φαινόμενα</string>
+    <string name="al_channel_nowcast_title">Επικείμενη βροχή &amp; χιόνι</string>
+    <string name="al_channel_nowcast_desc">Βροχή ή χιόνι που αρχίζει μέσα στην επόμενη ώρα</string>
+    <string name="al_channel_alerts_title">Ειδοποιήσεις καιρού</string>
+    <string name="al_channel_alerts_desc">Ειδοποιήσεις για βροχή, άνεμο, παγετό, UV, ποιότητα αέρα, γύρη και πίεση</string>
+    <string name="al_channel_daily_title">Ημερήσιες ενημερώσεις</string>
+    <string name="al_channel_daily_desc">Πρωινή ενημέρωση, καιρός αύριο και τι να φορέσω</string>
+    <string name="al_channel_reminders_title">Υπενθυμίσεις</string>
+    <string name="al_channel_reminders_desc">Υπενθύμιση αντιαλλεργικού</string>
+    <string name="al_channel_friends_title">Οικογένεια &amp; φίλοι</string>
+    <string name="al_channel_friends_desc">Προειδοποιήσεις στις τοποθεσίες της οικογένειας και των φίλων σας</string>
+    <string name="al_channel_ongoing_title">Καιρός στη γραμμή κατάστασης</string>
+    <string name="al_channel_ongoing_desc">Τρέχουσες συνθήκες, πάντα ορατές</string>
+
+    <!-- Silent notification shown while a daily alert is being prepared (older Android versions) -->
+    <string name="al_checking_weather">Έλεγχος καιρού…</string>
+
+    <!-- ============================================================ Official warnings -->
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">Ήπια</string>
+    <string name="al_severity_moderate">Μέτρια</string>
+    <string name="al_severity_severe">Σοβαρή</string>
+    <string name="al_severity_extreme">Ακραία</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning). Feminine, to agree with "προειδοποίηση". -->
+    <string name="al_level_blue">Μπλε</string>
+    <string name="al_level_yellow">Κίτρινη</string>
+    <string name="al_level_amber">Πορτοκαλί</string>
+    <string name="al_level_red">Κόκκινη</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">Καταιγίδα</string>
+    <string name="al_hazard_wind">Άνεμος</string>
+    <string name="al_hazard_rain">Βροχή</string>
+    <string name="al_hazard_flood">Πλημμύρα</string>
+    <string name="al_hazard_snow_ice">Χιόνι &amp; πάγος</string>
+    <string name="al_hazard_fog">Ομίχλη</string>
+    <string name="al_hazard_heat">Καύσωνας</string>
+    <string name="al_hazard_cold">Ψύχος</string>
+    <string name="al_hazard_coastal">Παράκτια φαινόμενα</string>
+    <string name="al_hazard_fire">Πυρκαγιά</string>
+    <string name="al_hazard_avalanche">Χιονοστιβάδα</string>
+    <string name="al_hazard_tornado">Ανεμοστρόβιλος</string>
+    <string name="al_hazard_hurricane">Τυφώνας</string>
+    <string name="al_hazard_dust">Σκόνη</string>
+    <string name="al_hazard_weather">Καιρός</string>
+
+    <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
+    <string name="al_warning_title">%1$s προειδοποίηση: %2$s</string>
+    <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
+    <string name="al_warning_title_friend">%1$s: %2$s προειδοποίηση · %3$s</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">Από %1$s έως %2$s</string>
+    <string name="al_warning_until">Έως %1$s</string>
+    <!-- %1$s = issuing weather service -->
+    <string name="al_warning_issued_by">Έκδοση: %1$s</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">Έκδοση: %1$s · μέσω %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s προειδοποίηση · %2$s</string>
+    <string name="al_warning_what_to_do">Τι να κάνετε</string>
+
+    <!-- Test warning notification (sent by "Send a test notification") -->
+    <string name="al_test_warning_event">Κίτρινη προειδοποίηση για άνεμο</string>
+    <string name="al_test_warning_headline">Αυτή είναι δοκιμή των ειδοποιήσεων για προειδοποιήσεις καιρού.</string>
+    <!-- %1$s = place name -->
+    <string name="al_test_warning_desc">Δεν υπάρχει ενεργή προειδοποίηση για %1$s αυτή τη στιγμή. Έτσι εμφανίζονται οι πραγματικές προειδοποιήσεις.</string>
+    <string name="al_test_source">Δοκιμή</string>
+
+    <!-- ============================================================ Imminent rain & snow (nowcast) notifications -->
+    <!-- Short status bar chip text while it is raining / snowing -->
+    <string name="al_nowcast_chip_rain">Βροχή</string>
+    <string name="al_nowcast_chip_snow">Χιόνι</string>
+    <!-- Short status bar chip: minutes until rain starts, e.g. "20m" -->
+    <string name="al_nowcast_chip_minutes">%1$d λ.</string>
+    <string name="al_nowcast_raining_now">Βρέχει τώρα</string>
+    <string name="al_nowcast_snowing_now">Χιονίζει τώρα</string>
+    <!-- %1$s = place name -->
+    <string name="al_nowcast_raining_now_in">Βρέχει τώρα · %1$s</string>
+    <string name="al_nowcast_snowing_now_in">Χιονίζει τώρα · %1$s</string>
+    <plurals name="al_nowcast_ending_in">
+        <item quantity="one">Σταματά σε ~%1$d λεπτό</item>
+        <item quantity="other">Σταματά σε ~%1$d λεπτά</item>
+    </plurals>
+    <string name="al_nowcast_continuing">Θα συνεχιστεί για αρκετή ώρα</string>
+    <!-- Kind of precipitation approaching; used as %1$s in al_nowcast_approaching -->
+    <string name="al_nowcast_kind_light_rain">Ασθενής βροχή</string>
+    <string name="al_nowcast_kind_rain">Βροχή</string>
+    <string name="al_nowcast_kind_heavy_rain">Ισχυρή βροχή</string>
+    <string name="al_nowcast_kind_light_snow">Ασθενής χιονόπτωση</string>
+    <string name="al_nowcast_kind_snow">Χιονόπτωση</string>
+    <string name="al_nowcast_kind_heavy_snow">Ισχυρή χιονόπτωση</string>
+    <!-- %1$s = kind, e.g. "Heavy rain" -->
+    <string name="al_nowcast_approaching">%1$s πλησιάζει</string>
+    <!-- %1$s = kind, e.g. "Heavy rain", %2$s = place name -->
+    <string name="al_nowcast_approaching_place">%1$s πλησιάζει · %2$s</string>
+    <string name="al_nowcast_rain_any_moment">Η βροχή αρχίζει από στιγμή σε στιγμή</string>
+    <string name="al_nowcast_snow_any_moment">Το χιόνι αρχίζει από στιγμή σε στιγμή</string>
+    <plurals name="al_nowcast_starting_in">
+        <item quantity="one">Αρχίζει σε ~%1$d λεπτό</item>
+        <item quantity="other">Αρχίζει σε ~%1$d λεπτά</item>
+    </plurals>
+    <string name="al_nowcast_test_title">Βροχή πλησιάζει (δοκιμή)</string>
+
+    <!-- ============================================================ Rain alert notification -->
+    <!-- %1$s = time -->
+    <string name="al_rain_expected_at">Αναμένεται βροχή στις %1$s</string>
+    <string name="al_snow_expected_at">Αναμένεται χιόνι στις %1$s</string>
+    <string name="al_rain_advice">Πάρτε ομπρέλα πριν βγείτε.</string>
+    <string name="al_snow_advice">Ντυθείτε ζεστά και υπολογίστε επιπλέον χρόνο για τη μετακίνηση.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent, %3$s = amount (e.g. "3 mm"), %4$d = hours -->
+    <string name="al_rain_big_amount">%1$s Πιθανότητα %2$d%%, περίπου %3$s τις επόμενες %4$d ώ.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent -->
+    <string name="al_rain_big">%1$s Πιθανότητα %2$d%%.</string>
+    <string name="al_no_rain_title">Δεν αναμένεται βροχή</string>
+    <plurals name="al_no_rain_text">
+        <item quantity="one">Ξηρός καιρός για την επόμενη ώρα. Θα ειδοποιηθείτε εδώ αν γίνει πιθανή βροχή.</item>
+        <item quantity="other">Ξηρός καιρός για τις επόμενες %1$d ώρες. Θα ειδοποιηθείτε εδώ αν γίνει πιθανή βροχή.</item>
+    </plurals>
+
+    <!-- ============================================================ Wind & storm notification -->
+    <!-- %1$s = time -->
+    <string name="al_storm_thunder_title">Πιθανές καταιγίδες από τις %1$s</string>
+    <string name="al_storm_thunder_text">Πιθανοί κεραυνοί, έντονες νεροποντές και ισχυρές ριπές. Φροντίστε να είστε σε εσωτερικό χώρο.</string>
+    <!-- %1$s = wind speed, %2$s = time -->
+    <string name="al_storm_gust_title">Ριπές έως %1$s γύρω στις %2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_storm_gust_text">Θυελλώδης άνεμος από τις %1$s. Στερεώστε αντικείμενα που μπορεί να παρασυρθούν και προσέχετε με ποδήλατα και ψηλά οχήματα.</string>
+
+    <!-- ============================================================ Pressure drop notification -->
+    <!-- %1$s = amount with unit, e.g. "5 hPa" -->
+    <string name="al_pressure_rapid">Ραγδαία πτώση πίεσης (−%1$s)</string>
+    <string name="al_pressure_significant">Σημαντική πτώση πίεσης (−%1$s)</string>
+    <string name="al_pressure_moderate">Μέτρια πτώση πίεσης (−%1$s)</string>
+    <!-- %1$s = amount with unit, %2$s = time -->
+    <string name="al_pressure_text">Η πίεση προβλέπεται να πέσει κατά %1$s μέσα σε 3 ώρες από τις %2$s. Ίσως θέλετε να προγραμματίσετε τη μέρα σας ανάλογα.</string>
+
+    <!-- ============================================================ Dangerous wet bulb notification -->
+    <string name="al_heat_safe">Το υγρό θερμόμετρο είναι σε ασφαλή επίπεδα προς το παρόν</string>
+    <!-- %1$s = temperature -->
+    <string name="al_heat_danger_now">Επικίνδυνο υγρό θερμόμετρο τώρα: %1$s</string>
+    <!-- %1$s = time -->
+    <string name="al_heat_danger_from">Επικίνδυνο υγρό θερμόμετρο από τις %1$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level (e.g. "Difficult"), %3$s = time, %4$s = guidance sentence -->
+    <string name="al_heat_text_at">Υγρό θερμόμετρο έως %1$s (%2$s) γύρω στις %3$s. %4$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level, %3$s = guidance sentence -->
+    <string name="al_heat_text">Υγρό θερμόμετρο έως %1$s (%2$s). %3$s</string>
+
+    <!-- ============================================================ Status bar weather (ongoing notification) -->
+    <!-- %1$s = feels-like temperature -->
+    <string name="al_ongoing_feels">Αίσθηση %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high, %3$s = today's low -->
+    <string name="al_ongoing_feels_high_low">Αίσθηση %1$s · ↑%2$s ↓%3$s</string>
+    <!-- %1$s = wind speed, %2$s = compass direction -->
+    <string name="al_ongoing_wind">Άνεμος %1$s %2$s</string>
+
+    <!-- ============================================================ Daily alerts -->
+    <string name="al_wardrobe_title_today">Τι να φορέσω σήμερα</string>
+    <string name="al_wardrobe_title_tomorrow">Τι να φορέσω αύριο</string>
+    <string name="al_frost_title">Προειδοποίηση παγετού απόψε</string>
+    <string name="al_frost_none_title">Δεν αναμένεται παγετός απόψε</string>
+    <!-- %1$s = temperature -->
+    <string name="al_frost_low">Ελάχιστη %1$s.</string>
+    <string name="al_frost_low_advice">Ελάχιστη %1$s. Προστατέψτε τα φυτά και τους σωλήνες σας και υπολογίστε χρόνο για να ξεπαγώσετε το αυτοκίνητο.</string>
+    <!-- %1$d = UV index, %2$s = UV level (e.g. "High") -->
+    <string name="al_uv_title">Δείκτης UV: %1$d (%2$s)</string>
+    <!-- %1$s = time -->
+    <string name="al_uv_peaks">Κορύφωση γύρω στις %1$s.</string>
+    <!-- %1$s = peak time, %2$s = start time, %3$s = end time -->
+    <string name="al_uv_peaks_protect">Κορύφωση γύρω στις %1$s. Προστατέψτε το δέρμα σας από τις %2$s έως τις %3$s.</string>
+    <!-- %1$s = air quality level, e.g. "Poor" -->
+    <string name="al_air_title">Ποιότητα αέρα: %1$s</string>
+    <!-- %1$d = AQI value, %2$s = time -->
+    <string name="al_air_text">Ευρωπαϊκός AQI έως %1$d γύρω στις %2$s.</string>
+    <string name="al_air_text_advice">Ευρωπαϊκός AQI έως %1$d γύρω στις %2$s. Καλό είναι να περιορίσετε την έντονη δραστηριότητα σε εξωτερικούς χώρους.</string>
+    <string name="al_tablet_title">Υπενθύμιση αντιαλλεργικού</string>
+    <string name="al_tablet_text">Ώρα για την καθημερινή σας δόση.</string>
+
+    <!-- Pollen categories as modifiers ("tree pollen", "grass pollen", "weed pollen").
+         Greek: plain plural nouns; the sentences below are built around them ("…γύρη σήμερα: δέντρα"). -->
+    <string name="al_pollen_tree">δέντρα</string>
+    <string name="al_pollen_grass">αγρωστώδη</string>
+    <string name="al_pollen_weed">ζιζάνια</string>
+    <!-- Pollen categories as plural nouns (lists such as "trees, grass, weeds") -->
+    <string name="al_pollen_trees">δέντρα</string>
+    <string name="al_pollen_grasses">αγρωστώδη</string>
+    <string name="al_pollen_weeds">ζιζάνια</string>
+    <string name="al_pollen_low_title">Χαμηλή γύρη σήμερα</string>
+    <!-- %1$s = list of pollen categories -->
+    <string name="al_pollen_low_text">Τα επίπεδα είναι κάτω από το όριό σας για: %1$s.</string>
+    <!-- %1$s = pollen category modifier (e.g. "tree") -->
+    <string name="al_pollen_one_very_high_title">Πολύ υψηλή γύρη σήμερα: %1$s</string>
+    <string name="al_pollen_one_high_title">Υψηλή γύρη σήμερα: %1$s</string>
+    <string name="al_pollen_one_elevated_title">Αυξημένη γύρη σήμερα: %1$s</string>
+    <!-- %1$s = pollen category modifier, capitalised (e.g. "Tree") -->
+    <string name="al_pollen_one_very_high_text">%1$s: πολύ υψηλά επίπεδα γύρης. Προετοιμαστείτε πριν βγείτε.</string>
+    <string name="al_pollen_one_high_text">%1$s: υψηλά επίπεδα γύρης. Καλό είναι να κρατήσετε τα παράθυρα κλειστά.</string>
+    <string name="al_pollen_one_elevated_text">%1$s: αυξημένη γύρη σήμερα.</string>
+    <string name="al_pollen_many_very_high_title">Πολύ υψηλά επίπεδα γύρης σήμερα</string>
+    <string name="al_pollen_many_high_title">Υψηλά επίπεδα γύρης σήμερα</string>
+    <string name="al_pollen_many_elevated_title">Αυξημένα επίπεδα γύρης σήμερα</string>
+    <!-- %1$s = list of pollen categories (e.g. "tree, grass") -->
+    <string name="al_pollen_many_text">Αυξημένα: %1$s. Καλό είναι να κρατήσετε τα παράθυρα κλειστά.</string>
+
+    <!-- Results of "Send a test notification" -->
+    <string name="al_test_choose_place">Επιλέξτε πρώτα μια τοποθεσία</string>
+    <string name="al_test_load_failed">Δεν ήταν δυνατή η φόρτωση της πρόγνωσης</string>
+    <string name="al_test_no_wet_bulb">Δεν υπάρχουν δεδομένα υγρού θερμομέτρου για αυτή την τοποθεσία</string>
+    <string name="al_test_nothing_now">Τίποτα προς αναφορά αυτή τη στιγμή</string>
+    <string name="al_test_nothing_title">Τίποτα προς αναφορά</string>
+    <string name="al_test_nothing_text">Οι συνθήκες είναι κάτω από το όριό σας για τις επόμενες ώρες.</string>
+    <string name="al_test_sent">Στάλθηκε. Ελέγξτε τις ειδοποιήσεις σας.</string>
+
+    <!-- ============================================================ Briefings: comparison with yesterday (3 variants each) -->
+    <string name="al_cmp_same_1">Περίπου όπως χθες.</string>
+    <string name="al_cmp_same_2">Παρόμοια με χθες.</string>
+    <string name="al_cmp_same_3">Σχεδόν ίδια με χθες.</string>
+    <string name="al_cmp_warmer_slight_1">Λίγο πιο ζεστά από χθες.</string>
+    <string name="al_cmp_warmer_slight_2">Ελαφρώς πιο ζεστά από χθες.</string>
+    <string name="al_cmp_warmer_slight_3">Λίγο πιο ήπια από χθες.</string>
+    <string name="al_cmp_cooler_slight_1">Λίγο πιο δροσερά από χθες.</string>
+    <string name="al_cmp_cooler_slight_2">Ελαφρώς πιο δροσερά από χθες.</string>
+    <string name="al_cmp_cooler_slight_3">Λίγο πιο κρύα από χθες.</string>
+    <string name="al_cmp_warmer_1">Μερικούς βαθμούς πιο ζεστά από χθες.</string>
+    <string name="al_cmp_warmer_2">Αισθητά πιο ζεστά από χθες.</string>
+    <string name="al_cmp_warmer_3">Πιο ζεστά από χθες.</string>
+    <string name="al_cmp_cooler_1">Μερικούς βαθμούς πιο δροσερά από χθες.</string>
+    <string name="al_cmp_cooler_2">Αισθητά πιο δροσερά από χθες.</string>
+    <string name="al_cmp_cooler_3">Πιο δροσερά από χθες.</string>
+    <string name="al_cmp_warmer_big_1">Σημαντικά πιο ζεστά από χθες.</string>
+    <string name="al_cmp_warmer_big_2">Πολύ πιο ζεστά από χθες.</string>
+    <string name="al_cmp_warmer_big_3">Μεγάλη άνοδος της θερμοκρασίας σε σχέση με χθες.</string>
+    <string name="al_cmp_colder_big_1">Σημαντικά πιο κρύα από χθες.</string>
+    <string name="al_cmp_colder_big_2">Πολύ πιο κρύα από χθες.</string>
+    <string name="al_cmp_colder_big_3">Μεγάλη πτώση της θερμοκρασίας σε σχέση με χθες.</string>
+
+    <!-- Briefings: overall conditions of a day -->
+    <string name="al_cond_thunder">Πιθανές καταιγίδες.</string>
+    <string name="al_cond_snow">Πιθανή χιονόπτωση.</string>
+    <string name="al_cond_freezing">Πιθανή παγωμένη βροχή, προσέχετε πού πατάτε.</string>
+    <string name="al_cond_heavy_rain">Αναμένεται ισχυρή βροχή, πάρτε ομπρέλα.</string>
+    <string name="al_cond_rain">Αναμένεται βροχή, πάρτε ομπρέλα.</string>
+    <string name="al_cond_drizzle">Πιθανό ψιλόβροχο.</string>
+    <string name="al_cond_fog">Ομίχλη, οδηγείτε προσεκτικά.</string>
+    <string name="al_cond_windy">Αρκετά θυελλώδης μέρα, αναμένονται ριπές.</string>
+    <string name="al_cond_cloudy">Συννεφιά το μεγαλύτερο μέρος της ημέρας.</string>
+    <string name="al_cond_partly">Κυρίως ηλιόλουστος με λίγα σύννεφα.</string>
+    <string name="al_cond_clear">Αναμένεται καθαρός ουρανός.</string>
+    <string name="al_cond_mixed">Αναμένονται εναλλαγές καιρού.</string>
+
+    <!-- Briefings: rain timing. %1$s = start time, %2$s = end time, %3$d = chance in percent -->
+    <string name="al_timing_rain_until">Πιθανή βροχή από τις %1$s έως τις %2$s (%3$d%%).</string>
+    <string name="al_timing_snow_until">Πιθανή χιονόπτωση από τις %1$s έως τις %2$s (%3$d%%).</string>
+    <string name="al_timing_thunder_until">Πιθανές καταιγίδες από τις %1$s έως τις %2$s (%3$d%%).</string>
+    <string name="al_timing_drizzle_until">Πιθανό ψιλόβροχο από τις %1$s έως τις %2$s (%3$d%%).</string>
+    <!-- %1$s = start time, %2$d = chance in percent -->
+    <string name="al_timing_rain">Πιθανή βροχή από τις %1$s (%2$d%%).</string>
+    <string name="al_timing_snow">Πιθανή χιονόπτωση από τις %1$s (%2$d%%).</string>
+    <string name="al_timing_thunder">Πιθανές καταιγίδες από τις %1$s (%2$d%%).</string>
+    <string name="al_timing_drizzle">Πιθανό ψιλόβροχο από τις %1$s (%2$d%%).</string>
+
+    <!-- Briefings: morning / tomorrow -->
+    <!-- %1$s = wind speed -->
+    <string name="al_brief_gusts">Ριπές έως %1$s.</string>
+    <!-- %1$d = UV index, %2$s = UV level in lower case -->
+    <string name="al_brief_uv">UV %1$d (%2$s) γύρω στο μεσημέρι.</string>
+    <!-- %1$s = condition (e.g. "Partly cloudy"), %2$s = high, %3$s = low -->
+    <string name="al_brief_today_title">Σήμερα: %1$s, %2$s / %3$s</string>
+    <string name="al_brief_tomorrow_title">Αύριο: %1$s, %2$s / %3$s</string>
+    <string name="al_tmr_unknown">Δείτε την πλήρη πρόγνωση στην εφαρμογή.</string>
+    <string name="al_tmr_much_warmer">Αύριο θα είναι πολύ πιο ζεστά από σήμερα.</string>
+    <string name="al_tmr_warmer">Αύριο λίγο πιο ζεστά από σήμερα.</string>
+    <string name="al_tmr_much_colder">Αύριο θα είναι αισθητά πιο κρύα.</string>
+    <string name="al_tmr_colder">Αύριο λίγο πιο κρύα από σήμερα.</string>
+    <string name="al_tmr_similar">Θερμοκρασίες παρόμοιες με σήμερα.</string>
+    <!-- %1$s = low temperature -->
+    <string name="al_tmr_snow">Ντυθείτε ζεστά, ελάχιστες γύρω στους %1$s.</string>
+    <string name="al_tmr_umbrella_must">Η ομπρέλα είναι απαραίτητη.</string>
+    <string name="al_tmr_umbrella_maybe">Μια ομπρέλα ίσως φανεί χρήσιμη.</string>
+    <string name="al_tmr_gusty">Κρατήστε το καπέλο σας, θα έχει ριπές.</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_tmr_highs">Μέγιστες γύρω στους %1$s, με πτώση στους %2$s τη νύχτα.</string>
+
+    <!-- Wet-bulb cooling levels (how well the body can cool itself) and guidance -->
+    <string name="al_cool_critical">Κρίσιμη</string>
+    <string name="al_cool_critical_text">Επικίνδυνες συνθήκες. Αποφύγετε την παρατεταμένη παραμονή έξω και αναζητήστε κλιματιζόμενους χώρους.</string>
+    <string name="al_cool_very_difficult">Πολύ δύσκολη</string>
+    <string name="al_cool_very_difficult_text">Σημαντική επιβάρυνση για τον οργανισμό. Αποφύγετε την έντονη δραστηριότητα και ξεκουραστείτε στη σκιά.</string>
+    <string name="al_cool_difficult">Δύσκολη</string>
+    <string name="al_cool_difficult_text">Περιορίστε την έντονη δραστηριότητα σε εξωτερικούς χώρους. Ξεκουραστείτε σε δροσερά, σκιερά μέρη και πίνετε άφθονο νερό.</string>
+    <string name="al_cool_reduced">Μειωμένη</string>
+    <string name="al_cool_reduced_text">Κάνετε τακτικά διαλείμματα στη σκιά και ενυδατώνεστε τις πιο ζεστές ώρες.</string>
+    <string name="al_cool_good">Καλή</string>
+    <string name="al_cool_good_text">Άνετες συνθήκες για δραστηριότητες έξω. Ενυδατώνεστε όπως συνήθως.</string>
+    <string name="al_cool_normal">Κανονική</string>
+    <string name="al_cool_normal_text">Δεν χρειάζονται προφυλάξεις. Απολαύστε ελεύθερα τις δραστηριότητες έξω.</string>
+
+    <!-- European Air Quality Index levels -->
+    <string name="al_eaqi_good">Καλή</string>
+    <string name="al_eaqi_fair">Ικανοποιητική</string>
+    <string name="al_eaqi_moderate">Μέτρια</string>
+    <string name="al_eaqi_poor">Κακή</string>
+    <string name="al_eaqi_very_poor">Πολύ κακή</string>
+    <string name="al_eaqi_extremely_poor">Εξαιρετικά κακή</string>
+
+    <!-- ============================================================ What to wear: clothing items -->
+    <string name="al_wear_winter_coat">Χειμωνιάτικο παλτό</string>
+    <string name="al_wear_hat_gloves">Σκούφος &amp; γάντια</string>
+    <string name="al_wear_thermal_layers">Ισοθερμικά</string>
+    <string name="al_wear_warm_sweater">Ζεστό πουλόβερ</string>
+    <string name="al_wear_light_jacket">Ελαφρύ μπουφάν</string>
+    <string name="al_wear_long_sleeve">Μακρυμάνικο</string>
+    <string name="al_wear_light_top">Ελαφρύ μπλουζάκι</string>
+    <string name="al_wear_layers">Πολλά στρώματα</string>
+    <string name="al_wear_breathable_shoes">Παπούτσια που αναπνέουν</string>
+    <string name="al_wear_snow_boots">Μπότες χιονιού</string>
+    <string name="al_wear_raincoat">Αδιάβροχο</string>
+    <string name="al_wear_waterproof_shoes">Αδιάβροχα παπούτσια</string>
+    <string name="al_wear_rain_jacket">Αδιάβροχο μπουφάν</string>
+    <string name="al_wear_water_resistant_shoes">Παπούτσια ανθεκτικά στο νερό</string>
+    <string name="al_wear_umbrella">Ομπρέλα</string>
+    <string name="al_wear_waterproof_hood">Αδιάβροχη κουκούλα</string>
+    <string name="al_wear_windbreaker">Αντιανεμικό</string>
+    <string name="al_wear_sun">Γυαλιά ηλίου &amp; αντηλιακό</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_wear_summary">Μέγιστη %1$s, ελάχιστη %2$s.</string>
+    <!-- Day choice on the "What to wear" card -->
+    <string name="al_day_today">Σήμερα</string>
+    <string name="al_day_tomorrow">Αύριο</string>
+
+    <!-- ============================================================ Alerts screen -->
+    <string name="al_screen_title">Ειδοποιήσεις</string>
+    <string name="al_screen_subtitle">Ειδοποιήσεις για προειδοποιήσεις, βροχή και τα καθημερινά σας σχέδια</string>
+    <!-- Alert on/off state -->
+    <string name="al_on">Ενεργή</string>
+    <string name="al_off">Ανενεργή</string>
+    <!-- Alert row status. %1$s = start time, %2$s = end time -->
+    <string name="al_status_all_day">Όλη μέρα, %1$s–%2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_status_daily_at">Καθημερινά στις %1$s</string>
+    <string name="al_status_always_on">Πάντα ενεργή</string>
+    <plurals name="al_status_checks_every">
+        <item quantity="one">Έλεγχος κάθε %1$d λεπτό</item>
+        <item quantity="other">Έλεγχος κάθε %1$d λεπτά</item>
+    </plurals>
+    <string name="al_banner_notif_title">Οι ειδοποιήσεις είναι απενεργοποιημένες</string>
+    <string name="al_banner_notif_body">Επιτρέψτε τις ειδοποιήσεις, ώστε οι προειδοποιήσεις και οι ειδοποιήσεις να φτάνουν έγκαιρα.</string>
+    <string name="al_banner_notif_action">Να επιτρέπονται</string>
+    <string name="al_banner_exact_title">Για ακριβή χρονισμό</string>
+    <string name="al_banner_exact_body">Παραχωρήστε την άδεια «Ξυπνητήρια &amp; υπενθυμίσεις», ώστε οι ημερήσιες ειδοποιήσεις να φτάνουν ακριβώς την ώρα που ορίσατε (αλλιώς μέσα σε ~10 λεπτά).</string>
+    <string name="al_banner_exact_action">Άδεια στις Ρυθμίσεις</string>
+    <string name="al_not_now">Όχι τώρα</string>
+    <string name="al_active_warnings">Ενεργές προειδοποιήσεις</string>
+    <!-- %1$s = place name -->
+    <string name="al_active_warnings_place">Ενεργές προειδοποιήσεις · %1$s</string>
+    <string name="al_no_warnings">Δεν ισχύουν προειδοποιήσεις</string>
+    <!-- %1$s = weather service name, e.g. "MeteoAlarm" -->
+    <string name="al_checked_with">Έλεγχος μέσω %1$s</string>
+    <string name="al_coverage">Οι επίσημες προειδοποιήσεις καλύπτουν ΗΠΑ, Καναδά και 37 ευρωπαϊκές χώρες</string>
+    <string name="al_recent">Πρόσφατες ειδοποιήσεις</string>
+    <!-- Button: clear notification history -->
+    <string name="al_clear">Διαγραφή</string>
+    <string name="al_quiet_hours">Ώρες ησυχίας</string>
+    <string name="al_quiet_hours_desc">Οι ειδοποιήσεις φτάνουν αθόρυβα τη νύχτα. Οι πορτοκαλί και κόκκινες προειδοποιήσεις εξακολουθούν να ηχούν.</string>
+    <!-- Time chips for the start/end of quiet hours -->
+    <string name="al_quiet_from">Από</string>
+    <string name="al_quiet_until">Έως</string>
+    <!-- Time picker dialog buttons -->
+    <string name="al_ok">OK</string>
+    <string name="al_cancel">Ακύρωση</string>
+
+    <!-- ============================================================ Alert detail screen -->
+    <string name="al_how_it_works">Πώς λειτουργεί</string>
+    <string name="al_active_hours">Ώρες λειτουργίας</string>
+    <string name="al_notification_time">Ώρα ειδοποίησης</string>
+    <!-- Choice: how often the rain alert checks -->
+    <string name="al_check">Έλεγχος</string>
+    <string name="al_all_day">Όλη μέρα</string>
+    <string name="al_once_daily">Μία φορά τη μέρα</string>
+    <!-- Time chips -->
+    <string name="al_start">Έναρξη</string>
+    <string name="al_end">Λήξη</string>
+    <string name="al_reminder_time">Ώρα υπενθύμισης</string>
+    <string name="al_alert_time">Ώρα ειδοποίησης</string>
+    <string name="al_location">Τοποθεσία</string>
+    <string name="al_home_location">Τοποθεσία σπιτιού</string>
+    <string name="al_work_location">Τοποθεσία εργασίας</string>
+    <string name="al_checking_forecast">Έλεγχος πρόγνωσης…</string>
+    <string name="al_send_test">Αποστολή δοκιμαστικής ειδοποίησης</string>
+
+    <!-- Location picker -->
+    <string name="al_loc_not_set">Δεν έχει οριστεί</string>
+    <string name="al_loc_not_set_sub">Χρήση του σπιτιού για όλη τη μέρα</string>
+    <string name="al_loc_auto">Όπως στην εφαρμογή</string>
+    <string name="al_loc_auto_sub">Η τοποθεσία που βλέπετε κάθε φορά</string>
+    <string name="al_loc_current">Τρέχουσα τοποθεσία</string>
+    <string name="al_loc_current_sub">Η τοποθεσία της συσκευής σας</string>
+
+    <!-- Disclaimers at the bottom of the detail screen -->
+    <string name="al_disclaimer_warnings">Οι προειδοποιήσεις καιρού είναι μόνο ενδεικτικές. Ακολουθείτε πάντα τις επίσημες οδηγίες της εθνικής μετεωρολογικής υπηρεσίας και των τοπικών αρχών.</string>
+    <string name="al_disclaimer_pollen">Τα δεδομένα γύρης είναι μόνο ενδεικτικά και δεν αντικαθιστούν την επαγγελματική συμβουλή.</string>
+    <string name="al_disclaimer_health">Δεν αποτελεί ιατρική συμβουλή. Για θέματα υγείας απευθυνθείτε σε επαγγελματία υγείας.</string>
+    <string name="al_disclaimer_precip">Οι προγνώσεις υετού είναι εκτιμήσεις και μπορεί να διαφέρουν από τις πραγματικές συνθήκες.</string>
+
+    <!-- Warning level legend -->
+    <string name="al_legend_yellow">Πιθανά έντονα καιρικά φαινόμενα. Να είστε σε επαγρύπνηση και προετοιμασμένοι.</string>
+    <string name="al_legend_amber">Αναμένονται έντονα καιρικά φαινόμενα. Λάβετε μέτρα για την ασφάλειά σας.</string>
+    <string name="al_legend_red">Ακραία καιρικά φαινόμενα. Κίνδυνος για τη ζωή — λάβετε άμεσα μέτρα.</string>
+
+    <!-- Options: warnings / friends -->
+    <string name="al_opt_alert_levels">Επίπεδα ειδοποίησης</string>
+    <string name="al_opt_notify_from">Ειδοποίηση από</string>
+    <string name="al_opt_saved_locations">Αποθηκευμένες τοποθεσίες</string>
+    <string name="al_opt_saved_locations_sub">Ειδοποίηση και για προειδοποιήσεις στην τρέχουσα τοποθεσία σας και σε κάθε αποθηκευμένη τοποθεσία</string>
+    <string name="al_opt_manage_friends">Διαχείριση οικογένειας &amp; φίλων</string>
+    <!-- Options: nowcast -->
+    <string name="al_opt_sensitivity">Ευαισθησία</string>
+    <string name="al_opt_intensity">Ένταση</string>
+    <!-- Rain intensity choice -->
+    <string name="al_opt_intensity_any">Οποιαδήποτε</string>
+    <string name="al_opt_intensity_moderate">Μέτρια+</string>
+    <string name="al_opt_intensity_heavy">Ισχυρή</string>
+    <string name="al_opt_heads_up">Προειδοποίηση</string>
+    <plurals name="al_opt_min_before">
+        <item quantity="one">%1$d λεπτό πριν</item>
+        <item quantity="other">%1$d λεπτά πριν</item>
+    </plurals>
+    <string name="al_opt_include_snow">Να περιλαμβάνεται το χιόνι</string>
+    <!-- Options: rain -->
+    <string name="al_opt_rain">Βροχή</string>
+    <string name="al_opt_lookahead_window">Χρονικό εύρος πρόγνωσης</string>
+    <!-- Number of hours, short form, e.g. "4 h" -->
+    <string name="al_opt_hours_short">%1$d ώ.</string>
+    <string name="al_opt_chance_of_rain">Πιθανότητα βροχής</string>
+    <!-- %1$d = percent -->
+    <string name="al_opt_percent_or_more">%1$d%% ή περισσότερο</string>
+    <!-- Options: storm / frost / UV / heat / air -->
+    <string name="al_opt_thresholds">Όρια</string>
+    <string name="al_opt_threshold">Όριο</string>
+    <string name="al_opt_gusts">Ριπές</string>
+    <string name="al_opt_look_ahead">Εύρος πρόγνωσης</string>
+    <string name="al_opt_frost_low">Νυχτερινή ελάχιστη έως</string>
+    <string name="al_opt_uv_above">Δείκτης UV πάνω από</string>
+    <string name="al_opt_uv_caption">Ρυθμίστε το ρυθμιστικό για να ορίσετε το ελάχιστο επίπεδο UV που ενεργοποιεί ειδοποίηση.</string>
+    <string name="al_opt_warn_from">Προειδοποίηση από</string>
+    <string name="al_opt_heat_caption">Γύρω στους 31° υγρού θερμομέτρου το σώμα δεν μπορεί πλέον να δροσιστεί, ακόμη και σε ηρεμία στη σκιά.</string>
+    <string name="al_opt_alert_from">Ειδοποίηση από</string>
+    <!-- Options: pollen -->
+    <string name="al_opt_my_allergies">Οι αλλεργίες μου</string>
+    <string name="al_opt_allergy_trees">Δέντρα (σκλήθρο, σημύδα, ελιά)</string>
+    <string name="al_opt_allergy_grass">Αγρωστώδη</string>
+    <string name="al_opt_allergy_weeds">Ζιζάνια (αρτεμισία, αμβροσία)</string>
+    <!-- Pollen sensitivity choice -->
+    <string name="al_opt_sens_low">Χαμηλή</string>
+    <string name="al_opt_sens_moderate">Μέτρια</string>
+    <string name="al_opt_sens_high">Υψηλή</string>
+    <!-- Options: tablet -->
+    <string name="al_opt_options">Επιλογές</string>
+    <string name="al_opt_pollen_days">Μόνο τις ημέρες με υψηλή γύρη</string>
+    <string name="al_opt_pollen_days_sub">Χρησιμοποιεί τις αλλεργίες και την ευαισθησία της ειδοποίησης γύρης</string>
+    <!-- Options: pressure. %1$s = threshold number (hPa per 3 hours) -->
+    <string name="al_opt_drop_threshold">Όριο πτώσης</string>
+    <string name="al_opt_drop_low">Χαμηλό (%1$s hPa/3ώ)</string>
+    <string name="al_opt_drop_medium">Μεσαίο (%1$s hPa/3ώ)</string>
+    <string name="al_opt_drop_high">Υψηλό (%1$s hPa/3ώ)</string>
+    <string name="al_opt_drop_sub">Πιο ευαίσθητες ειδοποιήσεις για μικρότερες πτώσεις</string>
+    <!-- Options: what to wear -->
+    <string name="al_opt_you">Εσείς</string>
+    <string name="al_opt_commute">Καθημερινή μετακίνηση</string>
+    <string name="al_opt_commute_walk">Περπάτημα &amp; ποδήλατο</string>
+    <string name="al_opt_commute_transit">ΜΜΜ &amp; αυτοκίνητο</string>
+    <string name="al_opt_commute_mixed">Μικτή</string>
+    <string name="al_opt_commute_walk_sub">Ενεργή μετακίνηση με μεγάλη έκθεση σε άνεμο, νερό και κρύο</string>
+    <string name="al_opt_commute_transit_sub">Μετρό, λεωφορείο ή αυτοκίνητο, κυρίως προστατευμένοι από τον καιρό</string>
+    <string name="al_opt_commute_mixed_sub">Περπάτημα ως τα ΜΜΜ, μικτή μετακίνηση ή γενικές συμβουλές</string>
+    <string name="al_opt_temp_sensitivity">Ευαισθησία στη θερμοκρασία</string>
+    <string name="al_opt_feel_cold">Κρυώνω</string>
+    <string name="al_opt_feel_normal">Κανονική</string>
+    <string name="al_opt_feel_warm">Ζεσταίνομαι</string>
+    <string name="al_opt_temp_sensitivity_sub">Προσαρμόζει τις συμβουλές στο πόσο εύκολα κρυώνετε ή ζεσταίνεστε</string>
+
+    <!-- "How it works" explanations. Times like %1$s are clock times. -->
+    <string name="al_how_warnings">Περίπου κάθε 30 λεπτά η εφαρμογή ελέγχει την εθνική μετεωρολογική υπηρεσία για την τοποθεσία σας. Ειδοποιείστε μία φορά για κάθε προειδοποίηση και ξανά αν αναβαθμιστεί. Οι πορτοκαλί και κόκκινες προειδοποιήσεις παρακάμπτουν τις ώρες ησυχίας.</string>
+    <string name="al_how_warnings_saved">Περίπου κάθε 30 λεπτά η εφαρμογή ελέγχει την εθνική μετεωρολογική υπηρεσία για την τοποθεσία σας και τις αποθηκευμένες τοποθεσίες σας. Ειδοποιείστε μία φορά για κάθε προειδοποίηση και ξανά αν αναβαθμιστεί. Οι πορτοκαλί και κόκκινες προειδοποιήσεις παρακάμπτουν τις ώρες ησυχίας.</string>
+    <!-- What the nowcast watches for; used as %2$s in al_how_nowcast -->
+    <string name="al_how_nowcast_rain">βροχή</string>
+    <string name="al_how_nowcast_rain_snow">βροχή ή χιόνι</string>
+    <string name="al_how_nowcast_moderate_rain">μέτρια βροχή</string>
+    <string name="al_how_nowcast_moderate_rain_snow">μέτρια βροχή ή χιόνι</string>
+    <string name="al_how_nowcast_heavy_rain">ισχυρή βροχή</string>
+    <string name="al_how_nowcast_heavy_rain_snow">ισχυρή βροχή ή χιόνι</string>
+    <!-- %1$d = minutes, %2$s = what is watched (e.g. "heavy rain or snow") -->
+    <plurals name="al_how_nowcast">
+        <item quantity="one">Κάθε 15 λεπτά η εφαρμογή ελέγχει τη βραχυπρόθεσμη πρόγνωση υετού 15 λεπτών. Όταν αναμένεται %2$s μέσα σε %1$d λεπτό, λαμβάνετε ζωντανή αντίστροφη μέτρηση που ενημερώνεται μέχρι να αρχίσει και μετά σας λέει πότε αναμένεται να σταματήσει. Στο Android 16 εμφανίζεται ως Live Update στη γραμμή κατάστασης.</item>
+        <item quantity="other">Κάθε 15 λεπτά η εφαρμογή ελέγχει τη βραχυπρόθεσμη πρόγνωση υετού 15 λεπτών. Όταν αναμένεται %2$s μέσα σε %1$d λεπτά, λαμβάνετε ζωντανή αντίστροφη μέτρηση που ενημερώνεται μέχρι να αρχίσει και μετά σας λέει πότε αναμένεται να σταματήσει. Στο Android 16 εμφανίζεται ως Live Update στη γραμμή κατάστασης.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = start time, %3$s = end time, %4$d = percent -->
+    <plurals name="al_how_rain_all_day">
+        <item quantity="one">Περίπου κάθε 15 λεπτά από τις %2$s έως τις %3$s, η εφαρμογή κοιτάζει %1$d ώρα μπροστά. Όταν η πιθανότητα βροχής φτάσει το %4$d%%, θα λάβετε ειδοποίηση, το πολύ μία φορά κάθε 3 ώρες.</item>
+        <item quantity="other">Περίπου κάθε 15 λεπτά από τις %2$s έως τις %3$s, η εφαρμογή κοιτάζει %1$d ώρες μπροστά. Όταν η πιθανότητα βροχής φτάσει το %4$d%%, θα λάβετε ειδοποίηση, το πολύ μία φορά κάθε 3 ώρες.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = time, %3$d = percent -->
+    <plurals name="al_how_rain_once">
+        <item quantity="one">Στις %2$s η εφαρμογή ελέγχει την επόμενη ώρα. Αν η πιθανότητα βροχής φτάσει το %3$d%%, θα λάβετε ειδοποίηση με την αναμενόμενη ώρα έναρξης.</item>
+        <item quantity="other">Στις %2$s η εφαρμογή ελέγχει τις επόμενες %1$d ώρες. Αν η πιθανότητα βροχής φτάσει το %3$d%%, θα λάβετε ειδοποίηση με την αναμενόμενη ώρα έναρξης.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = wind speed -->
+    <plurals name="al_how_storm">
+        <item quantity="one">Κάθε 30 λεπτά η εφαρμογή κοιτάζει %1$d ώρα μπροστά για ριπές %2$s ή περισσότερο, ή για καταιγίδες. Το πολύ μία ειδοποίηση κάθε 8 ώρες.</item>
+        <item quantity="other">Κάθε 30 λεπτά η εφαρμογή κοιτάζει %1$d ώρες μπροστά για ριπές %2$s ή περισσότερο, ή για καταιγίδες. Το πολύ μία ειδοποίηση κάθε 8 ώρες.</item>
+    </plurals>
+    <string name="al_how_today">Στις %1$s λαμβάνετε μια σύντομη ενημέρωση: συνθήκες, μέγιστη και ελάχιστη, πότε είναι πιθανή βροχή, αξιοσημείωτος άνεμος ή UV και σύγκριση με χθες.</string>
+    <string name="al_how_tomorrow">Στις %1$s η εφαρμογή εξετάζει την πρόγνωση για αύριο και στέλνει μια σύντομη, ευανάγνωστη σύνοψη του τι να περιμένετε και πώς συγκρίνεται με σήμερα.</string>
+    <string name="al_how_wardrobe">Στις %1$s (ή το προηγούμενο βράδυ αν έχει οριστεί μετά τις 15:00) η εφαρμογή εξετάζει τις ώρες που είστε έξω, λαμβάνει υπόψη πόσο κρυώνετε και τη μετακίνησή σας, και προτείνει τι να φορέσετε και να πάρετε μαζί.</string>
+    <string name="al_how_wardrobe_work">Για 09:00–17:00 χρησιμοποιείται η πρόγνωση της τοποθεσίας εργασίας σας.</string>
+    <!-- %1$s = time, %2$s = temperature -->
+    <string name="al_how_frost">Στις %1$s η εφαρμογή ελέγχει τη χαμηλότερη θερμοκρασία της νύχτας έως τις 10:00 της επομένης. Αν φτάσει τους %2$s ή χαμηλότερα, θα λάβετε προειδοποίηση παγετού.</string>
+    <!-- %1$s = time, %2$d = UV index -->
+    <string name="al_how_uv">Στις %1$s η εφαρμογή ελέγχει τη σημερινή πρόγνωση UV. Αν ξεπεράσει το %2$d, θα μάθετε την ώρα κορύφωσης και πότε να προστατέψετε το δέρμα σας.</string>
+    <!-- %1$d = hours, %2$s = temperature, %3$s = cooling level in lower case -->
+    <plurals name="al_how_heat">
+        <item quantity="one">Κάθε 30 λεπτά η εφαρμογή ελέγχει τη θερμοκρασία υγρού θερμομέτρου τώρα και για την επόμενη ώρα. Όταν φτάσει τους %2$s (%3$s), ειδοποιείστε αμέσως, και ξανά την ίδια μέρα μόνο αν χειροτερέψει. Αυτές οι ειδοποιήσεις ηχούν ακόμη και στις ώρες ησυχίας.</item>
+        <item quantity="other">Κάθε 30 λεπτά η εφαρμογή ελέγχει τη θερμοκρασία υγρού θερμομέτρου τώρα και για τις επόμενες %1$d ώρες. Όταν φτάσει τους %2$s (%3$s), ειδοποιείστε αμέσως, και ξανά την ίδια μέρα μόνο αν χειροτερέψει. Αυτές οι ειδοποιήσεις ηχούν ακόμη και στις ώρες ησυχίας.</item>
+    </plurals>
+    <!-- %1$s = time, %2$s = air quality level in lower case -->
+    <string name="al_how_air">Στις %1$s η εφαρμογή ελέγχει τον Ευρωπαϊκό Δείκτη Ποιότητας Αέρα για τις επόμενες 18 ώρες. Αν φτάσει το επίπεδο «%2$s» ή χειρότερο, θα λάβετε ειδοποίηση.</string>
+    <!-- %1$s = time, %2$s = list of allergens -->
+    <string name="al_how_pollen">Στις %1$s η εφαρμογή ελέγχει την πρόγνωση γύρης για: %2$s.</string>
+    <string name="al_how_pollen_fallback">τα αλλεργιογόνα σας</string>
+    <string name="al_how_pollen_low">Με χαμηλή ευαισθησία ειδοποιείστε από πολύ υψηλά επίπεδα.</string>
+    <string name="al_how_pollen_moderate">Με μέτρια ευαισθησία ειδοποιείστε από υψηλά επίπεδα.</string>
+    <string name="al_how_pollen_high">Με υψηλή ευαισθησία ειδοποιείστε από μέτρια επίπεδα.</string>
+    <!-- %1$s = time -->
+    <string name="al_how_tablet">Καθημερινή υπενθύμιση στις %1$s.</string>
+    <string name="al_how_tablet_pollen">Καθημερινή υπενθύμιση στις %1$s, μόνο τις ημέρες που φτάνει το όριο της ειδοποίησης γύρης.</string>
+    <!-- %1$d = pressure drop in hPa -->
+    <string name="al_how_pressure">Κάθε 30 λεπτά η εφαρμογή κοιτάζει 12 ώρες μπροστά για πτώση πίεσης %1$d hPa ή περισσότερο μέσα σε 3 ώρες. Το πολύ μία ειδοποίηση κάθε 18 ώρες.</string>
+    <!-- %1$s = warning colour level in lower case (e.g. "amber") -->
+    <string name="al_how_friends">Περίπου κάθε 40 λεπτά η εφαρμογή ελέγχει τις επίσημες προειδοποιήσεις σε κάθε τοποθεσία της λίστας Οικογένεια &amp; φίλοι και σας ενημερώνει για προειδοποιήσεις επιπέδου «%1$s» ή σοβαρότερες.</string>
+    <string name="al_how_ongoing">Μια αθόρυβη ειδοποίηση κρατά την τρέχουσα θερμοκρασία στη γραμμή κατάστασης, με τη σημερινή μέγιστη και ελάχιστη, πότε θα βρέξει και τις επόμενες ώρες. Ανανεώνεται στο παρασκήνιο κάθε 15–30 λεπτά.</string>
+
+    <!-- ============================================================ Home cards & warnings screen -->
+    <plurals name="al_more_warnings">
+        <item quantity="one">+%1$d ακόμη προειδοποίηση</item>
+        <item quantity="other">+%1$d ακόμη προειδοποιήσεις</item>
+    </plurals>
+    <string name="al_warnings_title">Προειδοποιήσεις καιρού</string>
+    <!-- Icon button description -->
+    <string name="al_warning_notifications">Ειδοποιήσεις για προειδοποιήσεις</string>
+    <string name="al_no_warnings_sentence">Δεν ισχύουν προειδοποιήσεις.</string>
+    <!-- %1$s = place name -->
+    <string name="al_no_warnings_for">Δεν ισχύουν προειδοποιήσεις για %1$s.</string>
+    <string name="al_warnings_sources">Οι προειδοποιήσεις προέρχονται από την εθνική μετεωρολογική υπηρεσία κάθε τοποθεσίας: NWS (ΗΠΑ), Environment and Climate Change Canada, Deutscher Wetterdienst (μέσω Bright Sky) και MeteoAlarm/EUMETNET για 36 ακόμη ευρωπαϊκές χώρες. Είναι μόνο ενδεικτικές. Ακολουθείτε πάντα τις επίσημες οδηγίες της εθνικής μετεωρολογικής υπηρεσίας και των τοπικών αρχών.</string>
+    <string name="al_wardrobe_card_title">Τι να φορέσω</string>
+    <!-- Icon button description -->
+    <string name="al_wardrobe_settings">Ρυθμίσεις ρουχισμού</string>
+    <string name="al_wardrobe_no_data">Δεν υπάρχουν αρκετά δεδομένα πρόγνωσης για τις ώρες που είστε έξω.</string>
+</resources>

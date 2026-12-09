@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App icon picker (Settings > App icon): names of the launcher icon variants -->
+    <string name="d_icon_black">검은색</string>
+    <string name="d_icon_white">흰색</string>
+    <string name="d_icon_color">컬러</string>
+    <!-- Icon that changes with the current weather -->
+    <string name="d_icon_dynamic">다이내믹</string>
+    <string name="d_icon_sunny">맑음</string>
+    <string name="d_icon_clear_night">맑은 밤</string>
+    <string name="d_icon_partly">구름 조금</string>
+    <string name="d_icon_partly_night">구름 낀 밤</string>
+    <string name="d_icon_cloudy">흐림</string>
+    <string name="d_icon_foggy">안개</string>
+    <string name="d_icon_rainy">비</string>
+    <string name="d_icon_snowy">눈</string>
+    <string name="d_icon_stormy">뇌우</string>
+
+    <!-- Astronomy: solstices/equinoxes by calendar month (hemisphere-neutral) -->
+    <string name="d_astro_march_equinox">3월 분점</string>
+    <string name="d_astro_june_solstice">6월 지점</string>
+    <string name="d_astro_september_equinox">9월 분점</string>
+    <string name="d_astro_december_solstice">12월 지점</string>
+    <!-- Astronomy: hemisphere-aware season event names -->
+    <string name="d_astro_spring_equinox">춘분</string>
+    <string name="d_astro_summer_solstice">하지</string>
+    <string name="d_astro_autumn_equinox">추분</string>
+    <string name="d_astro_winter_solstice">동지</string>
+    <!-- Moon phase names -->
+    <string name="d_moon_new">신월</string>
+    <string name="d_moon_waxing_crescent">초승달</string>
+    <string name="d_moon_first_quarter">상현달</string>
+    <string name="d_moon_waxing_gibbous">차오르는 달</string>
+    <string name="d_moon_full">보름달</string>
+    <string name="d_moon_waning_gibbous">기우는 달</string>
+    <string name="d_moon_last_quarter">하현달</string>
+    <string name="d_moon_waning_crescent">그믐달</string>
+
+    <!-- Forecast model picker (Settings > Forecast model). Model and organisation names are brand names and stay untranslated. -->
+    <string name="d_model_auto_name">자동(권장)</string>
+    <!-- Region where the automatic model choice applies -->
+    <string name="d_model_auto_region">전 세계</string>
+    <string name="d_model_auto_detail">내 위치에 가장 적합한 고해상도 국가 모델을 고르고, 이후 날짜에는 글로벌 모델을 함께 반영합니다.</string>
+    <!-- Forecast models: region = where each model is strongest; detail = resolution · forecast range -->
+    <string name="d_model_ecmwf_ifs_region">전 세계 · 대체로 가장 정확한 글로벌 모델</string>
+    <string name="d_model_ecmwf_ifs_detail">9 km · 15일</string>
+    <string name="d_model_ecmwf_aifs025_single_region">전 세계 · AI 기반 모델</string>
+    <string name="d_model_ecmwf_aifs025_single_detail">25 km · 15일 · 자외선, 가시거리, 강수 확률 없음</string>
+    <string name="d_model_dwd_icon_region">중부 유럽(2 km), 유럽(7 km), 전 세계</string>
+    <string name="d_model_dwd_icon_detail">2–13 km · 7.5일</string>
+    <string name="d_model_ncep_gfs_region">미국(HRRR 3 km), 전 세계</string>
+    <string name="d_model_ncep_gfs_detail">3–25 km · 16일</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_ncep_gfs_licence">퍼블릭 도메인(미국 정부)</string>
+    <string name="d_model_meteofrance_region">프랑스(1.3 km), 유럽, 전 세계</string>
+    <string name="d_model_meteofrance_detail">1.3–25 km · 4일</string>
+    <string name="d_model_ukmo_region">영국 및 아일랜드(2 km), 전 세계</string>
+    <string name="d_model_ukmo_detail">2–10 km · 7일</string>
+    <string name="d_model_knmi_region">네덜란드 및 벨기에(2 km), 서유럽</string>
+    <string name="d_model_knmi_detail">2–5.5 km · 2.5일, 이후 ECMWF</string>
+    <string name="d_model_dmi_region">덴마크, 북유럽, 아이슬란드, 그린란드</string>
+    <string name="d_model_dmi_detail">2 km · 2.5일, 이후 ECMWF</string>
+    <string name="d_model_metno_region">노르웨이, 스웨덴, 핀란드, 덴마크, 발트 3국</string>
+    <string name="d_model_metno_detail">1 km · 2.5일, 이후 ECMWF</string>
+    <string name="d_model_meteoswiss_icon_region">스위스 및 알프스</string>
+    <string name="d_model_meteoswiss_icon_detail">1–2 km · 5일, 이후 ECMWF</string>
+    <string name="d_model_geosphere_region">오스트리아 및 동부 알프스</string>
+    <string name="d_model_geosphere_detail">1–2.5 km · 2.5일, 이후 ECMWF</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_region">이탈리아</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_detail">2.2 km · 3일</string>
+    <string name="d_model_cmc_gem_region">캐나다 및 북미(2.5 km), 전 세계</string>
+    <string name="d_model_cmc_gem_detail">2.5–15 km · 10일</string>
+    <string name="d_model_jma_region">일본 및 동아시아(5 km), 전 세계</string>
+    <string name="d_model_jma_detail">5–55 km · 11일</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_jma_licence">JMA 이용 약관(출처 표시)</string>
+    <string name="d_model_cma_grapes_global_region">전 세계 · 중국</string>
+    <string name="d_model_cma_grapes_global_detail">15 km · 10일</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_cma_grapes_global_licence">CMA 오픈 데이터 약관</string>
+
+    <!-- Location labels (widget/notification location pickers, place names) -->
+    <!-- Follows whichever place is selected in the app -->
+    <string name="d_loc_selected_place">선택한 장소</string>
+    <!-- The device's GPS location -->
+    <string name="d_loc_current_location">현재 위치</string>
+    <string name="d_loc_saved_place">저장된 장소</string>
+
+    <!-- Settings > Layout: names of the main-screen sections that can be reordered or hidden -->
+    <string name="d_card_warnings">기상 특보</string>
+    <string name="d_card_highlights">주요 정보</string>
+    <string name="d_card_nowcast">앞으로 몇 시간 강수</string>
+    <string name="d_card_radar">강수 레이더</string>
+    <string name="d_card_hourly">시간별 예보</string>
+    <string name="d_card_daily">일별 예보</string>
+    <string name="d_card_wardrobe">옷차림</string>
+    <string name="d_card_friends">가족 및 친구</string>
+    <string name="d_card_details">상세 타일</string>
+
+    <!-- App updater errors (shown after "Update failed: ") -->
+    <string name="d_update_http_error">GitHub에서 HTTP %1$d 오류를 반환했습니다</string>
+    <string name="d_update_download_failed">다운로드 실패(HTTP %1$d)</string>
+
+    <!-- Weather condition names (WMO codes) -->
+    <string name="d_wx_sunny">맑음</string>
+    <string name="d_wx_clear">맑음</string>
+    <string name="d_wx_mostly_sunny">대체로 맑음</string>
+    <string name="d_wx_mostly_clear">대체로 맑음</string>
+    <string name="d_wx_partly_cloudy">구름 조금</string>
+    <string name="d_wx_overcast">흐림</string>
+    <string name="d_wx_fog">안개</string>
+    <string name="d_wx_freezing_fog">어는 안개</string>
+    <string name="d_wx_light_drizzle">약한 이슬비</string>
+    <string name="d_wx_drizzle">이슬비</string>
+    <string name="d_wx_heavy_drizzle">강한 이슬비</string>
+    <string name="d_wx_freezing_drizzle">어는 이슬비</string>
+    <string name="d_wx_light_rain">약한 비</string>
+    <string name="d_wx_rain">비</string>
+    <string name="d_wx_heavy_rain">강한 비</string>
+    <string name="d_wx_freezing_rain">어는 비</string>
+    <string name="d_wx_light_snow">약한 눈</string>
+    <string name="d_wx_snow">눈</string>
+    <string name="d_wx_heavy_snow">많은 눈</string>
+    <string name="d_wx_snow_grains">쌀알눈</string>
+    <string name="d_wx_light_showers">약한 소나기</string>
+    <string name="d_wx_showers">소나기</string>
+    <string name="d_wx_violent_showers">강한 소나기</string>
+    <string name="d_wx_snow_showers">소낙눈</string>
+    <string name="d_wx_heavy_snow_showers">강한 소낙눈</string>
+    <string name="d_wx_thunderstorm">뇌우</string>
+    <string name="d_wx_thunderstorm_with_hail">우박을 동반한 뇌우</string>
+    <string name="d_wx_unknown">알 수 없음</string>
+
+    <!-- Beaufort wind force names -->
+    <string name="d_bft_calm">고요</string>
+    <string name="d_bft_light_air">실바람</string>
+    <string name="d_bft_light_breeze">남실바람</string>
+    <string name="d_bft_gentle_breeze">산들바람</string>
+    <string name="d_bft_moderate_breeze">건들바람</string>
+    <string name="d_bft_fresh_breeze">흔들바람</string>
+    <string name="d_bft_strong_breeze">된바람</string>
+    <string name="d_bft_near_gale">센바람</string>
+    <string name="d_bft_gale">큰바람</string>
+    <string name="d_bft_strong_gale">큰센바람</string>
+    <string name="d_bft_storm">노대바람</string>
+    <string name="d_bft_violent_storm">왕바람</string>
+    <string name="d_bft_hurricane_force">싹쓸바람</string>
+
+    <!-- UV index levels -->
+    <string name="d_uv_low">낮음</string>
+    <string name="d_uv_moderate">보통</string>
+    <string name="d_uv_high">높음</string>
+    <string name="d_uv_very_high">매우 높음</string>
+    <string name="d_uv_extreme">위험</string>
+
+    <!-- UV index advice -->
+    <string name="d_uv_advice_low">별도의 보호가 필요 없어요.</string>
+    <string name="d_uv_advice_moderate">오래 밖에 있다면 자외선 차단제를 바르세요.</string>
+    <string name="d_uv_advice_high">한낮에는 자외선 차단제, 모자, 그늘이 필요해요.</string>
+    <string name="d_uv_advice_very_high">한낮에는 햇볕을 피하세요.</string>
+
+    <!-- Visibility levels -->
+    <string name="d_vis_fog_very_poor">안개 — 매우 나쁨</string>
+    <string name="d_vis_poor">나쁨</string>
+    <string name="d_vis_moderate">보통</string>
+    <string name="d_vis_good">좋음</string>
+    <string name="d_vis_excellent">매우 좋음</string>
+
+    <!-- US air quality index (AQI) levels and advice -->
+    <string name="d_usaqi_good">좋음</string>
+    <string name="d_usaqi_good_advice">야외 활동하기 좋은 공기예요.</string>
+    <string name="d_usaqi_moderate">보통</string>
+    <string name="d_usaqi_moderate_advice">특히 민감한 사람은 오랜 시간 무리한 활동을 줄이세요.</string>
+    <string name="d_usaqi_sensitive">민감군에 나쁨</string>
+    <string name="d_usaqi_sensitive_advice">민감군은 야외에서 무리한 활동을 줄이세요.</string>
+    <string name="d_usaqi_unhealthy">나쁨</string>
+    <string name="d_usaqi_unhealthy_advice">모두 장시간 야외 활동을 줄이세요.</string>
+    <string name="d_usaqi_very_unhealthy">매우 나쁨</string>
+    <string name="d_usaqi_very_unhealthy_advice">장시간 야외 활동을 피하세요.</string>
+    <string name="d_usaqi_hazardous">위험</string>
+    <string name="d_usaqi_hazardous_advice">실내에 머물며 활동을 최소화하세요.</string>
+
+    <!-- European air quality index levels -->
+    <string name="d_euaqi_good">좋음</string>
+    <string name="d_euaqi_fair">양호</string>
+    <string name="d_euaqi_moderate">보통</string>
+    <string name="d_euaqi_poor">나쁨</string>
+    <string name="d_euaqi_very_poor">매우 나쁨</string>
+    <string name="d_euaqi_extremely_poor">극히 나쁨</string>
+
+    <!-- Pollen levels -->
+    <string name="d_pollen_none">없음</string>
+    <string name="d_pollen_low">낮음</string>
+    <string name="d_pollen_moderate">보통</string>
+    <string name="d_pollen_high">높음</string>
+    <string name="d_pollen_very_high">매우 높음</string>
+
+    <!-- 16-point compass direction abbreviations (wind direction) -->
+    <string name="d_dir_n">북</string>
+    <string name="d_dir_nne">북북동</string>
+    <string name="d_dir_ne">북동</string>
+    <string name="d_dir_ene">동북동</string>
+    <string name="d_dir_e">동</string>
+    <string name="d_dir_ese">동남동</string>
+    <string name="d_dir_se">남동</string>
+    <string name="d_dir_sse">남남동</string>
+    <string name="d_dir_s">남</string>
+    <string name="d_dir_ssw">남남서</string>
+    <string name="d_dir_sw">남서</string>
+    <string name="d_dir_wsw">서남서</string>
+    <string name="d_dir_w">서</string>
+    <string name="d_dir_wnw">서북서</string>
+    <string name="d_dir_nw">북서</string>
+    <string name="d_dir_nnw">북북서</string>
+
+    <!-- Cooling comfort (how well sweat cools you, from wet-bulb temperature): level names and explanations -->
+    <string name="d_cool_normal">보통</string>
+    <string name="d_cool_normal_text">체온 조절을 걱정할 만큼 덥지 않아요.</string>
+    <string name="d_cool_good">좋음</string>
+    <string name="d_cool_good_text">땀이 잘 증발해 몸이 잘 식어요.</string>
+    <string name="d_cool_reduced">저하</string>
+    <string name="d_cool_reduced_text">땀으로 몸이 덜 식어요. 운동 강도를 낮추고 물을 마시세요.</string>
+    <string name="d_cool_difficult">어려움</string>
+    <string name="d_cool_difficult_text">몸을 식히기 어려워요. 한낮 더위에는 힘든 활동을 피하고 그늘이나 선풍기를 찾으세요.</string>
+    <string name="d_cool_very_difficult">매우 어려움</string>
+    <string name="d_cool_very_difficult_text">취약한 사람은 가만히 있어도 열 스트레스를 받기 쉬워요. 시원한 곳에 머무르세요.</string>
+    <string name="d_cool_critical">위험</string>
+    <string name="d_cool_critical_text">사람이 체온을 식힐 수 있는 한계에 가까워요. 냉방이 되는 곳에 머물고 주변 사람을 살펴 주세요.</string>
+
+    <!-- Humidity comfort (from dew point): level names and explanations -->
+    <string name="d_humid_dry">건조함</string>
+    <string name="d_humid_dry_text">공기가 상쾌하지만 피부와 입술이 건조할 수 있어요.</string>
+    <string name="d_humid_comfortable">쾌적함</string>
+    <string name="d_humid_comfortable_damp_text">서늘하고 축축한 공기지만 습도가 불쾌하게 느껴지지는 않아요.</string>
+    <string name="d_humid_comfortable_text">쾌적해요. 습도가 거의 느껴지지 않아요.</string>
+    <string name="d_humid_noticeable">약간 습함</string>
+    <string name="d_humid_noticeable_text">공기 중 습기가 느껴지기 시작해요.</string>
+    <string name="d_humid_sticky">끈적함</string>
+    <string name="d_humid_sticky_text">끈적끈적해요. 운동하기가 더 힘들게 느껴져요.</string>
+    <string name="d_humid_muggy">후덥지근함</string>
+    <string name="d_humid_muggy_text">대부분의 사람에게 무겁고 불쾌한 공기예요.</string>
+    <string name="d_humid_oppressive">숨 막힘</string>
+    <string name="d_humid_oppressive_text">매우 불쾌해요. 무리하지 마세요.</string>
+
+    <!-- Fire weather danger levels and advice -->
+    <string name="d_fire_low">낮음</string>
+    <string name="d_fire_low_text">불이 빠르게 번질 가능성은 낮아요.</string>
+    <string name="d_fire_moderate">보통</string>
+    <string name="d_fire_moderate_text">마른 초목에서 불이 나고 번질 수 있어요. 야외에서 불을 조심하세요.</string>
+    <string name="d_fire_high">높음</string>
+    <string name="d_fire_high_text">불이 빠르게 번질 수 있어요. 마른 풀 근처에서 모닥불이나 바비큐를 피하세요.</string>
+    <string name="d_fire_very_high">매우 높음</string>
+    <string name="d_fire_very_high_text">불이 나면 순식간에 번져 통제하기 어려워요. 불을 피우지 마세요.</string>
+    <string name="d_fire_extreme">극도로 높음</string>
+    <string name="d_fire_extreme_text">대형 산불이 나기 쉬운 날씨예요. 지역 화기 금지 조치를 따르고, 대피 안내가 있으면 바로 떠날 수 있게 준비하세요.</string>
+
+    <!-- Pollutant value compared to the WHO guideline limit -->
+    <string name="d_who_well_below_limit">기준치보다 훨씬 낮음</string>
+    <string name="d_who_near_limit">기준치에 근접</string>
+    <string name="d_who_above_limit">기준치 초과</string>
+    <string name="d_who_well_above_limit">기준치 크게 초과</string>
+
+    <!-- European air quality index: levels and health advice -->
+    <string name="d_euaqib_good">좋음</string>
+    <string name="d_euaqib_good_text">공기 질이 좋아요. 평소처럼 야외 활동을 즐기세요.</string>
+    <string name="d_euaqib_fair">양호</string>
+    <string name="d_euaqib_fair_text">평소처럼 야외 활동을 즐기세요.</string>
+    <string name="d_euaqib_moderate">보통</string>
+    <string name="d_euaqib_moderate_text">민감한 사람은 증상이 있으면 격렬한 야외 활동을 줄이는 것이 좋아요.</string>
+    <string name="d_euaqib_poor">나쁨</string>
+    <string name="d_euaqib_poor_text">눈 따가움, 기침, 목 통증 같은 증상이 있으면 격렬한 야외 활동을 줄이는 것이 좋아요.</string>
+    <string name="d_euaqib_very_poor">매우 나쁨</string>
+    <string name="d_euaqib_very_poor_text">야외 신체 활동을 줄이세요. 특히 증상이 있다면 더욱 그래요.</string>
+    <string name="d_euaqib_extremely_poor">극히 나쁨</string>
+    <string name="d_euaqib_extremely_poor_text">야외 신체 활동을 피하세요. 민감군은 실내에 머무르세요.</string>
+
+    <!-- US air quality index: levels and health advice -->
+    <string name="d_usaqib_good">좋음</string>
+    <string name="d_usaqib_good_text">공기 질이 만족스러우며 위험이 거의 없어요.</string>
+    <string name="d_usaqib_moderate">보통</string>
+    <string name="d_usaqib_moderate_text">괜찮은 수준이에요. 특히 민감한 사람은 장시간 무리한 활동을 줄이는 것이 좋아요.</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups">민감군에 나쁨</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups_text">어린이, 노인, 심장 또는 폐 질환이 있는 사람은 장시간 무리한 활동을 줄이세요.</string>
+    <string name="d_usaqib_unhealthy">나쁨</string>
+    <string name="d_usaqib_unhealthy_text">누구나 영향을 느끼기 시작할 수 있어요. 민감군은 장시간 무리한 활동을 피하세요.</string>
+    <string name="d_usaqib_very_unhealthy">매우 나쁨</string>
+    <string name="d_usaqib_very_unhealthy_text">건강 경보: 모두 장시간 야외 활동을 피하세요.</string>
+    <string name="d_usaqib_hazardous">위험</string>
+    <string name="d_usaqib_hazardous_text">비상 상황: 창문을 닫고 실내에 머무르세요.</string>
+
+    <!-- Visibility rating: levels and descriptions -->
+    <string name="d_visr_dense_fog">짙은 안개</string>
+    <string name="d_visr_dense_fog_text">안개등을 켜고 차간 거리를 넉넉히 두세요.</string>
+    <string name="d_visr_fog">안개</string>
+    <string name="d_visr_fog_text">도로에서 속도를 줄이세요. 주변 지형지물이 금세 보이지 않아요.</string>
+    <string name="d_visr_poor">나쁨</string>
+    <string name="d_visr_poor_text">박무, 연무 또는 강한 강수.</string>
+    <string name="d_visr_moderate">보통</string>
+    <string name="d_visr_moderate_text">약간 뿌옇고 먼 산이 흐릿하게 보여요.</string>
+    <string name="d_visr_good">좋음</string>
+    <string name="d_visr_good_text">시내가 멀리까지 선명하게 보여요.</string>
+    <string name="d_visr_excellent">매우 좋음</string>
+    <string name="d_visr_excellent_text">아주 맑아요 — 먼 지평선까지 또렷해요.</string>
+
+    <!-- Explanations shown under the cooling comfort and fire weather details -->
+    <string name="d_cool_explainer">우리 몸은 땀을 흘려 열을 식혀요. 습구 온도는 더위와 습도를 함께 반영해 땀이 얼마나 잘 증발하는지 보여 줘요. 습구 온도가 피부 온도(약 35 °C)에 가까울수록 몸이 덜 식어요. 약 31 °C를 넘으면 건강한 사람도 오래 버티기 힘들어요.</string>
+    <string name="d_fire_explainer">포스버그 화재 기상 지수(FFWI)는 날씨만으로 불이 얼마나 빨리 번질 수 있는지 평가해요. 더위와 건조한 공기는 풀 같은 가는 연료를 말리고, 바람은 불길을 키워요. 최근 몇 주 동안 땅이 얼마나 말랐는지는 반영하지 않으므로, 항상 공식 산불 위험 등급과 금지 조치를 따르세요.</string>
+
+    <!-- Pressure trend (change over the last 3 hours): label and explanation -->
+    <string name="d_press_dropping_fast">급하강</string>
+    <string name="d_press_dropping_fast_text">기압이 빠르게 내려가고 있어요 — 폭풍이나 강풍이 다가온다는 신호예요.</string>
+    <string name="d_press_falling">하강</string>
+    <string name="d_press_falling_text">기압이 내려가면 구름, 비, 바람이 뒤따르는 경우가 많아요.</string>
+    <string name="d_press_rising_fast">급상승</string>
+    <string name="d_press_rising_fast_text">기압이 빠르게 오르고 있어요. 날씨가 개고 있지만 바람이 불 수 있어요.</string>
+    <string name="d_press_rising">상승</string>
+    <string name="d_press_rising_text">기압이 오르면 대개 날씨가 안정되고 건조해져요.</string>
+    <string name="d_press_steady">안정</string>
+    <string name="d_press_steady_text">기압만으로는 큰 변화가 없어요.</string>
+    <string name="d_press_headache_sharp">두통 주의: 기압이 급격히 떨어지면 민감한 사람은 두통이나 편두통을 겪을 수 있어요.</string>
+    <!-- %1$d = pressure drop in hPa (5 or more) -->
+    <string name="d_press_headache_fall">앞으로 하루 동안 기압이 %1$d hPa 떨어져 두통이나 관절 통증을 느끼는 사람도 있어요.</string>
+
+    <!-- Air pollutants: what each one is (chemical symbols like PM2.5, NO₂ stay as they are) -->
+    <!-- O₃ is the chemical symbol; translate only the word Ozone -->
+    <string name="d_pollutant_o3">O₃ 오존</string>
+    <string name="d_pollutant_pm25_about">연소와 교통에서 나오는 미세 입자로, 폐 깊숙이까지 들어가요.</string>
+    <string name="d_pollutant_pm10_about">더 굵은 입자: 먼지, 꽃가루, 공사장 분진, 바다 소금.</string>
+    <string name="d_pollutant_o3_about">교통 배출가스가 햇빛을 받아 생겨요. 더운 오후에 가장 높아요.</string>
+    <string name="d_pollutant_no2_about">주로 자동차 배기가스에서 나오며, 혼잡한 도로 주변에서 가장 높아요.</string>
+    <string name="d_pollutant_so2_about">황이 포함된 연료의 연소와 선박에서 나와요.</string>
+    <string name="d_pollutant_co_about">불완전 연소로 생기는 일산화탄소예요.</string>
+
+    <!-- Cloud cover guidance (Clouds detail) -->
+    <string name="d_cloud_full_sun">햇빛이 가득해요 — 빛은 좋지만 자외선을 잊지 마세요.</string>
+    <string name="d_cloud_clear_night">맑은 하늘: 별 보기 좋고, 밤사이 더 추워져요.</string>
+    <string name="d_cloud_mostly_sunny">대체로 맑고 구름이 조금 있어요.</string>
+    <string name="d_cloud_mostly_clear_night">대체로 맑은 밤이에요.</string>
+    <string name="d_cloud_mixed">해와 구름이 번갈아 나타나요.</string>
+    <string name="d_cloud_mostly_grey">대체로 흐리고 가끔 밝아져요.</string>
+    <string name="d_cloud_mostly_cloudy_night">대체로 흐려서 밤이 덜 추워요.</string>
+    <string name="d_cloud_overcast">흐림 — 빛이 밋밋하고 직사광선이 없어요.</string>
+    <string name="d_cloud_clearing">앞으로 몇 시간 동안 하늘이 개요.</string>
+    <string name="d_cloud_building">앞으로 몇 시간 동안 구름이 많아져요.</string>
+
+    <!-- Temperature comparisons ("than yesterday" = today's high vs yesterday's; "than today" = tomorrow's high vs today's). Each group has 3 variants picked at random for variety; they may be translated the same. -->
+    <string name="d_cmp_yday_same_1">어제와 비슷해요.</string>
+    <string name="d_cmp_yday_same_2">어제와 거의 같아요.</string>
+    <string name="d_cmp_yday_same_3">어제와 별 차이 없어요.</string>
+    <string name="d_cmp_yday_little_warmer_1">어제보다 조금 따뜻해요.</string>
+    <string name="d_cmp_yday_little_warmer_2">어제보다 약간 따뜻해요.</string>
+    <string name="d_cmp_yday_little_warmer_3">어제보다 살짝 따뜻해요.</string>
+    <string name="d_cmp_yday_little_cooler_1">어제보다 조금 선선해요.</string>
+    <string name="d_cmp_yday_little_cooler_2">어제보다 약간 선선해요.</string>
+    <string name="d_cmp_yday_little_cooler_3">어제보다 살짝 선선해요.</string>
+    <string name="d_cmp_yday_little_colder_1">어제보다 조금 추워요.</string>
+    <string name="d_cmp_yday_little_colder_2">어제보다 약간 추워요.</string>
+    <string name="d_cmp_yday_little_colder_3">어제보다 살짝 추워요.</string>
+    <string name="d_cmp_yday_few_warmer_1">어제보다 몇 도 따뜻해요.</string>
+    <string name="d_cmp_yday_few_warmer_2">어제보다 확실히 따뜻해요.</string>
+    <string name="d_cmp_yday_few_warmer_3">어제보다 따뜻해요.</string>
+    <string name="d_cmp_yday_few_cooler_1">어제보다 몇 도 선선해요.</string>
+    <string name="d_cmp_yday_few_cooler_2">어제보다 확실히 선선해요.</string>
+    <string name="d_cmp_yday_few_cooler_3">어제보다 선선해요.</string>
+    <string name="d_cmp_yday_few_colder_1">어제보다 몇 도 추워요.</string>
+    <string name="d_cmp_yday_few_colder_2">어제보다 확실히 추워요.</string>
+    <string name="d_cmp_yday_few_colder_3">어제보다 추워요.</string>
+    <string name="d_cmp_yday_much_warmer_1">어제보다 훨씬 따뜻해요.</string>
+    <string name="d_cmp_yday_much_warmer_2">어제보다 꽤 따뜻해요.</string>
+    <string name="d_cmp_yday_much_warmer_3">어제보다 한결 따뜻해요.</string>
+    <string name="d_cmp_yday_much_cooler_1">어제보다 훨씬 선선해요.</string>
+    <string name="d_cmp_yday_much_cooler_2">어제보다 꽤 선선해요.</string>
+    <string name="d_cmp_yday_much_cooler_3">어제보다 한결 선선해요.</string>
+    <string name="d_cmp_yday_much_colder_1">어제보다 훨씬 추워요.</string>
+    <string name="d_cmp_yday_much_colder_2">어제보다 꽤 추워요.</string>
+    <string name="d_cmp_yday_much_colder_3">어제보다 한결 추워요.</string>
+    <string name="d_cmp_today_same_1">오늘과 비슷해요.</string>
+    <string name="d_cmp_today_same_2">오늘과 거의 같아요.</string>
+    <string name="d_cmp_today_same_3">오늘과 별 차이 없어요.</string>
+    <string name="d_cmp_today_little_warmer_1">오늘보다 조금 따뜻해요.</string>
+    <string name="d_cmp_today_little_warmer_2">오늘보다 약간 따뜻해요.</string>
+    <string name="d_cmp_today_little_warmer_3">오늘보다 살짝 따뜻해요.</string>
+    <string name="d_cmp_today_little_cooler_1">오늘보다 조금 선선해요.</string>
+    <string name="d_cmp_today_little_cooler_2">오늘보다 약간 선선해요.</string>
+    <string name="d_cmp_today_little_cooler_3">오늘보다 살짝 선선해요.</string>
+    <string name="d_cmp_today_little_colder_1">오늘보다 조금 추워요.</string>
+    <string name="d_cmp_today_little_colder_2">오늘보다 약간 추워요.</string>
+    <string name="d_cmp_today_little_colder_3">오늘보다 살짝 추워요.</string>
+    <string name="d_cmp_today_few_warmer_1">오늘보다 몇 도 따뜻해요.</string>
+    <string name="d_cmp_today_few_warmer_2">오늘보다 확실히 따뜻해요.</string>
+    <string name="d_cmp_today_few_warmer_3">오늘보다 따뜻해요.</string>
+    <string name="d_cmp_today_few_cooler_1">오늘보다 몇 도 선선해요.</string>
+    <string name="d_cmp_today_few_cooler_2">오늘보다 확실히 선선해요.</string>
+    <string name="d_cmp_today_few_cooler_3">오늘보다 선선해요.</string>
+    <string name="d_cmp_today_few_colder_1">오늘보다 몇 도 추워요.</string>
+    <string name="d_cmp_today_few_colder_2">오늘보다 확실히 추워요.</string>
+    <string name="d_cmp_today_few_colder_3">오늘보다 추워요.</string>
+    <string name="d_cmp_today_much_warmer_1">오늘보다 훨씬 따뜻해요.</string>
+    <string name="d_cmp_today_much_warmer_2">오늘보다 꽤 따뜻해요.</string>
+    <string name="d_cmp_today_much_warmer_3">오늘보다 한결 따뜻해요.</string>
+    <string name="d_cmp_today_much_cooler_1">오늘보다 훨씬 선선해요.</string>
+    <string name="d_cmp_today_much_cooler_2">오늘보다 꽤 선선해요.</string>
+    <string name="d_cmp_today_much_cooler_3">오늘보다 한결 선선해요.</string>
+    <string name="d_cmp_today_much_colder_1">오늘보다 훨씬 추워요.</string>
+    <string name="d_cmp_today_much_colder_2">오늘보다 꽤 추워요.</string>
+    <string name="d_cmp_today_much_colder_3">오늘보다 한결 추워요.</string>
+
+    <!-- Precipitation today (Precipitation tile/detail) -->
+    <string name="d_prec_snowing_now">지금 눈이 와요</string>
+    <string name="d_prec_falling_now">지금 내리는 중</string>
+    <string name="d_prec_fell_earlier">오늘 앞서 내렸어요</string>
+    <string name="d_prec_none_so_far">오늘은 아직 없어요</string>
+    <string name="d_prec_drying_out">남은 하루 동안 점차 그쳐요.</string>
+    <string name="d_prec_staying_dry">남은 하루 동안 비 소식이 없어요.</string>
+    <string name="d_prec_more_overnight">밤사이 더 내릴 것으로 예상돼요.</string>
+    <string name="d_prec_more_morning">오늘 오전에 더 내릴 것으로 예상돼요.</string>
+    <string name="d_prec_more_afternoon">오늘 오후에 더 내릴 것으로 예상돼요.</string>
+    <string name="d_prec_more_evening">오늘 저녁에 더 내릴 것으로 예상돼요.</string>
+
+    <!-- Precipitation guidance for the next hours -->
+    <string name="d_precg_freezing">어는 비가 내릴 수 있어요 — 도로와 길이 빙판이 될 수 있어요.</string>
+    <string name="d_precg_snow">눈이 올 예정이에요. 이동 시간을 넉넉히 잡으세요.</string>
+    <string name="d_precg_heavy">앞으로 몇 시간 동안 강한 비가 내려요. 웅덩이와 도로의 물보라에 주의하세요.</string>
+    <string name="d_precg_umbrella">외출한다면 우산을 챙기세요.</string>
+    <string name="d_precg_shower">소나기가 올 수 있어요. 가벼운 재킷이면 충분해요.</string>
+    <string name="d_precg_none">앞으로 몇 시간 동안은 우산이 필요 없어요.</string>
+
+    <!-- Humidity through the day. %1$s = humidity level name (e.g. Sticky, Muggy), %2$s = another level name -->
+    <string name="d_humday_dry">종일 건조함</string>
+    <string name="d_humday_dry_text">공기 중 습기가 적어 피부와 입술이 건조할 수 있어요.</string>
+    <string name="d_humday_comfortable">종일 쾌적함</string>
+    <string name="d_humday_comfortable_text">습도가 거의 느껴지지 않아요.</string>
+    <!-- e.g. "Sticky all day" -->
+    <string name="d_humday_all_day">종일 %1$s</string>
+    <!-- e.g. "Sticky morning" -->
+    <string name="d_humday_morning">오전에 %1$s</string>
+    <string name="d_humday_afternoon">오후에 %1$s</string>
+    <string name="d_humday_evening">저녁에 %1$s</string>
+    <string name="d_humday_night">밤에 %1$s</string>
+    <!-- %1$s = a full sentence describing the worst period, %2$s = level name for the rest of the day, e.g. "Clammy; exercise feels harder. Comfortable at other times." -->
+    <string name="d_humday_other_times">%1$s 그 외 시간에는 %2$s.</string>
+
+    <!-- Stargazing rating and forecast sentence -->
+    <string name="d_star_excellent">매우 좋음</string>
+    <string name="d_star_good">좋음</string>
+    <string name="d_star_fair">보통</string>
+    <string name="d_star_poor">나쁨</string>
+    <string name="d_star_fog">오늘 밤은 안개나 낮은 구름이 하늘 대부분을 가려요.</string>
+    <string name="d_star_cloudy">오늘 밤은 구름이 하늘 대부분을 가려요.</string>
+    <string name="d_star_clear_dark">맑은 하늘에 달빛도 없어요 — 희미한 별과 은하수를 보기 좋은 밤이에요.</string>
+    <string name="d_star_mostly_clear_dark">대체로 맑고 달빛도 없어요 — 희미한 별과 은하수를 보기 좋은 밤이에요.</string>
+    <string name="d_star_patchy_dark">구름이 군데군데 있지만 달빛은 없어요. 구름 사이를 노려 보세요.</string>
+    <string name="d_star_clear_bright">맑지만 밝은 달빛에 희미한 별은 잘 안 보여요. 대신 달 구경하기엔 좋아요.</string>
+    <string name="d_star_mostly_clear_bright">대체로 맑지만 밝은 달빛에 희미한 별은 잘 안 보여요. 대신 달 구경하기엔 좋아요.</string>
+    <string name="d_star_patchy_bright">구름이 군데군데 있고 밝은 달빛에 희미한 별은 잘 안 보여요. 대신 달 구경하기엔 좋아요.</string>
+    <string name="d_star_clear_partmoon">맑은 하늘이지만 밤의 일부 동안 달이 떠 있어요 — 달이 진 시간을 노려 보세요.</string>
+    <string name="d_star_mostly_clear_partmoon">대체로 맑지만 밤의 일부 동안 달이 떠 있어요 — 달이 진 시간을 노려 보세요.</string>
+    <string name="d_star_patchy_partmoon">구름이 군데군데 있고 밤의 일부 동안 달이 떠 있어요 — 달이 진 시간을 노려 보세요.</string>
+    <string name="d_star_clear_some">맑은 하늘에 달빛이 조금 있어요. 밝은 별과 행성은 잘 보일 거예요.</string>
+    <string name="d_star_mostly_clear_some">대체로 맑고 달빛이 조금 있어요. 밝은 별과 행성은 잘 보일 거예요.</string>
+    <string name="d_star_patchy_some">구름이 군데군데 있고 달빛이 조금 있어요. 밝은 별과 행성은 잘 보일 거예요.</string>
+
+    <!-- Sea: activity picker -->
+    <string name="d_sea_act_general">일반</string>
+    <string name="d_sea_act_swimming">수영</string>
+    <string name="d_sea_act_surfing">서핑</string>
+    <string name="d_sea_act_sailing">세일링</string>
+
+    <!-- Sea state (Douglas scale from wave height): name and description -->
+    <string name="d_sea_state_calm">고요</string>
+    <string name="d_sea_state_calm_text">거울처럼 잔잔한 수면.</string>
+    <string name="d_sea_state_rippled">잔물결</string>
+    <string name="d_sea_state_rippled_text">부서지지 않는 작은 잔물결.</string>
+    <string name="d_sea_state_slight">약간 일렁임</string>
+    <string name="d_sea_state_slight_text">작은 파도에 흰 물결이 조금 보여요.</string>
+    <string name="d_sea_state_moderate">보통</string>
+    <string name="d_sea_state_moderate_text">긴 파도에 흰 물결이 많아요.</string>
+    <string name="d_sea_state_rough">거침</string>
+    <string name="d_sea_state_rough_text">큰 파도와 넓은 거품, 물보라.</string>
+    <string name="d_sea_state_very_rough">매우 거침</string>
+    <string name="d_sea_state_very_rough_text">바다가 솟구치고 거품 줄무늬가 생겨요.</string>
+    <string name="d_sea_state_high">높음</string>
+    <string name="d_sea_state_high_text">짙은 거품을 동반한 높은 파도. 위험해요.</string>
+    <string name="d_sea_state_very_high">매우 높음</string>
+    <string name="d_sea_state_very_high_text">길게 부서지는 매우 높은 파도.</string>
+    <string name="d_sea_state_phenomenal">극심함</string>
+    <string name="d_sea_state_phenomenal_text">예외적으로 극히 위험한 바다.</string>
+
+    <!-- Swell quality (surfing) -->
+    <string name="d_swell_short">짧고 거친 풍랑</string>
+    <string name="d_swell_mixed">품질이 보통인 혼합 너울</string>
+    <string name="d_swell_clean">깨끗한 그라운드스웰</string>
+    <string name="d_swell_long">힘 있는 장주기 그라운드스웰</string>
+
+    <!-- Wave period explanation. %1$d = seconds between waves -->
+    <string name="d_period_short">파도가 %1$d초마다 와요. 국지적인 바람이 만든 짧고 울퉁불퉁한 파도예요.</string>
+    <string name="d_period_mixed">파도가 %1$d초마다 와요. 국지적인 물결과 먼 곳에서 온 너울이 섞여 있어요.</string>
+    <string name="d_period_long">파도가 %1$d초마다 와요. 먼 거리를 이동해 와서 높이에 비해 에너지가 커요.</string>
+
+    <!-- Wetsuit advice by sea temperature -->
+    <string name="d_wetsuit_none">웻슈트가 필요 없어요.</string>
+    <string name="d_wetsuit_rash">래시가드나 0.5–2 mm 얇은 상의.</string>
+    <string name="d_wetsuit_shorty">2 mm 숏 웻슈트 또는 스프링 슈트.</string>
+    <string name="d_wetsuit_32">3/2 mm 풀 슈트.</string>
+    <string name="d_wetsuit_43">4/3 mm 풀 슈트, 부츠는 선택.</string>
+    <string name="d_wetsuit_54">5/4 mm 슈트에 부츠와 장갑.</string>
+    <string name="d_wetsuit_65">5/4–6/5 mm 슈트에 후드, 부츠, 장갑.</string>
+
+    <!-- How sea water feels, by temperature (short label) -->
+    <string name="d_water_bath">목욕물처럼 따뜻함</string>
+    <string name="d_water_warm">따뜻함</string>
+    <string name="d_water_pleasant">쾌적함</string>
+    <string name="d_water_fresh">시원함</string>
+    <string name="d_water_cold">차가움</string>
+    <string name="d_water_very_cold">매우 차가움</string>
+
+    <!-- Ocean current strength: label and advice -->
+    <string name="d_current_weak">약함</string>
+    <string name="d_current_weak_text">거의 느껴지지 않는 흐름.</string>
+    <string name="d_current_moderate">보통</string>
+    <string name="d_current_moderate_text">천천히 떠밀려요. 거슬러 헤엄치기 쉬워요.</string>
+    <string name="d_current_strong">강함</string>
+    <string name="d_current_strong_text">수영객 주의: 보통 사람이 헤엄치는 속도만큼 빨라요. 해안 가까이에 머무르세요.</string>
+    <string name="d_current_very_strong">매우 강함</string>
+    <string name="d_current_very_strong_text">수영객에게 위험: 대부분의 사람이 헤엄치는 속도보다 빨라요.</string>
+
+    <!-- Sea guidance: general -->
+    <string name="d_seag_no_data">이 지점의 파도 데이터가 없어요.</string>
+    <string name="d_seag_calm">잔잔한 바다 — 바다에 나가거나 해변에 있기 좋은 때예요.</string>
+    <string name="d_seag_slight">바다가 약간 일렁여요. 대부분의 활동에 괜찮지만 작은 배는 다소 흔들릴 수 있어요.</string>
+    <string name="d_seag_moderate">보통 바다. 해변에 물보라가 튀고 작은 배는 많이 흔들려요.</string>
+    <string name="d_seag_rough">거친 바다. 방파제와 물가에서 충분히 떨어지세요.</string>
+    <string name="d_seag_dangerous">위험한 바다. 노출된 해안, 부두, 절벽 가장자리에 가까이 가지 마세요.</string>
+
+    <!-- Sea guidance: swimming -->
+    <string name="d_seag_swim_no_data">파도 데이터가 없어요.</string>
+    <string name="d_seag_swim_gentle">수영하기 좋은 잔잔한 물이에요.</string>
+    <string name="d_seag_swim_some">파도가 조금 있어요. 발이 닿는 곳에서 수영하세요.</string>
+    <string name="d_seag_swim_choppy">물결이 거칠어요. 안전요원이 있는 해변에서만 수영하세요.</string>
+    <string name="d_seag_swim_rough">수영하기엔 너무 거칠어요 — 강한 파도와 이안류가 예상돼요.</string>
+    <string name="d_seag_swim_cold">차가운 물: 냉수 쇼크 위험이 있으니 천천히 들어가고 짧게 수영하세요.</string>
+    <!-- Sentence about the water temperature feel -->
+    <string name="d_seag_water_bath">물이 목욕물처럼 따뜻해요.</string>
+    <string name="d_seag_water_warm">물이 따뜻해요.</string>
+    <string name="d_seag_water_pleasant">물이 쾌적해요.</string>
+    <string name="d_seag_water_fresh">물이 시원해요.</string>
+    <string name="d_seag_water_cold">물이 차가워요.</string>
+    <string name="d_seag_water_very_cold">물이 매우 차가워요.</string>
+
+    <!-- Sea guidance: surfing -->
+    <string name="d_seag_surf_no_data">너울 데이터가 없어요.</string>
+    <string name="d_seag_surf_flat">파도가 거의 없어요. 탈 만한 파도가 별로 없어요.</string>
+    <string name="d_seag_surf_small_weak">작고 약해요 — 롱보드와 초보자에게만 적합해요.</string>
+    <string name="d_seag_surf_small_clean">작지만 깨끗해요. 롱보드와 연습에 좋아요.</string>
+    <string name="d_seag_surf_good">중급 서퍼에게 좋은 힘 있는 너울이에요.</string>
+    <string name="d_seag_surf_decent">크기는 괜찮지만 주기가 짧고 덜 정돈돼 있어요.</string>
+    <string name="d_seag_surf_big">큰 너울 — 숙련된 서퍼만 타세요.</string>
+    <string name="d_seag_surf_chop">너울 위로 바람 물결이 일어 파도면이 지저분할 거예요.</string>
+
+    <!-- Sea guidance: sailing -->
+    <string name="d_seag_sail_no_data">바람 데이터가 없어요.</string>
+    <string name="d_seag_sail_light">바람이 매우 약해요 — 속도가 느리고 표류할 수도 있어요.</string>
+    <string name="d_seag_sail_good">세일링하기 좋은 바람이에요.</string>
+    <string name="d_seag_sail_fresh">다소 강하거나 강한 바람. 일찍 리프하세요. 숙련된 승무원에게 적합해요.</string>
+    <string name="d_seag_sail_strong">강풍 — 소형 선박은 항구에 머무르세요.</string>
+    <string name="d_seag_sail_gusty">돌풍: 갑작스러운 풍향 변화에 대비하세요.</string>
+
+    <!-- Sea detail disclaimer -->
+    <string name="d_sea_disclaimer">모델 예측일 뿐이며 항해나 안전 판단용이 아니에요. 해변의 실제 상황은 다를 수 있으니 항상 현지 경보, 깃발, 안전요원을 확인하세요.</string>
+
+    <!-- Forecast download error. %1$d = HTTP status code, %2$s = server message (technical, may be empty) -->
+    <string name="d_api_http_error">서버 오류: HTTP %1$d %2$s</string>
+    <!-- Pollen types (plants) -->
+    <string name="d_pollen_alder">오리나무</string>
+    <string name="d_pollen_birch">자작나무</string>
+    <string name="d_pollen_grass">잔디</string>
+    <string name="d_pollen_mugwort">쑥</string>
+    <string name="d_pollen_olive">올리브</string>
+    <string name="d_pollen_ragweed">돼지풀</string>
+
+    <!-- Family & friends: main-screen card and screen -->
+    <string name="d_fr_title">가족 및 친구</string>
+    <!-- Label for the user themself in the friends list/avatar -->
+    <string name="d_fr_you">나</string>
+    <!-- The user's own row. %1$s = their place name -->
+    <string name="d_fr_you_at">나 · %1$s</string>
+    <string name="d_fr_card_empty">소중한 사람들이 사는 곳의 날씨를 보고 기상 특보도 받아 보세요.</string>
+    <string name="d_fr_add_someone">사람 추가</string>
+    <string name="d_fr_similar">모두 날씨가 비슷해요</string>
+    <!-- %1$s = name(s) of who is warmest, %2$s = name(s) of who is coldest -->
+    <string name="d_fr_warmest_coldest">가장 따뜻함: %1$s · 가장 추움: %2$s</string>
+    <!-- Two first names joined, e.g. "Anna and Ben" -->
+    <string name="d_fr_two_names">%1$s, %2$s</string>
+    <!-- Compare picker -->
+    <string name="d_fr_cmp_temp">기온</string>
+    <string name="d_fr_cmp_rain">강수 확률</string>
+    <string name="d_fr_cmp_uv">자외선 지수</string>
+    <!-- Day picker -->
+    <string name="d_fr_now">지금</string>
+    <string name="d_fr_today">오늘</string>
+    <string name="d_fr_tomorrow">내일</string>
+    <!-- Button / action: add a person -->
+    <string name="d_fr_add">추가</string>
+    <string name="d_fr_intro_title">가족 및 친구 날씨</string>
+    <string name="d_fr_intro_compare">소중한 사람들과 기온, 비, 자외선을 비교해 보세요</string>
+    <string name="d_fr_intro_warnings">그들이 있는 곳의 공식 기상 특보를 받아 보세요</string>
+    <string name="d_fr_intro_map">날씨 지도에서 모두를 한눈에 보세요</string>
+    <string name="d_fr_privacy">이름과 사진은 직접 고른 연락처에서 가져오며 이 기기에만 저장돼요. 날씨 서비스에 보내는 장소 좌표 외에는 아무것도 업로드되지 않아요.</string>
+    <string name="d_fr_see_on_map">지도에서 모두 보기</string>
+    <!-- Remove dialog. %1$s = person's name -->
+    <string name="d_fr_remove_title">%1$s 님을 삭제할까요?</string>
+    <!-- %1$s = the person's place name -->
+    <string name="d_fr_remove_text">가족 및 친구에 더 이상 표시되지 않으며 %1$s의 기상 특보도 받지 않게 돼요.</string>
+    <string name="d_fr_remove">삭제</string>
+    <string name="d_fr_cancel">취소</string>
+    <!-- Warning chip. %1$s = severity colour (e.g. Yellow), %2$s = hazard in lower case (e.g. wind) -->
+    <string name="d_fr_warning">%1$s %2$s 특보</string>
+    <!-- Button: open the person's contact card -->
+    <string name="d_fr_contact">연락처</string>
+    <!-- Add dialog -->
+    <string name="d_fr_add_title">가족 또는 친구 추가</string>
+    <string name="d_fr_name">이름</string>
+    <string name="d_fr_pick_contact">연락처 선택</string>
+    <string name="d_fr_where">어디에 사나요?</string>
+</resources>

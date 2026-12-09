@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Map screen: weather layer names. *_title is the full name shown in the panel header and as
+         accessibility label; *_short is the compact label on the selected layer button in the bottom toolbar. -->
+    <string name="map_layer_none_title">Карта</string>
+    <string name="map_layer_none_short">Карта</string>
+    <string name="map_layer_radar_title">Радар</string>
+    <string name="map_layer_radar_short">Радар</string>
+    <string name="map_layer_temperature_title">Температура</string>
+    <string name="map_layer_temperature_short">Темп.</string>
+    <string name="map_layer_wind_title">Ветер</string>
+    <string name="map_layer_wind_short">Ветер</string>
+    <string name="map_layer_clouds_title">Облачность</string>
+    <string name="map_layer_clouds_short">Облака</string>
+    <string name="map_layer_pressure_title">Давление</string>
+    <string name="map_layer_pressure_short">Давление</string>
+    <string name="map_layer_precipitation_title">Осадки</string>
+    <string name="map_layer_precipitation_short">Осадки</string>
+    <string name="map_layer_storms_title">Тропические штормы</string>
+    <string name="map_layer_storms_short">Штормы</string>
+
+    <!-- Map screen: error pill shown when a layer fails to download, with a Retry button. -->
+    <string name="map_error_radar">Не удалось загрузить радар</string>
+    <string name="map_error_forecast">Не удалось загрузить карту прогноза</string>
+    <string name="map_error_storms">Не удалось загрузить штормы</string>
+    <string name="map_error_generic">Не удалось загрузить данные карты</string>
+    <string name="map_retry">Повторить</string>
+
+    <!-- Map timeline labels, relative to now. %1$s is a sign character (+ or −), %2$d/%3$d are numbers.
+         Keep these very short (they sit under a slider). -->
+    <string name="map_now">Сейчас</string>
+    <string name="map_rel_minutes">%1$s%2$d мин</string>
+    <string name="map_rel_hours">%1$s%2$d ч</string>
+    <string name="map_rel_hours_minutes">%1$s%2$d ч %3$d мин</string>
+    <!-- Forecast hour: %1$s = day name (e.g. Today, Tue), %2$s = time of day -->
+    <string name="map_day_time">%1$s, %2$s</string>
+    <!-- Radar timeline: %1$s = time of a nowcast (future) radar frame -->
+    <string name="map_radar_forecast_time">Прогноз · %1$s</string>
+
+    <!-- Map top panel subtitle. %1$s = relative time (e.g. Now, −30 min), %2$s = clock time. RainViewer / Open-Meteo are brand names. -->
+    <string name="map_sub_radar">%1$s · %2$s · RainViewer</string>
+    <string name="map_sub_radar_empty">Кадры радара сейчас недоступны</string>
+    <!-- %1$s = relative hour (e.g. +3h), %2$s = day and time -->
+    <string name="map_sub_model">%1$s · %2$s · Open-Meteo</string>
+    <plurals name="map_sub_storms_active">
+        <item quantity="one">Активных: %1$d · NOAA NHC</item>
+        <item quantity="few">Активных: %1$d · NOAA NHC</item>
+        <item quantity="many">Активных: %1$d · NOAA NHC</item>
+        <item quantity="other">Активных: %1$d · NOAA NHC</item>
+    </plurals>
+    <string name="map_loading">Загрузка…</string>
+    <string name="map_no_storms">Сейчас нет активных тропических штормов</string>
+
+    <!-- Map legend under the radar layer: precipitation intensity (light rain, moderate rain, heavy rain) -->
+    <string name="map_legend_radar_light">Слабый</string>
+    <string name="map_legend_radar_moderate">Умеренный</string>
+    <string name="map_legend_radar_heavy">Сильный</string>
+    <!-- Map legend under the cloud cover layer: clear sky, partly cloudy, overcast -->
+    <string name="map_legend_cloud_clear">Ясно</string>
+    <string name="map_legend_cloud_partly">Перем.</string>
+    <string name="map_legend_cloud_overcast">Пасмурно</string>
+    <!-- Map legend precipitation rate: %1$s = amount with unit (e.g. 25 mm), "per hour" -->
+    <string name="map_legend_per_hour">%1$s/ч</string>
+
+    <!-- Map controls (accessibility labels) -->
+    <string name="map_cd_sources">Источники данных карты</string>
+    <string name="map_cd_recenter">Показать моё место</string>
+    <string name="map_cd_play">Воспроизвести</string>
+    <string name="map_cd_pause">Пауза</string>
+    <string name="map_cd_back_to_now">Вернуться к текущему времени</string>
+
+    <!-- Map data sources sheet. Service and licence names (OpenStreetMap, CARTO, ODbL, CC BY 4.0...) stay untranslated. -->
+    <string name="map_sources_title">Данные карты</string>
+    <string name="map_sources_body">Плитки карты и данные о погоде загружаются напрямую из этих сервисов. Без аккаунта и ключа API, и о вас ничего не передаётся, кроме области карты, которую вы просматриваете.</string>
+    <!-- %1$s = what the service provides, %2$s = its licence -->
+    <string name="map_source_line">%1$s · %2$s</string>
+    <string name="map_source_osm_what">Картографические данные и стандартные плитки карты</string>
+    <!-- Positron and Dark Matter are CARTO product names -->
+    <string name="map_source_carto_what">Подложки Positron и Dark Matter</string>
+    <string name="map_source_rainviewer_what">Радарные снимки</string>
+    <string name="map_source_rainviewer_license">Бесплатный API RainViewer</string>
+    <string name="map_source_openmeteo_what">Температура, ветер, облачность, давление и осадки</string>
+    <string name="map_source_nhc_what">Тропические штормы</string>
+    <string name="map_source_nhc_license">Общественное достояние США</string>
+
+    <!-- Tropical cyclone classifications (NOAA National Hurricane Center) -->
+    <string name="map_storm_td">Тропическая депрессия</string>
+    <string name="map_storm_std">Субтропическая депрессия</string>
+    <string name="map_storm_ts">Тропический шторм</string>
+    <string name="map_storm_sts">Субтропический шторм</string>
+    <string name="map_storm_hu">Ураган</string>
+    <!-- %1$d = Saffir–Simpson category 1–5 -->
+    <string name="map_storm_hu_cat">Ураган · Категория %1$d</string>
+    <string name="map_storm_ty">Тайфун</string>
+    <!-- %1$d = Saffir–Simpson category 1–5 -->
+    <string name="map_storm_ty_cat">Тайфун · Категория %1$d</string>
+    <string name="map_storm_ptc">Посттропический циклон</string>
+    <string name="map_storm_pc">Потенциальный тропический циклон</string>
+    <string name="map_storm_generic">Тропический циклон</string>
+    <!-- Fallback name for a storm the NHC has not named -->
+    <string name="map_storm_unnamed">Без имени</string>
+
+    <!-- Storm marker on the map. Label: %1$s = storm name, %2$s = short category (e.g. Cat 3) or classification code -->
+    <string name="map_storm_marker">%1$s · %2$s</string>
+    <!-- Short Saffir–Simpson category on the storm marker, %1$d = 1–5 -->
+    <string name="map_storm_cat_short">Кат. %1$d</string>
+    <!-- Accessibility label of a storm marker: %1$s = classification (e.g. Hurricane · Category 3), %2$s = storm name -->
+    <string name="map_storm_cd">%1$s %2$s</string>
+
+    <!-- Storm details sheet -->
+    <string name="map_storm_wind">Устойчивый ветер</string>
+    <string name="map_storm_pressure">Давление</string>
+    <string name="map_storm_moving">Движение</string>
+    <string name="map_storm_stationary">Стоит на месте или неизвестно</string>
+    <!-- %1$s = compass direction (e.g. NW), %2$s = speed with unit -->
+    <string name="map_storm_moving_value">%1$s, %2$s</string>
+    <string name="map_storm_position">Координаты</string>
+    <string name="map_storm_updated">Обновлено</string>
+    <string name="map_storm_advisory">Бюллетень NHC</string>
+    <!-- Hemisphere letters in coordinates (e.g. 23.4°N, 71.2°W) -->
+    <string name="map_hemi_north">с.ш.</string>
+    <string name="map_hemi_south">ю.ш.</string>
+    <string name="map_hemi_east">в.д.</string>
+    <string name="map_hemi_west">з.д.</string>
+
+</resources>

@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Expressive Weather</string>
+
+    <string name="widget_now_label">Teď</string>
+    <string name="widget_now_desc">Aktuální počasí. Zmenšete na pilulku nebo zvětšete pro hodinovou předpověď.</string>
+    <string name="widget_hourly_label">Po hodinách</string>
+    <string name="widget_hourly_desc">Příštích 48 hodin, stránky listujte šipkami.</string>
+    <string name="widget_daily_label">Předpověď na 16 dní</string>
+    <string name="widget_daily_desc">Posuvná denní předpověď s pruhy rozsahu teplot.</string>
+    <string name="widget_forecast_label">Centrum předpovědi</string>
+    <string name="widget_forecast_desc">Interaktivní: přepínejte mezi kartami po hodinách, po dnech a podrobnosti.</string>
+    <string name="widget_clock_label">Hodiny a počasí</string>
+    <string name="widget_clock_desc">Velké hodiny a datum s aktuálním počasím. Klepnutím na čas otevřete budíky.</string>
+    <string name="widget_details_label">Podrobnosti</string>
+    <string name="widget_details_desc">Pocitová teplota, vítr, vlhkost, UV, kvalita ovzduší a další. Klepnutím na dlaždici zobrazíte podrobnosti.</string>
+    <string name="widget_rain_label">Déšť</string>
+    <string name="widget_rain_desc">Krátkodobá předpověď deště a pravděpodobnost srážek na další hodiny.</string>
+    <string name="widget_sunmoon_label">Slunce a Měsíc</string>
+    <string name="widget_sunmoon_desc">Poloha Slunce, východ a západ Slunce a fáze Měsíce.</string>
+    <string name="widget_air_label">Kvalita ovzduší</string>
+    <string name="widget_air_desc">Americký AQI s úrovní, prachovými částicemi a pylem.</string>
+
+    <string name="shortcut_map">Mapa</string>
+    <string name="shortcut_map_long">Mapa počasí a radar</string>
+    <string name="shortcut_alerts">Upozornění</string>
+    <string name="shortcut_alerts_long">Upozornění a výstrahy</string>
+    <string name="shortcut_friends">Přátelé</string>
+    <string name="shortcut_friends_long">Rodina a přátelé</string>
+
+    <string name="radar_title">Srážkový radar</string>
+    <string name="radar_open_map">Mapa</string>
+    <string name="radar_forecast">Předpověď</string>
+    <string name="radar_unavailable">Radar teď není k dispozici</string>
+    <string name="radar_credit">Radar © RainViewer · Mapa © přispěvatelé OpenStreetMap, © CARTO</string>
+    <string name="graph_wind_legend">Vítr (%1$s)</string>
+    <string name="graph_gust_legend">Nárazy</string>
+</resources>

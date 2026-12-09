@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Alert groups (section headers on the Alerts screen) -->
+    <string name="al_group_safety">预警和降雨</string>
+    <string name="al_group_daily">每日简报</string>
+    <string name="al_group_health">健康和舒适</string>
+    <string name="al_group_more">更多</string>
+
+    <!-- ============================================================ Alert types: title, one-line subtitle, long description -->
+    <string name="al_type_warnings_title">天气预警</string>
+    <string name="al_type_warnings_subtitle">官方黄色、橙色和红色预警</string>
+    <string name="al_type_warnings_desc">当国家气象部门为你所在的位置发布预警或预警升级时，第一时间通知你。覆盖美国 (NWS)、加拿大 (ECCC)、德国 (DWD) 以及另外 36 个欧洲国家 (MeteoAlarm)。</string>
+
+    <string name="al_type_nowcast_title">即将降雨和降雪</string>
+    <string name="al_type_nowcast_subtitle">雨雪开始前几分钟提醒</string>
+    <string name="al_type_nowcast_desc">在雨雪到来前不久提醒你，并提供实时倒计时，持续更新直到开始降水，还会告诉你何时停止。使用 15 分钟临近预报，在欧洲和北美基于高分辨率雷达数据。</string>
+
+    <string name="al_type_rain_title">降雨提醒</string>
+    <string name="al_type_rain_subtitle">未来几小时的降雨预报</string>
+    <string name="al_type_rain_desc">记得带伞：未来几小时可能下雨时通知你。可在固定时间检查一次，也可在你选择的时段内全天检查。</string>
+
+    <string name="al_type_storm_title">大风和雷暴提醒</string>
+    <string name="al_type_storm_subtitle">即将出现强阵风或雷暴</string>
+    <string name="al_type_storm_desc">预计未来 12 小时内出现超过设定值的阵风或雷暴时通知你，即使尚未发布官方预警。</string>
+
+    <string name="al_type_today_title">早间简报</string>
+    <string name="al_type_today_subtitle">今日天气一览</string>
+    <string name="al_type_today_desc">每天早上一份简短摘要：天气状况、最高和最低气温、降雨时间、风力以及值得注意的情况，并与昨天对比。</string>
+
+    <string name="al_type_tomorrow_title">明日天气</string>
+    <string name="al_type_tomorrow_subtitle">晚间推送明日摘要</string>
+    <string name="al_type_tomorrow_desc">每天晚上推送一份通俗易懂的明日天气摘要，方便你提前安排：与今天相比如何，以及降雨、风和降雪情况。</string>
+
+    <string name="al_type_wardrobe_title">穿衣建议</string>
+    <string name="al_type_wardrobe_subtitle">穿衣和随身物品建议</string>
+    <string name="al_type_wardrobe_desc">每日穿戴和携带物品建议，根据你的通勤方式、怕冷程度以及家和公司的天气量身定制。</string>
+
+    <string name="al_type_frost_title">霜冻提醒</string>
+    <string name="al_type_frost_subtitle">夜间气温降至冰点或以下</string>
+    <string name="al_type_frost_desc">预计夜间气温降至你设定的阈值时，提前一晚通知你，方便你保护植物、水管和宠物，并预留时间给汽车除冰。</string>
+
+    <string name="al_type_uv_title">紫外线提醒</string>
+    <string name="al_type_uv_subtitle">紫外线指数超过阈值</string>
+    <string name="al_type_uv_desc">紫外线指数将超过你设定的阈值时，每天早上提醒你做好防晒，并告诉你需要防护的时段。</string>
+
+    <string name="al_type_heat_title">危险湿球温度</string>
+    <string name="al_type_heat_subtitle">高温高湿达到危险程度时</string>
+    <string name="al_type_heat_desc">湿球温度综合了高温和湿度，反映汗液为你降温的效果。一旦预计达到危险水平就会提醒你，以便你减少体力活动、寻找阴凉或凉爽的地方并及时补水。</string>
+
+    <string name="al_type_air_title">空气质量提醒</string>
+    <string name="al_type_air_subtitle">空气质量达到或差于阈值</string>
+    <string name="al_type_air_desc">在提醒时间检查欧洲空气质量指数预报。如果达到你设定的阈值或更差，会提醒你减少户外剧烈活动。</string>
+
+    <string name="al_type_pollen_title">花粉提醒</string>
+    <string name="al_type_pollen_subtitle">致敏花粉浓度升高</string>
+    <string name="al_type_pollen_desc">每天早上检查你所选过敏原的花粉预报，浓度超过你的敏感度时通知你。花粉预报覆盖欧洲。</string>
+
+    <string name="al_type_tablet_title">花粉症服药提醒</string>
+    <string name="al_type_tablet_subtitle">每日提醒你服药</string>
+    <string name="al_type_tablet_desc">在你选择的时间每日提醒一次。也可设为仅在达到花粉提醒阈值的日子提醒。</string>
+
+    <string name="al_type_pressure_title">气压下降提醒</string>
+    <string name="al_type_pressure_subtitle">气压快速下降</string>
+    <string name="al_type_pressure_desc">气压快速下降往往预示着恶劣天气，还可能诱发部分人的头痛或偏头痛。预计 3 小时内气压快速下降时通知你。</string>
+
+    <string name="al_type_friends_title">家人和朋友</string>
+    <string name="al_type_friends_subtitle">亲友所在地的预警</string>
+    <string name="al_type_friends_desc">当“家人和朋友”列表中有人所在的地方发布官方预警时通知你。</string>
+
+    <string name="al_type_ongoing_title">状态栏天气</string>
+    <string name="al_type_ongoing_subtitle">随时查看当前气温</string>
+    <string name="al_type_ongoing_desc">在状态栏中显示当前气温，并通过一条静默通知显示今日预报，在后台自动刷新。</string>
+
+    <!-- ============================================================ Notification channels (shown in Android system settings) -->
+    <string name="al_channel_warnings_title">天气预警</string>
+    <string name="al_channel_warnings_desc">官方灾害性天气预警</string>
+    <string name="al_channel_nowcast_title">即将降雨和降雪</string>
+    <string name="al_channel_nowcast_desc">一小时内开始降雨或降雪</string>
+    <string name="al_channel_alerts_title">天气提醒</string>
+    <string name="al_channel_alerts_desc">降雨、大风、霜冻、紫外线、空气质量、花粉和气压提醒</string>
+    <string name="al_channel_daily_title">每日简报</string>
+    <string name="al_channel_daily_desc">早间简报、明日天气和穿衣建议</string>
+    <string name="al_channel_reminders_title">提醒事项</string>
+    <string name="al_channel_reminders_desc">花粉症服药提醒</string>
+    <string name="al_channel_friends_title">家人和朋友</string>
+    <string name="al_channel_friends_desc">家人和朋友所在地的预警</string>
+    <string name="al_channel_ongoing_title">状态栏天气</string>
+    <string name="al_channel_ongoing_desc">当前天气，始终显示</string>
+
+    <!-- Silent notification shown while a daily alert is being prepared (older Android versions) -->
+    <string name="al_checking_weather">正在查看天气…</string>
+
+    <!-- ============================================================ Official warnings -->
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">轻微</string>
+    <string name="al_severity_moderate">中等</string>
+    <string name="al_severity_severe">严重</string>
+    <string name="al_severity_extreme">极端</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">蓝色</string>
+    <string name="al_level_yellow">黄色</string>
+    <string name="al_level_amber">橙色</string>
+    <string name="al_level_red">红色</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">雷暴</string>
+    <string name="al_hazard_wind">大风</string>
+    <string name="al_hazard_rain">暴雨</string>
+    <string name="al_hazard_flood">洪水</string>
+    <string name="al_hazard_snow_ice">冰雪</string>
+    <string name="al_hazard_fog">大雾</string>
+    <string name="al_hazard_heat">高温</string>
+    <string name="al_hazard_cold">低温</string>
+    <string name="al_hazard_coastal">沿海</string>
+    <string name="al_hazard_fire">火险</string>
+    <string name="al_hazard_avalanche">雪崩</string>
+    <string name="al_hazard_tornado">龙卷风</string>
+    <string name="al_hazard_hurricane">飓风</string>
+    <string name="al_hazard_dust">沙尘</string>
+    <string name="al_hazard_weather">天气</string>
+
+    <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
+    <string name="al_warning_title">%2$s%1$s预警</string>
+    <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
+    <string name="al_warning_title_friend">%1$s：%3$s%2$s预警</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">%1$s 至 %2$s</string>
+    <string name="al_warning_until">截至 %1$s</string>
+    <!-- %1$s = issuing weather service -->
+    <string name="al_warning_issued_by">发布机构：%1$s</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">发布机构：%1$s · 来源：%2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s预警 · %2$s</string>
+    <string name="al_warning_what_to_do">应对措施</string>
+
+    <!-- Test warning notification (sent by "Send a test notification") -->
+    <string name="al_test_warning_event">大风黄色预警</string>
+    <string name="al_test_warning_headline">这是一条天气预警通知测试。</string>
+    <!-- %1$s = place name -->
+    <string name="al_test_warning_desc">%1$s目前没有生效的预警。真实预警的样式与此相同。</string>
+    <string name="al_test_source">测试</string>
+
+    <!-- ============================================================ Imminent rain & snow (nowcast) notifications -->
+    <!-- Short status bar chip text while it is raining / snowing -->
+    <string name="al_nowcast_chip_rain">下雨</string>
+    <string name="al_nowcast_chip_snow">下雪</string>
+    <!-- Short status bar chip: minutes until rain starts, e.g. "20m" -->
+    <string name="al_nowcast_chip_minutes">%1$d分</string>
+    <string name="al_nowcast_raining_now">正在下雨</string>
+    <string name="al_nowcast_snowing_now">正在下雪</string>
+    <!-- %1$s = place name -->
+    <string name="al_nowcast_raining_now_in">%1$s正在下雨</string>
+    <string name="al_nowcast_snowing_now_in">%1$s正在下雪</string>
+    <plurals name="al_nowcast_ending_in">
+        <item quantity="other">约 %1$d 分钟后停止</item>
+    </plurals>
+    <string name="al_nowcast_continuing">还将持续一段时间</string>
+    <!-- Kind of precipitation approaching; used as %1$s in al_nowcast_approaching -->
+    <string name="al_nowcast_kind_light_rain">小雨</string>
+    <string name="al_nowcast_kind_rain">降雨</string>
+    <string name="al_nowcast_kind_heavy_rain">大雨</string>
+    <string name="al_nowcast_kind_light_snow">小雪</string>
+    <string name="al_nowcast_kind_snow">降雪</string>
+    <string name="al_nowcast_kind_heavy_snow">大雪</string>
+    <!-- %1$s = kind, e.g. "Heavy rain" -->
+    <string name="al_nowcast_approaching">%1$s即将来临</string>
+    <!-- %1$s = kind, e.g. "Heavy rain", %2$s = place name -->
+    <string name="al_nowcast_approaching_place">%1$s即将抵达%2$s</string>
+    <string name="al_nowcast_rain_any_moment">随时可能开始下雨</string>
+    <string name="al_nowcast_snow_any_moment">随时可能开始下雪</string>
+    <plurals name="al_nowcast_starting_in">
+        <item quantity="other">约 %1$d 分钟后开始</item>
+    </plurals>
+    <string name="al_nowcast_test_title">降雨即将来临（测试）</string>
+
+    <!-- ============================================================ Rain alert notification -->
+    <!-- %1$s = time -->
+    <string name="al_rain_expected_at">预计 %1$s 下雨</string>
+    <string name="al_snow_expected_at">预计 %1$s 下雪</string>
+    <string name="al_rain_advice">出门前记得带伞。</string>
+    <string name="al_snow_advice">注意保暖，出行请预留更多时间。</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent, %3$s = amount (e.g. "3 mm"), %4$d = hours -->
+    <string name="al_rain_big_amount">%1$s降水概率 %2$d%%，未来 %4$d 小时降水量约 %3$s。</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent -->
+    <string name="al_rain_big">%1$s降水概率 %2$d%%。</string>
+    <string name="al_no_rain_title">预计无降雨</string>
+    <plurals name="al_no_rain_text">
+        <item quantity="other">未来 %1$d 小时内无降雨。如果可能下雨，会在这里通知你。</item>
+    </plurals>
+
+    <!-- ============================================================ Wind & storm notification -->
+    <!-- %1$s = time -->
+    <string name="al_storm_thunder_title">%1$s 起可能有雷暴</string>
+    <string name="al_storm_thunder_text">可能出现雷电、强降雨和强阵风。请尽量待在室内。</string>
+    <!-- %1$s = wind speed, %2$s = time -->
+    <string name="al_storm_gust_title">%2$s 前后阵风可达 %1$s</string>
+    <!-- %1$s = time -->
+    <string name="al_storm_gust_text">%1$s 起风力较大。请固定好松散物品，骑车和驾驶高大车辆时注意安全。</string>
+
+    <!-- ============================================================ Pressure drop notification -->
+    <!-- %1$s = amount with unit, e.g. "5 hPa" -->
+    <string name="al_pressure_rapid">气压骤降（−%1$s）</string>
+    <string name="al_pressure_significant">气压明显下降（−%1$s）</string>
+    <string name="al_pressure_moderate">气压中度下降（−%1$s）</string>
+    <!-- %1$s = amount with unit, %2$s = time -->
+    <string name="al_pressure_text">预计从 %2$s 起 3 小时内气压下降 %1$s。你可以据此安排今天的计划。</string>
+
+    <!-- ============================================================ Dangerous wet bulb notification -->
+    <string name="al_heat_safe">湿球温度目前处于安全范围</string>
+    <!-- %1$s = temperature -->
+    <string name="al_heat_danger_now">当前湿球温度危险：%1$s</string>
+    <!-- %1$s = time -->
+    <string name="al_heat_danger_from">%1$s 起湿球温度达到危险水平</string>
+    <!-- %1$s = temperature, %2$s = cooling level (e.g. "Difficult"), %3$s = time, %4$s = guidance sentence -->
+    <string name="al_heat_text_at">%3$s 前后湿球温度最高可达 %1$s（%2$s）。%4$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level, %3$s = guidance sentence -->
+    <string name="al_heat_text">湿球温度最高可达 %1$s（%2$s）。%3$s</string>
+
+    <!-- ============================================================ Status bar weather (ongoing notification) -->
+    <!-- %1$s = feels-like temperature -->
+    <string name="al_ongoing_feels">体感 %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high, %3$s = today's low -->
+    <string name="al_ongoing_feels_high_low">体感 %1$s · ↑%2$s ↓%3$s</string>
+    <!-- %1$s = wind speed, %2$s = compass direction -->
+    <string name="al_ongoing_wind">风 %1$s %2$s</string>
+
+    <!-- ============================================================ Daily alerts -->
+    <string name="al_wardrobe_title_today">今日穿衣建议</string>
+    <string name="al_wardrobe_title_tomorrow">明日穿衣建议</string>
+    <string name="al_frost_title">今夜霜冻预警</string>
+    <string name="al_frost_none_title">今夜预计无霜冻</string>
+    <!-- %1$s = temperature -->
+    <string name="al_frost_low">最低气温 %1$s。</string>
+    <string name="al_frost_low_advice">最低气温 %1$s。请保护好植物和水管，并预留时间给汽车除冰。</string>
+    <!-- %1$d = UV index, %2$s = UV level (e.g. "High") -->
+    <string name="al_uv_title">紫外线指数：%1$d（%2$s）</string>
+    <!-- %1$s = time -->
+    <string name="al_uv_peaks">%1$s 前后达到峰值。</string>
+    <!-- %1$s = peak time, %2$s = start time, %3$s = end time -->
+    <string name="al_uv_peaks_protect">%1$s 前后达到峰值。%2$s 至 %3$s 请注意防晒。</string>
+    <!-- %1$s = air quality level, e.g. "Poor" -->
+    <string name="al_air_title">空气质量：%1$s</string>
+    <!-- %1$d = AQI value, %2$s = time -->
+    <string name="al_air_text">%2$s 前后欧洲 AQI 最高可达 %1$d。</string>
+    <string name="al_air_text_advice">%2$s 前后欧洲 AQI 最高可达 %1$d。建议减少户外剧烈活动。</string>
+    <string name="al_tablet_title">花粉症提醒</string>
+    <string name="al_tablet_text">该服用今天的药了。</string>
+
+    <!-- Pollen categories as modifiers ("tree pollen", "grass pollen", "weed pollen") -->
+    <string name="al_pollen_tree">树木</string>
+    <string name="al_pollen_grass">禾草</string>
+    <string name="al_pollen_weed">杂草</string>
+    <!-- Pollen categories as plural nouns (lists such as "trees, grass, weeds") -->
+    <string name="al_pollen_trees">树木</string>
+    <string name="al_pollen_grasses">禾草</string>
+    <string name="al_pollen_weeds">杂草</string>
+    <string name="al_pollen_low_title">今日花粉浓度低</string>
+    <!-- %1$s = list of pollen categories -->
+    <string name="al_pollen_low_text">%1$s花粉浓度低于你设定的阈值。</string>
+    <!-- %1$s = pollen category modifier (e.g. "tree") -->
+    <string name="al_pollen_one_very_high_title">今日%1$s花粉浓度极高</string>
+    <string name="al_pollen_one_high_title">今日%1$s花粉浓度高</string>
+    <string name="al_pollen_one_elevated_title">今日%1$s花粉浓度偏高</string>
+    <!-- %1$s = pollen category modifier, capitalised (e.g. "Tree") -->
+    <string name="al_pollen_one_very_high_text">%1$s花粉浓度极高。出门前请做好防护。</string>
+    <string name="al_pollen_one_high_text">%1$s花粉浓度高。建议关好门窗。</string>
+    <string name="al_pollen_one_elevated_text">今日%1$s花粉浓度偏高。</string>
+    <string name="al_pollen_many_very_high_title">今日花粉浓度极高</string>
+    <string name="al_pollen_many_high_title">今日花粉浓度高</string>
+    <string name="al_pollen_many_elevated_title">今日花粉浓度偏高</string>
+    <!-- %1$s = list of pollen categories (e.g. "tree, grass") -->
+    <string name="al_pollen_many_text">偏高：%1$s。建议关好门窗。</string>
+
+    <!-- Results of "Send a test notification" -->
+    <string name="al_test_choose_place">请先选择地点</string>
+    <string name="al_test_load_failed">无法加载预报</string>
+    <string name="al_test_no_wet_bulb">此地点没有湿球温度数据</string>
+    <string name="al_test_nothing_now">目前没有需要提醒的内容</string>
+    <string name="al_test_nothing_title">没有需要提醒的内容</string>
+    <string name="al_test_nothing_text">未来几小时的天气状况低于你设定的阈值。</string>
+    <string name="al_test_sent">已发送。请查看通知。</string>
+
+    <!-- ============================================================ Briefings: comparison with yesterday (3 variants each) -->
+    <string name="al_cmp_same_1">与昨天差不多。</string>
+    <string name="al_cmp_same_2">与昨天相近。</string>
+    <string name="al_cmp_same_3">和昨天基本一样。</string>
+    <string name="al_cmp_warmer_slight_1">比昨天稍暖一点。</string>
+    <string name="al_cmp_warmer_slight_2">比昨天略暖。</string>
+    <string name="al_cmp_warmer_slight_3">比昨天温和一些。</string>
+    <string name="al_cmp_cooler_slight_1">比昨天稍凉一点。</string>
+    <string name="al_cmp_cooler_slight_2">比昨天略凉。</string>
+    <string name="al_cmp_cooler_slight_3">比昨天凉快一些。</string>
+    <string name="al_cmp_warmer_1">比昨天暖和几度。</string>
+    <string name="al_cmp_warmer_2">明显比昨天暖和。</string>
+    <string name="al_cmp_warmer_3">比昨天暖和。</string>
+    <string name="al_cmp_cooler_1">比昨天凉几度。</string>
+    <string name="al_cmp_cooler_2">明显比昨天凉。</string>
+    <string name="al_cmp_cooler_3">比昨天凉。</string>
+    <string name="al_cmp_warmer_big_1">比昨天暖和得多。</string>
+    <string name="al_cmp_warmer_big_2">比昨天热了不少。</string>
+    <string name="al_cmp_warmer_big_3">气温较昨天大幅上升。</string>
+    <string name="al_cmp_colder_big_1">比昨天冷得多。</string>
+    <string name="al_cmp_colder_big_2">比昨天冷了不少。</string>
+    <string name="al_cmp_colder_big_3">气温较昨天大幅下降。</string>
+
+    <!-- Briefings: overall conditions of a day -->
+    <string name="al_cond_thunder">可能有雷暴。</string>
+    <string name="al_cond_snow">可能下雪。</string>
+    <string name="al_cond_freezing">可能有冻雨，注意脚下。</string>
+    <string name="al_cond_heavy_rain">预计有大雨，记得带伞。</string>
+    <string name="al_cond_rain">预计有雨，记得带伞。</string>
+    <string name="al_cond_drizzle">可能有毛毛雨。</string>
+    <string name="al_cond_fog">有雾，请小心驾驶。</string>
+    <string name="al_cond_windy">今天风较大，预计会有阵风。</string>
+    <string name="al_cond_cloudy">大部分时间阴天。</string>
+    <string name="al_cond_partly">晴间多云。</string>
+    <string name="al_cond_clear">预计天气晴朗。</string>
+    <string name="al_cond_mixed">预计天气多变。</string>
+
+    <!-- Briefings: rain timing. %1$s = start time, %2$s = end time, %3$d = chance in percent -->
+    <string name="al_timing_rain_until">%1$s 至 %2$s 可能有雨（%3$d%%）。</string>
+    <string name="al_timing_snow_until">%1$s 至 %2$s 可能有雪（%3$d%%）。</string>
+    <string name="al_timing_thunder_until">%1$s 至 %2$s 可能有雷暴（%3$d%%）。</string>
+    <string name="al_timing_drizzle_until">%1$s 至 %2$s 可能有毛毛雨（%3$d%%）。</string>
+    <!-- %1$s = start time, %2$d = chance in percent -->
+    <string name="al_timing_rain">%1$s 起可能有雨（%2$d%%）。</string>
+    <string name="al_timing_snow">%1$s 起可能有雪（%2$d%%）。</string>
+    <string name="al_timing_thunder">%1$s 起可能有雷暴（%2$d%%）。</string>
+    <string name="al_timing_drizzle">%1$s 起可能有毛毛雨（%2$d%%）。</string>
+
+    <!-- Briefings: morning / tomorrow -->
+    <!-- %1$s = wind speed -->
+    <string name="al_brief_gusts">阵风可达 %1$s。</string>
+    <!-- %1$d = UV index, %2$s = UV level in lower case -->
+    <string name="al_brief_uv">中午前后紫外线指数 %1$d（%2$s）。</string>
+    <!-- %1$s = condition (e.g. "Partly cloudy"), %2$s = high, %3$s = low -->
+    <string name="al_brief_today_title">今天：%1$s，%2$s / %3$s</string>
+    <string name="al_brief_tomorrow_title">明天：%1$s，%2$s / %3$s</string>
+    <string name="al_tmr_unknown">请在应用中查看完整预报。</string>
+    <string name="al_tmr_much_warmer">明天比今天暖和得多。</string>
+    <string name="al_tmr_warmer">明天比今天稍暖。</string>
+    <string name="al_tmr_much_colder">明天会明显变冷。</string>
+    <string name="al_tmr_colder">明天比今天稍冷。</string>
+    <string name="al_tmr_similar">气温与今天相近。</string>
+    <!-- %1$s = low temperature -->
+    <string name="al_tmr_snow">注意保暖，最低气温约 %1$s。</string>
+    <string name="al_tmr_umbrella_must">一定要带伞。</string>
+    <string name="al_tmr_umbrella_maybe">带把伞可能会用得上。</string>
+    <string name="al_tmr_gusty">风会很大，注意防风。</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_tmr_highs">最高气温约 %1$s，夜间降至 %2$s。</string>
+
+    <!-- Wet-bulb cooling levels (how well the body can cool itself) and guidance -->
+    <string name="al_cool_critical">危急</string>
+    <string name="al_cool_critical_text">情况危险。避免长时间待在户外，尽量前往有空调的场所。</string>
+    <string name="al_cool_very_difficult">非常困难</string>
+    <string name="al_cool_very_difficult_text">身体负担很重。避免剧烈活动，在阴凉处休息。</string>
+    <string name="al_cool_difficult">困难</string>
+    <string name="al_cool_difficult_text">减少户外剧烈活动。在凉爽阴凉处休息，多喝水。</string>
+    <string name="al_cool_reduced">减弱</string>
+    <string name="al_cool_reduced_text">在最热的时段定时到阴凉处休息，及时补水。</string>
+    <string name="al_cool_good">良好</string>
+    <string name="al_cool_good_text">适合户外活动。照常补水即可。</string>
+    <string name="al_cool_normal">正常</string>
+    <string name="al_cool_normal_text">无需特别防护，尽情享受户外活动吧。</string>
+
+    <!-- European Air Quality Index levels -->
+    <string name="al_eaqi_good">良好</string>
+    <string name="al_eaqi_fair">尚可</string>
+    <string name="al_eaqi_moderate">中等</string>
+    <string name="al_eaqi_poor">较差</string>
+    <string name="al_eaqi_very_poor">很差</string>
+    <string name="al_eaqi_extremely_poor">极差</string>
+
+    <!-- ============================================================ What to wear: clothing items -->
+    <string name="al_wear_winter_coat">冬季外套</string>
+    <string name="al_wear_hat_gloves">帽子和手套</string>
+    <string name="al_wear_thermal_layers">保暖内衣</string>
+    <string name="al_wear_warm_sweater">保暖毛衣</string>
+    <string name="al_wear_light_jacket">薄外套</string>
+    <string name="al_wear_long_sleeve">长袖</string>
+    <string name="al_wear_light_top">轻薄上衣</string>
+    <string name="al_wear_layers">叠穿</string>
+    <string name="al_wear_breathable_shoes">透气鞋</string>
+    <string name="al_wear_snow_boots">雪地靴</string>
+    <string name="al_wear_raincoat">雨衣</string>
+    <string name="al_wear_waterproof_shoes">防水鞋</string>
+    <string name="al_wear_rain_jacket">防雨夹克</string>
+    <string name="al_wear_water_resistant_shoes">防泼水鞋</string>
+    <string name="al_wear_umbrella">雨伞</string>
+    <string name="al_wear_waterproof_hood">防水兜帽</string>
+    <string name="al_wear_windbreaker">防风衣</string>
+    <string name="al_wear_sun">墨镜和防晒霜</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_wear_summary">最高 %1$s，最低 %2$s。</string>
+    <!-- Day choice on the "What to wear" card -->
+    <string name="al_day_today">今天</string>
+    <string name="al_day_tomorrow">明天</string>
+
+    <!-- ============================================================ Alerts screen -->
+    <string name="al_screen_title">提醒</string>
+    <string name="al_screen_subtitle">预警、降雨和日常安排通知</string>
+    <!-- Alert on/off state -->
+    <string name="al_on">开启</string>
+    <string name="al_off">关闭</string>
+    <!-- Alert row status. %1$s = start time, %2$s = end time -->
+    <string name="al_status_all_day">全天，%1$s–%2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_status_daily_at">每天 %1$s</string>
+    <string name="al_status_always_on">始终开启</string>
+    <plurals name="al_status_checks_every">
+        <item quantity="other">每 %1$d 分钟检查一次</item>
+    </plurals>
+    <string name="al_banner_notif_title">通知已关闭</string>
+    <string name="al_banner_notif_body">请允许通知，以便及时收到预警和提醒。</string>
+    <string name="al_banner_notif_action">允许通知</string>
+    <string name="al_banner_exact_title">为了准时提醒</string>
+    <string name="al_banner_exact_body">授予“闹钟和提醒”权限，让每日提醒在你设定的准确时间送达（否则可能会有约 10 分钟的偏差）。</string>
+    <string name="al_banner_exact_action">前往设置授予</string>
+    <string name="al_not_now">以后再说</string>
+    <string name="al_active_warnings">生效中的预警</string>
+    <!-- %1$s = place name -->
+    <string name="al_active_warnings_place">生效中的预警 · %1$s</string>
+    <string name="al_no_warnings">目前没有生效的预警</string>
+    <!-- %1$s = weather service name, e.g. "MeteoAlarm" -->
+    <string name="al_checked_with">数据来源：%1$s</string>
+    <string name="al_coverage">官方预警覆盖美国、加拿大和 37 个欧洲国家</string>
+    <string name="al_recent">最近的通知</string>
+    <!-- Button: clear notification history -->
+    <string name="al_clear">清除</string>
+    <string name="al_quiet_hours">免打扰时段</string>
+    <string name="al_quiet_hours_desc">夜间提醒将静默送达。橙色和红色预警仍会发出提示音。</string>
+    <!-- Time chips for the start/end of quiet hours -->
+    <string name="al_quiet_from">开始</string>
+    <string name="al_quiet_until">结束</string>
+    <!-- Time picker dialog buttons -->
+    <string name="al_ok">确定</string>
+    <string name="al_cancel">取消</string>
+
+    <!-- ============================================================ Alert detail screen -->
+    <string name="al_how_it_works">工作原理</string>
+    <string name="al_active_hours">生效时段</string>
+    <string name="al_notification_time">通知时间</string>
+    <!-- Choice: how often the rain alert checks -->
+    <string name="al_check">检查</string>
+    <string name="al_all_day">全天</string>
+    <string name="al_once_daily">每天一次</string>
+    <!-- Time chips -->
+    <string name="al_start">开始</string>
+    <string name="al_end">结束</string>
+    <string name="al_reminder_time">提醒时间</string>
+    <string name="al_alert_time">提醒时间</string>
+    <string name="al_location">位置</string>
+    <string name="al_home_location">家庭位置</string>
+    <string name="al_work_location">工作位置</string>
+    <string name="al_checking_forecast">正在检查预报…</string>
+    <string name="al_send_test">发送测试通知</string>
+
+    <!-- Location picker -->
+    <string name="al_loc_not_set">未设置</string>
+    <string name="al_loc_not_set_sub">全天使用家庭位置</string>
+    <string name="al_loc_auto">跟随应用</string>
+    <string name="al_loc_auto_sub">你正在查看的地点</string>
+    <string name="al_loc_current">当前位置</string>
+    <string name="al_loc_current_sub">你的设备位置</string>
+
+    <!-- Disclaimers at the bottom of the detail screen -->
+    <string name="al_disclaimer_warnings">天气预警仅供参考。请始终遵循所在国家气象部门和当地政府的官方建议。</string>
+    <string name="al_disclaimer_pollen">花粉数据仅供参考，不能替代专业建议。</string>
+    <string name="al_disclaimer_health">本内容不构成医疗建议。如有健康问题，请咨询医疗专业人员。</string>
+    <string name="al_disclaimer_precip">降水预报为估算值，可能与实际情况有出入。</string>
+
+    <!-- Warning level legend -->
+    <string name="al_legend_yellow">可能出现灾害性天气。请保持关注并做好准备。</string>
+    <string name="al_legend_amber">很可能出现灾害性天气。请采取措施确保安全。</string>
+    <string name="al_legend_red">极端天气，危及生命，请立即采取行动。</string>
+
+    <!-- Options: warnings / friends -->
+    <string name="al_opt_alert_levels">预警等级</string>
+    <string name="al_opt_notify_from">通知起始等级</string>
+    <string name="al_opt_saved_locations">已保存的地点</string>
+    <string name="al_opt_saved_locations_sub">同时通知当前位置和所有已保存地点的预警</string>
+    <string name="al_opt_manage_friends">管理家人和朋友</string>
+    <!-- Options: nowcast -->
+    <string name="al_opt_sensitivity">灵敏度</string>
+    <string name="al_opt_intensity">强度</string>
+    <!-- Rain intensity choice -->
+    <string name="al_opt_intensity_any">任意</string>
+    <string name="al_opt_intensity_moderate">中等及以上</string>
+    <string name="al_opt_intensity_heavy">大</string>
+    <string name="al_opt_heads_up">提前提醒</string>
+    <plurals name="al_opt_min_before">
+        <item quantity="other">提前 %1$d 分钟</item>
+    </plurals>
+    <string name="al_opt_include_snow">包括降雪</string>
+    <!-- Options: rain -->
+    <string name="al_opt_rain">降雨</string>
+    <string name="al_opt_lookahead_window">预报时长</string>
+    <!-- Number of hours, short form, e.g. "4 h" -->
+    <string name="al_opt_hours_short">%1$d 小时</string>
+    <string name="al_opt_chance_of_rain">降雨概率</string>
+    <!-- %1$d = percent -->
+    <string name="al_opt_percent_or_more">%1$d%% 或以上</string>
+    <!-- Options: storm / frost / UV / heat / air -->
+    <string name="al_opt_thresholds">阈值</string>
+    <string name="al_opt_threshold">阈值</string>
+    <string name="al_opt_gusts">阵风</string>
+    <string name="al_opt_look_ahead">预报时长</string>
+    <string name="al_opt_frost_low">夜间最低气温不高于</string>
+    <string name="al_opt_uv_above">紫外线指数高于</string>
+    <string name="al_opt_uv_caption">拖动滑块设置触发提醒的最低紫外线等级。</string>
+    <string name="al_opt_warn_from">提醒起始值</string>
+    <string name="al_opt_heat_caption">湿球温度达到约 31° 时，即使在阴凉处休息，人体也无法再自行散热。</string>
+    <string name="al_opt_alert_from">提醒起始等级</string>
+    <!-- Options: pollen -->
+    <string name="al_opt_my_allergies">我的过敏原</string>
+    <string name="al_opt_allergy_trees">树木（桤木、桦树、橄榄）</string>
+    <string name="al_opt_allergy_grass">禾草</string>
+    <string name="al_opt_allergy_weeds">杂草（艾草、豚草）</string>
+    <!-- Pollen sensitivity choice -->
+    <string name="al_opt_sens_low">低</string>
+    <string name="al_opt_sens_moderate">中</string>
+    <string name="al_opt_sens_high">高</string>
+    <!-- Options: tablet -->
+    <string name="al_opt_options">选项</string>
+    <string name="al_opt_pollen_days">仅在花粉浓度高的日子</string>
+    <string name="al_opt_pollen_days_sub">使用花粉提醒中的过敏原和灵敏度设置</string>
+    <!-- Options: pressure. %1$s = threshold number (hPa per 3 hours) -->
+    <string name="al_opt_drop_threshold">下降阈值</string>
+    <string name="al_opt_drop_low">低（%1$s hPa/3 小时）</string>
+    <string name="al_opt_drop_medium">中（%1$s hPa/3 小时）</string>
+    <string name="al_opt_drop_high">高（%1$s hPa/3 小时）</string>
+    <string name="al_opt_drop_sub">灵敏度越高，较小的气压下降也会提醒</string>
+    <!-- Options: what to wear -->
+    <string name="al_opt_you">你</string>
+    <string name="al_opt_commute">日常通勤</string>
+    <string name="al_opt_commute_walk">步行和骑车</string>
+    <string name="al_opt_commute_transit">公共交通和驾车</string>
+    <string name="al_opt_commute_mixed">混合</string>
+    <string name="al_opt_commute_walk_sub">主动出行，容易受到风、水花和寒冷的影响</string>
+    <string name="al_opt_commute_transit_sub">地铁、公交或汽车，基本不受天气影响</string>
+    <string name="al_opt_commute_mixed_sub">步行到车站、多种出行方式，或通用建议</string>
+    <string name="al_opt_temp_sensitivity">温度敏感度</string>
+    <string name="al_opt_feel_cold">怕冷</string>
+    <string name="al_opt_feel_normal">正常</string>
+    <string name="al_opt_feel_warm">怕热</string>
+    <string name="al_opt_temp_sensitivity_sub">根据你对冷热的敏感程度调整建议</string>
+
+    <!-- "How it works" explanations. Times like %1$s are clock times. -->
+    <string name="al_how_warnings">应用大约每 30 分钟查询一次国家气象部门针对你所在位置发布的预警。每条预警通知你一次，升级时会再次通知。橙色和红色预警会在免打扰时段照常提醒。</string>
+    <string name="al_how_warnings_saved">应用大约每 30 分钟查询一次国家气象部门针对你所在位置和已保存地点发布的预警。每条预警通知你一次，升级时会再次通知。橙色和红色预警会在免打扰时段照常提醒。</string>
+    <!-- What the nowcast watches for; used as %2$s in al_how_nowcast -->
+    <string name="al_how_nowcast_rain">降雨</string>
+    <string name="al_how_nowcast_rain_snow">降雨或降雪</string>
+    <string name="al_how_nowcast_moderate_rain">中雨</string>
+    <string name="al_how_nowcast_moderate_rain_snow">中雨或中雪</string>
+    <string name="al_how_nowcast_heavy_rain">大雨</string>
+    <string name="al_how_nowcast_heavy_rain_snow">大雨或大雪</string>
+    <!-- %1$d = minutes, %2$s = what is watched (e.g. "heavy rain or snow") -->
+    <plurals name="al_how_nowcast">
+        <item quantity="other">应用每 15 分钟查看一次 15 分钟降水临近预报。当%2$s预计在 %1$d 分钟内到来时，你会收到实时倒计时，持续更新直到开始降水，随后告诉你预计何时停止。在 Android 16 上，它会以实时更新标签的形式显示在状态栏中。</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = start time, %3$s = end time, %4$d = percent -->
+    <plurals name="al_how_rain_all_day">
+        <item quantity="other">在 %2$s 至 %3$s 之间，应用大约每 15 分钟查看一次未来 %1$d 小时的预报。当降雨概率达到 %4$d%% 时会提醒你，每 3 小时最多提醒一次。</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = time, %3$d = percent -->
+    <plurals name="al_how_rain_once">
+        <item quantity="other">应用会在 %2$s 查看未来 %1$d 小时的预报。如果降雨概率达到 %3$d%%，你会收到一条包含预计开始时间的通知。</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = wind speed -->
+    <plurals name="al_how_storm">
+        <item quantity="other">应用每 30 分钟查看一次未来 %1$d 小时内是否有 %2$s 或以上的阵风或雷暴。每 8 小时最多提醒一次。</item>
+    </plurals>
+    <string name="al_how_today">你会在 %1$s 收到一份简短简报：天气状况、最高和最低气温、可能降雨的时间、值得注意的风力或紫外线，以及与昨天的对比。</string>
+    <string name="al_how_tomorrow">应用会在 %1$s 查看明天的预报，并发送一份简短易读的摘要，告诉你明天的天气以及与今天的对比。</string>
+    <string name="al_how_wardrobe">应用会在 %1$s（如果设在 15:00 之后，则为前一天晚上）查看你外出时段的天气，结合你的怕冷程度和通勤方式进行调整，并建议你穿什么、带什么。</string>
+    <string name="al_how_wardrobe_work">09:00–17:00 使用你工作位置的预报。</string>
+    <!-- %1$s = time, %2$s = temperature -->
+    <string name="al_how_frost">应用会在 %1$s 查看今晚至明天 10:00 的最低气温。如果降至 %2$s 或以下，你会收到霜冻预警。</string>
+    <!-- %1$s = time, %2$d = UV index -->
+    <string name="al_how_uv">应用会在 %1$s 查看今天的紫外线预报。如果将超过 %2$d，会告诉你峰值时间以及何时需要防晒。</string>
+    <!-- %1$d = hours, %2$s = temperature, %3$s = cooling level in lower case -->
+    <plurals name="al_how_heat">
+        <item quantity="other">应用每 30 分钟查看一次当前及未来 %1$d 小时的湿球温度。达到 %2$s（%3$s）时会立即提醒你，当天只有情况进一步恶化时才会再次提醒。即使在免打扰时段，这些提醒也会发出提示音。</item>
+    </plurals>
+    <!-- %1$s = time, %2$s = air quality level in lower case -->
+    <string name="al_how_air">应用会在 %1$s 查看未来 18 小时的欧洲空气质量指数。如果达到“%2$s”或更差，你会收到提醒。</string>
+    <!-- %1$s = time, %2$s = list of allergens -->
+    <string name="al_how_pollen">应用会在 %1$s 查看%2$s的花粉预报。</string>
+    <string name="al_how_pollen_fallback">你的过敏原</string>
+    <string name="al_how_pollen_low">灵敏度为低时，花粉浓度极高才会提醒。</string>
+    <string name="al_how_pollen_moderate">灵敏度为中时，花粉浓度高时就会提醒。</string>
+    <string name="al_how_pollen_high">灵敏度为高时，花粉浓度中等时就会提醒。</string>
+    <!-- %1$s = time -->
+    <string name="al_how_tablet">每天 %1$s 提醒一次。</string>
+    <string name="al_how_tablet_pollen">每天 %1$s 提醒一次，仅在达到花粉提醒阈值的日子。</string>
+    <!-- %1$d = pressure drop in hPa -->
+    <string name="al_how_pressure">应用每 30 分钟查看一次未来 12 小时内是否会出现 3 小时内气压下降 %1$d hPa 或以上的情况。每 18 小时最多提醒一次。</string>
+    <!-- %1$s = warning colour level in lower case (e.g. "amber") -->
+    <string name="al_how_friends">应用大约每 40 分钟查看一次每位家人和朋友所在地的官方预警，出现%1$s及以上等级的预警时通知你。</string>
+    <string name="al_how_ongoing">一条静默通知会在状态栏中持续显示当前气温，以及今日最高和最低气温、降雨时间和未来几小时的天气。它每 15–30 分钟在后台刷新一次。</string>
+
+    <!-- ============================================================ Home cards & warnings screen -->
+    <plurals name="al_more_warnings">
+        <item quantity="other">另有 %1$d 条预警</item>
+    </plurals>
+    <string name="al_warnings_title">天气预警</string>
+    <!-- Icon button description -->
+    <string name="al_warning_notifications">预警通知</string>
+    <string name="al_no_warnings_sentence">目前没有生效的预警。</string>
+    <!-- %1$s = place name -->
+    <string name="al_no_warnings_for">%1$s目前没有生效的预警。</string>
+    <string name="al_warnings_sources">预警来自各地的国家气象部门：NWS（美国）、加拿大环境与气候变化部、Deutscher Wetterdienst（通过 Bright Sky）以及另外 36 个欧洲国家的 MeteoAlarm/EUMETNET。预警仅供参考。请始终遵循所在国家气象部门和当地政府的官方建议。</string>
+    <string name="al_wardrobe_card_title">穿衣建议</string>
+    <!-- Icon button description -->
+    <string name="al_wardrobe_settings">穿衣建议设置</string>
+    <string name="al_wardrobe_no_data">你外出时段的预报数据不足。</string>
+</resources>

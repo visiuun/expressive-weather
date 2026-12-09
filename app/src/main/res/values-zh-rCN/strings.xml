@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Expressive Weather</string>
+
+    <string name="widget_now_label">当前</string>
+    <string name="widget_now_desc">当前天气。可缩小为胶囊样式，或放大以显示逐小时预报。</string>
+    <string name="widget_hourly_label">逐小时</string>
+    <string name="widget_hourly_desc">未来 48 小时，用箭头翻页查看。</string>
+    <string name="widget_daily_label">16 天预报</string>
+    <string name="widget_daily_desc">可滚动的每日预报，附带气温范围条。</string>
+    <string name="widget_forecast_label">预报中心</string>
+    <string name="widget_forecast_desc">可交互：在逐小时、每日和详情标签页之间切换。</string>
+    <string name="widget_clock_label">时钟和天气</string>
+    <string name="widget_clock_desc">大号时钟和日期，附带当前天气。点按时间可打开闹钟。</string>
+    <string name="widget_details_label">详情</string>
+    <string name="widget_details_desc">体感温度、风、湿度、紫外线、空气质量等。点按卡片查看详情。</string>
+    <string name="widget_rain_label">降雨</string>
+    <string name="widget_rain_desc">降雨临近预报和未来几小时的降水概率。</string>
+    <string name="widget_sunmoon_label">日月</string>
+    <string name="widget_sunmoon_desc">太阳位置、日出、日落和月相。</string>
+    <string name="widget_air_label">空气质量</string>
+    <string name="widget_air_desc">美国 AQI 及其等级、颗粒物和花粉。</string>
+
+    <string name="shortcut_map">地图</string>
+    <string name="shortcut_map_long">天气地图和雷达</string>
+    <string name="shortcut_alerts">提醒</string>
+    <string name="shortcut_alerts_long">提醒和预警</string>
+    <string name="shortcut_friends">亲友</string>
+    <string name="shortcut_friends_long">家人和朋友</string>
+
+    <string name="radar_title">降雨雷达</string>
+    <string name="radar_open_map">地图</string>
+    <string name="radar_forecast">预报</string>
+    <string name="radar_unavailable">雷达暂时不可用</string>
+    <string name="radar_credit">雷达 © RainViewer · 地图 © OpenStreetMap 贡献者，© CARTO</string>
+    <string name="graph_wind_legend">风速 (%1$s)</string>
+    <string name="graph_gust_legend">阵风</string>
+</resources>

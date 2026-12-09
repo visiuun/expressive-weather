@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Shared (detail screens) -->
+    <!-- Content description of the back button in the top bar -->
+    <string name="dt_back">返回</string>
+    <!-- Capitalised day words used as titles/labels -->
+    <string name="dt_today">今天</string>
+    <string name="dt_tomorrow">明天</string>
+    <string name="dt_tonight">今晚</string>
+    <!-- Label for the current hour in charts -->
+    <string name="dt_now">现在</string>
+    <!-- Lower-case day words used in the middle of a sentence, e.g. "Roughest tomorrow", "In 3 days" -->
+    <string name="dt_today_lc">今天</string>
+    <string name="dt_tomorrow_lc">明天</string>
+    <!-- Used mid-sentence: "Roughest on Monday". %1$s = full weekday name -->
+    <string name="dt_on_weekday">%1$s</string>
+    <!-- Generic "A · B" join of two values -->
+    <string name="dt_dot_pair">%1$s · %2$s</string>
+    <!-- Generic "label: value" -->
+    <string name="dt_label_value">%1$s：%2$s</string>
+    <!-- "<level> around <time>", e.g. "High around 15:00" -->
+    <string name="dt_label_around">%2$s 前后%1$s</string>
+    <!-- Wave period / seconds value, e.g. "8 s" -->
+    <string name="dt_seconds_short">%1$d 秒</string>
+    <!-- Direction something comes from, e.g. "from SW" -->
+    <string name="dt_from_dir">来自%1$s</string>
+    <string name="dt_below_horizon">在地平线以下</string>
+
+    <!-- ============================================================ Formatting helpers -->
+    <!-- "Today 14:20" etc. %1$s = time -->
+    <string name="dt_when_today">今天 %1$s</string>
+    <string name="dt_when_tomorrow">明天 %1$s</string>
+    <string name="dt_when_yesterday">昨天 %1$s</string>
+    <!-- %1$s = short weekday, %2$s = time -->
+    <string name="dt_when_day">%1$s %2$s</string>
+    <!-- Relative day count, lower case, used mid-sentence and capitalised at start -->
+    <plurals name="dt_in_days">
+        <item quantity="other">%d 天后</item>
+    </plurals>
+    <!-- Signed durations, %1$s = sign (+ or −) -->
+    <string name="dt_signed_s">%1$s%2$d 秒</string>
+    <string name="dt_signed_h_min">%1$s%2$d 小时 %3$d 分钟</string>
+    <string name="dt_signed_min_s">%1$s%2$d 分 %3$d 秒</string>
+    <!-- Signed pressure change in 3 hours: %1$s = sign, %2$s = number, %3$s = unit -->
+    <string name="dt_pressure_delta">3 小时内 %1$s%2$s %3$s</string>
+
+    <!-- ============================================================ Data source line / observation badge -->
+    <!-- %1$s = station code (e.g. EHAM), %2$s = distance -->
+    <string name="dt_obs_label">已用本地实测校正 ·%1$s %2$s</string>
+    <!-- %1$s station name, %2$s station code, %3$s distance, %4$s temperature, %5$d minutes, %6$s temperature correction -->
+    <plurals name="dt_obs_detail">
+        <item quantity="other">%1$s（%2$s），距离 %3$s，%5$d 分钟前报告气温 %4$s。未来几小时的预报已调整 %6$s，并将在 6 小时内逐渐回归模型数据。</item>
+    </plurals>
+    <!-- %1$s = forecast model name -->
+    <string name="dt_src_forecast">预报：%1$s，经由 Open-Meteo</string>
+    <string name="dt_src_best_model">最佳区域模型</string>
+    <string name="dt_src_gaps">缺失数据已自动补全</string>
+    <!-- %1$s = station code, %2$s = distance -->
+    <string name="dt_src_corrected">已用 %1$s（%2$s）校正</string>
+    <string name="dt_src_sea">海洋：Open-Meteo Marine</string>
+
+    <!-- ============================================================ Metric detail screen -->
+    <plurals name="dt_next_hours">
+        <item quantity="other">未来 %d 小时</item>
+    </plurals>
+    <plurals name="dt_next_days">
+        <item quantity="other">未来 %d 天</item>
+    </plurals>
+    <plurals name="dt_next_nights">
+        <item quantity="other">未来 %d 晚</item>
+    </plurals>
+    <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
+    <string name="dt_about_metric">关于%1$s</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">阵风</string>
+    <!-- Chart legend: actual temperature (vs feels-like) -->
+    <string name="dt_actual">实际</string>
+
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">风向%1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">阵风最高 %1$s。</string>
+    <string name="dt_wind_compass_note">箭头指向风吹去的方向。它跟随手机指南针转动，与现实方向一致。</string>
+    <string name="dt_wind_no_compass">此设备没有指南针，因此上方为北。</string>
+    <!-- Humidity hero -->
+    <string name="dt_hum_hero_sub">露点 %1$s。倾斜或摇晃手机，水会跟着流动。</string>
+    <!-- Feels-like hero. %1$s = actual temperature -->
+    <string name="dt_feels_actual">实际 %1$s</string>
+    <string name="dt_feels_wind_chill">风寒效应让体感更冷。</string>
+    <string name="dt_feels_colder">体感比温度计显示的更冷。</string>
+    <string name="dt_feels_humid">潮湿让体感更暖。</string>
+    <string name="dt_feels_warmer">阳光和静风让体感更暖。</string>
+    <string name="dt_feels_close">与实际气温接近。</string>
+    <!-- Visibility hero -->
+    <string name="dt_vis_hero_sub">能清楚看到物体的距离。雾、雨、雪和霾都会降低能见度。</string>
+    <!-- Precipitation hero -->
+    <string name="dt_precip_hero_caption">未来 24 小时预计</string>
+    <string name="dt_precip_hero_chance">每小时最高概率 %1$d%%。</string>
+    <!-- Cloud hero -->
+    <string name="dt_cloud_hero_sub">天空被云层覆盖的比例。</string>
+    <!-- Sun hero. %1$s = daylight duration, %2$s = sunshine duration -->
+    <string name="dt_sun_hero_sub">白昼时长 %1$s，预计日照 %2$s。</string>
+    <!-- Air quality -->
+    <string name="dt_us_aqi">美国 AQI</string>
+    <string name="dt_eu_aqi">欧洲 AQI</string>
+    <!-- Appended after US AQI advice. %1$d = value, %2$s = level -->
+    <string name="dt_air_eu_suffix">欧洲 AQI %1$d（%2$s）。</string>
+    <!-- Pollen -->
+    <string name="dt_pollen_unit">粒/m³</string>
+    <string name="dt_pollen_grains">%1$d 粒/m³</string>
+    <string name="dt_pollen_none">无花粉数据</string>
+    <string name="dt_pollen_europe_only">Copernicus CAMS 的花粉预报仅覆盖欧洲。</string>
+    <string name="dt_by_plant">按植物</string>
+    <!-- Pollen plant names (only the first 5 letters are shown under the chart) -->
+    <string name="dt_pollen_alder">桤木</string>
+    <string name="dt_pollen_birch">桦树</string>
+    <string name="dt_pollen_grass">禾草</string>
+    <string name="dt_pollen_mugwort">艾草</string>
+    <string name="dt_pollen_olive">橄榄</string>
+    <string name="dt_pollen_ragweed">豚草</string>
+    <!-- Sun table -->
+    <string name="dt_sunrise_sunset">日出和日落</string>
+    <!-- %1$s = sunshine duration -->
+    <string name="dt_sun_duration">日照 %1$s</string>
+
+    <!-- Cloud cover words (sky condition) -->
+    <string name="dt_cloud_clear">晴朗</string>
+    <string name="dt_cloud_mostly_clear">大部晴朗</string>
+    <string name="dt_cloud_partly">局部多云</string>
+    <string name="dt_cloud_mostly_cloudy">大部多云</string>
+    <string name="dt_cloud_overcast">阴天</string>
+
+    <!-- "About ..." explanations on the metric screen -->
+    <string name="dt_about_wind">风速是离地 10 米高度处 10 分钟内的平均值。阵风是短时间的强风，可能比平均风速大得多。风向是指风吹来的方向：北风是从北向南吹的风。</string>
+    <string name="dt_about_humidity">相对湿度是空气中的水汽量与该温度下最大水汽量之比。露点更能反映闷热程度：露点越高，空气越黏腻。</string>
+    <string name="dt_about_uv">紫外线指数衡量会导致晒伤的紫外线辐射强度。它在正午前后最高，在高海拔地区以及水面、雪地和沙滩附近更高。云层会削弱紫外线，但不一定削弱很多。</string>
+    <string name="dt_about_feels">体感温度结合气温、风、湿度和日照，估算天气在皮肤上的实际感受。</string>
+    <string name="dt_about_pressure">海平面气压。标准气压为 1013 hPa。高压通常带来稳定、平静的天气；低压则带来云、风和雨。气压迅速下降是风暴临近的迹象。</string>
+    <string name="dt_about_visibility">能清楚看到物体的水平距离。低于 1 公里为雾；低于 10 公里通常意味着有轻雾、霾或降水。</string>
+    <string name="dt_about_precip">每小时的降雨、阵雨和降雪（折合为水）总量。百分比是该小时内降水至少 0.1 mm 的概率，由多个天气模型综合得出。</string>
+    <string name="dt_about_cloud">各高度云层覆盖天空的比例。低云遮挡阳光最多；高而薄的云仍能让大量阳光透过。</string>
+    <string name="dt_about_sun">日出和日落是指太阳上边缘与地平线相切的时刻。白昼是两者之间的时间；日照是阳光直射、未被云遮挡的时间。</string>
+    <string name="dt_about_moon">月亮每 29.5 天经历一个完整的月相周期。月相在你的设备上计算，因此离线也能使用。</string>
+    <string name="dt_about_air">空气质量指数将各种污染物浓度换算成一个数值。它基于哥白尼大气监测服务（CAMS）模型，而非本地传感器，因此非常局部的污染源可能无法体现。</string>
+    <string name="dt_about_sea">浪高是指有效波高：最高三分之一波浪的平均高度，大致相当于有经验的观察者的估计值。单个波浪可能高达其两倍。涌浪由远方的风暴形成；风浪由本地风形成。数据：Open-Meteo Marine（ECMWF、Météo-France、DWD 和 Copernicus Marine 的海浪与海洋模型）。</string>
+    <string name="dt_about_pollen">每立方米空气中的花粉粒数，来自 CAMS 欧洲花粉模型。对于禾草和桦树花粉，敏感人群在约 10–20 粒/m³ 时就可能出现症状。</string>
+
+    <!-- Scale legends on the metric screen: label (range + level) and explanation -->
+    <!-- UV index scale -->
+    <string name="dt_scale_uv_low">0–2 低</string>
+    <string name="dt_scale_uv_low_text">无需防护。</string>
+    <string name="dt_scale_uv_moderate">3–5 中等</string>
+    <string name="dt_scale_uv_moderate_text">中午时段到阴凉处，涂防晒霜。</string>
+    <string name="dt_scale_uv_high">6–7 高</string>
+    <string name="dt_scale_uv_high_text">必须防护，减少中午时段的日晒。</string>
+    <string name="dt_scale_uv_very_high">8–10 很高</string>
+    <string name="dt_scale_uv_very_high_text">加强防护，避免中午时段的日晒。</string>
+    <string name="dt_scale_uv_extreme">11+ 极高</string>
+    <string name="dt_scale_uv_extreme_text">中午前后待在室内。</string>
+    <!-- US AQI scale -->
+    <string name="dt_scale_aqi_good">0–50 良好</string>
+    <string name="dt_scale_aqi_good_text">空气质量令人满意。</string>
+    <string name="dt_scale_aqi_moderate">51–100 中等</string>
+    <string name="dt_scale_aqi_moderate_text">可以接受；极少数异常敏感人群可能受到影响。</string>
+    <string name="dt_scale_aqi_sensitive">101–150 对敏感人群不健康</string>
+    <string name="dt_scale_aqi_sensitive_text">儿童、老人和肺病患者应减少剧烈活动。</string>
+    <string name="dt_scale_aqi_unhealthy">151–200 不健康</string>
+    <string name="dt_scale_aqi_unhealthy_text">所有人都可能开始感到不适。</string>
+    <string name="dt_scale_aqi_very_unhealthy">201–300 非常不健康</string>
+    <string name="dt_scale_aqi_very_unhealthy_text">健康警报。</string>
+    <string name="dt_scale_aqi_hazardous">301+ 危险</string>
+    <string name="dt_scale_aqi_hazardous_text">紧急状况。</string>
+    <!-- Humidity (dew point) scale -->
+    <string name="dt_scale_hum_dry">露点 &lt; 10°C · 干燥</string>
+    <string name="dt_scale_hum_dry_text">空气清爽。</string>
+    <string name="dt_scale_hum_comfortable">10–15°C · 舒适</string>
+    <string name="dt_scale_hum_comfortable_text">感觉不到潮湿。</string>
+    <string name="dt_scale_hum_noticeable">15–18°C · 略感潮湿</string>
+    <string name="dt_scale_hum_noticeable_text">开始感觉到湿气。</string>
+    <string name="dt_scale_hum_sticky">18–21°C · 黏腻</string>
+    <string name="dt_scale_hum_sticky_text">湿黏；运动时更吃力。</string>
+    <string name="dt_scale_hum_muggy">21–24°C · 闷热</string>
+    <string name="dt_scale_hum_muggy_text">多数人会感到不适。</string>
+    <string name="dt_scale_hum_oppressive">24°C+ · 酷闷</string>
+    <string name="dt_scale_hum_oppressive_text">非常不舒服。</string>
+    <!-- Sea state scale (wave height) -->
+    <string name="dt_scale_sea_calm">&lt; 0.1 m · 无浪</string>
+    <string name="dt_scale_sea_calm_text">水面如镜。</string>
+    <string name="dt_scale_sea_rippled">0.1–0.5 m · 微浪</string>
+    <string name="dt_scale_sea_rippled_text">小波纹，浪峰不破碎。</string>
+    <string name="dt_scale_sea_slight">0.5–1.25 m · 小浪</string>
+    <string name="dt_scale_sea_slight_text">小浪，偶见白浪。</string>
+    <string name="dt_scale_sea_moderate">1.25–2.5 m · 中浪</string>
+    <string name="dt_scale_sea_moderate_text">白浪较多。</string>
+    <string name="dt_scale_sea_rough">2.5–4 m · 大浪</string>
+    <string name="dt_scale_sea_rough_text">大浪，有浪花和飞沫。</string>
+    <string name="dt_scale_sea_very_rough">4–6 m · 巨浪</string>
+    <string name="dt_scale_sea_very_rough_text">海面波涛汹涌。</string>
+    <string name="dt_scale_sea_high">6 m+ · 狂浪</string>
+    <string name="dt_scale_sea_high_text">海况危险。</string>
+    <!-- Fire weather index scale -->
+    <string name="dt_scale_fire_low">0–14 低</string>
+    <string name="dt_scale_fire_low_text">火势不太可能迅速蔓延。</string>
+    <string name="dt_scale_fire_moderate">15–29 中等</string>
+    <string name="dt_scale_fire_moderate_text">户外用火需小心。</string>
+    <string name="dt_scale_fire_high">30–49 高</string>
+    <string name="dt_scale_fire_high_text">避免在干草附近使用明火。</string>
+    <string name="dt_scale_fire_very_high">50–74 很高</string>
+    <string name="dt_scale_fire_very_high_text">禁止明火。</string>
+    <string name="dt_scale_fire_extreme">75+ 极高</string>
+    <string name="dt_scale_fire_extreme_text">遵守禁火令；做好撤离准备。</string>
+    <!-- Wind speed scale (labels are just km/h ranges) -->
+    <string name="dt_scale_wind_light_text">轻风：树叶沙沙作响，旗帜飘动。</string>
+    <string name="dt_scale_wind_moderate_text">和风到清劲风：小树枝摇动，尘土飞扬。</string>
+    <string name="dt_scale_wind_strong_text">强风：大树枝摇动，逆风行走困难。</string>
+    <string name="dt_scale_wind_gale_text">大风：小树枝折断，可能造成建筑损坏。</string>
+
+    <!-- ============================================================ Humidity / cooling insight cards -->
+    <string name="dt_humidity_comfort">湿度舒适度</string>
+    <!-- Short labels under the 6-step humidity comfort scale (keep very short) -->
+    <string name="dt_hum_lvl_dry">干燥</string>
+    <string name="dt_hum_lvl_comfy">舒适</string>
+    <string name="dt_hum_lvl_noticed">微潮</string>
+    <string name="dt_hum_lvl_sticky">黏腻</string>
+    <string name="dt_hum_lvl_muggy">闷热</string>
+    <string name="dt_hum_lvl_heavy">酷闷</string>
+    <!-- %1$s = comfort level in lower case, %2$s = dew point -->
+    <string name="dt_hum_right_now">目前：%1$s，露点 %2$s。</string>
+    <string name="dt_cooling_comfort">散热舒适度</string>
+    <!-- %1$s = explanation of current level, %2$s = peak level, %3$s = time -->
+    <string name="dt_cooling_body_peak">%1$s %3$s 前后达到%2$s。</string>
+    <string name="dt_wetbulb_now">当前湿球温度</string>
+    <string name="dt_todays_peak">今日峰值</string>
+    <string name="dt_feels_like">体感温度</string>
+
+    <!-- ============================================================ Pressure insight cards -->
+    <string name="dt_pressure_trend_title">3 小时趋势</string>
+    <string name="dt_week_ahead">未来一周</string>
+    <string name="dt_pressure_steady">相当平稳</string>
+    <string name="dt_pressure_dip_rise">先降后升</string>
+    <string name="dt_pressure_rise_dip">先升后降</string>
+    <!-- %1$s = pressure unit -->
+    <string name="dt_pressure_steady_body">整周气压变化都在几 %1$s 以内，仅从气压看不会有大的天气变化。</string>
+    <!-- %1$s lowest day (lower case), %2$s value, %3$s unit, %4$s highest day (lower case), %5$s value -->
+    <string name="dt_pressure_week_body">%1$s最低（%2$s %3$s）：天气不稳定。%4$s最高（%5$s）：天气可能较平静。</string>
+
+    <!-- ============================================================ Precipitation insight cards -->
+    <string name="dt_precip_so_far">目前已有 %1$s。</string>
+    <string name="dt_precip_more">预计还有 %1$s。</string>
+    <string name="dt_rain">雨</string>
+    <string name="dt_rain_incl_showers">含阵雨</string>
+    <string name="dt_snow">雪</string>
+    <string name="dt_fresh_snow">新雪</string>
+    <string name="dt_ice">冰</string>
+    <string name="dt_freezing_rain">冻雨</string>
+    <string name="dt_this_week">本周</string>
+    <string name="dt_dry_week">干燥的一周</string>
+    <string name="dt_precip_in_7_days">7 天内 %1$s</string>
+    <string name="dt_precip_no_wet_day">预计没有降水超过 1 mm 的日子。</string>
+    <string name="dt_precip_no_wet_day_in">预计没有降水超过 1 mm（0.04 in）的日子。</string>
+    <!-- %1$d wet days, %2$s wettest day (lower case), %3$s amount -->
+    <plurals name="dt_precip_wet_days">
+        <item quantity="other">%1$d 个降水日；%2$s最多，达 %3$s。</item>
+    </plurals>
+    <string name="dt_precip_snow_total">累计降雪最多 %1$s。</string>
+
+    <!-- ============================================================ UV insight cards -->
+    <string name="dt_sun_protection">防晒</string>
+    <string name="dt_uv_no_data">今天无紫外线数据</string>
+    <string name="dt_uv_no_protection">今天无需防护</string>
+    <!-- %1$s start time, %2$s end time -->
+    <string name="dt_uv_protect">%1$s–%2$s 需防护</string>
+    <string name="dt_uv_low_body">紫外线一直较弱。晴朗的日子或在雪地、水边时，戴墨镜仍是个好主意。</string>
+    <!-- %1$s start, %2$s end, %3$d peak UV index, %4$s peak time -->
+    <string name="dt_uv_window_body">%1$s 至 %2$s 之间减少日晒。紫外线峰值 %3$d，出现在 %4$s 前后。</string>
+    <string name="dt_peak_today">今日峰值</string>
+    <string name="dt_peak_tomorrow">明日峰值</string>
+
+    <!-- ============================================================ Air quality insight cards -->
+    <string name="dt_health">健康</string>
+    <string name="dt_eu_guidance">欧盟建议：%1$s</string>
+    <string name="dt_pollutants_who">污染物与世卫组织限值对比</string>
+    <!-- %1$s = description of pollutant, %2$d = limit -->
+    <string name="dt_who_guideline">%1$s世卫组织指导值 %2$d µg/m³。</string>
+
+    <!-- ============================================================ Clouds & visibility insight cards -->
+    <string name="dt_sky_outlook">天空展望</string>
+    <string name="dt_visibility">能见度</string>
+    <string name="dt_sunshine_today">今日日照</string>
+    <!-- Hour with the least cloud -->
+    <string name="dt_clearest">最晴朗</string>
+    <string name="dt_cloud_pct">云量 %1$d%%</string>
+    <string name="dt_visibility_rating">能见度评级</string>
+    <!-- %1$s time, %2$s distance, %3$s unit, %4$s rating in lower case -->
+    <string name="dt_vis_lowest">%1$s 前后最低：%2$s %3$s（%4$s）。</string>
+
+    <!-- ============================================================ Feels-like insight card -->
+    <string name="dt_compared_yesterday">与昨天相比</string>
+    <string name="dt_tomorrow_prefix">明天：%1$s</string>
+
+    <!-- ============================================================ Fire weather insight cards -->
+    <!-- Short labels under the 5-step fire danger scale (keep very short) -->
+    <string name="dt_fire_lvl_low">低</string>
+    <string name="dt_fire_lvl_moderate">中</string>
+    <string name="dt_fire_lvl_high">高</string>
+    <string name="dt_fire_lvl_very_high">很高</string>
+    <string name="dt_fire_lvl_extreme">极高</string>
+    <string name="dt_temperature">气温</string>
+    <string name="dt_humidity">湿度</string>
+    <string name="dt_very_dry">非常干燥</string>
+    <string name="dt_wind">风</string>
+    <string name="dt_gusts_lc">阵风 %1$s</string>
+
+    <!-- ============================================================ Sea detail -->
+    <!-- Under the big wave height number. %1$s = unit (m or ft) -->
+    <string name="dt_sea_unit_waves">%1$s 浪高</string>
+    <!-- %1$s = compass direction -->
+    <string name="dt_sea_waves_from">浪来自%1$s方向。</string>
+    <string name="dt_sea_water_temp">水温 %1$s。</string>
+    <string name="dt_swell">涌浪</string>
+    <string name="dt_wind_waves">风浪</string>
+    <string name="dt_wave_period">波浪周期</string>
+    <string name="dt_wave_similar">整周相近</string>
+    <!-- %1$s = "today", "tomorrow" or "on Monday" -->
+    <string name="dt_wave_roughest">%1$s浪最大</string>
+    <string name="dt_wave_stay_around">浪高保持在 %1$s 左右。</string>
+    <!-- %1$s max height, %2$s sea state (lower case), %3$s calmest day ("today"/"on Monday"), %4$s height -->
+    <string name="dt_wave_outlook_body">最高 %1$s（%2$s）。%3$s最平静，浪高 %4$s。</string>
+    <string name="dt_wave_outlook">海浪展望</string>
+    <plurals name="dt_wave_reach">
+        <item quantity="other">此处的海浪预报可提前 %d 天。</item>
+    </plurals>
+    <string name="dt_sea_temperature">海水温度</string>
+    <!-- %1$s = wetsuit advice sentence -->
+    <string name="dt_sea_cold_shock">%1$s 可能出现冷水休克，请慢慢下水。</string>
+    <string name="dt_air_now">当前气温</string>
+    <string name="dt_water_now">当前水温</string>
+    <string name="dt_next_week">下周</string>
+    <!-- Sea temperature trend -->
+    <string name="dt_trend_steady">平稳</string>
+    <string name="dt_trend_warming">升温</string>
+    <string name="dt_trend_cooling">降温</string>
+    <string name="dt_currents">海流</string>
+    <string name="dt_current_flow">流向%1$s。</string>
+    <string name="dt_current_caution">游泳者请注意。如果被水流卷住，不要逆流挣扎：先平行于海岸游，再游回岸边。</string>
+    <string name="dt_tides">潮汐</string>
+    <!-- %1$s = time -->
+    <string name="dt_high_tide">高潮 %1$s</string>
+    <string name="dt_low_tide">低潮 %1$s</string>
+    <string name="dt_tide_coming_in">正在涨潮。</string>
+    <string name="dt_tide_going_out">正在退潮。</string>
+    <string name="dt_tide_range">未来两天潮差约 %1$s。已包含模型中的风暴潮；当地潮汐表更精确。</string>
+    <!-- Tide chart labels. %1$s = height, e.g. "High +1.2 m" -->
+    <string name="dt_tide_high_short">高潮 %1$s</string>
+    <string name="dt_tide_low_short">低潮 %1$s</string>
+    <string name="dt_activities">活动</string>
+
+    <!-- ============================================================ Sun detail -->
+    <string name="dt_first_light">天亮</string>
+    <string name="dt_sunrise">日出</string>
+    <string name="dt_sunset">日落</string>
+    <string name="dt_last_light">天黑</string>
+    <string name="dt_sun_today">今日太阳</string>
+    <string name="dt_sunset_direction">日落方向</string>
+    <!-- %1$s rise compass direction, %2$s rise bearing in degrees, %3$s set compass direction -->
+    <string name="dt_sun_rises_in">从%1$s方升起（%2$s°）。面向%3$s可看日落。</string>
+    <string name="dt_solar_noon">正午</string>
+    <string name="dt_sun_highest">太阳最高</string>
+    <string name="dt_max_elevation">最大高度角</string>
+    <string name="dt_golden_hour">黄金时刻</string>
+    <string name="dt_before_sunset">日落前</string>
+    <string name="dt_midnight_sun">极昼：太阳全天都在地平线以上。</string>
+    <string name="dt_polar_night">极夜：今天太阳一直在地平线以下。</string>
+    <string name="dt_daylight">白昼</string>
+    <string name="dt_daylight_same">与昨天差不多</string>
+    <!-- %1$s = signed change, e.g. "+2 min 10 s" -->
+    <string name="dt_daylight_vs_yesterday">较昨天 %1$s</string>
+    <!-- %1$s = duration -->
+    <string name="dt_daylight_today">今天白昼时长 %1$s。</string>
+    <string name="dt_daylight_barely">本周白昼时长几乎没有变化。</string>
+    <string name="dt_daylight_longer">白昼正在变长：比上周多 %1$s。</string>
+    <string name="dt_daylight_shorter">白昼正在变短：比上周少 %1$s。</string>
+    <string name="dt_longest_day">白昼最长</string>
+    <string name="dt_shortest_day">白昼最短</string>
+    <string name="dt_seasonal_highlights">季节要点</string>
+    <!-- %1$s = when (e.g. "Thu 14:20"), %2$s = daylight duration -->
+    <string name="dt_season_sub">%1$s · 白昼 %2$s</string>
+    <!-- Sun elevation at noon -->
+    <string name="dt_elev_very_low">太阳很低</string>
+    <string name="dt_elev_low">太阳较低</string>
+    <string name="dt_elev_mid">中等高度</string>
+    <string name="dt_elev_high">高悬头顶</string>
+    <!-- One-letter compass points drawn on the small sun compass -->
+    <string name="dt_compass_n">北</string>
+    <string name="dt_compass_e">东</string>
+    <string name="dt_compass_s">南</string>
+    <string name="dt_compass_w">西</string>
+    <!-- 12-hour reference line on the daylight chart -->
+    <string name="dt_chart_12h">12 小时</string>
+
+    <!-- ============================================================ Moon detail -->
+    <string name="dt_waxing">渐盈</string>
+    <string name="dt_waning">渐亏</string>
+    <!-- %1$s illumination %, %2$s waxing/waning, %3$d altitude degrees, %4$s compass direction -->
+    <string name="dt_moon_line_up">照亮 %1$s · %2$s · 已升起，位于%4$s方 %3$d° 高</string>
+    <string name="dt_moon_line_down">照亮 %1$s · %2$s · 在地平线以下</string>
+    <string name="dt_moonrise">月出</string>
+    <string name="dt_moonset">月落</string>
+    <string name="dt_up_all_day">全天可见</string>
+    <string name="dt_down_all_day">全天不可见</string>
+    <string name="dt_stargazing_tonight">今晚观星</string>
+    <!-- Short labels under the 4-step stargazing scale -->
+    <string name="dt_star_lvl_poor">差</string>
+    <string name="dt_star_lvl_fair">一般</string>
+    <string name="dt_star_lvl_good">好</string>
+    <string name="dt_star_lvl_excellent">极佳</string>
+    <string name="dt_clouds">云量</string>
+    <string name="dt_average_tonight">今晚平均</string>
+    <string name="dt_moonlight">月光</string>
+    <string name="dt_moon_down">月亮未升起</string>
+    <string name="dt_moon_up_pct">夜间 %1$d%% 时间可见</string>
+    <string name="dt_best_time">最佳时间</string>
+    <string name="dt_dark_from">%1$s 起天黑</string>
+    <string name="dt_moon_facts">月亮小知识</string>
+    <string name="dt_next_full_moon">下次满月</string>
+    <string name="dt_next_new_moon">下次新月</string>
+    <string name="dt_distance">距离</string>
+    <string name="dt_moon_perigee">接近近地点，月亮看起来稍大一些</string>
+    <string name="dt_moon_perigee_super">接近近地点，月亮看起来稍大一些。超级月亮！</string>
+    <string name="dt_moon_apogee">接近远地点，月亮看起来稍小一些</string>
+    <string name="dt_moon_avg_distance">平均距离 384,400 km</string>
+    <string name="dt_position_now">当前位置</string>
+    <string name="dt_alt_compass">高度角和方位</string>
+
+    <!-- ============================================================ Day detail screen -->
+    <string name="dt_through_the_day">全天概况</string>
+    <string name="dt_hour_by_hour">逐小时</string>
+    <string name="dt_hourly_source">逐小时模型数据 · Open-Meteo.com</string>
+    <!-- %1$s max feels-like, %2$s min feels-like -->
+    <string name="dt_feels_like_range">体感 %1$s / %2$s</string>
+    <!-- Day summary. %1$s from hour, %2$s to hour, %3$s total amount -->
+    <string name="dt_day_precip_likely_total">降水最可能出现在 %1$s–%2$s，总量 %3$s。</string>
+    <string name="dt_day_precip_likely">降水最可能出现在 %1$s–%2$s。</string>
+    <string name="dt_day_dry">预计全天无降水。</string>
+    <string name="dt_day_warmest">%1$s 前后最暖，%2$s 前后最凉。</string>
+    <!-- %1$s wind speed, %2$s compass direction, %3$s gust speed -->
+    <string name="dt_day_wind_gusts">%2$s风最高 %1$s，阵风 %3$s。</string>
+    <string name="dt_day_wind">%2$s风最高 %1$s。</string>
+    <!-- Stat tile titles -->
+    <string name="dt_precipitation">降水</string>
+    <string name="dt_uv_max">最高紫外线</string>
+    <string name="dt_sunshine">日照</string>
+    <string name="dt_dew_point">露点</string>
+    <string name="dt_pressure">气压</string>
+    <string name="dt_cloud_cover">云量</string>
+    <string name="dt_fire_weather">火险天气</string>
+    <!-- Stat tile captions -->
+    <string name="dt_pct_chance">概率 %1$d%%</string>
+    <string name="dt_hours_of_rain">降雨 %1$d 小时</string>
+    <string name="dt_amount_of_snow">降雪 %1$s</string>
+    <!-- Wind tile caption: %1$s gusts, %2$s compass direction, %3$s Beaufort description -->
+    <string name="dt_day_wind_caption_gusts">阵风 %1$s · %2$s\n%3$s</string>
+    <string name="dt_day_wind_caption">%1$s\n%2$s</string>
+    <!-- UV tile caption: %1$s UV level, %2$s advice / peak time -->
+    <string name="dt_day_uv_caption">%1$s。%2$s</string>
+    <string name="dt_day_uv_caption_peak">%1$s，峰值 %2$s。%3$s</string>
+    <string name="dt_day_uv_caption_protect">%1$s，峰值 %2$s。%3$s–%4$s 需防护。</string>
+    <!-- %1$d percent, %2$s daylight duration -->
+    <string name="dt_day_sunshine_pct">占白昼 %2$s 的 %1$d%%</string>
+    <!-- %1$s min, %2$s max -->
+    <string name="dt_range">范围 %1$s–%2$s</string>
+    <string name="dt_lowest_of_day">全天最低 · %1$s</string>
+    <string name="dt_average_over_day">全天平均</string>
+    <string name="dt_feels_warmer_afternoon">午后体感高于 %1$s</string>
+    <string name="dt_feels_colder_coldest">最冷时体感低于 %1$s</string>
+    <string name="dt_feels_close_actual">与实际 %1$s – %2$s 接近</string>
+    <!-- %1$s fire level, %2$s time -->
+    <string name="dt_fire_peak">%1$s，%2$s 达到峰值</string>
+    <!-- %1$s comfort level, %2$s time -->
+    <string name="dt_wetbulb_peak">%1$s · 湿球温度 %2$s 达到峰值</string>
+    <string name="dt_sun_and_moon">太阳和月亮</string>
+    <!-- %1$s first light, %2$s last light, %3$d elevation, %4$s solar noon time -->
+    <string name="dt_sun_line">天亮 %1$s · 天黑 %2$s · %4$s 太阳高度 %3$d°</string>
+    <string name="dt_pct_illuminated">照亮 %1$d%%</string>
+    <!-- Moon rise / set times -->
+    <string name="dt_moon_rise">升起 %1$s</string>
+    <string name="dt_moon_set">落下 %1$s</string>
+    <!-- Hour row: %1$s wind speed, %2$s direction, %3$s relative humidity; RH = relative humidity -->
+    <string name="dt_hour_line">%1$s %2$s · 湿度 %3$s</string>
+    <string name="dt_hour_line_snow">%1$s %2$s · 湿度 %3$s · 降雪 %4$s</string>
+    <string name="dt_hour_line_precip">%1$s %2$s · 湿度 %3$s · %4$s</string>
+</resources>

@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_shape_label">天气形状</string>
+    <string name="widget_shape_desc">在富有表现力的形状中显示温度和天空。可在设置中选择形状和颜色。</string>
+    <string name="widget_shape_config_title">天气形状</string>
+    <string name="widget_stack_label">预报堆叠</string>
+    <string name="widget_stack_desc">以堆叠面板显示当前、未来几小时和未来几天的天气。</string>
+    <string name="widget_tile_label">数据卡片</string>
+    <string name="widget_tile_desc">用大号数字显示一项数据：风、紫外线、空气质量、湿度、气压、降雨、日出日落、月相等。可在微件设置中选择。</string>
+    <string name="widget_tile_config_title">数据卡片</string>
+
+    <!-- Home screen widgets: shared empty / loading states -->
+    <string name="w_pick_location">请在应用中选择位置</string>
+    <!-- %1$s = place name -->
+    <string name="w_loading_place">正在加载%1$s…</string>
+    <!-- %1$s = place name -->
+    <string name="w_tap_to_load_place">点按即可加载%1$s</string>
+    <!-- Short versions for the small "Weather shape" widget -->
+    <string name="w_pick_place">选择地点</string>
+    <string name="w_loading">正在加载…</string>
+    <string name="w_tap_to_load">点按加载</string>
+
+    <!-- Home screen widgets: common labels -->
+    <!-- First column of an hourly forecast: the current hour -->
+    <string name="w_now">现在</string>
+    <!-- Accessibility: tapping the pin icon switches the widget to the next saved place -->
+    <string name="w_switch_location">切换位置</string>
+    <!-- Accessibility: arrow showing where the wind blows from -->
+    <string name="w_wind_direction">风向</string>
+    <!-- %1$s = feels-like temperature, e.g. "Feels 12°" -->
+    <string name="w_feels">体感 %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high and low ("↑14°  ↓6°") -->
+    <string name="w_feels_hilo">体感 %1$s · %2$s</string>
+    <!-- Accessibility: paging buttons in the hourly strip -->
+    <string name="w_earlier">更早</string>
+    <string name="w_later">更晚</string>
+
+    <!-- Forecast widget tabs -->
+    <string name="w_tab_hourly">逐小时</string>
+    <string name="w_tab_daily">逐日</string>
+    <string name="w_tab_details">详情</string>
+
+    <!-- Metric names (widget tile titles and the Data tile picker) -->
+    <string name="w_metric_wind">风</string>
+    <string name="w_metric_uv">紫外线指数</string>
+    <string name="w_metric_air">空气质量</string>
+    <string name="w_metric_feels">体感温度</string>
+    <string name="w_metric_humidity">湿度</string>
+    <string name="w_metric_pressure">气压</string>
+    <string name="w_metric_rain">降水概率</string>
+    <string name="w_metric_sun">日出和日落</string>
+    <string name="w_metric_moon">月亮</string>
+    <string name="w_metric_visibility">能见度</string>
+    <string name="w_metric_cloud">云量</string>
+    <string name="w_sunrise">日出</string>
+    <string name="w_sunset">日落</string>
+
+    <!-- Small notes under metric values. %1$s is a formatted value (temperature, time, amount) -->
+    <!-- %1$s = actual air temperature -->
+    <string name="w_note_actual">实际 %1$s</string>
+    <!-- Short form of "dew point", space is tight -->
+    <string name="w_note_dew">露点 %1$s</string>
+    <string name="w_note_dew_point">露点 %1$s</string>
+    <!-- %1$s = compass direction, e.g. "From NW" -->
+    <string name="w_note_from">%1$s风</string>
+    <!-- %1$s = today's total precipitation, e.g. "Today 3 mm" -->
+    <string name="w_note_today_precip">今天 %1$s</string>
+    <!-- %1$s = sunset time, short for "sunset" -->
+    <string name="w_note_set">日落 %1$s</string>
+    <!-- %1$s = sunrise time -->
+    <string name="w_note_sunrise_at">日出 %1$s</string>
+    <!-- %1$s = sunset time -->
+    <string name="w_note_sunset_at">日落 %1$s</string>
+
+    <!-- Data tile widget -->
+    <!-- %1$s = compass direction the wind comes from, e.g. "Wind from NW" -->
+    <string name="w_tile_wind_from">%1$s风</string>
+    <!-- %1$s = gust speed with unit -->
+    <string name="w_tile_gusts">阵风 %1$s</string>
+    <!-- %1$d = today's highest UV index -->
+    <string name="w_tile_uv_max">今日最高 %1$d</string>
+    <string name="w_unavailable_here">此地不可用</string>
+    <string name="w_tile_feels_colder">比实际更冷</string>
+    <string name="w_tile_feels_warmer">比实际更暖</string>
+    <string name="w_tile_feels_close">与实际接近</string>
+    <!-- Humidity comfort levels (based on dew point) -->
+    <string name="w_tile_humidity_dry">干燥</string>
+    <string name="w_tile_humidity_comfortable">舒适</string>
+    <string name="w_tile_humidity_humid">潮湿</string>
+    <string name="w_tile_humidity_muggy">闷热</string>
+    <!-- Pressure trend -->
+    <string name="w_tile_pressure_rising">上升</string>
+    <string name="w_tile_pressure_falling">下降</string>
+    <string name="w_tile_pressure_steady">平稳</string>
+    <string name="w_tile_pressure_note">过去 3 小时</string>
+    <!-- Rain chance; %1$s = hour, e.g. "Likely at 3 PM" -->
+    <string name="w_tile_rain_likely_at">%1$s 可能有雨</string>
+    <string name="w_tile_rain_possible">可能有雨</string>
+    <string name="w_tile_rain_unlikely">不太可能</string>
+    <!-- %1$s = total precipitation over the next 12 hours -->
+    <string name="w_tile_rain_note">未来 12 小时 · %1$s</string>
+    <!-- %1$s = length of daylight, e.g. "12 h 5 min daylight" -->
+    <string name="w_tile_daylight">白昼 %1$s</string>
+    <!-- Moon -->
+    <string name="w_tile_moon_full_tonight">今晚满月</string>
+    <!-- %1$d = days until full moon; "d" = days -->
+    <plurals name="w_tile_moon_full_in">
+        <item quantity="other">%1$d 天后满月</item>
+    </plurals>
+    <!-- Shown under the moon's illuminated percentage -->
+    <string name="w_tile_moon_illuminated">照亮比例</string>
+
+    <!-- Rain widget -->
+    <!-- Under the biggest rain chance of the next 12 hours -->
+    <string name="w_rain_max_chance">最高概率</string>
+    <string name="w_rain_next_2h">未来至少 2 小时有雨</string>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_stopping">
+        <item quantity="other">雨约 %1$d 分钟后停</item>
+    </plurals>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_starting">
+        <item quantity="other">约 %1$d 分钟后开始下雨</item>
+    </plurals>
+    <!-- %1$s = hour -->
+    <string name="w_rain_likely_around">%1$s 前后可能有雨</string>
+    <string name="w_rain_slight_chance">未来 12 小时有小概率降雨</string>
+    <string name="w_rain_none">未来 12 小时预计无雨</string>
+
+    <!-- Sun & moon widget -->
+    <!-- %1$s = length of daylight -->
+    <string name="w_sun_of_daylight">白昼 %1$s</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="w_moon_full_tonight">%1$d%% · 今晚满月</string>
+    <!-- %1$d = illuminated percentage, %2$d = days until full moon ("d" = days) -->
+    <plurals name="w_moon_full_in">
+        <item quantity="other">%1$d%% · %2$d 天后满月</item>
+    </plurals>
+
+    <!-- Air quality widget -->
+    <!-- %1$s = pollen type (e.g. Grass), %2$s = level in lower case (e.g. high) -->
+    <string name="w_air_pollen">%1$s：%2$s</string>
+    <!-- Short US AQI levels that fit a pill -->
+    <string name="w_aqi_good">优</string>
+    <string name="w_aqi_moderate">中等</string>
+    <string name="w_aqi_sensitive">敏感人群不宜</string>
+    <string name="w_aqi_unhealthy">不健康</string>
+    <string name="w_aqi_very_unhealthy">非常不健康</string>
+    <string name="w_aqi_hazardous">危险</string>
+
+    <!-- Widget settings screens (Data tile and Weather shape) -->
+    <string name="w_cfg_cancel">取消</string>
+    <string name="w_cfg_save">保存</string>
+    <!-- Section header: what the widget shows -->
+    <string name="w_cfg_show">显示内容</string>
+    <string name="w_cfg_location">位置</string>
+    <string name="w_cfg_follow_app">跟随应用</string>
+    <string name="w_cfg_follow_app_desc">显示应用中当前打开的地点</string>
+    <string name="w_cfg_your_location">你的位置</string>
+    <!-- Weather shape settings -->
+    <string name="w_cfg_shape">形状</string>
+    <string name="w_cfg_colours">颜色</string>
+    <string name="w_cfg_colour">颜色</string>
+    <!-- Colour mode name on Android 11 and older (no wallpaper colours) -->
+    <string name="w_cfg_app_colours">应用配色</string>
+    <!-- Slider for the shape's background opacity -->
+    <string name="w_cfg_background_opacity">背景</string>
+    <string name="w_cfg_background_caption">调低后，壁纸会透过形状显示出来。</string>
+    <string name="w_cfg_hilo">最高和最低</string>
+    <string name="w_cfg_hilo_desc">今日温度范围，微件足够大时显示</string>
+    <string name="w_cfg_place_name">地点名称</string>
+    <string name="w_cfg_place_name_desc">在较大的微件上显示</string>
+    <!-- Caption under the preview, which shows the widget on a dark / light wallpaper -->
+    <string name="w_cfg_dark_home">深色主屏幕</string>
+    <string name="w_cfg_light_home">浅色主屏幕</string>
+
+    <!-- Weather shape widget: shape names (Material 3 Expressive shapes). The number is the count of bumps / leaves. -->
+    <string name="w_shape_cookie_9">饼干 9</string>
+    <string name="w_shape_circle">圆形</string>
+    <string name="w_shape_square">方形</string>
+    <string name="w_shape_pill">胶囊</string>
+    <string name="w_shape_cookie_4">饼干 4</string>
+    <string name="w_shape_cookie_6">饼干 6</string>
+    <string name="w_shape_cookie_7">饼干 7</string>
+    <string name="w_shape_cookie_12">饼干 12</string>
+    <string name="w_shape_clover_4">四叶草</string>
+    <string name="w_shape_clover_8">八叶草</string>
+    <!-- Sun-like shape with rays -->
+    <string name="w_shape_sunny">太阳</string>
+    <string name="w_shape_very_sunny">烈日</string>
+    <string name="w_shape_soft_burst">柔和爆裂</string>
+    <string name="w_shape_soft_boom">柔和绽放</string>
+    <string name="w_shape_flower">花朵</string>
+    <string name="w_shape_pixel_circle">像素圆</string>
+    <string name="w_shape_gem">宝石</string>
+    <string name="w_shape_pentagon">五边形</string>
+    <string name="w_shape_diamond">菱形</string>
+    <string name="w_shape_slanted">倾斜</string>
+    <string name="w_shape_bun">圆面包</string>
+    <string name="w_shape_ghost">幽灵</string>
+    <string name="w_shape_arch">拱形</string>
+    <string name="w_shape_clamshell">贝壳</string>
+    <string name="w_shape_oval">椭圆</string>
+    <string name="w_shape_heart">心形</string>
+
+    <!-- Weather shape widget: colour choices -->
+    <!-- Colours taken from the wallpaper (Material You) -->
+    <string name="w_color_wallpaper">壁纸</string>
+    <!-- A gradient following the current sky -->
+    <string name="w_color_sky">天空</string>
+    <string name="w_color_black">黑色</string>
+    <string name="w_color_white">白色</string>
+    <string name="w_color_coral">珊瑚色</string>
+    <string name="w_color_amber">琥珀色</string>
+    <string name="w_color_mint">薄荷绿</string>
+    <string name="w_color_sky_blue">天蓝色</string>
+    <string name="w_color_rose">玫瑰色</string>
+    <string name="w_color_slate">石板灰</string>
+</resources>

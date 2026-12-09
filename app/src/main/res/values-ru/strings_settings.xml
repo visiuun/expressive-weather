@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Shared settings words -->
+    <string name="s_back">Назад</string>
+    <string name="s_apply">Применить</string>
+    <string name="s_cancel">Отмена</string>
+    <!-- Accessibility label for the tick on the selected item -->
+    <string name="s_selected">Выбрано</string>
+    <string name="s_move_up">Переместить вверх</string>
+    <string name="s_move_down">Переместить вниз</string>
+    <!-- Accessibility label for the "open in browser" icon next to a data source -->
+    <string name="s_open_website">Открыть сайт</string>
+
+    <!-- Settings main screen -->
+    <string name="s_settings_title">Настройки</string>
+    <string name="s_group_look">Внешний вид</string>
+    <string name="s_appearance">Оформление</string>
+    <string name="s_appearance_sub">Цвета, тема, шрифты и погодные эффекты</string>
+    <!-- Settings page title: arrangement of the forecast screen -->
+    <string name="s_layout">Макет</string>
+    <string name="s_app_icon">Значок приложения</string>
+    <string name="s_app_icon_sub">Постоянный или меняется с погодой</string>
+    <string name="s_widgets">Виджеты</string>
+    <string name="s_widgets_sub">Добавьте виджеты на главный экран</string>
+    <!-- Row that opens the system per-app language page -->
+    <string name="s_language">Язык</string>
+    <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
+    <string name="s_language_sub">%1$s · Как на телефоне</string>
+    <!-- Settings group header: weather-related settings -->
+    <string name="s_group_weather">Погода</string>
+    <string name="s_alerts">Оповещения и уведомления</string>
+    <string name="s_alerts_sub">Предупреждения, дождь, ежедневные сводки и не только</string>
+    <string name="s_friends">Семья и друзья</string>
+    <string name="s_friends_sub">Погода там, где ваши близкие</string>
+    <string name="s_units">Единицы измерения</string>
+    <string name="s_units_sub">Метрические, имперские и формат времени</string>
+    <string name="s_data">Данные и точность</string>
+    <string name="s_data_sub">Модель прогноза, местная коррекция и источники</string>
+    <string name="s_activity">Ваша активность</string>
+    <string name="s_activity_sub">Серии, рекорды и увиденная погода</string>
+    <string name="s_group_updates">Обновления</string>
+    <string name="s_auto_update">Проверять обновления автоматически</string>
+    <string name="s_auto_update_sub">Ищет новые версии на GitHub при запуске приложения</string>
+    <!-- %1$d = download progress in percent -->
+    <string name="s_update_downloading">Загрузка… %1$d%%</string>
+    <string name="s_update_checking">Проверка…</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_installed">Установлена версия %1$s</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_install">Установить версию %1$s</string>
+    <string name="s_update_check">Проверить обновления</string>
+    <string name="s_group_about">О приложении</string>
+    <string name="s_about_open_data">Открытые данные, без слежки</string>
+    <string name="s_about_open_data_body">Без аккаунтов, рекламы, аналитики и сервисов Google Play. Прогнозы — Open-Meteo.com (CC BY 4.0) на основе данных национальных метеослужб; предупреждения — NWS, ECCC, DWD и MeteoAlarm; радар — RainViewer; карты © участники OpenStreetMap © CARTO. Все источники перечислены в разделе «Данные и точность».</string>
+    <!-- %1$s = app version number -->
+    <string name="s_about_version">Версия %1$s · Material 3 Expressive</string>
+    <string name="s_source_code">Исходный код</string>
+    <string name="s_report_bug">Сообщить об ошибке</string>
+    <string name="s_report_bug_sub">Откроет новый issue на GitHub</string>
+
+    <!-- Settings > Widgets: list of home screen widgets with a short description each -->
+    <string name="s_widgets_tap_to_add">Нажмите, чтобы добавить на главный экран</string>
+    <string name="s_widgets_add_from_picker">Добавьте через список виджетов на главном экране</string>
+    <string name="s_widgets_location">Местоположение</string>
+    <string name="s_widgets_follow_location">Следовать за местоположением</string>
+    <string name="s_widgets_follow_location_desc">Виджеты с вашим местоположением обновляются, даже когда приложение закрыто. Нужен доступ к местоположению «Разрешить в любом режиме».</string>
+    <string name="s_widgets_hint">Нажмите на виджет и удерживайте его, затем потяните за маркеры, чтобы изменить размер. Нажмите на название места в виджете, чтобы переключиться на следующее сохранённое место.</string>
+    <!-- Widget name: current conditions -->
+    <string name="s_widget_now">Сейчас</string>
+    <string name="s_widget_now_desc">Текущая погода: от узкой полоски до целой панели</string>
+    <string name="s_widget_hourly">По часам</string>
+    <string name="s_widget_hourly_desc">Ближайшие 48 часов, постранично</string>
+    <string name="s_widget_daily">Прогноз на 16 дней</string>
+    <string name="s_widget_daily_desc">Прокручиваемый список по дням с диапазонами</string>
+    <string name="s_widget_hub">Центр прогнозов</string>
+    <string name="s_widget_hub_desc">Вкладки: по часам, по дням и подробности</string>
+    <string name="s_widget_clock">Часы и погода</string>
+    <string name="s_widget_clock_desc">Крупные часы и дата рядом с погодой</string>
+    <string name="s_widget_details">Подробности</string>
+    <string name="s_widget_details_desc">Ощущаемая температура, ветер, влажность, УФ, воздух и не только</string>
+    <string name="s_widget_rain">Дождь</string>
+    <string name="s_widget_rain_desc">Наукаст и график вероятности дождя</string>
+    <string name="s_widget_sunmoon">Солнце и Луна</string>
+    <string name="s_widget_sunmoon_desc">Положение солнца и фаза Луны</string>
+    <string name="s_widget_air">Качество воздуха</string>
+    <string name="s_widget_air_desc">Крупный AQI, уровень, частицы и пыльца</string>
+    <string name="s_widget_shape">Погодная фигура</string>
+    <string name="s_widget_shape_desc">Температура в выразительной фигуре на ваш выбор</string>
+    <string name="s_widget_stack">Стопка прогнозов</string>
+    <string name="s_widget_stack_desc">Сейчас, часы и дни в виде стопки панелей</string>
+    <string name="s_widget_tile">Плитка данных</string>
+    <string name="s_widget_tile_desc">Один показатель крупно: ветер, УФ, воздух, солнце, Луна и не только</string>
+
+    <!-- Settings > Layout -->
+    <!-- Hourly forecast style option: a temperature graph -->
+    <string name="s_layout_hourly_graph">График</string>
+    <string name="s_layout_hourly_compact">Компактно</string>
+    <string name="s_layout_hourly_cards">Карточки</string>
+    <!-- Number of days shown in the daily forecast -->
+    <plurals name="s_layout_days">
+        <item quantity="one">%1$d день</item>
+        <item quantity="few">%1$d дня</item>
+        <item quantity="many">%1$d дней</item>
+        <item quantity="other">%1$d дня</item>
+    </plurals>
+    <!-- "Wet bulb" temperature: a heat-stress measure combining heat and humidity -->
+    <string name="s_wetbulb_group">Влажный термометр</string>
+    <string name="s_wetbulb_show">Показывать температуру влажного термометра</string>
+    <string name="s_wetbulb_show_sub">Рядом с «ощущается как»: насколько пот способен охлаждать вас при такой жаре и влажности</string>
+    <string name="s_wetbulb_warn">Предупреждать об опасности</string>
+    <string name="s_wetbulb_warn_sub">Уведомление, как только прогноз покажет опасную температуру влажного термометра</string>
+    <string name="s_layout_group_screen">Экран погоды</string>
+    <string name="s_layout_reset_order">Сбросить порядок</string>
+
+    <!-- Settings > Units -->
+    <string name="s_units_temperature">Температура</string>
+    <string name="s_units_wind">Скорость ветра</string>
+    <string name="s_units_precip">Осадки</string>
+    <string name="s_units_pressure">Давление</string>
+    <string name="s_units_distance">Расстояние</string>
+    <string name="s_units_24h">24-часовой формат</string>
+    <string name="s_units_presets">Быстрые наборы</string>
+    <string name="s_units_preset_metric">Метрические</string>
+    <string name="s_units_preset_imperial">Имперские</string>
+    <!-- Unit preset as used in the United Kingdom (°C, mph, miles) -->
+    <string name="s_units_preset_uk">Британские</string>
+
+    <!-- Settings > Appearance -->
+    <string name="s_ap_group_theme">Тема</string>
+    <string name="s_ap_theme">Тема</string>
+    <!-- Theme mode: follow the system light/dark setting -->
+    <string name="s_ap_theme_system">Системная</string>
+    <!-- Theme mode: light (not dark) colours -->
+    <string name="s_ap_theme_light">Светлая</string>
+    <!-- Theme mode: dark colours -->
+    <string name="s_ap_theme_dark">Тёмная</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_dark_only">Тема «%1$s» только тёмная</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_light_only">Тема «%1$s» только светлая</string>
+    <string name="s_ap_oled">Чёрный для OLED</string>
+    <string name="s_ap_oled_sub">Чисто чёрный фон в тёмной теме экономит заряд на OLED-экранах</string>
+    <string name="s_ap_group_colour">Цвет</string>
+    <string name="s_ap_colour_source">Источник цвета</string>
+    <!-- Colour source option: colours follow the current weather -->
+    <string name="s_ap_source_weather">Погода</string>
+    <!-- Colour source option: Material You colours from the wallpaper -->
+    <string name="s_ap_source_wallpaper">Обои</string>
+    <!-- Colour source option: a colour the user picks -->
+    <string name="s_ap_source_custom">Свой</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_source_overridden">Заменено секретной темой «%1$s»</string>
+    <string name="s_ap_source_weather_sub">Меняется вместе с небом: золотое солнце, грифельные облака, тёмно-синие ночи</string>
+    <string name="s_ap_source_wallpaper_sub">Material You: цвета из ваших обоев</string>
+    <string name="s_ap_source_custom_sub">Ваш собственный цвет, ниже</string>
+    <string name="s_ap_custom_colour_action">Свой цвет…</string>
+    <string name="s_ap_palette">Стиль палитры</string>
+    <string name="s_ap_palette_balanced">Сбалансированный</string>
+    <string name="s_ap_palette_vibrant">Яркий</string>
+    <string name="s_ap_palette_expressive">Выразительный</string>
+    <string name="s_ap_palette_sub">Насколько насыщенны погодные и собственные темы</string>
+    <string name="s_ap_group_secret">Секретные темы</string>
+    <!-- %1$d = themes found, %2$d = total number of secret themes -->
+    <string name="s_ap_secret_found">Найдено %1$d из %2$d</string>
+    <string name="s_ap_secret_hint">Остальные спрятаны. Попробуйте вводить необычные слова в поиск городов.</string>
+    <!-- The normal (non-secret) theme -->
+    <string name="s_ap_secret_default">Стандартная</string>
+    <string name="s_ap_group_text">Текст</string>
+    <string name="s_ap_font_style">Стиль шрифта</string>
+    <!-- Font style option: the standard font -->
+    <string name="s_ap_font_default">Стандартный</string>
+    <!-- Font style option: wide and heavy letters -->
+    <string name="s_ap_font_chunky">Массивный</string>
+    <!-- Font style option: narrow, tall letters -->
+    <string name="s_ap_font_tall">Узкий</string>
+    <string name="s_ap_font_replaced">Заменён шрифтом для чтения</string>
+    <!-- Letter corner style -->
+    <string name="s_ap_edges">Углы</string>
+    <string name="s_ap_edges_sharp">Острые</string>
+    <string name="s_ap_edges_rounded">Скруглённые</string>
+    <string name="s_ap_reading_font">Шрифт для чтения</string>
+    <!-- Reading font option: no special reading font -->
+    <string name="s_ap_reading_none">Нет</string>
+    <!-- Reading font option: short for the OpenDyslexic font -->
+    <string name="s_ap_reading_dyslexic">Дислексия</string>
+    <string name="s_ap_reading_sub">Lexend и OpenDyslexic созданы для более лёгкого чтения</string>
+    <string name="s_ap_hero">Фон главной карточки</string>
+    <string name="s_ap_hero_sub">Цветная карточка под текущей погодой</string>
+    <string name="s_ap_card_style">Стиль карточек</string>
+    <string name="s_ap_card_filled">Заливка</string>
+    <string name="s_ap_card_outlined">Контур</string>
+    <!-- Card style option: no card background -->
+    <string name="s_ap_card_none">Нет</string>
+    <string name="s_ap_icons">Значки погоды</string>
+    <string name="s_ap_icons_mono">Чёрно-белые</string>
+    <!-- Weather icon option: coloured icons -->
+    <string name="s_ap_icons_colour">Цветные</string>
+    <string name="s_ap_group_effects">Погодные эффекты</string>
+    <string name="s_ap_animations">Анимация</string>
+    <string name="s_ap_animations_sub">Живой дождь, снег, туман, звёзды и молнии за прогнозом</string>
+    <string name="s_ap_battery_saver">Пауза в режиме энергосбережения</string>
+    <string name="s_ap_battery_saver_sub">Показывать неподвижное небо, пока включено энергосбережение</string>
+    <string name="s_ap_haptics">Виброотклик</string>
+    <string name="s_ap_haptics_sub">Почувствуйте раскаты грома и стук капель</string>
+    <!-- Live preview chip, %1$s = sample temperature like "21°" -->
+    <string name="s_ap_preview_feels">Ощущается как %1$s</string>
+    <string name="s_ap_weather_map">Карта погодных тем</string>
+    <string name="s_ap_weather_map_sub">Нажмите на небо, чтобы увидеть его выше</string>
+    <string name="s_ap_presets">Готовые цвета</string>
+    <!-- Font sample: example weather condition -->
+    <string name="s_ap_sample_condition">Переменная облачность</string>
+    <!-- Font sample: %1$s = sample temperature like "21°" -->
+    <string name="s_ap_sample_detail">Ощущается как %1$s · Лёгкий ветер</string>
+    <!-- Custom colour dialog -->
+    <string name="s_ap_custom_colour">Свой цвет</string>
+    <!-- Preview chip: sunny weather -->
+    <string name="s_ap_sample_sunny">Солнечно</string>
+    <string name="s_ap_sample_wind">Ветер</string>
+    <string name="s_ap_hue">Оттенок</string>
+    <string name="s_ap_saturation">Насыщенность</string>
+    <string name="s_ap_brightness">Яркость</string>
+    <!-- Hexadecimal colour code field -->
+    <string name="s_ap_hex">HEX</string>
+
+    <!-- Sky looks used for theme previews (Appearance > Theme weather map) -->
+    <string name="s_sky_clear_day">Солнечно</string>
+    <string name="s_sky_clear_night">Ясная ночь</string>
+    <string name="s_sky_partly_day">Переменная облачность</string>
+    <string name="s_sky_partly_night">Облачная ночь</string>
+    <string name="s_sky_cloudy_day">Пасмурно</string>
+    <string name="s_sky_cloudy_night">Пасмурная ночь</string>
+    <string name="s_sky_fog_day">Туман</string>
+    <string name="s_sky_fog_night">Ночной туман</string>
+    <string name="s_sky_drizzle_day">Морось</string>
+    <string name="s_sky_drizzle_night">Ночная морось</string>
+    <string name="s_sky_rain_day">Дождь</string>
+    <string name="s_sky_rain_night">Ночной дождь</string>
+    <string name="s_sky_freezing_day">Ледяной дождь</string>
+    <string name="s_sky_freezing_night">Ночной гололёд</string>
+    <string name="s_sky_snow_day">Снег</string>
+    <string name="s_sky_snow_night">Ночной снег</string>
+    <string name="s_sky_thunder_day">Гроза</string>
+    <string name="s_sky_thunder_night">Ночная гроза</string>
+
+    <!-- Secret themes: hidden colour themes. Names and descriptions only; the unlock words are not translated. -->
+    <string name="s_secret_terminal">Терминал</string>
+    <string name="s_secret_terminal_blurb">Зелёный люминофор на абсолютно чёрном. Для внутреннего root-пользователя.</string>
+    <string name="s_secret_ember">Уголь</string>
+    <string name="s_secret_ember_blurb">Матовый чёрный и один раскалённый красный уголёк.</string>
+    <string name="s_secret_glacier">Ледник</string>
+    <string name="s_secret_glacier_blurb">Голубой лёд, белый свет и очень холодный воздух.</string>
+    <string name="s_secret_sakura">Сакура</string>
+    <string name="s_secret_sakura_blurb">Розовый цвет сакуры и свежая весенняя листва.</string>
+    <string name="s_secret_neon_dusk">Неоновые сумерки</string>
+    <string name="s_secret_neon_dusk_blurb">Ярко-розовый и электрический циан над ночным городом.</string>
+    <string name="s_secret_brass">Латунь</string>
+    <string name="s_secret_brass_blurb">Полированная латунь, зелёная патина и газовые фонари.</string>
+    <string name="s_secret_moss">Мох</string>
+    <string name="s_secret_moss_blurb">Зелень лесной подстилки и золото позднего вечера.</string>
+    <string name="s_secret_paper">Бумага</string>
+    <string name="s_secret_paper_blurb">Чернила на бумаге. Без цвета, без отвлечений.</string>
+    <string name="s_secret_lagoon">Лагуна</string>
+    <string name="s_secret_lagoon_blurb">Бирюзовое мелководье и коралловые рифы.</string>
+
+    <!-- Settings > App icon -->
+    <!-- Icon mode that changes with the current weather -->
+    <string name="s_icon_dynamic">Динамический</string>
+    <string name="s_icon_dynamic_sub">Меняется с погодой</string>
+    <!-- Group of weather-themed app icons -->
+    <string name="s_icon_group_weather">Погода</string>
+    <!-- Group of the classic app icons -->
+    <string name="s_icon_group_classic">Классические</string>
+    <string name="s_icon_hint">Значок обновится, когда вы выйдете из приложения; некоторым лаунчерам нужно немного времени.</string>
+    <string name="s_icon_hero_dynamic">Динамический · соответствует погоде прямо сейчас</string>
+    <string name="s_icon_hero_fixed">Постоянный значок</string>
+    <!-- Accessibility label: badge marking the icon the dynamic mode shows right now -->
+    <string name="s_icon_now_cd">Сейчас</string>
+
+    <!-- Settings > Data & accuracy -->
+    <string name="s_data_title">Данные</string>
+    <string name="s_data_intro">Откуда берётся ваш прогноз</string>
+    <string name="s_data_intro_body">Expressive Weather использует бесплатные открытые данные национальных метеослужб. Без аккаунта, без ключа API, без слежки: в перечисленные ниже сервисы отправляется только просматриваемое местоположение.</string>
+    <string name="s_data_group_model">Модель прогноза</string>
+    <string name="s_data_about_models">О моделях</string>
+    <string name="s_data_about_models_body">Режим «Авто» выбирает самую детальную модель для вашего региона — например, ICON-D2 в Германии, AROME во Франции, HRRR в США или Harmonie в Нидерландах — и добавляет ECMWF и GFS для дальних дней. Ручной выбор модели удобен для сравнения; если у неё нет каких-то данных (УФ, видимость, вероятность дождя или дальние дни), пробел заполняет прогноз «Авто».</string>
+    <string name="s_data_group_accuracy">Точность</string>
+    <string name="s_data_local_correction">Местная коррекция</string>
+    <!-- %1$d = search radius in km -->
+    <string name="s_data_local_correction_sub">Сравнивает прогноз с ближайшей метеостанцией аэропорта (METAR, в пределах %1$d km) и подстраивает ближайшие 6 часов под фактические измерения. Конфиденциальность: в aviationweather.gov (NOAA) отправляется только примерный район вокруг вас (квадрат ~70 km, с округлением) — никогда не точное местоположение.</string>
+    <string name="s_data_show_source">Показывать источник данных</string>
+    <string name="s_data_show_source_sub">Показывать внизу прогноза, какие модель и станция использовались.</string>
+    <string name="s_data_group_sources">Источники данных</string>
+    <!-- Data sources list: what each provider is used for, and its licence -->
+    <string name="s_src_openmeteo_use">Прогнозы, качество воздуха (Copernicus CAMS), море и поиск мест</string>
+    <string name="s_src_national">Национальные метеослужбы</string>
+    <string name="s_src_national_use">Модели режима «Авто»: DWD, NOAA, ECMWF, Météo-France, Met Office, KNMI, DMI, MET Norway, MeteoSwiss, ECCC, JMA и другие</string>
+    <string name="s_src_national_licence">Открытые данные, в основном CC BY 4.0</string>
+    <!-- %1$s = forecast model name -->
+    <string name="s_src_model_use">Модель прогноза: %1$s</string>
+    <string name="s_src_cams_use">Модель качества воздуха и пыльцы (через Open-Meteo)</string>
+    <string name="s_src_cams_licence">Лицензия Copernicus</string>
+    <string name="s_src_marine_use">Волны, зыбь, температура моря, течения и приливы</string>
+    <string name="s_src_awc_use">Наблюдения аэропортов в реальном времени (METAR) для местной коррекции</string>
+    <string name="s_src_public_domain">Общественное достояние</string>
+    <string name="s_src_nominatim_use">Названия для текущего местоположения</string>
+    <string name="s_src_nominatim_licence">ODbL, © участники OpenStreetMap</string>
+    <string name="s_src_rainviewer_use">Снимки радара осадков</string>
+    <string name="s_src_rainviewer_licence">Бесплатный API, с указанием авторства</string>
+    <string name="s_src_carto_use">Подложка карты под радаром</string>
+    <string name="s_src_carto_licence">© CARTO, © участники OpenStreetMap</string>
+    <string name="s_src_nhc_use">Траектории тропических штормов и ураганов</string>
+    <string name="s_src_nws_use">Погодные оповещения в США</string>
+    <string name="s_src_meteoalarm_use">Погодные предупреждения по всей Европе</string>
+    <string name="s_src_dwd_use">Погодные предупреждения в Германии</string>
+    <string name="s_src_dwd_licence">Открытые данные DWD, CC BY 4.0</string>
+    <string name="s_src_eccc_use">Погодные оповещения в Канаде</string>
+    <string name="s_src_eccc_licence">Лицензия открытых данных ECCC</string>
+    <string name="s_src_github_use">Обновления приложения</string>
+    <string name="s_src_github_licence">Условия GitHub</string>
+
+    <!-- Settings > Your activity (usage stats) -->
+    <string name="s_stats_streak">Текущая серия</string>
+    <string name="s_stats_best_streak">Лучшая серия</string>
+    <!-- Unit shown under a streak number (the number itself is shown separately above) -->
+    <plurals name="s_stats_days_unit" tools:ignore="ImpliedQuantity">
+        <item quantity="one">день</item>
+        <item quantity="few">дня</item>
+        <item quantity="many">дней</item>
+        <item quantity="other">дня</item>
+    </plurals>
+    <string name="s_stats_hottest">Жарче всего</string>
+    <string name="s_stats_coldest">Холоднее всего</string>
+    <string name="s_stats_days_checked_in">Дней с заходом</string>
+    <!-- %1$s = date, e.g. "3 Mar 2026" -->
+    <string name="s_stats_since">с %1$s</string>
+    <string name="s_stats_places">Изучено мест</string>
+    <!-- %1$d = conditions seen, %2$d = total number of conditions -->
+    <string name="s_stats_conditions">Увиденная погода · %1$d из %2$d</string>
+    <string name="s_stats_privacy">Хранится только на этом устройстве. Ничего никуда не отправляется.</string>
+    <!-- Weather conditions collected in "Your activity" -->
+    <string name="s_stats_sky_clear">Ясно</string>
+    <string name="s_stats_sky_partly">Перем. обл.</string>
+    <string name="s_stats_sky_cloudy">Облачно</string>
+    <string name="s_stats_sky_fog">Туман</string>
+    <string name="s_stats_sky_drizzle">Морось</string>
+    <string name="s_stats_sky_rain">Дождь</string>
+    <string name="s_stats_sky_freezing">Гололёд</string>
+    <string name="s_stats_sky_snow">Снег</string>
+    <string name="s_stats_sky_thunder">Гроза</string>
+
+    <!-- Places screen (search and saved places) -->
+    <string name="s_loc_search_hint">Поиск городов и мест</string>
+    <!-- Accessibility label: clear the search field -->
+    <string name="s_loc_clear">Очистить</string>
+    <!-- %1$s = what the user typed -->
+    <string name="s_loc_no_results">По запросу «%1$s» ничего не найдено</string>
+    <string name="s_loc_your_location">Ваше местоположение</string>
+    <string name="s_loc_current">Текущее местоположение</string>
+    <string name="s_loc_current_sub">По GPS или сети</string>
+    <string name="s_loc_saved">Сохранённые места</string>
+    <string name="s_loc_empty">Найдите места выше, чтобы добавить их.</string>
+    <!-- Accessibility label, %1$s = place name -->
+    <string name="s_loc_remove">Удалить %1$s</string>
+
+    <!-- App update dialog -->
+    <string name="s_upd_title">Доступно обновление</string>
+    <!-- %1$s = new version, %2$s = installed version -->
+    <string name="s_upd_body">Вышла версия %1$s (у вас %2$s).</string>
+    <!-- Button while downloading, %1$d = percent -->
+    <string name="s_upd_downloading">Загрузка %1$d%%</string>
+    <!-- Button: install the update -->
+    <string name="s_upd_update">Обновить</string>
+    <string name="s_upd_later">Позже</string>
+
+    <!-- Drop Dash: hidden mini game (you steer a raindrop) -->
+    <string name="s_game_exit">Выход</string>
+    <!-- %1$d = current score, %2$d = best score -->
+    <string name="s_game_score_best">%1$d   ·   Рекорд %2$d</string>
+    <!-- Shown when the raindrop is lost (game over) -->
+    <string name="s_game_over">Испарилась!</string>
+    <string name="s_game_title">Drop Dash</string>
+    <!-- %1$d = final score -->
+    <string name="s_game_score">Счёт %1$d</string>
+    <!-- %1$d = final score, which is a new personal best -->
+    <string name="s_game_score_new_best">Счёт %1$d · новый рекорд!</string>
+    <string name="s_game_intro">Ведите каплю пальцем.\nСобирайте капельки, уворачивайтесь от солнечных вспышек и молний.</string>
+    <string name="s_game_play_again">Ещё раз</string>
+    <string name="s_game_start">Старт</string>
+</resources>

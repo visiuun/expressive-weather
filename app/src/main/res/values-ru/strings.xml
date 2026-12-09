@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Expressive Weather</string>
+
+    <string name="widget_now_label">Сейчас</string>
+    <string name="widget_now_desc">Текущая погода. Уменьшите до плашки или увеличьте, чтобы добавить почасовой прогноз.</string>
+    <string name="widget_hourly_label">По часам</string>
+    <string name="widget_hourly_desc">Ближайшие 48 часов, листайте страницы стрелками.</string>
+    <string name="widget_daily_label">Прогноз на 16 дней</string>
+    <string name="widget_daily_desc">Прокручиваемый прогноз по дням с полосами диапазона температур.</string>
+    <string name="widget_forecast_label">Центр прогноза</string>
+    <string name="widget_forecast_desc">Интерактивный: переключайтесь между вкладками «По часам», «По дням» и «Подробности».</string>
+    <string name="widget_clock_label">Часы и погода</string>
+    <string name="widget_clock_desc">Крупные часы и дата с текущей погодой. Нажмите на время, чтобы открыть будильники.</string>
+    <string name="widget_details_label">Подробности</string>
+    <string name="widget_details_desc">Ощущаемая температура, ветер, влажность, УФ, качество воздуха и многое другое. Нажмите на плитку, чтобы узнать подробности.</string>
+    <string name="widget_rain_label">Дождь</string>
+    <string name="widget_rain_desc">Краткосрочный прогноз дождя и вероятность осадков на ближайшие часы.</string>
+    <string name="widget_sunmoon_label">Солнце и луна</string>
+    <string name="widget_sunmoon_desc">Положение солнца, восход, закат и фаза луны.</string>
+    <string name="widget_air_label">Качество воздуха</string>
+    <string name="widget_air_desc">Индекс US AQI с уровнем, твёрдыми частицами и пыльцой.</string>
+
+    <string name="shortcut_map">Карта</string>
+    <string name="shortcut_map_long">Карта погоды и радар</string>
+    <string name="shortcut_alerts">Оповещения</string>
+    <string name="shortcut_alerts_long">Оповещения и предупреждения</string>
+    <string name="shortcut_friends">Близкие</string>
+    <string name="shortcut_friends_long">Семья и друзья</string>
+
+    <string name="radar_title">Радар осадков</string>
+    <string name="radar_open_map">Карта</string>
+    <string name="radar_forecast">Прогноз</string>
+    <string name="radar_unavailable">Радар сейчас недоступен</string>
+    <string name="radar_credit">Радар © RainViewer · Карта © участники OpenStreetMap, © CARTO</string>
+    <string name="graph_wind_legend">Ветер (%1$s)</string>
+    <string name="graph_gust_legend">Порывы</string>
+</resources>

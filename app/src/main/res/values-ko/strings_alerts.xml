@@ -1,0 +1,620 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Alert groups (section headers on the Alerts screen) -->
+    <string name="al_group_safety">기상특보 및 비</string>
+    <string name="al_group_daily">일일 브리핑</string>
+    <string name="al_group_health">건강 및 쾌적</string>
+    <string name="al_group_more">더보기</string>
+
+    <!-- ============================================================ Alert types: title, one-line subtitle, long description -->
+    <string name="al_type_warnings_title">기상특보</string>
+    <string name="al_type_warnings_subtitle">공식 황색, 주황색, 적색 경보</string>
+    <string name="al_type_warnings_desc">국가 기상청이 내 위치에 경보를 발령하거나 단계를 높이면 바로 알려 드립니다. 미국(NWS), 캐나다(ECCC), 독일(DWD) 및 유럽 36개국(MeteoAlarm)을 지원합니다.</string>
+
+    <string name="al_type_nowcast_title">곧 내릴 비와 눈</string>
+    <string name="al_type_nowcast_subtitle">비나 눈이 오기 몇 분 전에 알림</string>
+    <string name="al_type_nowcast_desc">비나 눈이 오기 직전에 미리 알려 드립니다. 시작될 때까지 실시간 카운트다운이 업데이트되고, 언제 그칠지도 알려 줍니다. 15분 단위 초단기 예보를 사용하며, 유럽과 북미에서는 레이더 기반 고해상도 데이터입니다.</string>
+
+    <string name="al_type_rain_title">비 알림</string>
+    <string name="al_type_rain_subtitle">앞으로 몇 시간 내 비 예보</string>
+    <string name="al_type_rain_desc">우산을 챙기세요. 앞으로 몇 시간 안에 비가 올 가능성이 높으면 알려 드립니다. 정해진 시간에 한 번 확인하거나, 원하는 시간대에 하루 종일 확인할 수 있습니다.</string>
+
+    <string name="al_type_storm_title">강풍 및 폭풍 알림</string>
+    <string name="al_type_storm_subtitle">강한 돌풍이나 뇌우 예상</string>
+    <string name="al_type_storm_desc">향후 12시간 안에 설정한 기준을 넘는 돌풍이나 뇌우가 예보되면 공식 경보가 없어도 알려 드립니다.</string>
+
+    <string name="al_type_today_title">아침 브리핑</string>
+    <string name="al_type_today_subtitle">오늘 날씨를 한눈에</string>
+    <string name="al_type_today_desc">매일 아침 날씨, 최고·최저 기온, 비 오는 시간, 바람과 주목할 만한 사항을 어제와 비교해 짧게 요약해 드립니다.</string>
+
+    <string name="al_type_tomorrow_title">내일 날씨</string>
+    <string name="al_type_tomorrow_subtitle">저녁에 받는 내일 날씨 요약</string>
+    <string name="al_type_tomorrow_desc">매일 저녁 내일 날씨를 알기 쉽게 요약해 미리 계획할 수 있게 해 드립니다. 오늘과 비교한 기온, 비, 바람, 눈을 알려 줍니다.</string>
+
+    <string name="al_type_wardrobe_title">옷차림</string>
+    <string name="al_type_wardrobe_subtitle">옷차림과 챙길 물건 추천</string>
+    <string name="al_type_wardrobe_desc">출퇴근 방식, 추위를 느끼는 정도, 집과 직장의 날씨에 맞춰 무엇을 입고 챙길지 매일 알려 드립니다.</string>
+
+    <string name="al_type_frost_title">서리 알림</string>
+    <string name="al_type_frost_subtitle">밤사이 기온이 영하 이하로 떨어질 때</string>
+    <string name="al_type_frost_desc">밤사이 기온이 설정한 기준까지 떨어질 것으로 예보되면 전날 저녁에 알려 드립니다. 식물, 배관, 반려동물을 보호하고 차량 성에 제거 시간을 확보하세요.</string>
+
+    <string name="al_type_uv_title">자외선 알림</string>
+    <string name="al_type_uv_subtitle">자외선 지수가 기준을 넘을 때</string>
+    <string name="al_type_uv_desc">자외선 지수가 기준을 넘는 날에는 매일 아침 피부 보호가 필요한 시간대와 함께 알려 드립니다.</string>
+
+    <string name="al_type_heat_title">위험한 습구 온도</string>
+    <string name="al_type_heat_subtitle">더위와 습도가 위험해질 때</string>
+    <string name="al_type_heat_desc">습구 온도는 더위와 습도를 합쳐 땀으로 몸을 얼마나 식힐 수 있는지를 나타냅니다. 위험 수준에 이를 것으로 예보되면 바로 경고해 드리니, 활동을 줄이고 그늘이나 시원한 곳을 찾고 수분을 충분히 섭취하세요.</string>
+
+    <string name="al_type_air_title">대기질 알림</string>
+    <string name="al_type_air_subtitle">대기질이 기준 이하로 나빠질 때</string>
+    <string name="al_type_air_desc">알림 시간에 유럽 대기질 지수 예보를 확인합니다. 설정한 기준 이상으로 나빠지면 야외 활동을 줄이도록 미리 알려 드립니다.</string>
+
+    <string name="al_type_pollen_title">꽃가루 알림</string>
+    <string name="al_type_pollen_subtitle">알레르기 꽃가루 농도가 높을 때</string>
+    <string name="al_type_pollen_desc">매일 아침 선택한 알레르기 유발 물질의 꽃가루 예보를 확인하고 농도가 민감도를 넘으면 알려 드립니다. 꽃가루 예보는 유럽 지역만 지원합니다.</string>
+
+    <string name="al_type_tablet_title">알레르기약 복용 알림</string>
+    <string name="al_type_tablet_subtitle">매일 약 먹을 시간 알림</string>
+    <string name="al_type_tablet_desc">원하는 시간에 매일 간단히 알려 드립니다. 꽃가루 알림 기준에 도달한 날에만 받도록 설정할 수도 있습니다.</string>
+
+    <string name="al_type_pressure_title">기압 하강 알림</string>
+    <string name="al_type_pressure_subtitle">기압이 빠르게 떨어질 때</string>
+    <string name="al_type_pressure_desc">급격한 기압 하강은 궂은 날씨의 전조인 경우가 많고, 일부 사람에게는 두통이나 편두통을 일으킬 수 있습니다. 3시간 동안 기압이 빠르게 떨어질 것으로 예보되면 알려 드립니다.</string>
+
+    <string name="al_type_friends_title">가족 및 친구</string>
+    <string name="al_type_friends_subtitle">소중한 사람이 있는 곳의 기상특보</string>
+    <string name="al_type_friends_desc">가족 및 친구 목록에 있는 사람의 위치에 공식 경보가 발령되면 알려 드립니다.</string>
+
+    <string name="al_type_ongoing_title">상태 표시줄 날씨</string>
+    <string name="al_type_ongoing_subtitle">현재 기온을 항상 표시</string>
+    <string name="al_type_ongoing_desc">상태 표시줄에 현재 기온을 표시하고, 오늘 예보가 담긴 무음 알림을 백그라운드에서 새로고침합니다.</string>
+
+    <!-- ============================================================ Notification channels (shown in Android system settings) -->
+    <string name="al_channel_warnings_title">기상특보</string>
+    <string name="al_channel_warnings_desc">공식 악기상 경보</string>
+    <string name="al_channel_nowcast_title">곧 내릴 비와 눈</string>
+    <string name="al_channel_nowcast_desc">1시간 이내에 시작되는 비나 눈</string>
+    <string name="al_channel_alerts_title">날씨 알림</string>
+    <string name="al_channel_alerts_desc">비, 바람, 서리, 자외선, 대기질, 꽃가루, 기압 알림</string>
+    <string name="al_channel_daily_title">일일 브리핑</string>
+    <string name="al_channel_daily_desc">아침 브리핑, 내일 날씨, 옷차림</string>
+    <string name="al_channel_reminders_title">리마인더</string>
+    <string name="al_channel_reminders_desc">알레르기약 복용 알림</string>
+    <string name="al_channel_friends_title">가족 및 친구</string>
+    <string name="al_channel_friends_desc">가족과 친구가 있는 곳의 기상특보</string>
+    <string name="al_channel_ongoing_title">상태 표시줄 날씨</string>
+    <string name="al_channel_ongoing_desc">항상 표시되는 현재 날씨</string>
+
+    <!-- Silent notification shown while a daily alert is being prepared (older Android versions) -->
+    <string name="al_checking_weather">날씨 확인 중…</string>
+
+    <!-- ============================================================ Official warnings -->
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">경미</string>
+    <string name="al_severity_moderate">보통</string>
+    <string name="al_severity_severe">심각</string>
+    <string name="al_severity_extreme">극심</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">청색</string>
+    <string name="al_level_yellow">황색</string>
+    <string name="al_level_amber">주황색</string>
+    <string name="al_level_red">적색</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">뇌우</string>
+    <string name="al_hazard_wind">강풍</string>
+    <string name="al_hazard_rain">호우</string>
+    <string name="al_hazard_flood">홍수</string>
+    <string name="al_hazard_snow_ice">눈·결빙</string>
+    <string name="al_hazard_fog">안개</string>
+    <string name="al_hazard_heat">폭염</string>
+    <string name="al_hazard_cold">한파</string>
+    <string name="al_hazard_coastal">해안</string>
+    <string name="al_hazard_fire">화재</string>
+    <string name="al_hazard_avalanche">눈사태</string>
+    <string name="al_hazard_tornado">토네이도</string>
+    <string name="al_hazard_hurricane">허리케인</string>
+    <string name="al_hazard_dust">먼지</string>
+    <string name="al_hazard_weather">기상</string>
+
+    <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
+    <string name="al_warning_title">%1$s %2$s 경보</string>
+    <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
+    <string name="al_warning_title_friend">%1$s: %2$s %3$s 경보</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">%1$s부터 %2$s까지</string>
+    <string name="al_warning_until">%1$s까지</string>
+    <!-- %1$s = issuing weather service -->
+    <string name="al_warning_issued_by">발표: %1$s</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">발표: %1$s · 출처: %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s 경보 · %2$s</string>
+    <string name="al_warning_what_to_do">행동 요령</string>
+
+    <!-- Test warning notification (sent by "Send a test notification") -->
+    <string name="al_test_warning_event">황색 강풍 경보</string>
+    <string name="al_test_warning_headline">기상특보 알림 테스트입니다.</string>
+    <!-- %1$s = place name -->
+    <string name="al_test_warning_desc">현재 %1$s에 발효 중인 경보는 없습니다. 실제 경보는 이렇게 표시됩니다.</string>
+    <string name="al_test_source">테스트</string>
+
+    <!-- ============================================================ Imminent rain & snow (nowcast) notifications -->
+    <!-- Short status bar chip text while it is raining / snowing -->
+    <string name="al_nowcast_chip_rain">비</string>
+    <string name="al_nowcast_chip_snow">눈</string>
+    <!-- Short status bar chip: minutes until rain starts, e.g. "20m" -->
+    <string name="al_nowcast_chip_minutes">%1$d분</string>
+    <string name="al_nowcast_raining_now">지금 비가 내리고 있습니다</string>
+    <string name="al_nowcast_snowing_now">지금 눈이 내리고 있습니다</string>
+    <!-- %1$s = place name -->
+    <string name="al_nowcast_raining_now_in">지금 %1$s에 비가 내리고 있습니다</string>
+    <string name="al_nowcast_snowing_now_in">지금 %1$s에 눈이 내리고 있습니다</string>
+    <plurals name="al_nowcast_ending_in">
+        <item quantity="other">약 %1$d분 후 그침</item>
+    </plurals>
+    <string name="al_nowcast_continuing">당분간 계속될 예정</string>
+    <!-- Kind of precipitation approaching; used as %1$s in al_nowcast_approaching -->
+    <string name="al_nowcast_kind_light_rain">약한 비</string>
+    <string name="al_nowcast_kind_rain">비</string>
+    <string name="al_nowcast_kind_heavy_rain">강한 비</string>
+    <string name="al_nowcast_kind_light_snow">약한 눈</string>
+    <string name="al_nowcast_kind_snow">눈</string>
+    <string name="al_nowcast_kind_heavy_snow">강한 눈</string>
+    <!-- %1$s = kind, e.g. "Heavy rain" -->
+    <string name="al_nowcast_approaching">%1$s 접근 중</string>
+    <!-- %1$s = kind, e.g. "Heavy rain", %2$s = place name -->
+    <string name="al_nowcast_approaching_place">%2$s에 %1$s 접근 중</string>
+    <string name="al_nowcast_rain_any_moment">곧 비가 내리기 시작합니다</string>
+    <string name="al_nowcast_snow_any_moment">곧 눈이 내리기 시작합니다</string>
+    <plurals name="al_nowcast_starting_in">
+        <item quantity="other">약 %1$d분 후 시작</item>
+    </plurals>
+    <string name="al_nowcast_test_title">비 접근 중(테스트)</string>
+
+    <!-- ============================================================ Rain alert notification -->
+    <!-- %1$s = time -->
+    <string name="al_rain_expected_at">%1$s에 비 예상</string>
+    <string name="al_snow_expected_at">%1$s에 눈 예상</string>
+    <string name="al_rain_advice">외출 전에 우산을 챙기세요.</string>
+    <string name="al_snow_advice">따뜻하게 입고 이동 시간을 넉넉히 잡으세요.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent, %3$s = amount (e.g. "3 mm"), %4$d = hours -->
+    <string name="al_rain_big_amount">%1$s 확률 %2$d%%, 향후 %4$d시간 동안 약 %3$s.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent -->
+    <string name="al_rain_big">%1$s 확률 %2$d%%.</string>
+    <string name="al_no_rain_title">비 소식 없음</string>
+    <plurals name="al_no_rain_text">
+        <item quantity="other">앞으로 %1$d시간 동안 비가 오지 않습니다. 비가 올 것 같으면 여기에서 알려 드립니다.</item>
+    </plurals>
+
+    <!-- ============================================================ Wind & storm notification -->
+    <!-- %1$s = time -->
+    <string name="al_storm_thunder_title">%1$s부터 뇌우 가능성</string>
+    <string name="al_storm_thunder_text">낙뢰, 강한 소나기, 강한 돌풍이 있을 수 있습니다. 실내에 머무를 계획을 세우세요.</string>
+    <!-- %1$s = wind speed, %2$s = time -->
+    <string name="al_storm_gust_title">%2$s경 최대 %1$s의 돌풍</string>
+    <!-- %1$s = time -->
+    <string name="al_storm_gust_text">%1$s부터 바람이 강합니다. 날아갈 수 있는 물건을 고정하고, 자전거나 차체가 높은 차량은 주의하세요.</string>
+
+    <!-- ============================================================ Pressure drop notification -->
+    <!-- %1$s = amount with unit, e.g. "5 hPa" -->
+    <string name="al_pressure_rapid">급격한 기압 하강(−%1$s)</string>
+    <string name="al_pressure_significant">상당한 기압 하강(−%1$s)</string>
+    <string name="al_pressure_moderate">완만한 기압 하강(−%1$s)</string>
+    <!-- %1$s = amount with unit, %2$s = time -->
+    <string name="al_pressure_text">%2$s부터 3시간 동안 기압이 %1$s 떨어질 것으로 예보됩니다. 이에 맞춰 하루 계획을 세우세요.</string>
+
+    <!-- ============================================================ Dangerous wet bulb notification -->
+    <string name="al_heat_safe">현재 습구 온도는 안전합니다</string>
+    <!-- %1$s = temperature -->
+    <string name="al_heat_danger_now">현재 위험한 습구 온도: %1$s</string>
+    <!-- %1$s = time -->
+    <string name="al_heat_danger_from">%1$s부터 위험한 습구 온도</string>
+    <!-- %1$s = temperature, %2$s = cooling level (e.g. "Difficult"), %3$s = time, %4$s = guidance sentence -->
+    <string name="al_heat_text_at">%3$s경 습구 온도 최대 %1$s(%2$s). %4$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level, %3$s = guidance sentence -->
+    <string name="al_heat_text">습구 온도 최대 %1$s(%2$s). %3$s</string>
+
+    <!-- ============================================================ Status bar weather (ongoing notification) -->
+    <!-- %1$s = feels-like temperature -->
+    <string name="al_ongoing_feels">체감 %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high, %3$s = today's low -->
+    <string name="al_ongoing_feels_high_low">체감 %1$s · ↑%2$s ↓%3$s</string>
+    <!-- %1$s = wind speed, %2$s = compass direction -->
+    <string name="al_ongoing_wind">바람 %1$s %2$s</string>
+
+    <!-- ============================================================ Daily alerts -->
+    <string name="al_wardrobe_title_today">오늘의 옷차림</string>
+    <string name="al_wardrobe_title_tomorrow">내일의 옷차림</string>
+    <string name="al_frost_title">오늘 밤 서리 주의</string>
+    <string name="al_frost_none_title">오늘 밤 서리 소식 없음</string>
+    <!-- %1$s = temperature -->
+    <string name="al_frost_low">최저 기온 %1$s.</string>
+    <string name="al_frost_low_advice">최저 기온 %1$s. 식물과 배관을 보호하고 차량 성에 제거 시간을 확보하세요.</string>
+    <!-- %1$d = UV index, %2$s = UV level (e.g. "High") -->
+    <string name="al_uv_title">자외선 지수: %1$d(%2$s)</string>
+    <!-- %1$s = time -->
+    <string name="al_uv_peaks">%1$s경 가장 강합니다.</string>
+    <!-- %1$s = peak time, %2$s = start time, %3$s = end time -->
+    <string name="al_uv_peaks_protect">%1$s경 가장 강합니다. %2$s부터 %3$s까지 피부를 보호하세요.</string>
+    <!-- %1$s = air quality level, e.g. "Poor" -->
+    <string name="al_air_title">대기질: %1$s</string>
+    <!-- %1$d = AQI value, %2$s = time -->
+    <string name="al_air_text">%2$s경 유럽 AQI 최대 %1$d.</string>
+    <string name="al_air_text_advice">%2$s경 유럽 AQI 최대 %1$d. 격렬한 야외 활동은 줄이는 것이 좋습니다.</string>
+    <string name="al_tablet_title">알레르기약 알림</string>
+    <string name="al_tablet_text">오늘 약 드실 시간입니다.</string>
+
+    <!-- Pollen categories as modifiers ("tree pollen", "grass pollen", "weed pollen") -->
+    <string name="al_pollen_tree">나무</string>
+    <string name="al_pollen_grass">잔디</string>
+    <string name="al_pollen_weed">잡초</string>
+    <!-- Pollen categories as plural nouns (lists such as "trees, grass, weeds") -->
+    <string name="al_pollen_trees">나무</string>
+    <string name="al_pollen_grasses">잔디</string>
+    <string name="al_pollen_weeds">잡초</string>
+    <string name="al_pollen_low_title">오늘은 꽃가루가 적습니다</string>
+    <!-- %1$s = list of pollen categories -->
+    <string name="al_pollen_low_text">%1$s 꽃가루 농도가 기준보다 낮습니다.</string>
+    <!-- %1$s = pollen category modifier (e.g. "tree") -->
+    <string name="al_pollen_one_very_high_title">오늘 %1$s 꽃가루 매우 많음</string>
+    <string name="al_pollen_one_high_title">오늘 %1$s 꽃가루 많음</string>
+    <string name="al_pollen_one_elevated_title">오늘 %1$s 꽃가루 다소 많음</string>
+    <!-- %1$s = pollen category modifier, capitalised (e.g. "Tree") -->
+    <string name="al_pollen_one_very_high_text">%1$s 꽃가루 농도가 매우 높습니다. 외출 전에 대비하세요.</string>
+    <string name="al_pollen_one_high_text">%1$s 꽃가루 농도가 높습니다. 창문을 닫아 두는 것이 좋습니다.</string>
+    <string name="al_pollen_one_elevated_text">오늘은 %1$s 꽃가루 농도가 다소 높습니다.</string>
+    <string name="al_pollen_many_very_high_title">오늘 꽃가루 농도 매우 높음</string>
+    <string name="al_pollen_many_high_title">오늘 꽃가루 농도 높음</string>
+    <string name="al_pollen_many_elevated_title">오늘 꽃가루 농도 다소 높음</string>
+    <!-- %1$s = list of pollen categories (e.g. "tree, grass") -->
+    <string name="al_pollen_many_text">다소 높음: %1$s. 창문을 닫아 두는 것이 좋습니다.</string>
+
+    <!-- Results of "Send a test notification" -->
+    <string name="al_test_choose_place">먼저 장소를 선택하세요</string>
+    <string name="al_test_load_failed">예보를 불러올 수 없습니다</string>
+    <string name="al_test_no_wet_bulb">이 장소의 습구 온도 데이터가 없습니다</string>
+    <string name="al_test_nothing_now">지금은 알릴 내용이 없습니다</string>
+    <string name="al_test_nothing_title">알릴 내용 없음</string>
+    <string name="al_test_nothing_text">앞으로 몇 시간 동안 기준 미만입니다.</string>
+    <string name="al_test_sent">전송했습니다. 알림을 확인하세요.</string>
+
+    <!-- ============================================================ Briefings: comparison with yesterday (3 variants each) -->
+    <string name="al_cmp_same_1">어제와 비슷합니다.</string>
+    <string name="al_cmp_same_2">어제와 비슷한 날씨입니다.</string>
+    <string name="al_cmp_same_3">어제와 거의 같습니다.</string>
+    <string name="al_cmp_warmer_slight_1">어제보다 살짝 따뜻합니다.</string>
+    <string name="al_cmp_warmer_slight_2">어제보다 조금 따뜻합니다.</string>
+    <string name="al_cmp_warmer_slight_3">어제보다 약간 포근합니다.</string>
+    <string name="al_cmp_cooler_slight_1">어제보다 살짝 서늘합니다.</string>
+    <string name="al_cmp_cooler_slight_2">어제보다 조금 서늘합니다.</string>
+    <string name="al_cmp_cooler_slight_3">어제보다 약간 시원합니다.</string>
+    <string name="al_cmp_warmer_1">어제보다 몇 도 따뜻합니다.</string>
+    <string name="al_cmp_warmer_2">어제보다 눈에 띄게 따뜻합니다.</string>
+    <string name="al_cmp_warmer_3">어제보다 따뜻합니다.</string>
+    <string name="al_cmp_cooler_1">어제보다 몇 도 서늘합니다.</string>
+    <string name="al_cmp_cooler_2">어제보다 눈에 띄게 서늘합니다.</string>
+    <string name="al_cmp_cooler_3">어제보다 서늘합니다.</string>
+    <string name="al_cmp_warmer_big_1">어제보다 상당히 따뜻합니다.</string>
+    <string name="al_cmp_warmer_big_2">어제보다 훨씬 따뜻합니다.</string>
+    <string name="al_cmp_warmer_big_3">어제보다 기온이 크게 올랐습니다.</string>
+    <string name="al_cmp_colder_big_1">어제보다 상당히 춥습니다.</string>
+    <string name="al_cmp_colder_big_2">어제보다 훨씬 춥습니다.</string>
+    <string name="al_cmp_colder_big_3">어제보다 기온이 크게 떨어졌습니다.</string>
+
+    <!-- Briefings: overall conditions of a day -->
+    <string name="al_cond_thunder">뇌우가 있을 수 있습니다.</string>
+    <string name="al_cond_snow">눈이 올 가능성이 높습니다.</string>
+    <string name="al_cond_freezing">어는비가 올 수 있으니 발밑을 조심하세요.</string>
+    <string name="al_cond_heavy_rain">강한 비가 예상되니 우산을 챙기세요.</string>
+    <string name="al_cond_rain">비가 예상되니 우산을 챙기세요.</string>
+    <string name="al_cond_drizzle">약한 이슬비가 내릴 가능성이 높습니다.</string>
+    <string name="al_cond_fog">안개가 끼니 운전에 주의하세요.</string>
+    <string name="al_cond_windy">바람이 꽤 강한 날로, 돌풍이 불 수 있습니다.</string>
+    <string name="al_cond_cloudy">하루 대부분 흐리겠습니다.</string>
+    <string name="al_cond_partly">대체로 맑고 가끔 구름이 끼겠습니다.</string>
+    <string name="al_cond_clear">맑은 하늘이 예상됩니다.</string>
+    <string name="al_cond_mixed">변덕스러운 날씨가 예상됩니다.</string>
+
+    <!-- Briefings: rain timing. %1$s = start time, %2$s = end time, %3$d = chance in percent -->
+    <string name="al_timing_rain_until">%1$s부터 %2$s까지 비 가능성 높음(%3$d%%).</string>
+    <string name="al_timing_snow_until">%1$s부터 %2$s까지 눈 가능성 높음(%3$d%%).</string>
+    <string name="al_timing_thunder_until">%1$s부터 %2$s까지 뇌우 가능성 높음(%3$d%%).</string>
+    <string name="al_timing_drizzle_until">%1$s부터 %2$s까지 이슬비 가능성 높음(%3$d%%).</string>
+    <!-- %1$s = start time, %2$d = chance in percent -->
+    <string name="al_timing_rain">%1$s부터 비 가능성 높음(%2$d%%).</string>
+    <string name="al_timing_snow">%1$s부터 눈 가능성 높음(%2$d%%).</string>
+    <string name="al_timing_thunder">%1$s부터 뇌우 가능성 높음(%2$d%%).</string>
+    <string name="al_timing_drizzle">%1$s부터 이슬비 가능성 높음(%2$d%%).</string>
+
+    <!-- Briefings: morning / tomorrow -->
+    <!-- %1$s = wind speed -->
+    <string name="al_brief_gusts">돌풍 최대 %1$s.</string>
+    <!-- %1$d = UV index, %2$s = UV level in lower case -->
+    <string name="al_brief_uv">한낮 자외선 지수 %1$d(%2$s).</string>
+    <!-- %1$s = condition (e.g. "Partly cloudy"), %2$s = high, %3$s = low -->
+    <string name="al_brief_today_title">오늘: %1$s, %2$s / %3$s</string>
+    <string name="al_brief_tomorrow_title">내일: %1$s, %2$s / %3$s</string>
+    <string name="al_tmr_unknown">자세한 예보는 앱에서 확인하세요.</string>
+    <string name="al_tmr_much_warmer">내일은 오늘보다 훨씬 따뜻하겠습니다.</string>
+    <string name="al_tmr_warmer">내일은 오늘보다 조금 따뜻하겠습니다.</string>
+    <string name="al_tmr_much_colder">내일은 눈에 띄게 춥겠습니다.</string>
+    <string name="al_tmr_colder">내일은 오늘보다 조금 춥겠습니다.</string>
+    <string name="al_tmr_similar">기온은 오늘과 비슷하겠습니다.</string>
+    <!-- %1$s = low temperature -->
+    <string name="al_tmr_snow">따뜻하게 입으세요. 최저 기온은 %1$s 안팎입니다.</string>
+    <string name="al_tmr_umbrella_must">우산은 필수입니다.</string>
+    <string name="al_tmr_umbrella_maybe">우산이 있으면 유용할 수 있습니다.</string>
+    <string name="al_tmr_gusty">모자가 날아가지 않게 조심하세요. 돌풍이 불겠습니다.</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_tmr_highs">최고 기온은 %1$s 안팎, 밤사이 %2$s까지 떨어지겠습니다.</string>
+
+    <!-- Wet-bulb cooling levels (how well the body can cool itself) and guidance -->
+    <string name="al_cool_critical">위험</string>
+    <string name="al_cool_critical_text">위험한 상황입니다. 오랜 야외 활동을 피하고 냉방이 되는 곳을 찾으세요.</string>
+    <string name="al_cool_very_difficult">매우 어려움</string>
+    <string name="al_cool_very_difficult_text">몸에 큰 부담이 됩니다. 격렬한 활동을 피하고 그늘에서 쉬세요.</string>
+    <string name="al_cool_difficult">어려움</string>
+    <string name="al_cool_difficult_text">격렬한 야외 활동을 줄이세요. 시원한 그늘에서 쉬고 물을 충분히 마시세요.</string>
+    <string name="al_cool_reduced">저하</string>
+    <string name="al_cool_reduced_text">가장 더운 시간에는 그늘에서 자주 쉬고 수분을 충분히 섭취하세요.</string>
+    <string name="al_cool_good">좋음</string>
+    <string name="al_cool_good_text">야외 활동하기에 쾌적합니다. 평소처럼 수분을 섭취하세요.</string>
+    <string name="al_cool_normal">정상</string>
+    <string name="al_cool_normal_text">특별한 주의가 필요 없습니다. 마음껏 야외 활동을 즐기세요.</string>
+
+    <!-- European Air Quality Index levels -->
+    <string name="al_eaqi_good">좋음</string>
+    <string name="al_eaqi_fair">양호</string>
+    <string name="al_eaqi_moderate">보통</string>
+    <string name="al_eaqi_poor">나쁨</string>
+    <string name="al_eaqi_very_poor">매우 나쁨</string>
+    <string name="al_eaqi_extremely_poor">극히 나쁨</string>
+
+    <!-- ============================================================ What to wear: clothing items -->
+    <string name="al_wear_winter_coat">겨울 코트</string>
+    <string name="al_wear_hat_gloves">모자와 장갑</string>
+    <string name="al_wear_thermal_layers">발열 내의</string>
+    <string name="al_wear_warm_sweater">따뜻한 스웨터</string>
+    <string name="al_wear_light_jacket">가벼운 재킷</string>
+    <string name="al_wear_long_sleeve">긴소매</string>
+    <string name="al_wear_light_top">가벼운 상의</string>
+    <string name="al_wear_layers">겹쳐 입기</string>
+    <string name="al_wear_breathable_shoes">통기성 좋은 신발</string>
+    <string name="al_wear_snow_boots">방한 부츠</string>
+    <string name="al_wear_raincoat">우비</string>
+    <string name="al_wear_waterproof_shoes">방수 신발</string>
+    <string name="al_wear_rain_jacket">레인 재킷</string>
+    <string name="al_wear_water_resistant_shoes">생활 방수 신발</string>
+    <string name="al_wear_umbrella">우산</string>
+    <string name="al_wear_waterproof_hood">방수 후드</string>
+    <string name="al_wear_windbreaker">바람막이</string>
+    <string name="al_wear_sun">선글라스와 자외선 차단제</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_wear_summary">최고 %1$s, 최저 %2$s.</string>
+    <!-- Day choice on the "What to wear" card -->
+    <string name="al_day_today">오늘</string>
+    <string name="al_day_tomorrow">내일</string>
+
+    <!-- ============================================================ Alerts screen -->
+    <string name="al_screen_title">알림</string>
+    <string name="al_screen_subtitle">기상특보, 비, 하루 일정을 위한 알림</string>
+    <!-- Alert on/off state -->
+    <string name="al_on">사용</string>
+    <string name="al_off">사용 안함</string>
+    <!-- Alert row status. %1$s = start time, %2$s = end time -->
+    <string name="al_status_all_day">하루 종일, %1$s~%2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_status_daily_at">매일 %1$s</string>
+    <string name="al_status_always_on">항상 사용</string>
+    <plurals name="al_status_checks_every">
+        <item quantity="other">%1$d분마다 확인</item>
+    </plurals>
+    <string name="al_banner_notif_title">알림이 꺼져 있습니다</string>
+    <string name="al_banner_notif_body">기상특보와 알림을 제때 받으려면 알림을 허용하세요.</string>
+    <string name="al_banner_notif_action">알림 허용</string>
+    <string name="al_banner_exact_title">정확한 시간에 받으려면</string>
+    <string name="al_banner_exact_body">\"알람 및 리마인더\" 권한을 허용하면 일일 알림이 설정한 시간에 정확히 도착합니다(허용하지 않으면 약 10분 이내).</string>
+    <string name="al_banner_exact_action">설정에서 허용</string>
+    <string name="al_not_now">나중에</string>
+    <string name="al_active_warnings">발효 중인 특보</string>
+    <!-- %1$s = place name -->
+    <string name="al_active_warnings_place">발효 중인 특보 · %1$s</string>
+    <string name="al_no_warnings">발효 중인 특보 없음</string>
+    <!-- %1$s = weather service name, e.g. "MeteoAlarm" -->
+    <string name="al_checked_with">%1$s에서 확인함</string>
+    <string name="al_coverage">공식 기상특보는 미국, 캐나다, 유럽 37개국을 지원합니다</string>
+    <string name="al_recent">최근 알림</string>
+    <!-- Button: clear notification history -->
+    <string name="al_clear">지우기</string>
+    <string name="al_quiet_hours">방해 금지 시간</string>
+    <string name="al_quiet_hours_desc">밤에는 알림이 무음으로 도착합니다. 주황색 및 적색 경보는 소리가 납니다.</string>
+    <!-- Time chips for the start/end of quiet hours -->
+    <string name="al_quiet_from">시작</string>
+    <string name="al_quiet_until">종료</string>
+    <!-- Time picker dialog buttons -->
+    <string name="al_ok">확인</string>
+    <string name="al_cancel">취소</string>
+
+    <!-- ============================================================ Alert detail screen -->
+    <string name="al_how_it_works">작동 방식</string>
+    <string name="al_active_hours">활성 시간</string>
+    <string name="al_notification_time">알림 시간</string>
+    <!-- Choice: how often the rain alert checks -->
+    <string name="al_check">확인</string>
+    <string name="al_all_day">하루 종일</string>
+    <string name="al_once_daily">하루 한 번</string>
+    <!-- Time chips -->
+    <string name="al_start">시작</string>
+    <string name="al_end">종료</string>
+    <string name="al_reminder_time">리마인더 시간</string>
+    <string name="al_alert_time">알림 시간</string>
+    <string name="al_location">위치</string>
+    <string name="al_home_location">집 위치</string>
+    <string name="al_work_location">직장 위치</string>
+    <string name="al_checking_forecast">예보 확인 중…</string>
+    <string name="al_send_test">테스트 알림 보내기</string>
+
+    <!-- Location picker -->
+    <string name="al_loc_not_set">설정 안함</string>
+    <string name="al_loc_not_set_sub">하루 종일 집 위치 사용</string>
+    <string name="al_loc_auto">앱 따라가기</string>
+    <string name="al_loc_auto_sub">현재 보고 있는 장소</string>
+    <string name="al_loc_current">현재 위치</string>
+    <string name="al_loc_current_sub">기기 위치</string>
+
+    <!-- Disclaimers at the bottom of the detail screen -->
+    <string name="al_disclaimer_warnings">기상특보는 참고용입니다. 항상 국가 기상청과 지역 당국의 공식 안내를 따르세요.</string>
+    <string name="al_disclaimer_pollen">꽃가루 데이터는 참고용이며 전문가의 조언을 대신하지 않습니다.</string>
+    <string name="al_disclaimer_health">의학적 조언이 아닙니다. 건강 관련 문제는 의료 전문가와 상담하세요.</string>
+    <string name="al_disclaimer_precip">강수 예보는 추정치이며 실제와 다를 수 있습니다.</string>
+
+    <!-- Warning level legend -->
+    <string name="al_legend_yellow">악기상 가능성이 있습니다. 주의하고 대비하세요.</string>
+    <string name="al_legend_amber">악기상 가능성이 높습니다. 안전을 위해 조치하세요.</string>
+    <string name="al_legend_red">극한 기상입니다. 생명이 위험할 수 있으니 즉시 조치하세요.</string>
+
+    <!-- Options: warnings / friends -->
+    <string name="al_opt_alert_levels">경보 단계</string>
+    <string name="al_opt_notify_from">알림 시작 단계</string>
+    <string name="al_opt_saved_locations">저장된 위치</string>
+    <string name="al_opt_saved_locations_sub">현재 위치와 저장된 모든 장소의 기상특보도 알림</string>
+    <string name="al_opt_manage_friends">가족 및 친구 관리</string>
+    <!-- Options: nowcast -->
+    <string name="al_opt_sensitivity">민감도</string>
+    <string name="al_opt_intensity">강도</string>
+    <!-- Rain intensity choice -->
+    <string name="al_opt_intensity_any">모두</string>
+    <string name="al_opt_intensity_moderate">보통 이상</string>
+    <string name="al_opt_intensity_heavy">강함</string>
+    <string name="al_opt_heads_up">미리 알림</string>
+    <plurals name="al_opt_min_before">
+        <item quantity="other">%1$d분 전</item>
+    </plurals>
+    <string name="al_opt_include_snow">눈 포함</string>
+    <!-- Options: rain -->
+    <string name="al_opt_rain">비</string>
+    <string name="al_opt_lookahead_window">확인 범위</string>
+    <!-- Number of hours, short form, e.g. "4 h" -->
+    <string name="al_opt_hours_short">%1$d시간</string>
+    <string name="al_opt_chance_of_rain">강수 확률</string>
+    <!-- %1$d = percent -->
+    <string name="al_opt_percent_or_more">%1$d%% 이상</string>
+    <!-- Options: storm / frost / UV / heat / air -->
+    <string name="al_opt_thresholds">기준</string>
+    <string name="al_opt_threshold">기준</string>
+    <string name="al_opt_gusts">돌풍</string>
+    <string name="al_opt_look_ahead">확인 범위</string>
+    <string name="al_opt_frost_low">밤사이 최저 기온 이하</string>
+    <string name="al_opt_uv_above">자외선 지수 초과</string>
+    <string name="al_opt_uv_caption">슬라이더를 조정해 알림을 받을 최소 자외선 수준을 설정하세요.</string>
+    <string name="al_opt_warn_from">경고 시작 기준</string>
+    <string name="al_opt_heat_caption">습구 온도가 31° 안팎에 이르면 그늘에서 쉬고 있어도 몸이 스스로 열을 식힐 수 없습니다.</string>
+    <string name="al_opt_alert_from">알림 시작 기준</string>
+    <!-- Options: pollen -->
+    <string name="al_opt_my_allergies">내 알레르기</string>
+    <string name="al_opt_allergy_trees">나무(오리나무, 자작나무, 올리브)</string>
+    <string name="al_opt_allergy_grass">잔디</string>
+    <string name="al_opt_allergy_weeds">잡초(쑥, 돼지풀)</string>
+    <!-- Pollen sensitivity choice -->
+    <string name="al_opt_sens_low">낮음</string>
+    <string name="al_opt_sens_moderate">보통</string>
+    <string name="al_opt_sens_high">높음</string>
+    <!-- Options: tablet -->
+    <string name="al_opt_options">옵션</string>
+    <string name="al_opt_pollen_days">꽃가루 많은 날에만</string>
+    <string name="al_opt_pollen_days_sub">꽃가루 알림의 알레르기 및 민감도 설정 사용</string>
+    <!-- Options: pressure. %1$s = threshold number (hPa per 3 hours) -->
+    <string name="al_opt_drop_threshold">하강 기준</string>
+    <string name="al_opt_drop_low">낮음(%1$s hPa/3h)</string>
+    <string name="al_opt_drop_medium">중간(%1$s hPa/3h)</string>
+    <string name="al_opt_drop_high">높음(%1$s hPa/3h)</string>
+    <string name="al_opt_drop_sub">민감도가 높을수록 작은 하강에도 알림</string>
+    <!-- Options: what to wear -->
+    <string name="al_opt_you">나</string>
+    <string name="al_opt_commute">출퇴근</string>
+    <string name="al_opt_commute_walk">도보 및 자전거</string>
+    <string name="al_opt_commute_transit">대중교통 및 자동차</string>
+    <string name="al_opt_commute_mixed">혼합</string>
+    <string name="al_opt_commute_walk_sub">바람, 물보라, 추위에 많이 노출되는 활동적인 이동</string>
+    <string name="al_opt_commute_transit_sub">지하철, 버스, 자동차 등 대부분 날씨를 피할 수 있는 이동</string>
+    <string name="al_opt_commute_mixed_sub">대중교통까지 도보, 혼합 이동 또는 일반적인 추천</string>
+    <string name="al_opt_temp_sensitivity">기온 민감도</string>
+    <string name="al_opt_feel_cold">추위를 탐</string>
+    <string name="al_opt_feel_normal">보통</string>
+    <string name="al_opt_feel_warm">더위를 탐</string>
+    <string name="al_opt_temp_sensitivity_sub">추위나 더위를 얼마나 쉽게 느끼는지에 맞춰 추천을 조정</string>
+
+    <!-- "How it works" explanations. Times like %1$s are clock times. -->
+    <string name="al_how_warnings">약 30분마다 앱이 내 위치의 국가 기상청 정보를 확인합니다. 경보마다 한 번 알려 드리고, 단계가 높아지면 다시 알려 드립니다. 주황색 및 적색 경보는 방해 금지 시간에도 소리가 납니다.</string>
+    <string name="al_how_warnings_saved">약 30분마다 앱이 내 위치와 저장된 장소의 국가 기상청 정보를 확인합니다. 경보마다 한 번 알려 드리고, 단계가 높아지면 다시 알려 드립니다. 주황색 및 적색 경보는 방해 금지 시간에도 소리가 납니다.</string>
+    <!-- What the nowcast watches for; used as %2$s in al_how_nowcast -->
+    <string name="al_how_nowcast_rain">비</string>
+    <string name="al_how_nowcast_rain_snow">비 또는 눈</string>
+    <string name="al_how_nowcast_moderate_rain">보통 비</string>
+    <string name="al_how_nowcast_moderate_rain_snow">보통 비 또는 눈</string>
+    <string name="al_how_nowcast_heavy_rain">강한 비</string>
+    <string name="al_how_nowcast_heavy_rain_snow">강한 비 또는 눈</string>
+    <!-- %1$d = minutes, %2$s = what is watched (e.g. "heavy rain or snow") -->
+    <plurals name="al_how_nowcast">
+        <item quantity="other">15분마다 앱이 15분 단위 강수 초단기 예보를 확인합니다. %1$d분 이내에 %2$s 소식이 있으면 시작될 때까지 계속 업데이트되는 실시간 카운트다운을 보여 주고, 이후 언제 그칠지 알려 드립니다. Android 16에서는 상태 표시줄에 실시간 업데이트 칩으로 표시됩니다.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = start time, %3$s = end time, %4$d = percent -->
+    <plurals name="al_how_rain_all_day">
+        <item quantity="other">%2$s부터 %3$s까지 약 15분마다 앱이 %1$d시간 후까지의 예보를 확인합니다. 강수 확률이 %4$d%%에 이르면 미리 알려 드리며, 알림은 3시간에 최대 한 번입니다.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = time, %3$d = percent -->
+    <plurals name="al_how_rain_once">
+        <item quantity="other">%2$s에 앱이 향후 %1$d시간을 확인합니다. 강수 확률이 %3$d%%에 이르면 예상 시작 시간과 함께 알려 드립니다.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = wind speed -->
+    <plurals name="al_how_storm">
+        <item quantity="other">30분마다 앱이 %1$d시간 후까지 %2$s 이상의 돌풍이나 뇌우가 있는지 확인합니다. 알림은 8시간에 최대 한 번입니다.</item>
+    </plurals>
+    <string name="al_how_today">%1$s에 날씨, 최고·최저 기온, 비 올 가능성이 높은 시간, 주목할 만한 바람이나 자외선, 어제와의 비교를 담은 짧은 브리핑을 보내 드립니다.</string>
+    <string name="al_how_tomorrow">%1$s에 앱이 내일 예보를 확인하고, 예상 날씨와 오늘과의 비교를 짧고 읽기 쉽게 요약해 보내 드립니다.</string>
+    <string name="al_how_wardrobe">%1$s에(15:00 이후로 설정하면 전날 저녁에) 앱이 외출하는 시간대의 날씨를 확인하고, 추위를 느끼는 정도와 출퇴근 방식에 맞춰 무엇을 입고 챙길지 추천해 드립니다.</string>
+    <string name="al_how_wardrobe_work">09:00~17:00에는 직장 위치의 예보를 사용합니다.</string>
+    <!-- %1$s = time, %2$s = temperature -->
+    <string name="al_how_frost">%1$s에 앱이 오늘 밤부터 내일 10:00까지의 최저 기온을 확인합니다. %2$s 이하로 떨어지면 서리 경고를 보내 드립니다.</string>
+    <!-- %1$s = time, %2$d = UV index -->
+    <string name="al_how_uv">%1$s에 앱이 오늘의 자외선 예보를 확인합니다. %2$d을(를) 넘으면 가장 강한 시간과 피부를 보호해야 할 시간을 알려 드립니다.</string>
+    <!-- %1$d = hours, %2$s = temperature, %3$s = cooling level in lower case -->
+    <plurals name="al_how_heat">
+        <item quantity="other">30분마다 앱이 현재와 향후 %1$d시간의 습구 온도를 확인합니다. %2$s(%3$s)에 이르면 즉시 경고하고, 같은 날에는 더 나빠질 때만 다시 알려 드립니다. 이 알림은 방해 금지 시간에도 소리가 납니다.</item>
+    </plurals>
+    <!-- %1$s = time, %2$s = air quality level in lower case -->
+    <string name="al_how_air">%1$s에 앱이 향후 18시간의 유럽 대기질 지수를 확인합니다. \'%2$s\' 이하로 나빠지면 알림을 보내 드립니다.</string>
+    <!-- %1$s = time, %2$s = list of allergens -->
+    <string name="al_how_pollen">%1$s에 앱이 %2$s 꽃가루 예보를 확인합니다.</string>
+    <string name="al_how_pollen_fallback">내 알레르기 유발 물질</string>
+    <string name="al_how_pollen_low">민감도가 낮으면 매우 높은 농도부터 알려 드립니다.</string>
+    <string name="al_how_pollen_moderate">민감도가 보통이면 높은 농도부터 알려 드립니다.</string>
+    <string name="al_how_pollen_high">민감도가 높으면 보통 농도부터 알려 드립니다.</string>
+    <!-- %1$s = time -->
+    <string name="al_how_tablet">매일 %1$s에 알려 드립니다.</string>
+    <string name="al_how_tablet_pollen">꽃가루 알림 기준에 도달한 날에만 매일 %1$s에 알려 드립니다.</string>
+    <!-- %1$d = pressure drop in hPa -->
+    <string name="al_how_pressure">30분마다 앱이 향후 12시간 동안 3시간 내에 기압이 %1$d hPa 이상 떨어지는지 확인합니다. 알림은 18시간에 최대 한 번입니다.</string>
+    <!-- %1$s = warning colour level in lower case (e.g. "amber") -->
+    <string name="al_how_friends">약 40분마다 앱이 가족 및 친구 장소의 공식 기상특보를 확인하고, %1$s 이상의 경보가 있으면 알려 드립니다.</string>
+    <string name="al_how_ongoing">무음 알림으로 상태 표시줄에 현재 기온을 계속 표시하고, 오늘의 최고·최저 기온, 비 오는 시간, 앞으로 몇 시간의 날씨를 보여 줍니다. 백그라운드에서 15~30분마다 새로고침됩니다.</string>
+
+    <!-- ============================================================ Home cards & warnings screen -->
+    <plurals name="al_more_warnings">
+        <item quantity="other">특보 %1$d건 더보기</item>
+    </plurals>
+    <string name="al_warnings_title">기상특보</string>
+    <!-- Icon button description -->
+    <string name="al_warning_notifications">기상특보 알림</string>
+    <string name="al_no_warnings_sentence">발효 중인 특보가 없습니다.</string>
+    <!-- %1$s = place name -->
+    <string name="al_no_warnings_for">%1$s에 발효 중인 특보가 없습니다.</string>
+    <string name="al_warnings_sources">기상특보는 각 지역의 국가 기상청에서 가져옵니다. 미국 NWS, 캐나다 환경기후변화부(ECCC), Deutscher Wetterdienst(Bright Sky 경유), 그리고 유럽 36개국의 MeteoAlarm/EUMETNET입니다. 참고용이므로 항상 국가 기상청과 지역 당국의 공식 안내를 따르세요.</string>
+    <string name="al_wardrobe_card_title">옷차림</string>
+    <!-- Icon button description -->
+    <string name="al_wardrobe_settings">옷차림 설정</string>
+    <string name="al_wardrobe_no_data">외출 시간대의 예보 데이터가 부족합니다.</string>
+</resources>

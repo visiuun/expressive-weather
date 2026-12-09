@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App icon picker (Settings > App icon): names of the launcher icon variants -->
+    <string name="d_icon_black">Чорна</string>
+    <string name="d_icon_white">Біла</string>
+    <string name="d_icon_color">Кольорова</string>
+    <!-- Icon that changes with the current weather -->
+    <string name="d_icon_dynamic">Динамічна</string>
+    <string name="d_icon_sunny">Сонячно</string>
+    <string name="d_icon_clear_night">Ясна ніч</string>
+    <string name="d_icon_partly">Мінлива хмарність</string>
+    <string name="d_icon_partly_night">Хмарна ніч</string>
+    <string name="d_icon_cloudy">Хмарно</string>
+    <string name="d_icon_foggy">Туман</string>
+    <string name="d_icon_rainy">Дощ</string>
+    <string name="d_icon_snowy">Сніг</string>
+    <string name="d_icon_stormy">Гроза</string>
+
+    <!-- Astronomy: solstices/equinoxes by calendar month (hemisphere-neutral) -->
+    <string name="d_astro_march_equinox">Березневе рівнодення</string>
+    <string name="d_astro_june_solstice">Червневе сонцестояння</string>
+    <string name="d_astro_september_equinox">Вересневе рівнодення</string>
+    <string name="d_astro_december_solstice">Грудневе сонцестояння</string>
+    <!-- Astronomy: hemisphere-aware season event names -->
+    <string name="d_astro_spring_equinox">Весняне рівнодення</string>
+    <string name="d_astro_summer_solstice">Літнє сонцестояння</string>
+    <string name="d_astro_autumn_equinox">Осіннє рівнодення</string>
+    <string name="d_astro_winter_solstice">Зимове сонцестояння</string>
+    <!-- Moon phase names -->
+    <string name="d_moon_new">Молодик</string>
+    <string name="d_moon_waxing_crescent">Зростаючий серп</string>
+    <string name="d_moon_first_quarter">Перша чверть</string>
+    <string name="d_moon_waxing_gibbous">Зростаючий місяць</string>
+    <string name="d_moon_full">Повня</string>
+    <string name="d_moon_waning_gibbous">Спадний місяць</string>
+    <string name="d_moon_last_quarter">Остання чверть</string>
+    <string name="d_moon_waning_crescent">Спадний серп</string>
+
+    <!-- Forecast model picker (Settings > Forecast model). Model and organisation names are brand names and stay untranslated. -->
+    <string name="d_model_auto_name">Авто (рекомендовано)</string>
+    <!-- Region where the automatic model choice applies -->
+    <string name="d_model_auto_region">Усюди</string>
+    <string name="d_model_auto_detail">Вибирає найкращу національну модель високої роздільності для вашого місця й додає глобальні моделі для подальших днів.</string>
+    <!-- Forecast models: region = where each model is strongest; detail = resolution · forecast range -->
+    <string name="d_model_ecmwf_ifs_region">Увесь світ · часто найточніша глобальна модель</string>
+    <string name="d_model_ecmwf_ifs_detail">9 km · 15 днів</string>
+    <string name="d_model_ecmwf_aifs025_single_region">Увесь світ · модель на основі ШІ</string>
+    <string name="d_model_ecmwf_aifs025_single_detail">25 km · 15 днів · без UV, видимості та ймовірності дощу</string>
+    <string name="d_model_dwd_icon_region">Центральна Європа (2 km), Європа (7 km), світ</string>
+    <string name="d_model_dwd_icon_detail">2–13 km · 7,5 дня</string>
+    <string name="d_model_ncep_gfs_region">США (HRRR 3 km), світ</string>
+    <string name="d_model_ncep_gfs_detail">3–25 km · 16 днів</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_ncep_gfs_licence">Суспільне надбання (уряд США)</string>
+    <string name="d_model_meteofrance_region">Франція (1,3 km), Європа, світ</string>
+    <string name="d_model_meteofrance_detail">1,3–25 km · 4 дні</string>
+    <string name="d_model_ukmo_region">Велика Британія та Ірландія (2 km), світ</string>
+    <string name="d_model_ukmo_detail">2–10 km · 7 днів</string>
+    <string name="d_model_knmi_region">Нідерланди та Бельгія (2 km), Західна Європа</string>
+    <string name="d_model_knmi_detail">2–5,5 km · 2,5 дня, далі ECMWF</string>
+    <string name="d_model_dmi_region">Данія, Північна Європа, Ісландія, Гренландія</string>
+    <string name="d_model_dmi_detail">2 km · 2,5 дня, далі ECMWF</string>
+    <string name="d_model_metno_region">Норвегія, Швеція, Фінляндія, Данія, Балтія</string>
+    <string name="d_model_metno_detail">1 km · 2,5 дня, далі ECMWF</string>
+    <string name="d_model_meteoswiss_icon_region">Швейцарія та Альпи</string>
+    <string name="d_model_meteoswiss_icon_detail">1–2 km · 5 днів, далі ECMWF</string>
+    <string name="d_model_geosphere_region">Австрія та Східні Альпи</string>
+    <string name="d_model_geosphere_detail">1–2,5 km · 2,5 дня, далі ECMWF</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_region">Італія</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_detail">2,2 km · 3 дні</string>
+    <string name="d_model_cmc_gem_region">Канада та Північна Америка (2,5 km), світ</string>
+    <string name="d_model_cmc_gem_detail">2,5–15 km · 10 днів</string>
+    <string name="d_model_jma_region">Японія та Східна Азія (5 km), світ</string>
+    <string name="d_model_jma_detail">5–55 km · 11 днів</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_jma_licence">Умови JMA (із зазначенням авторства)</string>
+    <string name="d_model_cma_grapes_global_region">Увесь світ · Китай</string>
+    <string name="d_model_cma_grapes_global_detail">15 km · 10 днів</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_cma_grapes_global_licence">Умови відкритих даних CMA</string>
+
+    <!-- Location labels (widget/notification location pickers, place names) -->
+    <!-- Follows whichever place is selected in the app -->
+    <string name="d_loc_selected_place">Вибране місце</string>
+    <!-- The device's GPS location -->
+    <string name="d_loc_current_location">Поточне місцезнаходження</string>
+    <string name="d_loc_saved_place">Збережене місце</string>
+
+    <!-- Settings > Layout: names of the main-screen sections that can be reordered or hidden -->
+    <string name="d_card_warnings">Погодні попередження</string>
+    <string name="d_card_highlights">Головне</string>
+    <string name="d_card_nowcast">Дощ найближчими годинами</string>
+    <string name="d_card_radar">Радар опадів</string>
+    <string name="d_card_hourly">Погодинний прогноз</string>
+    <string name="d_card_daily">Прогноз на дні</string>
+    <string name="d_card_wardrobe">Що вдягнути</string>
+    <string name="d_card_friends">Родина та друзі</string>
+    <string name="d_card_details">Плитки з деталями</string>
+
+    <!-- App updater errors (shown after "Update failed: ") -->
+    <string name="d_update_http_error">GitHub повернув HTTP %1$d</string>
+    <string name="d_update_download_failed">Не вдалося завантажити (HTTP %1$d)</string>
+
+    <!-- Weather condition names (WMO codes) -->
+    <string name="d_wx_sunny">Сонячно</string>
+    <string name="d_wx_clear">Ясно</string>
+    <string name="d_wx_mostly_sunny">Переважно сонячно</string>
+    <string name="d_wx_mostly_clear">Переважно ясно</string>
+    <string name="d_wx_partly_cloudy">Мінлива хмарність</string>
+    <string name="d_wx_overcast">Похмуро</string>
+    <string name="d_wx_fog">Туман</string>
+    <string name="d_wx_freezing_fog">Переохолоджений туман</string>
+    <string name="d_wx_light_drizzle">Слабка мряка</string>
+    <string name="d_wx_drizzle">Мряка</string>
+    <string name="d_wx_heavy_drizzle">Сильна мряка</string>
+    <string name="d_wx_freezing_drizzle">Крижана мряка</string>
+    <string name="d_wx_light_rain">Невеликий дощ</string>
+    <string name="d_wx_rain">Дощ</string>
+    <string name="d_wx_heavy_rain">Сильний дощ</string>
+    <string name="d_wx_freezing_rain">Крижаний дощ</string>
+    <string name="d_wx_light_snow">Невеликий сніг</string>
+    <string name="d_wx_snow">Сніг</string>
+    <string name="d_wx_heavy_snow">Сильний сніг</string>
+    <string name="d_wx_snow_grains">Снігова крупа</string>
+    <string name="d_wx_light_showers">Невеликі зливи</string>
+    <string name="d_wx_showers">Зливи</string>
+    <string name="d_wx_violent_showers">Дуже сильні зливи</string>
+    <string name="d_wx_snow_showers">Снігопади</string>
+    <string name="d_wx_heavy_snow_showers">Сильні снігопади</string>
+    <string name="d_wx_thunderstorm">Гроза</string>
+    <string name="d_wx_thunderstorm_with_hail">Гроза з градом</string>
+    <string name="d_wx_unknown">Невідомо</string>
+
+    <!-- Beaufort wind force names -->
+    <string name="d_bft_calm">Штиль</string>
+    <string name="d_bft_light_air">Тихий вітер</string>
+    <string name="d_bft_light_breeze">Легкий вітер</string>
+    <string name="d_bft_gentle_breeze">Слабкий вітер</string>
+    <string name="d_bft_moderate_breeze">Помірний вітер</string>
+    <string name="d_bft_fresh_breeze">Свіжий вітер</string>
+    <string name="d_bft_strong_breeze">Сильний вітер</string>
+    <string name="d_bft_near_gale">Міцний вітер</string>
+    <string name="d_bft_gale">Дуже міцний вітер</string>
+    <string name="d_bft_strong_gale">Шторм</string>
+    <string name="d_bft_storm">Сильний шторм</string>
+    <string name="d_bft_violent_storm">Жорстокий шторм</string>
+    <string name="d_bft_hurricane_force">Ураган</string>
+
+    <!-- UV index levels -->
+    <string name="d_uv_low">Низький</string>
+    <string name="d_uv_moderate">Помірний</string>
+    <string name="d_uv_high">Високий</string>
+    <string name="d_uv_very_high">Дуже високий</string>
+    <string name="d_uv_extreme">Екстремальний</string>
+
+    <!-- UV index advice -->
+    <string name="d_uv_advice_low">Захист не потрібен.</string>
+    <string name="d_uv_advice_moderate">Користуйтеся сонцезахисним кремом, якщо довго перебуваєте надворі.</string>
+    <string name="d_uv_advice_high">Сонцезахисний крем, капелюх і тінь опівдні.</string>
+    <string name="d_uv_advice_very_high">Уникайте сонця близько полудня.</string>
+
+    <!-- Visibility levels -->
+    <string name="d_vis_fog_very_poor">Туман — дуже погана</string>
+    <string name="d_vis_poor">Погана</string>
+    <string name="d_vis_moderate">Помірна</string>
+    <string name="d_vis_good">Добра</string>
+    <string name="d_vis_excellent">Чудова</string>
+
+    <!-- US air quality index (AQI) levels and advice -->
+    <string name="d_usaqi_good">Добра</string>
+    <string name="d_usaqi_good_advice">Якість повітря чудова для активностей надворі.</string>
+    <string name="d_usaqi_moderate">Помірна</string>
+    <string name="d_usaqi_moderate_advice">Особливо чутливим людям варто обмежити тривале навантаження.</string>
+    <string name="d_usaqi_sensitive">Шкідлива для чутливих груп</string>
+    <string name="d_usaqi_sensitive_advice">Чутливим групам варто зменшити навантаження надворі.</string>
+    <string name="d_usaqi_unhealthy">Шкідлива</string>
+    <string name="d_usaqi_unhealthy_advice">Усім варто зменшити тривале навантаження надворі.</string>
+    <string name="d_usaqi_very_unhealthy">Дуже шкідлива</string>
+    <string name="d_usaqi_very_unhealthy_advice">Уникайте тривалого навантаження надворі.</string>
+    <string name="d_usaqi_hazardous">Небезпечна</string>
+    <string name="d_usaqi_hazardous_advice">Залишайтеся в приміщенні й обмежте активність.</string>
+
+    <!-- European air quality index levels -->
+    <string name="d_euaqi_good">Добра</string>
+    <string name="d_euaqi_fair">Задовільна</string>
+    <string name="d_euaqi_moderate">Помірна</string>
+    <string name="d_euaqi_poor">Погана</string>
+    <string name="d_euaqi_very_poor">Дуже погана</string>
+    <string name="d_euaqi_extremely_poor">Украй погана</string>
+
+    <!-- Pollen levels -->
+    <string name="d_pollen_none">Немає</string>
+    <string name="d_pollen_low">Низький</string>
+    <string name="d_pollen_moderate">Помірний</string>
+    <string name="d_pollen_high">Високий</string>
+    <string name="d_pollen_very_high">Дуже високий</string>
+
+    <!-- 16-point compass direction abbreviations (wind direction) -->
+    <string name="d_dir_n">Пн</string>
+    <string name="d_dir_nne">ПнПнСх</string>
+    <string name="d_dir_ne">ПнСх</string>
+    <string name="d_dir_ene">СхПнСх</string>
+    <string name="d_dir_e">Сх</string>
+    <string name="d_dir_ese">СхПдСх</string>
+    <string name="d_dir_se">ПдСх</string>
+    <string name="d_dir_sse">ПдПдСх</string>
+    <string name="d_dir_s">Пд</string>
+    <string name="d_dir_ssw">ПдПдЗх</string>
+    <string name="d_dir_sw">ПдЗх</string>
+    <string name="d_dir_wsw">ЗхПдЗх</string>
+    <string name="d_dir_w">Зх</string>
+    <string name="d_dir_wnw">ЗхПнЗх</string>
+    <string name="d_dir_nw">ПнЗх</string>
+    <string name="d_dir_nnw">ПнПнЗх</string>
+
+    <!-- Cooling comfort (how well sweat cools you, from wet-bulb temperature): level names and explanations -->
+    <string name="d_cool_normal">Звичайне</string>
+    <string name="d_cool_normal_text">Недостатньо тепло, щоб охолодження мало значення.</string>
+    <string name="d_cool_good">Добре</string>
+    <string name="d_cool_good_text">Піт легко випаровується, і тіло добре охолоджується.</string>
+    <string name="d_cool_reduced">Знижене</string>
+    <string name="d_cool_reduced_text">Піт охолоджує гірше. Зменште інтенсивність тренувань і пийте воду.</string>
+    <string name="d_cool_difficult">Утруднене</string>
+    <string name="d_cool_difficult_text">Охолоджуватися важко. Уникайте важкої активності в найспекотніші години, шукайте тінь і вентилятори.</string>
+    <string name="d_cool_very_difficult">Дуже утруднене</string>
+    <string name="d_cool_very_difficult_text">Тепловий стрес імовірний навіть у спокої для вразливих людей. Залишайтеся в прохолодних місцях.</string>
+    <string name="d_cool_critical">Критичне</string>
+    <string name="d_cool_critical_text">Майже межа можливостей людського охолодження. Залишайтеся під кондиціонером і перевіряйте, як почуваються інші.</string>
+
+    <!-- Humidity comfort (from dew point): level names and explanations -->
+    <string name="d_humid_dry">Сухо</string>
+    <string name="d_humid_dry_text">Свіже сухе повітря; шкіра й губи можуть пересихати.</string>
+    <string name="d_humid_comfortable">Комфортно</string>
+    <string name="d_humid_comfortable_damp_text">Прохолодне вологе повітря, але вологість не завдаватиме дискомфорту.</string>
+    <string name="d_humid_comfortable_text">Приємно, вологості ви не помітите.</string>
+    <string name="d_humid_noticeable">Відчутно</string>
+    <string name="d_humid_noticeable_text">Вологість у повітрі вже трохи відчувається.</string>
+    <string name="d_humid_sticky">Липко</string>
+    <string name="d_humid_sticky_text">Волого й липко; фізичні навантаження даються важче.</string>
+    <string name="d_humid_muggy">Задушливо</string>
+    <string name="d_humid_muggy_text">Важке, некомфортне повітря для більшості людей.</string>
+    <string name="d_humid_oppressive">Гнітюче</string>
+    <string name="d_humid_oppressive_text">Дуже некомфортно; не перенапружуйтеся.</string>
+
+    <!-- Fire weather danger levels and advice -->
+    <string name="d_fire_low">Низька</string>
+    <string name="d_fire_low_text">Пожежі навряд чи швидко поширюватимуться.</string>
+    <string name="d_fire_moderate">Помірна</string>
+    <string name="d_fire_moderate_text">Пожежі можуть виникати й поширюватися в сухій рослинності. Обережно з вогнем надворі.</string>
+    <string name="d_fire_high">Висока</string>
+    <string name="d_fire_high_text">Пожежі можуть швидко поширюватися. Не розпалюйте вогнища й мангали біля сухої трави.</string>
+    <string name="d_fire_very_high">Дуже висока</string>
+    <string name="d_fire_very_high_text">Пожежі поширюватимуться стрімко, і їх буде важко контролювати. Жодного відкритого вогню.</string>
+    <string name="d_fire_extreme">Надзвичайна</string>
+    <string name="d_fire_extreme_text">Вкрай пожежонебезпечна погода. Дотримуйтеся місцевих заборон і будьте готові евакуюватися, якщо скажуть.</string>
+
+    <!-- Pollutant value compared to the WHO guideline limit -->
+    <string name="d_who_well_below_limit">Значно нижче норми</string>
+    <string name="d_who_near_limit">Близько до норми</string>
+    <string name="d_who_above_limit">Вище норми</string>
+    <string name="d_who_well_above_limit">Значно вище норми</string>
+
+    <!-- European air quality index: levels and health advice -->
+    <string name="d_euaqib_good">Добра</string>
+    <string name="d_euaqib_good_text">Якість повітря добра. Займайтеся звичними справами надворі.</string>
+    <string name="d_euaqib_fair">Задовільна</string>
+    <string name="d_euaqib_fair_text">Займайтеся звичними справами надворі.</string>
+    <string name="d_euaqib_moderate">Помірна</string>
+    <string name="d_euaqib_moderate_text">Чутливим людям за наявності симптомів варто зменшити інтенсивну активність надворі.</string>
+    <string name="d_euaqib_poor">Погана</string>
+    <string name="d_euaqib_poor_text">Зменште інтенсивну активність надворі, якщо маєте такі симптоми, як подразнення очей, кашель чи біль у горлі.</string>
+    <string name="d_euaqib_very_poor">Дуже погана</string>
+    <string name="d_euaqib_very_poor_text">Зменште фізичну активність надворі, особливо якщо відчуваєте симптоми.</string>
+    <string name="d_euaqib_extremely_poor">Украй погана</string>
+    <string name="d_euaqib_extremely_poor_text">Уникайте фізичної активності надворі; чутливим групам варто залишатися в приміщенні.</string>
+
+    <!-- US air quality index: levels and health advice -->
+    <string name="d_usaqib_good">Добра</string>
+    <string name="d_usaqib_good_text">Якість повітря задовільна й майже не становить ризику.</string>
+    <string name="d_usaqib_moderate">Помірна</string>
+    <string name="d_usaqib_moderate_text">Прийнятна. Особливо чутливим людям варто обмежити тривале навантаження.</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups">Шкідлива для чутливих груп</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups_text">Дітям, літнім людям і людям із хворобами серця чи легень варто зменшити тривале навантаження.</string>
+    <string name="d_usaqib_unhealthy">Шкідлива</string>
+    <string name="d_usaqib_unhealthy_text">Вплив може відчути кожен; чутливим групам варто уникати тривалого навантаження.</string>
+    <string name="d_usaqib_very_unhealthy">Дуже шкідлива</string>
+    <string name="d_usaqib_very_unhealthy_text">Загроза здоров\'ю: усім варто уникати тривалого навантаження надворі.</string>
+    <string name="d_usaqib_hazardous">Небезпечна</string>
+    <string name="d_usaqib_hazardous_text">Надзвичайна ситуація: залишайтеся в приміщенні із зачиненими вікнами.</string>
+
+    <!-- Visibility rating: levels and descriptions -->
+    <string name="d_visr_dense_fog">Густий туман</string>
+    <string name="d_visr_dense_fog_text">Увімкніть протитуманні фари й тримайте велику дистанцію.</string>
+    <string name="d_visr_fog">Туман</string>
+    <string name="d_visr_fog_text">Знизьте швидкість на дорозі; орієнтири швидко зникають.</string>
+    <string name="d_visr_poor">Погана</string>
+    <string name="d_visr_poor_text">Димка, імла або сильні опади.</string>
+    <string name="d_visr_moderate">Помірна</string>
+    <string name="d_visr_moderate_text">Легка імла; далекі пагорби виглядають блідими.</string>
+    <string name="d_visr_good">Добра</string>
+    <string name="d_visr_good_text">Чудово видно все місто.</string>
+    <string name="d_visr_excellent">Чудова</string>
+    <string name="d_visr_excellent_text">Кришталево ясно — далекий горизонт видно чітко.</string>
+
+    <!-- Explanations shown under the cooling comfort and fire weather details -->
+    <string name="d_cool_explainer">Тіло охолоджується потом. Температура за вологим термометром поєднує спеку й вологість і показує, наскільки добре може випаровуватися піт: що ближче вона до температури шкіри (~35 °C), то слабше охолодження. Вище ~31 °C навіть здоровим людям важко довго не перегріватися.</string>
+    <string name="d_fire_explainer">Індекс пожежної погоди Фосберга оцінює, наскільки швидко може поширитися пожежа, лише за погодою: спека й сухе повітря висушують дрібне пальне, як-от траву, а вітер роздмухує полум\'я. Він не враховує, наскільки сухим був ґрунт останні тижні, тож завжди дотримуйтеся офіційних рівнів пожежної небезпеки та заборон.</string>
+
+    <!-- Pressure trend (change over the last 3 hours): label and explanation -->
+    <string name="d_press_dropping_fast">Швидко падає</string>
+    <string name="d_press_dropping_fast_text">Тиск швидко знижується — ознака наближення шторму чи сильного вітру.</string>
+    <string name="d_press_falling">Падає</string>
+    <string name="d_press_falling_text">Падіння тиску часто передує хмарам, дощу й вітру.</string>
+    <string name="d_press_rising_fast">Швидко зростає</string>
+    <string name="d_press_rising_fast_text">Тиск швидко зростає; погода прояснюється, але може бути вітряно.</string>
+    <string name="d_press_rising">Зростає</string>
+    <string name="d_press_rising_text">Зростання тиску зазвичай означає стабільнішу, сухішу погоду.</string>
+    <string name="d_press_steady">Стабільний</string>
+    <string name="d_press_steady_text">Сам тиск не віщує великих змін.</string>
+    <string name="d_press_headache_sharp">Ризик головного болю: різке падіння тиску може спричинити головний біль і мігрень у чутливих людей.</string>
+    <!-- %1$d = pressure drop in hPa (5 or more) -->
+    <string name="d_press_headache_fall">Протягом доби тиск знизиться на %1$d hPa — дехто відчуває це як головний біль або біль у суглобах.</string>
+
+    <!-- Air pollutants: what each one is (chemical symbols like PM2.5, NO₂ stay as they are) -->
+    <!-- O₃ is the chemical symbol; translate only the word Ozone -->
+    <string name="d_pollutant_o3">O₃ Озон</string>
+    <string name="d_pollutant_pm25_about">Дрібні частинки від згоряння палива й транспорту; проникають глибоко в легені.</string>
+    <string name="d_pollutant_pm10_about">Більші частинки: пил, пилок, будівництво й морська сіль.</string>
+    <string name="d_pollutant_o3_about">Утворюється на сонці з викидів транспорту; найвищий рівень спекотними днями після полудня.</string>
+    <string name="d_pollutant_no2_about">Переважно з вихлопних газів; найвищий рівень біля жвавих доріг.</string>
+    <string name="d_pollutant_so2_about">Від спалювання сірковмісного палива та судноплавства.</string>
+    <string name="d_pollutant_co_about">Чадний газ від неповного згоряння.</string>
+
+    <!-- Cloud cover guidance (Clouds detail) -->
+    <string name="d_cloud_full_sun">Яскраве сонце — чудове світло, але пам\'ятайте про UV.</string>
+    <string name="d_cloud_clear_night">Ясне небо: добре для спостереження за зорями, а вночі похолоднішає.</string>
+    <string name="d_cloud_mostly_sunny">Переважно сонячно з невеликою хмарністю.</string>
+    <string name="d_cloud_mostly_clear_night">Переважно ясна ніч.</string>
+    <string name="d_cloud_mixed">Сонце чергується з хмарами.</string>
+    <string name="d_cloud_mostly_grey">Переважно сіро, часом прояснюється.</string>
+    <string name="d_cloud_mostly_cloudy_night">Переважно хмарно, тож ніч буде м\'якшою.</string>
+    <string name="d_cloud_overcast">Суцільна хмарність — розсіяне світло й без прямого сонця.</string>
+    <string name="d_cloud_clearing">Найближчими годинами небо проясниться.</string>
+    <string name="d_cloud_building">Найближчими годинами хмарність збільшиться.</string>
+
+    <!-- Temperature comparisons ("than yesterday" = today's high vs yesterday's; "than today" = tomorrow's high vs today's). Each group has 3 variants picked at random for variety; they may be translated the same. -->
+    <string name="d_cmp_yday_same_1">Приблизно як учора.</string>
+    <string name="d_cmp_yday_same_2">Майже так само, як учора.</string>
+    <string name="d_cmp_yday_same_3">Як і вчора.</string>
+    <string name="d_cmp_yday_little_warmer_1">Трохи тепліше, ніж учора.</string>
+    <string name="d_cmp_yday_little_warmer_2">Трішки тепліше, ніж учора.</string>
+    <string name="d_cmp_yday_little_warmer_3">Ледь тепліше, ніж учора.</string>
+    <string name="d_cmp_yday_little_cooler_1">Трохи прохолодніше, ніж учора.</string>
+    <string name="d_cmp_yday_little_cooler_2">Трішки прохолодніше, ніж учора.</string>
+    <string name="d_cmp_yday_little_cooler_3">Ледь прохолодніше, ніж учора.</string>
+    <string name="d_cmp_yday_little_colder_1">Трохи холодніше, ніж учора.</string>
+    <string name="d_cmp_yday_little_colder_2">Трішки холодніше, ніж учора.</string>
+    <string name="d_cmp_yday_little_colder_3">Ледь холодніше, ніж учора.</string>
+    <string name="d_cmp_yday_few_warmer_1">На кілька градусів тепліше, ніж учора.</string>
+    <string name="d_cmp_yday_few_warmer_2">Помітно тепліше, ніж учора.</string>
+    <string name="d_cmp_yday_few_warmer_3">Тепліше, ніж учора.</string>
+    <string name="d_cmp_yday_few_cooler_1">На кілька градусів прохолодніше, ніж учора.</string>
+    <string name="d_cmp_yday_few_cooler_2">Помітно прохолодніше, ніж учора.</string>
+    <string name="d_cmp_yday_few_cooler_3">Прохолодніше, ніж учора.</string>
+    <string name="d_cmp_yday_few_colder_1">На кілька градусів холодніше, ніж учора.</string>
+    <string name="d_cmp_yday_few_colder_2">Помітно холодніше, ніж учора.</string>
+    <string name="d_cmp_yday_few_colder_3">Холодніше, ніж учора.</string>
+    <string name="d_cmp_yday_much_warmer_1">Набагато тепліше, ніж учора.</string>
+    <string name="d_cmp_yday_much_warmer_2">Значно тепліше, ніж учора.</string>
+    <string name="d_cmp_yday_much_warmer_3">Куди тепліше, ніж учора.</string>
+    <string name="d_cmp_yday_much_cooler_1">Набагато прохолодніше, ніж учора.</string>
+    <string name="d_cmp_yday_much_cooler_2">Значно прохолодніше, ніж учора.</string>
+    <string name="d_cmp_yday_much_cooler_3">Куди прохолодніше, ніж учора.</string>
+    <string name="d_cmp_yday_much_colder_1">Набагато холодніше, ніж учора.</string>
+    <string name="d_cmp_yday_much_colder_2">Значно холодніше, ніж учора.</string>
+    <string name="d_cmp_yday_much_colder_3">Куди холодніше, ніж учора.</string>
+    <string name="d_cmp_today_same_1">Приблизно як сьогодні.</string>
+    <string name="d_cmp_today_same_2">Майже так само, як сьогодні.</string>
+    <string name="d_cmp_today_same_3">Як і сьогодні.</string>
+    <string name="d_cmp_today_little_warmer_1">Трохи тепліше, ніж сьогодні.</string>
+    <string name="d_cmp_today_little_warmer_2">Трішки тепліше, ніж сьогодні.</string>
+    <string name="d_cmp_today_little_warmer_3">Ледь тепліше, ніж сьогодні.</string>
+    <string name="d_cmp_today_little_cooler_1">Трохи прохолодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_little_cooler_2">Трішки прохолодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_little_cooler_3">Ледь прохолодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_little_colder_1">Трохи холодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_little_colder_2">Трішки холодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_little_colder_3">Ледь холодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_few_warmer_1">На кілька градусів тепліше, ніж сьогодні.</string>
+    <string name="d_cmp_today_few_warmer_2">Помітно тепліше, ніж сьогодні.</string>
+    <string name="d_cmp_today_few_warmer_3">Тепліше, ніж сьогодні.</string>
+    <string name="d_cmp_today_few_cooler_1">На кілька градусів прохолодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_few_cooler_2">Помітно прохолодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_few_cooler_3">Прохолодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_few_colder_1">На кілька градусів холодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_few_colder_2">Помітно холодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_few_colder_3">Холодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_much_warmer_1">Набагато тепліше, ніж сьогодні.</string>
+    <string name="d_cmp_today_much_warmer_2">Значно тепліше, ніж сьогодні.</string>
+    <string name="d_cmp_today_much_warmer_3">Куди тепліше, ніж сьогодні.</string>
+    <string name="d_cmp_today_much_cooler_1">Набагато прохолодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_much_cooler_2">Значно прохолодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_much_cooler_3">Куди прохолодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_much_colder_1">Набагато холодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_much_colder_2">Значно холодніше, ніж сьогодні.</string>
+    <string name="d_cmp_today_much_colder_3">Куди холодніше, ніж сьогодні.</string>
+
+    <!-- Precipitation today (Precipitation tile/detail) -->
+    <string name="d_prec_snowing_now">Зараз іде сніг</string>
+    <string name="d_prec_falling_now">Зараз ідуть опади</string>
+    <string name="d_prec_fell_earlier">Випадали сьогодні раніше</string>
+    <string name="d_prec_none_so_far">Сьогодні поки не було</string>
+    <string name="d_prec_drying_out">До кінця дня підсихатиме.</string>
+    <string name="d_prec_staying_dry">До кінця дня без опадів.</string>
+    <string name="d_prec_more_overnight">Уночі очікуються ще опади.</string>
+    <string name="d_prec_more_morning">Цього ранку очікуються ще опади.</string>
+    <string name="d_prec_more_afternoon">Сьогодні вдень очікуються ще опади.</string>
+    <string name="d_prec_more_evening">Цього вечора очікуються ще опади.</string>
+
+    <!-- Precipitation guidance for the next hours -->
+    <string name="d_precg_freezing">Можливий крижаний дощ — дороги й тротуари можуть покритися ожеледдю.</string>
+    <string name="d_precg_snow">Наближається сніг. Закладіть більше часу на дорогу.</string>
+    <string name="d_precg_heavy">Найближчими годинами сильний дощ. Очікуйте калюж і бризок на дорогах.</string>
+    <string name="d_precg_umbrella">Візьміть парасольку, якщо виходите.</string>
+    <string name="d_precg_shower">Можлива злива; легкої куртки має вистачити.</string>
+    <string name="d_precg_none">Найближчими годинами парасолька не знадобиться.</string>
+
+    <!-- Humidity through the day. %1$s = humidity level name (e.g. Sticky, Muggy), %2$s = another level name -->
+    <string name="d_humday_dry">Сухо весь день</string>
+    <string name="d_humday_dry_text">Повітря сухе; шкіра й губи можуть пересихати.</string>
+    <string name="d_humday_comfortable">Комфортно весь день</string>
+    <string name="d_humday_comfortable_text">Вологість не відчуватиметься.</string>
+    <!-- e.g. "Sticky all day" -->
+    <string name="d_humday_all_day">%1$s весь день</string>
+    <!-- e.g. "Sticky morning" -->
+    <string name="d_humday_morning">%1$s вранці</string>
+    <string name="d_humday_afternoon">%1$s удень</string>
+    <string name="d_humday_evening">%1$s увечері</string>
+    <string name="d_humday_night">%1$s уночі</string>
+    <!-- %1$s = a full sentence describing the worst period, %2$s = level name for the rest of the day, e.g. "Clammy; exercise feels harder. Comfortable at other times." -->
+    <string name="d_humday_other_times">%1$s %2$s в інший час.</string>
+
+    <!-- Stargazing rating and forecast sentence -->
+    <string name="d_star_excellent">Чудово</string>
+    <string name="d_star_good">Добре</string>
+    <string name="d_star_fair">Непогано</string>
+    <string name="d_star_poor">Погано</string>
+    <string name="d_star_fog">Сьогодні вночі туман або низькі хмари закриють більшу частину неба.</string>
+    <string name="d_star_cloudy">Сьогодні вночі хмари закриють більшу частину неба.</string>
+    <string name="d_star_clear_dark">Ясне небо й темний місяць — чудова ніч, щоб побачити тьмяні зорі та Чумацький Шлях.</string>
+    <string name="d_star_mostly_clear_dark">Переважно ясне небо й темний місяць — чудова ніч, щоб побачити тьмяні зорі та Чумацький Шлях.</string>
+    <string name="d_star_patchy_dark">Місцями хмарно, але місяць темний: шукайте просвіти між хмарами.</string>
+    <string name="d_star_clear_bright">Ясне небо, але яскравий місяць приглушить тьмяніші зорі. Зате чудово для спостереження за місяцем.</string>
+    <string name="d_star_mostly_clear_bright">Переважно ясне небо, але яскравий місяць приглушить тьмяніші зорі. Зате чудово для спостереження за місяцем.</string>
+    <string name="d_star_patchy_bright">Місцями хмарно, а яскравий місяць приглушить тьмяніші зорі. Зате чудово для спостереження за місяцем.</string>
+    <string name="d_star_clear_partmoon">Ясне небо, місяць буде видно частину ночі — обирайте час, коли він зайде.</string>
+    <string name="d_star_mostly_clear_partmoon">Переважно ясне небо, місяць буде видно частину ночі — обирайте час, коли він зайде.</string>
+    <string name="d_star_patchy_partmoon">Місцями хмарно, місяць буде видно частину ночі — обирайте час, коли він зайде.</string>
+    <string name="d_star_clear_some">Ясне небо з неяскравим місячним світлом; яскраві зорі й планети все одно буде добре видно.</string>
+    <string name="d_star_mostly_clear_some">Переважно ясне небо з неяскравим місячним світлом; яскраві зорі й планети все одно буде добре видно.</string>
+    <string name="d_star_patchy_some">Місцями хмарно, трохи місячного світла; яскраві зорі й планети все одно буде добре видно.</string>
+
+    <!-- Sea: activity picker -->
+    <string name="d_sea_act_general">Загалом</string>
+    <string name="d_sea_act_swimming">Плавання</string>
+    <string name="d_sea_act_surfing">Серфінг</string>
+    <string name="d_sea_act_sailing">Вітрильний спорт</string>
+
+    <!-- Sea state (Douglas scale from wave height): name and description -->
+    <string name="d_sea_state_calm">Штиль</string>
+    <string name="d_sea_state_calm_text">Гладка, дзеркальна вода.</string>
+    <string name="d_sea_state_rippled">Брижі</string>
+    <string name="d_sea_state_rippled_text">Дрібні хвильки без гребенів, що розбиваються.</string>
+    <string name="d_sea_state_slight">Слабке</string>
+    <string name="d_sea_state_slight_text">Невеликі хвилі; подекуди баранці.</string>
+    <string name="d_sea_state_moderate">Помірне</string>
+    <string name="d_sea_state_moderate_text">Довші хвилі з численними баранцями.</string>
+    <string name="d_sea_state_rough">Бурхливе</string>
+    <string name="d_sea_state_rough_text">Великі хвилі, багато піни й бризок.</string>
+    <string name="d_sea_state_very_rough">Дуже бурхливе</string>
+    <string name="d_sea_state_very_rough_text">Здиблене море зі смугами піни.</string>
+    <string name="d_sea_state_high">Високе</string>
+    <string name="d_sea_state_high_text">Високі хвилі з густою піною; небезпечно.</string>
+    <string name="d_sea_state_very_high">Дуже високе</string>
+    <string name="d_sea_state_very_high_text">Дуже високі хвилі з довгими гребенями, що розбиваються.</string>
+    <string name="d_sea_state_phenomenal">Надзвичайне</string>
+    <string name="d_sea_state_phenomenal_text">Винятково сильне, вкрай небезпечне хвилювання.</string>
+
+    <!-- Swell quality (surfing) -->
+    <string name="d_swell_short">Коротка, хаотична вітрова хвиля</string>
+    <string name="d_swell_mixed">Змішаний свел середньої якості</string>
+    <string name="d_swell_clean">Чистий свел</string>
+    <string name="d_swell_long">Довгоперіодний свел зі справжньою силою</string>
+
+    <!-- Wave period explanation. %1$d = seconds between waves -->
+    <string name="d_period_short">Хвилі приходять кожні %1$d с: короткі й нерівні, їх створює місцевий вітер.</string>
+    <string name="d_period_mixed">Хвилі приходять кожні %1$d с: суміш місцевих брижів і свелу здалеку.</string>
+    <string name="d_period_long">Хвилі приходять кожні %1$d с: вони пройшли довгий шлях і несуть більше енергії, ніж можна судити з їхньої висоти.</string>
+
+    <!-- Wetsuit advice by sea temperature -->
+    <string name="d_wetsuit_none">Гідрокостюм не потрібен.</string>
+    <string name="d_wetsuit_rash">Лайкра або тонкий топ 0,5–2 мм.</string>
+    <string name="d_wetsuit_shorty">Шорті або спрінгсьют 2 мм.</string>
+    <string name="d_wetsuit_32">Повний гідрокостюм 3/2 мм.</string>
+    <string name="d_wetsuit_43">Повний гідрокостюм 4/3 мм; боти за бажанням.</string>
+    <string name="d_wetsuit_54">Гідрокостюм 5/4 мм із ботами й рукавичками.</string>
+    <string name="d_wetsuit_65">Гідрокостюм 5/4–6/5 мм із капюшоном, ботами й рукавичками.</string>
+
+    <!-- How sea water feels, by temperature (short label) -->
+    <string name="d_water_bath">Як у ванні</string>
+    <string name="d_water_warm">Тепла</string>
+    <string name="d_water_pleasant">Приємна</string>
+    <string name="d_water_fresh">Свіжа</string>
+    <string name="d_water_cold">Холодна</string>
+    <string name="d_water_very_cold">Дуже холодна</string>
+
+    <!-- Ocean current strength: label and advice -->
+    <string name="d_current_weak">Слабка</string>
+    <string name="d_current_weak_text">Ледь помітне знесення.</string>
+    <string name="d_current_moderate">Помірна</string>
+    <string name="d_current_moderate_text">Вас повільно зноситиме; пливти проти течії легко.</string>
+    <string name="d_current_strong">Сильна</string>
+    <string name="d_current_strong_text">Обережно, плавці: течія така ж швидка, як багато людей пливуть. Тримайтеся ближче до берега.</string>
+    <string name="d_current_very_strong">Дуже сильна</string>
+    <string name="d_current_very_strong_text">Небезпечно для плавців: швидша, ніж може пливти більшість людей.</string>
+
+    <!-- Sea guidance: general -->
+    <string name="d_seag_no_data">Немає даних про хвилі для цього місця.</string>
+    <string name="d_seag_calm">Спокійна вода — гарний час, щоб бути на морі чи біля нього.</string>
+    <string name="d_seag_slight">Слабке хвилювання. Підходить для більшості занять; у невеликих човнах трохи хитатиме.</string>
+    <string name="d_seag_moderate">Помірне хвилювання. Очікуйте бризок на пляжі й хитавиці в невеликих човнах.</string>
+    <string name="d_seag_rough">Бурхливе море. Тримайтеся подалі від хвилерізів і лінії прибою.</string>
+    <string name="d_seag_dangerous">Небезпечне море. Тримайтеся подалі від відкритих берегів, пірсів і краю скель.</string>
+
+    <!-- Sea guidance: swimming -->
+    <string name="d_seag_swim_no_data">Немає даних про хвилі.</string>
+    <string name="d_seag_swim_gentle">Спокійна вода для плавання.</string>
+    <string name="d_seag_swim_some">Є хвилі; не запливайте туди, де не дістаєте дна.</string>
+    <string name="d_seag_swim_choppy">Хвилясто. Плавайте лише на пляжах із рятувальниками.</string>
+    <string name="d_seag_swim_rough">Надто бурхливо для плавання — імовірні сильний прибій і зворотні течії.</string>
+    <string name="d_seag_swim_cold">Холодна вода: ризик холодового шоку, заходьте повільно й не плавайте довго.</string>
+    <!-- Sentence about the water temperature feel -->
+    <string name="d_seag_water_bath">Вода як у ванні.</string>
+    <string name="d_seag_water_warm">Вода тепла.</string>
+    <string name="d_seag_water_pleasant">Вода приємна.</string>
+    <string name="d_seag_water_fresh">Вода свіжа.</string>
+    <string name="d_seag_water_cold">Вода холодна.</string>
+    <string name="d_seag_water_very_cold">Вода дуже холодна.</string>
+
+    <!-- Sea guidance: surfing -->
+    <string name="d_seag_surf_no_data">Немає даних про свел.</string>
+    <string name="d_seag_surf_flat">Флет. Кататися майже нема на чому.</string>
+    <string name="d_seag_surf_small_weak">Маленькі й слабкі хвилі — лише для лонгбордів і новачків.</string>
+    <string name="d_seag_surf_small_clean">Маленькі, але чисті хвилі. Добре для лонгбордів і навчання.</string>
+    <string name="d_seag_surf_good">Добрий, потужний свел для серферів середнього рівня.</string>
+    <string name="d_seag_surf_decent">Пристойний розмір, але короткий період і менш упорядковані хвилі.</string>
+    <string name="d_seag_surf_big">Великий свел — лише для досвідчених серферів.</string>
+    <string name="d_seag_surf_chop">Поверх свелу вітрові брижі, тож хвилі будуть нерівні.</string>
+
+    <!-- Sea guidance: sailing -->
+    <string name="d_seag_sail_no_data">Немає даних про вітер.</string>
+    <string name="d_seag_sail_light">Дуже слабкий вітер — повільний хід, можливо, дрейф.</string>
+    <string name="d_seag_sail_good">Добрий вітер для вітрильника.</string>
+    <string name="d_seag_sail_fresh">Свіжий або сильний вітер. Беріть рифи заздалегідь; для досвідчених екіпажів.</string>
+    <string name="d_seag_sail_strong">Сильний вітер — малим суднам краще залишатися в гавані.</string>
+    <string name="d_seag_sail_gusty">Поривчасто: очікуйте раптових змін напрямку.</string>
+
+    <!-- Sea detail disclaimer -->
+    <string name="d_sea_disclaimer">Лише модельний прогноз, не для навігації чи рішень щодо безпеки. Умови на вашому пляжі можуть відрізнятися — завжди перевіряйте місцеві попередження, прапорці й зважайте на рятувальників.</string>
+
+    <!-- Forecast download error. %1$d = HTTP status code, %2$s = server message (technical, may be empty) -->
+    <string name="d_api_http_error">Сервер повернув HTTP %1$d %2$s</string>
+    <!-- Pollen types (plants) -->
+    <string name="d_pollen_alder">Вільха</string>
+    <string name="d_pollen_birch">Береза</string>
+    <string name="d_pollen_grass">Злакові трави</string>
+    <string name="d_pollen_mugwort">Полин</string>
+    <string name="d_pollen_olive">Оливка</string>
+    <string name="d_pollen_ragweed">Амброзія</string>
+
+    <!-- Family & friends: main-screen card and screen -->
+    <string name="d_fr_title">Родина та друзі</string>
+    <!-- Label for the user themself in the friends list/avatar -->
+    <string name="d_fr_you">Ви</string>
+    <!-- The user's own row. %1$s = their place name -->
+    <string name="d_fr_you_at">Ви · %1$s</string>
+    <string name="d_fr_card_empty">Дивіться погоду там, де живуть дорогі вам люди, і отримуйте їхні попередження.</string>
+    <string name="d_fr_add_someone">Додати когось</string>
+    <string name="d_fr_similar">У всіх схожа погода</string>
+    <!-- %1$s = name(s) of who is warmest, %2$s = name(s) of who is coldest -->
+    <string name="d_fr_warmest_coldest">Найтепліше: %1$s · Найхолодніше: %2$s</string>
+    <!-- Two first names joined, e.g. "Anna and Ben" -->
+    <string name="d_fr_two_names">%1$s і %2$s</string>
+    <!-- Compare picker -->
+    <string name="d_fr_cmp_temp">Температура</string>
+    <string name="d_fr_cmp_rain">Імовірність дощу</string>
+    <string name="d_fr_cmp_uv">UV-індекс</string>
+    <!-- Day picker -->
+    <string name="d_fr_now">Зараз</string>
+    <string name="d_fr_today">Сьогодні</string>
+    <string name="d_fr_tomorrow">Завтра</string>
+    <!-- Button / action: add a person -->
+    <string name="d_fr_add">Додати</string>
+    <string name="d_fr_intro_title">Погода для родини та друзів</string>
+    <string name="d_fr_intro_compare">Порівнюйте температуру, дощ і UV з дорогими вам людьми</string>
+    <string name="d_fr_intro_warnings">Отримуйте офіційні погодні попередження для їхніх місць</string>
+    <string name="d_fr_intro_map">Бачте всіх на погодній мапі</string>
+    <string name="d_fr_privacy">Імена й фото беруться з вибраних вами контактів і залишаються на цьому пристрої. У сервіс погоди надсилаються лише координати їхніх місць, і нічого більше.</string>
+    <string name="d_fr_see_on_map">Показати всіх на мапі</string>
+    <!-- Remove dialog. %1$s = person's name -->
+    <string name="d_fr_remove_title">Видалити: %1$s?</string>
+    <!-- %1$s = the person's place name -->
+    <string name="d_fr_remove_text">Ця людина більше не з\'являтиметься в розділі «Родина та друзі», і ви не отримуватимете попереджень для місця %1$s.</string>
+    <string name="d_fr_remove">Видалити</string>
+    <string name="d_fr_cancel">Скасувати</string>
+    <!-- Warning chip. %1$s = severity colour (e.g. Yellow), %2$s = hazard in lower case (e.g. wind) -->
+    <string name="d_fr_warning">Попередження (%1$s): %2$s</string>
+    <!-- Button: open the person's contact card -->
+    <string name="d_fr_contact">Контакт</string>
+    <!-- Add dialog -->
+    <string name="d_fr_add_title">Додати родича чи друга</string>
+    <string name="d_fr_name">Ім\'я</string>
+    <string name="d_fr_pick_contact">Вибрати контакт</string>
+    <string name="d_fr_where">Де ця людина живе?</string>
+</resources>

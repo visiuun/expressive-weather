@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_shape_label">날씨 도형</string>
+    <string name="widget_shape_desc">개성 있는 도형 안에 기온과 하늘을 보여 줘요. 설정에서 도형과 색상을 고르세요.</string>
+    <string name="widget_shape_config_title">날씨 도형</string>
+    <string name="widget_stack_label">예보 스택</string>
+    <string name="widget_stack_desc">현재, 앞으로 몇 시간, 며칠간의 날씨를 겹쳐진 창으로 보여 줘요.</string>
+    <string name="widget_tile_label">데이터 타일</string>
+    <string name="widget_tile_desc">하나의 수치를 크게: 바람, 자외선, 대기질, 습도, 기압, 비, 해, 달 등. 위젯 설정에서 고르세요.</string>
+    <string name="widget_tile_config_title">데이터 타일</string>
+
+    <!-- Home screen widgets: shared empty / loading states -->
+    <string name="w_pick_location">앱에서 위치를 선택하세요</string>
+    <!-- %1$s = place name -->
+    <string name="w_loading_place">%1$s 불러오는 중…</string>
+    <!-- %1$s = place name -->
+    <string name="w_tap_to_load_place">탭하여 %1$s 불러오기</string>
+    <!-- Short versions for the small "Weather shape" widget -->
+    <string name="w_pick_place">장소 선택</string>
+    <string name="w_loading">불러오는 중…</string>
+    <string name="w_tap_to_load">탭하여 불러오기</string>
+
+    <!-- Home screen widgets: common labels -->
+    <!-- First column of an hourly forecast: the current hour -->
+    <string name="w_now">지금</string>
+    <!-- Accessibility: tapping the pin icon switches the widget to the next saved place -->
+    <string name="w_switch_location">위치 전환</string>
+    <!-- Accessibility: arrow showing where the wind blows from -->
+    <string name="w_wind_direction">풍향</string>
+    <!-- %1$s = feels-like temperature, e.g. "Feels 12°" -->
+    <string name="w_feels">체감 %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high and low ("↑14°  ↓6°") -->
+    <string name="w_feels_hilo">체감 %1$s · %2$s</string>
+    <!-- Accessibility: paging buttons in the hourly strip -->
+    <string name="w_earlier">이전</string>
+    <string name="w_later">이후</string>
+
+    <!-- Forecast widget tabs -->
+    <string name="w_tab_hourly">시간별</string>
+    <string name="w_tab_daily">일별</string>
+    <string name="w_tab_details">상세</string>
+
+    <!-- Metric names (widget tile titles and the Data tile picker) -->
+    <string name="w_metric_wind">바람</string>
+    <string name="w_metric_uv">자외선 지수</string>
+    <string name="w_metric_air">대기질</string>
+    <string name="w_metric_feels">체감 온도</string>
+    <string name="w_metric_humidity">습도</string>
+    <string name="w_metric_pressure">기압</string>
+    <string name="w_metric_rain">강수 확률</string>
+    <string name="w_metric_sun">일출 및 일몰</string>
+    <string name="w_metric_moon">달</string>
+    <string name="w_metric_visibility">가시거리</string>
+    <string name="w_metric_cloud">운량</string>
+    <string name="w_sunrise">일출</string>
+    <string name="w_sunset">일몰</string>
+
+    <!-- Small notes under metric values. %1$s is a formatted value (temperature, time, amount) -->
+    <!-- %1$s = actual air temperature -->
+    <string name="w_note_actual">실제 %1$s</string>
+    <!-- Short form of "dew point", space is tight -->
+    <string name="w_note_dew">이슬점 %1$s</string>
+    <string name="w_note_dew_point">이슬점 %1$s</string>
+    <!-- %1$s = compass direction, e.g. "From NW" -->
+    <string name="w_note_from">%1$s풍</string>
+    <!-- %1$s = today's total precipitation, e.g. "Today 3 mm" -->
+    <string name="w_note_today_precip">오늘 %1$s</string>
+    <!-- %1$s = sunset time, short for "sunset" -->
+    <string name="w_note_set">일몰 %1$s</string>
+    <!-- %1$s = sunrise time -->
+    <string name="w_note_sunrise_at">일출 %1$s</string>
+    <!-- %1$s = sunset time -->
+    <string name="w_note_sunset_at">일몰 %1$s</string>
+
+    <!-- Data tile widget -->
+    <!-- %1$s = compass direction the wind comes from, e.g. "Wind from NW" -->
+    <string name="w_tile_wind_from">%1$s풍</string>
+    <!-- %1$s = gust speed with unit -->
+    <string name="w_tile_gusts">돌풍 %1$s</string>
+    <!-- %1$d = today's highest UV index -->
+    <string name="w_tile_uv_max">오늘 최고 %1$d</string>
+    <string name="w_unavailable_here">이 지역에서는 제공되지 않음</string>
+    <string name="w_tile_feels_colder">실제보다 춥게 느껴짐</string>
+    <string name="w_tile_feels_warmer">실제보다 덥게 느껴짐</string>
+    <string name="w_tile_feels_close">실제와 비슷함</string>
+    <!-- Humidity comfort levels (based on dew point) -->
+    <string name="w_tile_humidity_dry">건조함</string>
+    <string name="w_tile_humidity_comfortable">쾌적함</string>
+    <string name="w_tile_humidity_humid">습함</string>
+    <string name="w_tile_humidity_muggy">후덥지근함</string>
+    <!-- Pressure trend -->
+    <string name="w_tile_pressure_rising">상승</string>
+    <string name="w_tile_pressure_falling">하강</string>
+    <string name="w_tile_pressure_steady">안정</string>
+    <string name="w_tile_pressure_note">지난 3시간 기준</string>
+    <!-- Rain chance; %1$s = hour, e.g. "Likely at 3 PM" -->
+    <string name="w_tile_rain_likely_at">%1$s 비 예상</string>
+    <string name="w_tile_rain_possible">비 가능성 있음</string>
+    <string name="w_tile_rain_unlikely">비 가능성 낮음</string>
+    <!-- %1$s = total precipitation over the next 12 hours -->
+    <string name="w_tile_rain_note">향후 12시간 · %1$s</string>
+    <!-- %1$s = length of daylight, e.g. "12 h 5 min daylight" -->
+    <string name="w_tile_daylight">낮 길이 %1$s</string>
+    <!-- Moon -->
+    <string name="w_tile_moon_full_tonight">오늘 밤 보름달</string>
+    <!-- %1$d = days until full moon; "d" = days -->
+    <plurals name="w_tile_moon_full_in">
+        <item quantity="other">보름달까지 %1$d일</item>
+    </plurals>
+    <!-- Shown under the moon's illuminated percentage -->
+    <string name="w_tile_moon_illuminated">밝기</string>
+
+    <!-- Rain widget -->
+    <!-- Under the biggest rain chance of the next 12 hours -->
+    <string name="w_rain_max_chance">최대 확률</string>
+    <string name="w_rain_next_2h">최소 2시간 동안 비가 계속돼요</string>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_stopping">
+        <item quantity="other">약 %1$d분 후 비가 그쳐요</item>
+    </plurals>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_starting">
+        <item quantity="other">약 %1$d분 후 비가 내려요</item>
+    </plurals>
+    <!-- %1$s = hour -->
+    <string name="w_rain_likely_around">%1$s쯤 비가 올 것 같아요</string>
+    <string name="w_rain_slight_chance">향후 12시간 내 약간의 비 가능성</string>
+    <string name="w_rain_none">향후 12시간 동안 비 소식 없음</string>
+
+    <!-- Sun & moon widget -->
+    <!-- %1$s = length of daylight -->
+    <string name="w_sun_of_daylight">낮 길이 %1$s</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="w_moon_full_tonight">%1$d%% · 오늘 밤 보름달</string>
+    <!-- %1$d = illuminated percentage, %2$d = days until full moon ("d" = days) -->
+    <plurals name="w_moon_full_in">
+        <item quantity="other">%1$d%% · 보름달까지 %2$d일</item>
+    </plurals>
+
+    <!-- Air quality widget -->
+    <!-- %1$s = pollen type (e.g. Grass), %2$s = level in lower case (e.g. high) -->
+    <string name="w_air_pollen">%1$s %2$s</string>
+    <!-- Short US AQI levels that fit a pill -->
+    <string name="w_aqi_good">좋음</string>
+    <string name="w_aqi_moderate">보통</string>
+    <string name="w_aqi_sensitive">민감군 나쁨</string>
+    <string name="w_aqi_unhealthy">나쁨</string>
+    <string name="w_aqi_very_unhealthy">매우 나쁨</string>
+    <string name="w_aqi_hazardous">위험</string>
+
+    <!-- Widget settings screens (Data tile and Weather shape) -->
+    <string name="w_cfg_cancel">취소</string>
+    <string name="w_cfg_save">저장</string>
+    <!-- Section header: what the widget shows -->
+    <string name="w_cfg_show">표시 항목</string>
+    <string name="w_cfg_location">위치</string>
+    <string name="w_cfg_follow_app">앱과 동일</string>
+    <string name="w_cfg_follow_app_desc">앱에서 열려 있는 장소를 표시해요</string>
+    <string name="w_cfg_your_location">내 위치</string>
+    <!-- Weather shape settings -->
+    <string name="w_cfg_shape">도형</string>
+    <string name="w_cfg_colours">색상</string>
+    <string name="w_cfg_colour">색상</string>
+    <!-- Colour mode name on Android 11 and older (no wallpaper colours) -->
+    <string name="w_cfg_app_colours">앱 색상</string>
+    <!-- Slider for the shape's background opacity -->
+    <string name="w_cfg_background_opacity">배경</string>
+    <string name="w_cfg_background_caption">낮추면 도형 안으로 배경화면이 비쳐 보여요.</string>
+    <string name="w_cfg_hilo">최고 및 최저</string>
+    <string name="w_cfg_hilo_desc">위젯이 충분히 클 때 오늘의 기온 범위 표시</string>
+    <string name="w_cfg_place_name">장소 이름</string>
+    <string name="w_cfg_place_name_desc">큰 위젯에 표시돼요</string>
+    <!-- Caption under the preview, which shows the widget on a dark / light wallpaper -->
+    <string name="w_cfg_dark_home">어두운 홈 화면</string>
+    <string name="w_cfg_light_home">밝은 홈 화면</string>
+
+    <!-- Weather shape widget: shape names (Material 3 Expressive shapes). The number is the count of bumps / leaves. -->
+    <string name="w_shape_cookie_9">쿠키 9</string>
+    <string name="w_shape_circle">원</string>
+    <string name="w_shape_square">정사각형</string>
+    <string name="w_shape_pill">알약</string>
+    <string name="w_shape_cookie_4">쿠키 4</string>
+    <string name="w_shape_cookie_6">쿠키 6</string>
+    <string name="w_shape_cookie_7">쿠키 7</string>
+    <string name="w_shape_cookie_12">쿠키 12</string>
+    <string name="w_shape_clover_4">클로버 4</string>
+    <string name="w_shape_clover_8">클로버 8</string>
+    <!-- Sun-like shape with rays -->
+    <string name="w_shape_sunny">햇살</string>
+    <string name="w_shape_very_sunny">강한 햇살</string>
+    <string name="w_shape_soft_burst">부드러운 버스트</string>
+    <string name="w_shape_soft_boom">부드러운 붐</string>
+    <string name="w_shape_flower">꽃</string>
+    <string name="w_shape_pixel_circle">픽셀 원</string>
+    <string name="w_shape_gem">보석</string>
+    <string name="w_shape_pentagon">오각형</string>
+    <string name="w_shape_diamond">다이아몬드</string>
+    <string name="w_shape_slanted">기울어진 사각형</string>
+    <string name="w_shape_bun">번</string>
+    <string name="w_shape_ghost">유령</string>
+    <string name="w_shape_arch">아치</string>
+    <string name="w_shape_clamshell">조개껍데기</string>
+    <string name="w_shape_oval">타원</string>
+    <string name="w_shape_heart">하트</string>
+
+    <!-- Weather shape widget: colour choices -->
+    <!-- Colours taken from the wallpaper (Material You) -->
+    <string name="w_color_wallpaper">배경화면</string>
+    <!-- A gradient following the current sky -->
+    <string name="w_color_sky">하늘</string>
+    <string name="w_color_black">검은색</string>
+    <string name="w_color_white">흰색</string>
+    <string name="w_color_coral">코랄</string>
+    <string name="w_color_amber">앰버</string>
+    <string name="w_color_mint">민트</string>
+    <string name="w_color_sky_blue">하늘색</string>
+    <string name="w_color_rose">로즈</string>
+    <string name="w_color_slate">슬레이트</string>
+</resources>

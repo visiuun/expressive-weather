@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Expressive Weather</string>
+
+    <string name="widget_now_label">Şu an</string>
+    <string name="widget_now_desc">Mevcut hava durumu. Hap boyutuna küçültün veya saatlik tahmin eklemek için büyütün.</string>
+    <string name="widget_hourly_label">Saatlik</string>
+    <string name="widget_hourly_desc">Önümüzdeki 48 saat, oklarla sayfalar arasında geçiş yapın.</string>
+    <string name="widget_daily_label">16 günlük tahmin</string>
+    <string name="widget_daily_desc">Sıcaklık aralığı çubuklarıyla kaydırılabilir günlük tahmin.</string>
+    <string name="widget_forecast_label">Tahmin merkezi</string>
+    <string name="widget_forecast_desc">Etkileşimli: saatlik, günlük ve ayrıntılar sekmeleri arasında geçiş yapın.</string>
+    <string name="widget_clock_label">Saat ve hava durumu</string>
+    <string name="widget_clock_desc">Mevcut hava durumuyla birlikte büyük saat ve tarih. Alarmlar için saate dokunun.</string>
+    <string name="widget_details_label">Ayrıntılar</string>
+    <string name="widget_details_desc">Hissedilen sıcaklık, rüzgar, nem, UV, hava kalitesi ve fazlası. Ayrıntılar için bir kutucuğa dokunun.</string>
+    <string name="widget_rain_label">Yağmur</string>
+    <string name="widget_rain_desc">Önümüzdeki saatler için anlık yağmur tahmini ve yağış olasılığı.</string>
+    <string name="widget_sunmoon_label">Güneş ve ay</string>
+    <string name="widget_sunmoon_desc">Güneşin konumu, gün doğumu, gün batımı ve ayın evresi.</string>
+    <string name="widget_air_label">Hava kalitesi</string>
+    <string name="widget_air_desc">Seviyesiyle birlikte US AQI, partikül madde ve polen.</string>
+
+    <string name="shortcut_map">Harita</string>
+    <string name="shortcut_map_long">Hava haritası ve radar</string>
+    <string name="shortcut_alerts">Uyarılar</string>
+    <string name="shortcut_alerts_long">Bildirimler ve uyarılar</string>
+    <string name="shortcut_friends">Arkadaşlar</string>
+    <string name="shortcut_friends_long">Aile ve arkadaşlar</string>
+
+    <string name="radar_title">Yağmur radarı</string>
+    <string name="radar_open_map">Harita</string>
+    <string name="radar_forecast">Tahmin</string>
+    <string name="radar_unavailable">Radar şu anda kullanılamıyor</string>
+    <string name="radar_credit">Radar © RainViewer · Harita © OpenStreetMap katkıda bulunanlar, © CARTO</string>
+    <string name="graph_wind_legend">Rüzgar (%1$s)</string>
+    <string name="graph_gust_legend">Hamleler</string>
+</resources>

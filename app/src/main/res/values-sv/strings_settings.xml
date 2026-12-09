@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared settings words -->
+    <string name="s_back">Tillbaka</string>
+    <string name="s_apply">Använd</string>
+    <string name="s_cancel">Avbryt</string>
+    <!-- Accessibility label for the tick on the selected item -->
+    <string name="s_selected">Vald</string>
+    <string name="s_move_up">Flytta upp</string>
+    <string name="s_move_down">Flytta ned</string>
+    <!-- Accessibility label for the "open in browser" icon next to a data source -->
+    <string name="s_open_website">Öppna webbplats</string>
+
+    <!-- Settings main screen -->
+    <string name="s_settings_title">Inställningar</string>
+    <string name="s_group_look">Utseende och känsla</string>
+    <string name="s_appearance">Utseende</string>
+    <string name="s_appearance_sub">Färger, tema, typsnitt och vädereffekter</string>
+    <!-- Settings page title: arrangement of the forecast screen -->
+    <string name="s_layout">Layout</string>
+    <string name="s_app_icon">Appikon</string>
+    <string name="s_app_icon_sub">Statisk eller ändras med vädret</string>
+    <string name="s_widgets">Widgetar</string>
+    <string name="s_widgets_sub">Lägg till widgetar på startskärmen</string>
+    <!-- Row that opens the system per-app language page -->
+    <string name="s_language">Språk</string>
+    <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
+    <string name="s_language_sub">%1$s · Följer telefonens språk</string>
+    <!-- Settings group header: weather-related settings -->
+    <string name="s_group_weather">Väder</string>
+    <string name="s_alerts">Varningar och aviseringar</string>
+    <string name="s_alerts_sub">Varningar, regn, dagliga sammanfattningar och mer</string>
+    <string name="s_friends">Familj och vänner</string>
+    <string name="s_friends_sub">Vädret där dina nära finns</string>
+    <string name="s_units">Enheter</string>
+    <string name="s_units_sub">Metriskt, imperialt och klockformat</string>
+    <string name="s_data">Data och precision</string>
+    <string name="s_data_sub">Prognosmodell, lokal korrigering och källor</string>
+    <string name="s_activity">Din aktivitet</string>
+    <string name="s_activity_sub">Sviter, rekord och väder du har sett</string>
+    <string name="s_group_updates">Uppdateringar</string>
+    <string name="s_auto_update">Sök efter uppdateringar automatiskt</string>
+    <string name="s_auto_update_sub">Letar efter nya versioner på GitHub när appen startar</string>
+    <!-- %1$d = download progress in percent -->
+    <string name="s_update_downloading">Laddar ned… %1$d%%</string>
+    <string name="s_update_checking">Söker…</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_installed">Installerad version %1$s</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_install">Installera version %1$s</string>
+    <string name="s_update_check">Sök efter uppdateringar</string>
+    <string name="s_group_about">Om</string>
+    <string name="s_about_open_data">Öppna data, ingen spårning</string>
+    <string name="s_about_open_data_body">Inga konton, annonser, analysverktyg eller Google Play-tjänster. Prognoser från Open-Meteo.com (CC BY 4.0) baserade på nationella vädertjänster; varningar från NWS, ECCC, DWD och MeteoAlarm; radar från RainViewer; kartor © OpenStreetMap-bidragsgivare © CARTO. Se Data och precision för alla källor.</string>
+    <!-- %1$s = app version number -->
+    <string name="s_about_version">Version %1$s · Material 3 Expressive</string>
+    <string name="s_source_code">Källkod</string>
+    <string name="s_report_bug">Rapportera en bugg</string>
+    <string name="s_report_bug_sub">Öppnar ett nytt ärende på GitHub</string>
+
+    <!-- Settings > Widgets: list of home screen widgets with a short description each -->
+    <string name="s_widgets_tap_to_add">Tryck för att lägga till på startskärmen</string>
+    <string name="s_widgets_add_from_picker">Lägg till via widgetväljaren på startskärmen</string>
+    <string name="s_widgets_location">Plats</string>
+    <string name="s_widgets_follow_location">Följ din plats</string>
+    <string name="s_widgets_follow_location_desc">Widgetar som är inställda på din plats uppdateras även när appen är stängd. Kräver platsåtkomsten ”Tillåt alltid”.</string>
+    <string name="s_widgets_hint">Tryck länge på en widget och dra sedan i handtagen för att ändra storlek. Tryck på platsnamnet i en widget för att byta till nästa sparade plats.</string>
+    <!-- Widget name: current conditions -->
+    <string name="s_widget_now">Nu</string>
+    <string name="s_widget_now_desc">Aktuellt väder, från en smal kapsel till en hel instrumentpanel</string>
+    <string name="s_widget_hourly">Per timme</string>
+    <string name="s_widget_hourly_desc">De närmaste 48 timmarna, i sidor</string>
+    <string name="s_widget_daily">16-dygnsprognos</string>
+    <string name="s_widget_daily_desc">Rullbar daglig lista med temperaturstaplar</string>
+    <string name="s_widget_hub">Prognosnav</string>
+    <string name="s_widget_hub_desc">Flikar för timmar, dagar och detaljer</string>
+    <string name="s_widget_clock">Klocka och väder</string>
+    <string name="s_widget_clock_desc">Stor klocka och datum bredvid vädret</string>
+    <string name="s_widget_details">Detaljer</string>
+    <string name="s_widget_details_desc">Känns som, vind, luftfuktighet, UV, luft och mer</string>
+    <string name="s_widget_rain">Regn</string>
+    <string name="s_widget_rain_desc">Korttidsprognos och diagram över regnrisk</string>
+    <string name="s_widget_sunmoon">Sol och måne</string>
+    <string name="s_widget_sunmoon_desc">Solens position och månens fas</string>
+    <string name="s_widget_air">Luftkvalitet</string>
+    <string name="s_widget_air_desc">Stort AQI, nivå, partiklar och pollen</string>
+    <string name="s_widget_shape">Väderform</string>
+    <string name="s_widget_shape_desc">Temperaturen i en uttrycksfull form du väljer</string>
+    <string name="s_widget_stack">Prognosstapel</string>
+    <string name="s_widget_stack_desc">Nu, timmar och dagar som staplade paneler</string>
+    <string name="s_widget_tile">Dataruta</string>
+    <string name="s_widget_tile_desc">Ett mått, stort: vind, UV, luft, sol, måne och mer</string>
+
+    <!-- Settings > Layout -->
+    <!-- Hourly forecast style option: a temperature graph -->
+    <string name="s_layout_hourly_graph">Diagram</string>
+    <string name="s_layout_hourly_compact">Kompakt</string>
+    <string name="s_layout_hourly_cards">Kort</string>
+    <!-- Number of days shown in the daily forecast -->
+    <plurals name="s_layout_days">
+        <item quantity="one">%1$d dag</item>
+        <item quantity="other">%1$d dagar</item>
+    </plurals>
+    <!-- "Wet bulb" temperature: a heat-stress measure combining heat and humidity -->
+    <string name="s_wetbulb_group">Våttemperatur</string>
+    <string name="s_wetbulb_show">Visa våttemperatur</string>
+    <string name="s_wetbulb_show_sub">Bredvid \"känns som\": hur väl svett kan kyla dig i den här värmen och luftfuktigheten</string>
+    <string name="s_wetbulb_warn">Varna mig när det blir farligt</string>
+    <string name="s_wetbulb_warn_sub">En avisering så snart våttemperaturen väntas nå en farlig nivå</string>
+    <string name="s_layout_group_screen">Väderskärm</string>
+    <string name="s_layout_reset_order">Återställ ordning</string>
+
+    <!-- Settings > Units -->
+    <string name="s_units_temperature">Temperatur</string>
+    <string name="s_units_wind">Vindhastighet</string>
+    <string name="s_units_precip">Nederbörd</string>
+    <string name="s_units_pressure">Lufttryck</string>
+    <string name="s_units_distance">Avstånd</string>
+    <string name="s_units_24h">24-timmarsklocka</string>
+    <string name="s_units_presets">Snabbval</string>
+    <string name="s_units_preset_metric">Metriskt</string>
+    <string name="s_units_preset_imperial">Imperialt</string>
+    <!-- Unit preset as used in the United Kingdom (°C, mph, miles) -->
+    <string name="s_units_preset_uk">Storbritannien</string>
+
+    <!-- Settings > Appearance -->
+    <string name="s_ap_group_theme">Tema</string>
+    <string name="s_ap_theme">Tema</string>
+    <!-- Theme mode: follow the system light/dark setting -->
+    <string name="s_ap_theme_system">System</string>
+    <!-- Theme mode: light (not dark) colours -->
+    <string name="s_ap_theme_light">Ljust</string>
+    <!-- Theme mode: dark colours -->
+    <string name="s_ap_theme_dark">Mörkt</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_dark_only">%1$s finns bara i mörkt läge</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_light_only">%1$s finns bara i ljust läge</string>
+    <string name="s_ap_oled">OLED-svart</string>
+    <string name="s_ap_oled_sub">Helsvart bakgrund i mörkt tema, sparar batteri på OLED-skärmar</string>
+    <string name="s_ap_group_colour">Färg</string>
+    <string name="s_ap_colour_source">Färgkälla</string>
+    <!-- Colour source option: colours follow the current weather -->
+    <string name="s_ap_source_weather">Väder</string>
+    <!-- Colour source option: Material You colours from the wallpaper -->
+    <string name="s_ap_source_wallpaper">Bakgrund</string>
+    <!-- Colour source option: a colour the user picks -->
+    <string name="s_ap_source_custom">Egen</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_source_overridden">Åsidosatt av det hemliga temat %1$s</string>
+    <string name="s_ap_source_weather_sub">Skiftar med himlen: gyllene sol, skiffergrå moln, djupblå nätter</string>
+    <string name="s_ap_source_wallpaper_sub">Material You: färger från din bakgrundsbild</string>
+    <string name="s_ap_source_custom_sub">Din egen färg, nedan</string>
+    <string name="s_ap_custom_colour_action">Egen färg…</string>
+    <string name="s_ap_palette">Palettstil</string>
+    <string name="s_ap_palette_balanced">Balanserad</string>
+    <string name="s_ap_palette_vibrant">Livfull</string>
+    <string name="s_ap_palette_expressive">Uttrycksfull</string>
+    <string name="s_ap_palette_sub">Hur färgstarka väder- och egna teman är</string>
+    <string name="s_ap_group_secret">Hemliga teman</string>
+    <!-- %1$d = themes found, %2$d = total number of secret themes -->
+    <string name="s_ap_secret_found">%1$d av %2$d hittade</string>
+    <string name="s_ap_secret_hint">Fler finns gömda. Testa att skriva udda ord i platssökningen.</string>
+    <!-- The normal (non-secret) theme -->
+    <string name="s_ap_secret_default">Standard</string>
+    <string name="s_ap_group_text">Text</string>
+    <string name="s_ap_font_style">Typsnittsstil</string>
+    <!-- Font style option: the standard font -->
+    <string name="s_ap_font_default">Standard</string>
+    <!-- Font style option: wide and heavy letters -->
+    <string name="s_ap_font_chunky">Kraftig</string>
+    <!-- Font style option: narrow, tall letters -->
+    <string name="s_ap_font_tall">Hög</string>
+    <string name="s_ap_font_replaced">Ersatt av lästypsnittet</string>
+    <!-- Letter corner style -->
+    <string name="s_ap_edges">Kanter</string>
+    <string name="s_ap_edges_sharp">Skarpa</string>
+    <string name="s_ap_edges_rounded">Rundade</string>
+    <string name="s_ap_reading_font">Lästypsnitt</string>
+    <!-- Reading font option: no special reading font -->
+    <string name="s_ap_reading_none">Inget</string>
+    <!-- Reading font option: short for the OpenDyslexic font -->
+    <string name="s_ap_reading_dyslexic">Dyslexi</string>
+    <string name="s_ap_reading_sub">Lexend och OpenDyslexic är utformade för att vara lättare att läsa</string>
+    <string name="s_ap_hero">Bakgrund för huvudkortet</string>
+    <string name="s_ap_hero_sub">Färgat kort bakom det aktuella vädret</string>
+    <string name="s_ap_card_style">Kortstil</string>
+    <string name="s_ap_card_filled">Fyllda</string>
+    <string name="s_ap_card_outlined">Konturer</string>
+    <!-- Card style option: no card background -->
+    <string name="s_ap_card_none">Inga</string>
+    <string name="s_ap_icons">Väderikoner</string>
+    <string name="s_ap_icons_mono">Svartvita</string>
+    <!-- Weather icon option: coloured icons -->
+    <string name="s_ap_icons_colour">Färg</string>
+    <string name="s_ap_group_effects">Vädereffekter</string>
+    <string name="s_ap_animations">Animationer</string>
+    <string name="s_ap_animations_sub">Levande regn, snö, dimma, stjärnor och blixtar bakom prognosen</string>
+    <string name="s_ap_battery_saver">Pausa i batterisparläge</string>
+    <string name="s_ap_battery_saver_sub">Visa en stillastående himmel när batterisparläget är på</string>
+    <string name="s_ap_haptics">Haptisk återkoppling</string>
+    <string name="s_ap_haptics_sub">Känn åskan mullra och regndropparna smattra</string>
+    <!-- Live preview chip, %1$s = sample temperature like "21°" -->
+    <string name="s_ap_preview_feels">Känns som %1$s</string>
+    <string name="s_ap_weather_map">Temats väderkarta</string>
+    <string name="s_ap_weather_map_sub">Tryck på en himmel för att förhandsgranska den ovan</string>
+    <string name="s_ap_presets">Förinställda färger</string>
+    <!-- Font sample: example weather condition -->
+    <string name="s_ap_sample_condition">Halvklart</string>
+    <!-- Font sample: %1$s = sample temperature like "21°" -->
+    <string name="s_ap_sample_detail">Känns som %1$s · Svag vind</string>
+    <!-- Custom colour dialog -->
+    <string name="s_ap_custom_colour">Egen färg</string>
+    <!-- Preview chip: sunny weather -->
+    <string name="s_ap_sample_sunny">Soligt</string>
+    <string name="s_ap_sample_wind">Vind</string>
+    <string name="s_ap_hue">Nyans</string>
+    <string name="s_ap_saturation">Mättnad</string>
+    <string name="s_ap_brightness">Ljusstyrka</string>
+    <!-- Hexadecimal colour code field -->
+    <string name="s_ap_hex">Hex</string>
+
+    <!-- Sky looks used for theme previews (Appearance > Theme weather map) -->
+    <string name="s_sky_clear_day">Soligt</string>
+    <string name="s_sky_clear_night">Klar natt</string>
+    <string name="s_sky_partly_day">Halvklart</string>
+    <string name="s_sky_partly_night">Molnig natt</string>
+    <string name="s_sky_cloudy_day">Mulet</string>
+    <string name="s_sky_cloudy_night">Mulen natt</string>
+    <string name="s_sky_fog_day">Dimma</string>
+    <string name="s_sky_fog_night">Nattdimma</string>
+    <string name="s_sky_drizzle_day">Duggregn</string>
+    <string name="s_sky_drizzle_night">Duggregn i natt</string>
+    <string name="s_sky_rain_day">Regn</string>
+    <string name="s_sky_rain_night">Nattregn</string>
+    <string name="s_sky_freezing_day">Underkylt regn</string>
+    <string name="s_sky_freezing_night">Is i natt</string>
+    <string name="s_sky_snow_day">Snö</string>
+    <string name="s_sky_snow_night">Snö i natt</string>
+    <string name="s_sky_thunder_day">Åskväder</string>
+    <string name="s_sky_thunder_night">Nattåska</string>
+
+    <!-- Secret themes: hidden colour themes. Names and descriptions only; the unlock words are not translated. -->
+    <string name="s_secret_terminal">Terminal</string>
+    <string name="s_secret_terminal_blurb">Fosforgrönt mot helsvart. För root-användaren i dig.</string>
+    <string name="s_secret_ember">Glöd</string>
+    <string name="s_secret_ember_blurb">Matt svart och ett enda glödande rött kol.</string>
+    <string name="s_secret_glacier">Glaciär</string>
+    <string name="s_secret_glacier_blurb">Blå is, vitt ljus och mycket kall luft.</string>
+    <string name="s_secret_sakura">Sakura</string>
+    <string name="s_secret_sakura_blurb">Körsbärsblomsrosa med friska vårlöv.</string>
+    <string name="s_secret_neon_dusk">Neonskymning</string>
+    <string name="s_secret_neon_dusk_blurb">Klarrosa och elektrisk cyan över en stad vid midnatt.</string>
+    <string name="s_secret_brass">Mässing</string>
+    <string name="s_secret_brass_blurb">Polerad mässing, grön ärg och gasljus.</string>
+    <string name="s_secret_moss">Mossa</string>
+    <string name="s_secret_moss_blurb">Skogsbottnens gröna toner och sen eftermiddags guld.</string>
+    <string name="s_secret_paper">Papper</string>
+    <string name="s_secret_paper_blurb">Bläck på papper. Ingen färg, inga distraktioner.</string>
+    <string name="s_secret_lagoon">Lagun</string>
+    <string name="s_secret_lagoon_blurb">Turkosa grund och korallrev.</string>
+
+    <!-- Settings > App icon -->
+    <!-- Icon mode that changes with the current weather -->
+    <string name="s_icon_dynamic">Dynamisk</string>
+    <string name="s_icon_dynamic_sub">Ändras med vädret</string>
+    <!-- Group of weather-themed app icons -->
+    <string name="s_icon_group_weather">Väder</string>
+    <!-- Group of the classic app icons -->
+    <string name="s_icon_group_classic">Klassiska</string>
+    <string name="s_icon_hint">Ikonen uppdateras när du lämnar appen; vissa startprogram behöver en liten stund.</string>
+    <string name="s_icon_hero_dynamic">Dynamisk · matchar vädret just nu</string>
+    <string name="s_icon_hero_fixed">Fast ikon</string>
+    <!-- Accessibility label: badge marking the icon the dynamic mode shows right now -->
+    <string name="s_icon_now_cd">Nu</string>
+
+    <!-- Settings > Data & accuracy -->
+    <string name="s_data_title">Data</string>
+    <string name="s_data_intro">Var din prognos kommer ifrån</string>
+    <string name="s_data_intro_body">Expressive Weather använder fria, öppna data från nationella vädertjänster. Inget konto, ingen API-nyckel, ingen spårning: endast platsen du tittar på skickas till tjänsterna nedan.</string>
+    <string name="s_data_group_model">Prognosmodell</string>
+    <string name="s_data_about_models">Om modellerna</string>
+    <string name="s_data_about_models_body">Auto väljer den skarpaste modellen för ditt område – till exempel ICON-D2 i Tyskland, AROME i Frankrike, HRRR i USA eller Harmonie i Nederländerna – och väger in ECMWF och GFS för senare dagar. Att välja modell själv är bra för att jämföra; när den saknar data för något (UV, sikt, regnrisk eller senare dagar) fyller Auto-prognosen i luckan.</string>
+    <string name="s_data_group_accuracy">Precision</string>
+    <string name="s_data_local_correction">Lokal korrigering</string>
+    <!-- %1$d = search radius in km -->
+    <string name="s_data_local_correction_sub">Jämför prognosen med närmaste väderstation på en flygplats (METAR, inom %1$d km) och justerar de närmaste 6 timmarna mot det som faktiskt uppmäts. Integritet: endast ett ungefärligt område runt dig (en avrundad ruta på ~70 km) skickas till NOAA:s aviationweather.gov – aldrig din exakta plats.</string>
+    <string name="s_data_show_source">Visa datakälla</string>
+    <string name="s_data_show_source_sub">Visa vilken modell och station som användes längst ned i prognosen.</string>
+    <string name="s_data_group_sources">Datakällor</string>
+    <!-- Data sources list: what each provider is used for, and its licence -->
+    <string name="s_src_openmeteo_use">Prognoser, luftkvalitet (Copernicus CAMS), hav och platssökning</string>
+    <string name="s_src_national">Nationella vädertjänster</string>
+    <string name="s_src_national_use">Modeller som Auto använder: DWD, NOAA, ECMWF, Météo-France, Met Office, KNMI, DMI, MET Norway, MeteoSwiss, ECCC, JMA med flera</string>
+    <string name="s_src_national_licence">Öppna data, oftast CC BY 4.0</string>
+    <!-- %1$s = forecast model name -->
+    <string name="s_src_model_use">Prognosmodell: %1$s</string>
+    <string name="s_src_cams_use">Modell för luftkvalitet och pollen (via Open-Meteo)</string>
+    <string name="s_src_cams_licence">Copernicus-licens</string>
+    <string name="s_src_marine_use">Vågor, dyning, vattentemperatur, strömmar och tidvatten</string>
+    <string name="s_src_awc_use">Aktuella flygplatsobservationer (METAR) för lokal korrigering</string>
+    <string name="s_src_public_domain">Allmän egendom</string>
+    <string name="s_src_nominatim_use">Namn på din nuvarande plats</string>
+    <string name="s_src_nominatim_licence">ODbL, © OpenStreetMap-bidragsgivare</string>
+    <string name="s_src_rainviewer_use">Regnradarbilder</string>
+    <string name="s_src_rainviewer_licence">Gratis API, källhänvisning</string>
+    <string name="s_src_carto_use">Kartbrickor under radarn</string>
+    <string name="s_src_carto_licence">© CARTO, © OpenStreetMap-bidragsgivare</string>
+    <string name="s_src_nhc_use">Banor för tropiska stormar och orkaner</string>
+    <string name="s_src_nws_use">Vädervarningar i USA</string>
+    <string name="s_src_meteoalarm_use">Vädervarningar i hela Europa</string>
+    <string name="s_src_dwd_use">Vädervarningar i Tyskland</string>
+    <string name="s_src_dwd_licence">Öppna data från DWD, CC BY 4.0</string>
+    <string name="s_src_eccc_use">Vädervarningar i Kanada</string>
+    <string name="s_src_eccc_licence">ECCC:s licens för öppna data</string>
+    <string name="s_src_github_use">Appuppdateringar</string>
+    <string name="s_src_github_licence">GitHubs villkor</string>
+
+    <!-- Settings > Your activity (usage stats) -->
+    <string name="s_stats_streak">Aktuell svit</string>
+    <string name="s_stats_best_streak">Bästa svit</string>
+    <!-- Unit shown under a streak number (the number itself is shown separately above) -->
+    <plurals name="s_stats_days_unit">
+        <item quantity="one">dag</item>
+        <item quantity="other">dagar</item>
+    </plurals>
+    <string name="s_stats_hottest">Varmaste</string>
+    <string name="s_stats_coldest">Kallaste</string>
+    <string name="s_stats_days_checked_in">Dagar med besök</string>
+    <!-- %1$s = date, e.g. "3 Mar 2026" -->
+    <string name="s_stats_since">sedan %1$s</string>
+    <string name="s_stats_places">Utforskade platser</string>
+    <!-- %1$d = conditions seen, %2$d = total number of conditions -->
+    <string name="s_stats_conditions">Observerat väder · %1$d av %2$d</string>
+    <string name="s_stats_privacy">Sparas bara på den här enheten. Inget härifrån laddas upp någonstans.</string>
+    <!-- Weather conditions collected in "Your activity" -->
+    <string name="s_stats_sky_clear">Klart</string>
+    <string name="s_stats_sky_partly">Halvklart</string>
+    <string name="s_stats_sky_cloudy">Molnigt</string>
+    <string name="s_stats_sky_fog">Dimma</string>
+    <string name="s_stats_sky_drizzle">Duggregn</string>
+    <string name="s_stats_sky_rain">Regn</string>
+    <string name="s_stats_sky_freezing">Underkylt</string>
+    <string name="s_stats_sky_snow">Snö</string>
+    <string name="s_stats_sky_thunder">Åska</string>
+
+    <!-- Places screen (search and saved places) -->
+    <string name="s_loc_search_hint">Sök städer och platser</string>
+    <!-- Accessibility label: clear the search field -->
+    <string name="s_loc_clear">Rensa</string>
+    <!-- %1$s = what the user typed -->
+    <string name="s_loc_no_results">Inga platser hittades för ”%1$s”</string>
+    <string name="s_loc_your_location">Din plats</string>
+    <string name="s_loc_current">Nuvarande plats</string>
+    <string name="s_loc_current_sub">Använd GPS- eller nätverksplats</string>
+    <string name="s_loc_saved">Sparade platser</string>
+    <string name="s_loc_empty">Sök ovan för att lägga till platser.</string>
+    <!-- Accessibility label, %1$s = place name -->
+    <string name="s_loc_remove">Ta bort %1$s</string>
+
+    <!-- App update dialog -->
+    <string name="s_upd_title">Uppdatering tillgänglig</string>
+    <!-- %1$s = new version, %2$s = installed version -->
+    <string name="s_upd_body">Version %1$s har släppts (du har %2$s).</string>
+    <!-- Button while downloading, %1$d = percent -->
+    <string name="s_upd_downloading">Laddar ned %1$d%%</string>
+    <!-- Button: install the update -->
+    <string name="s_upd_update">Uppdatera</string>
+    <string name="s_upd_later">Senare</string>
+
+    <!-- Drop Dash: hidden mini game (you steer a raindrop) -->
+    <string name="s_game_exit">Avsluta</string>
+    <!-- %1$d = current score, %2$d = best score -->
+    <string name="s_game_score_best">%1$d   ·   Bästa %2$d</string>
+    <!-- Shown when the raindrop is lost (game over) -->
+    <string name="s_game_over">Avdunstad!</string>
+    <string name="s_game_title">Drop Dash</string>
+    <!-- %1$d = final score -->
+    <string name="s_game_score">Poäng %1$d</string>
+    <!-- %1$d = final score, which is a new personal best -->
+    <string name="s_game_score_new_best">Poäng %1$d · nytt rekord!</string>
+    <string name="s_game_intro">Dra för att styra din regndroppe.\nSamla droppar och undvik solstrålar och blixtar.</string>
+    <string name="s_game_play_again">Spela igen</string>
+    <string name="s_game_start">Starta</string>
+</resources>

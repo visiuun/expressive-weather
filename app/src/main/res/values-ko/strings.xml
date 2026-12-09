@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Expressive Weather</string>
+
+    <string name="widget_now_label">현재</string>
+    <string name="widget_now_desc">현재 날씨입니다. 알약 모양으로 줄이거나 크게 늘려 시간별 예보를 추가하세요.</string>
+    <string name="widget_hourly_label">시간별</string>
+    <string name="widget_hourly_desc">향후 48시간 예보입니다. 화살표로 페이지를 넘겨 보세요.</string>
+    <string name="widget_daily_label">16일 예보</string>
+    <string name="widget_daily_desc">기온 범위 막대가 있는 스크롤형 일별 예보입니다.</string>
+    <string name="widget_forecast_label">예보 허브</string>
+    <string name="widget_forecast_desc">시간별, 일별, 세부정보 탭을 전환할 수 있는 대화형 위젯입니다.</string>
+    <string name="widget_clock_label">시계 및 날씨</string>
+    <string name="widget_clock_desc">큰 시계와 날짜, 현재 날씨를 보여 줍니다. 시간을 탭하면 알람이 열립니다.</string>
+    <string name="widget_details_label">세부정보</string>
+    <string name="widget_details_desc">체감 온도, 바람, 습도, 자외선, 대기질 등을 보여 줍니다. 타일을 탭하면 자세히 볼 수 있습니다.</string>
+    <string name="widget_rain_label">비</string>
+    <string name="widget_rain_desc">향후 몇 시간의 강수 초단기 예보와 강수 확률입니다.</string>
+    <string name="widget_sunmoon_label">해와 달</string>
+    <string name="widget_sunmoon_desc">태양 위치, 일출, 일몰, 달의 위상을 보여 줍니다.</string>
+    <string name="widget_air_label">대기질</string>
+    <string name="widget_air_desc">미국 AQI와 등급, 미세먼지, 꽃가루를 보여 줍니다.</string>
+
+    <string name="shortcut_map">지도</string>
+    <string name="shortcut_map_long">날씨 지도 및 레이더</string>
+    <string name="shortcut_alerts">알림</string>
+    <string name="shortcut_alerts_long">알림 및 기상특보</string>
+    <string name="shortcut_friends">친구</string>
+    <string name="shortcut_friends_long">가족 및 친구</string>
+
+    <string name="radar_title">강수 레이더</string>
+    <string name="radar_open_map">지도</string>
+    <string name="radar_forecast">예보</string>
+    <string name="radar_unavailable">지금은 레이더를 사용할 수 없습니다</string>
+    <string name="radar_credit">레이더 © RainViewer · 지도 © OpenStreetMap 기여자, © CARTO</string>
+    <string name="graph_wind_legend">바람(%1$s)</string>
+    <string name="graph_gust_legend">돌풍</string>
+</resources>

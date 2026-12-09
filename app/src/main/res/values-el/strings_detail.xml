@@ -1,0 +1,500 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Shared (detail screens) -->
+    <!-- Content description of the back button in the top bar -->
+    <string name="dt_back">Πίσω</string>
+    <!-- Capitalised day words used as titles/labels -->
+    <string name="dt_today">Σήμερα</string>
+    <string name="dt_tomorrow">Αύριο</string>
+    <string name="dt_tonight">Απόψε</string>
+    <!-- Label for the current hour in charts -->
+    <string name="dt_now">Τώρα</string>
+    <!-- Lower-case day words used in the middle of a sentence, e.g. "Roughest tomorrow", "In 3 days" -->
+    <string name="dt_today_lc">σήμερα</string>
+    <string name="dt_tomorrow_lc">αύριο</string>
+    <!-- Used mid-sentence: "Roughest on Monday". %1$s = full weekday name.
+         Greek: no article (it would differ for Σάββατο); the sentences using it are built with a colon. -->
+    <string name="dt_on_weekday">%1$s</string>
+    <!-- Generic "A · B" join of two values -->
+    <string name="dt_dot_pair">%1$s · %2$s</string>
+    <!-- Generic "label: value" -->
+    <string name="dt_label_value">%1$s: %2$s</string>
+    <!-- "<level> around <time>", e.g. "High around 15:00" -->
+    <string name="dt_label_around">%1$s γύρω στις %2$s</string>
+    <!-- Wave period / seconds value, e.g. "8 s" -->
+    <string name="dt_seconds_short">%1$d δ.</string>
+    <!-- Direction something comes from, e.g. "from SW" -->
+    <string name="dt_from_dir">από %1$s</string>
+    <string name="dt_below_horizon">Κάτω από τον ορίζοντα</string>
+
+    <!-- ============================================================ Formatting helpers -->
+    <!-- "Today 14:20" etc. %1$s = time -->
+    <string name="dt_when_today">Σήμερα %1$s</string>
+    <string name="dt_when_tomorrow">Αύριο %1$s</string>
+    <string name="dt_when_yesterday">Χθες %1$s</string>
+    <!-- %1$s = short weekday, %2$s = time -->
+    <string name="dt_when_day">%1$s %2$s</string>
+    <!-- Relative day count, lower case, used mid-sentence and capitalised at start -->
+    <plurals name="dt_in_days">
+        <item quantity="one">σε %d ημέρα</item>
+        <item quantity="other">σε %d ημέρες</item>
+    </plurals>
+    <!-- Signed durations, %1$s = sign (+ or −) -->
+    <string name="dt_signed_s">%1$s%2$d δ.</string>
+    <string name="dt_signed_h_min">%1$s%2$d ώ. %3$d λ.</string>
+    <string name="dt_signed_min_s">%1$s%2$d λ. %3$d δ.</string>
+    <!-- Signed pressure change in 3 hours: %1$s = sign, %2$s = number, %3$s = unit -->
+    <string name="dt_pressure_delta">%1$s%2$s %3$s σε 3 ώρες</string>
+
+    <!-- ============================================================ Data source line / observation badge -->
+    <!-- %1$s = station code (e.g. EHAM), %2$s = distance -->
+    <string name="dt_obs_label">Επαληθευμένο τοπικά · %1$s %2$s</string>
+    <!-- %1$s station name, %2$s station code, %3$s distance, %4$s temperature, %5$d minutes, %6$s temperature correction -->
+    <plurals name="dt_obs_detail">
+        <item quantity="one">%1$s (%2$s), σε απόσταση %3$s, μέτρησε %4$s πριν από %5$d λεπτό. Οι επόμενες ώρες διορθώθηκαν κατά %6$s και επιστρέφουν σταδιακά στο μοντέλο μέσα σε 6 ώρες.</item>
+        <item quantity="other">%1$s (%2$s), σε απόσταση %3$s, μέτρησε %4$s πριν από %5$d λεπτά. Οι επόμενες ώρες διορθώθηκαν κατά %6$s και επιστρέφουν σταδιακά στο μοντέλο μέσα σε 6 ώρες.</item>
+    </plurals>
+    <!-- %1$s = forecast model name -->
+    <string name="dt_src_forecast">Πρόγνωση: %1$s μέσω Open-Meteo</string>
+    <string name="dt_src_best_model">Καλύτερο περιφερειακό μοντέλο</string>
+    <string name="dt_src_gaps">τα κενά συμπληρώνονται αυτόματα</string>
+    <!-- %1$s = station code, %2$s = distance -->
+    <string name="dt_src_corrected">διορθωμένο με %1$s (%2$s)</string>
+    <string name="dt_src_sea">θάλασσα: Open-Meteo Marine</string>
+
+    <!-- ============================================================ Metric detail screen -->
+    <plurals name="dt_next_hours">
+        <item quantity="one">Επόμενη %d ώρα</item>
+        <item quantity="other">Επόμενες %d ώρες</item>
+    </plurals>
+    <plurals name="dt_next_days">
+        <item quantity="one">Επόμενη %d ημέρα</item>
+        <item quantity="other">Επόμενες %d ημέρες</item>
+    </plurals>
+    <plurals name="dt_next_nights">
+        <item quantity="one">Επόμενη %d νύχτα</item>
+        <item quantity="other">Επόμενες %d νύχτες</item>
+    </plurals>
+    <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
+    <string name="dt_about_metric">Πληροφορίες: %1$s</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Ριπές</string>
+    <!-- Chart legend: actual temperature (vs feels-like) -->
+    <string name="dt_actual">Πραγματική</string>
+
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">Από %1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Ριπές έως %1$s.</string>
+    <string name="dt_wind_compass_note">Το βέλος δείχνει προς τα πού φυσάει ο άνεμος — ακολουθεί την πυξίδα του τηλεφώνου σας, οπότε ταιριάζει με τον πραγματικό κόσμο.</string>
+    <string name="dt_wind_no_compass">Αυτή η συσκευή δεν έχει πυξίδα, οπότε ο βορράς είναι επάνω.</string>
+    <!-- Humidity hero -->
+    <string name="dt_hum_hero_sub">Σημείο δρόσου %1$s. Γείρετε ή κουνήστε το τηλέφωνο — το νερό κινείται μαζί του.</string>
+    <!-- Feels-like hero. %1$s = actual temperature -->
+    <string name="dt_feels_actual">Πραγματική %1$s</string>
+    <string name="dt_feels_wind_chill">Η ψύξη από τον άνεμο κάνει το κρύο πιο έντονο.</string>
+    <string name="dt_feels_colder">Νιώθεται πιο κρύο από ό,τι δείχνει το θερμόμετρο.</string>
+    <string name="dt_feels_humid">Η υγρασία κάνει τη ζέστη πιο έντονη.</string>
+    <string name="dt_feels_warmer">Ο ήλιος και η άπνοια κάνουν τον καιρό να νιώθεται πιο ζεστός.</string>
+    <string name="dt_feels_close">Κοντά στην πραγματική θερμοκρασία.</string>
+    <!-- Visibility hero -->
+    <string name="dt_vis_hero_sub">Πόσο μακριά διακρίνετε καθαρά αντικείμενα. Η ομίχλη, η βροχή, το χιόνι και η αχλή τη μειώνουν.</string>
+    <!-- Precipitation hero -->
+    <string name="dt_precip_hero_caption">Αναμένεται τις επόμενες 24 ώρες</string>
+    <string name="dt_precip_hero_chance">Μέγιστη ωριαία πιθανότητα %1$d%%.</string>
+    <!-- Cloud hero -->
+    <string name="dt_cloud_hero_sub">Το ποσοστό του ουρανού που καλύπτουν τα σύννεφα.</string>
+    <!-- Sun hero. %1$s = daylight duration, %2$s = sunshine duration -->
+    <string name="dt_sun_hero_sub">%1$s φως ημέρας, αναμένονται %2$s ηλιοφάνειας.</string>
+    <!-- Air quality -->
+    <string name="dt_us_aqi">US AQI</string>
+    <string name="dt_eu_aqi">Ευρωπαϊκός AQI</string>
+    <!-- Appended after US AQI advice. %1$d = value, %2$s = level -->
+    <string name="dt_air_eu_suffix">Ευρωπαϊκός AQI %1$d (%2$s).</string>
+    <!-- Pollen -->
+    <string name="dt_pollen_unit">κόκκοι/m³</string>
+    <string name="dt_pollen_grains">%1$d κόκκοι/m³</string>
+    <string name="dt_pollen_none">Δεν υπάρχουν δεδομένα γύρης</string>
+    <string name="dt_pollen_europe_only">Οι προγνώσεις γύρης του Copernicus CAMS καλύπτουν μόνο την Ευρώπη.</string>
+    <string name="dt_by_plant">Ανά φυτό</string>
+    <!-- Pollen plant names (only the first 5 letters are shown under the chart) -->
+    <string name="dt_pollen_alder">Σκλήθρο</string>
+    <string name="dt_pollen_birch">Σημύδα</string>
+    <string name="dt_pollen_grass">Αγρωστώδη</string>
+    <string name="dt_pollen_mugwort">Αρτεμισία</string>
+    <string name="dt_pollen_olive">Ελιά</string>
+    <string name="dt_pollen_ragweed">Αμβροσία</string>
+    <!-- Sun table -->
+    <string name="dt_sunrise_sunset">Ανατολή &amp; δύση</string>
+    <!-- %1$s = sunshine duration -->
+    <string name="dt_sun_duration">%1$s ηλιοφάνεια</string>
+
+    <!-- Cloud cover words (sky condition) -->
+    <string name="dt_cloud_clear">Αίθριος ουρανός</string>
+    <string name="dt_cloud_mostly_clear">Κυρίως αίθριος</string>
+    <string name="dt_cloud_partly">Λίγα σύννεφα</string>
+    <string name="dt_cloud_mostly_cloudy">Κυρίως νεφελώδης</string>
+    <string name="dt_cloud_overcast">Συννεφιά</string>
+
+    <!-- "About ..." explanations on the metric screen -->
+    <string name="dt_about_wind">Η ταχύτητα του ανέμου είναι ο μέσος όρος 10 λεπτών σε ύψος 10 m από το έδαφος. Οι ριπές είναι σύντομα ξεσπάσματα που μπορεί να είναι πολύ ισχυρότερα. Η διεύθυνση δείχνει από πού ΕΡΧΕΤΑΙ ο άνεμος: ένας βόρειος άνεμος φυσάει από βορρά προς νότο.</string>
+    <string name="dt_about_humidity">Η σχετική υγρασία δείχνει πόσους υδρατμούς περιέχει ο αέρας σε σύγκριση με το μέγιστο σε αυτή τη θερμοκρασία. Το σημείο δρόσου δείχνει καλύτερα πόσο αποπνικτικός είναι ο καιρός: όσο υψηλότερο είναι, τόσο πιο βαρύς ο αέρας.</string>
+    <string name="dt_about_uv">Ο δείκτης UV μετρά την ένταση της υπεριώδους ακτινοβολίας που προκαλεί εγκαύματα. Κορυφώνεται γύρω στο ηλιακό μεσημέρι και είναι υψηλότερος σε μεγάλο υψόμετρο και κοντά σε νερό, χιόνι και άμμο. Τα σύννεφα τον μειώνουν, αλλά όχι πάντα πολύ.</string>
+    <string name="dt_about_feels">Η αισθητή θερμοκρασία συνδυάζει τη θερμοκρασία του αέρα με τον άνεμο, την υγρασία και την ηλιοφάνεια, για να εκτιμήσει πώς νιώθετε τον καιρό στο δέρμα σας.</string>
+    <string name="dt_about_pressure">Ατμοσφαιρική πίεση στο επίπεδο της θάλασσας. Η κανονική πίεση είναι 1013 hPa. Οι αντικυκλώνες φέρνουν συνήθως σταθερό καιρό· τα βαρομετρικά χαμηλά φέρνουν σύννεφα, άνεμο και βροχή. Η γρήγορη πτώση της πίεσης προμηνύει καταιγίδα.</string>
+    <string name="dt_about_visibility">Η οριζόντια απόσταση στην οποία διακρίνονται καθαρά τα αντικείμενα. Κάτω από 1 km είναι ομίχλη· κάτω από 10 km συνήθως σημαίνει αχλή, καταχνιά ή βροχόπτωση.</string>
+    <string name="dt_about_precip">Συνολική βροχή, μπόρες και χιόνι (ως ισοδύναμο νερού) ανά ώρα. Το ποσοστό είναι η πιθανότητα να πέσουν τουλάχιστον 0,1 mm μέσα σε αυτή την ώρα, συνδυασμένη από διάφορα μοντέλα καιρού.</string>
+    <string name="dt_about_cloud">Το ποσοστό του ουρανού που καλύπτεται από σύννεφα σε όλα τα ύψη. Τα χαμηλά σύννεφα κρύβουν περισσότερο τον ήλιο· τα ψηλά, λεπτά σύννεφα μπορεί να αφήνουν να περνά αρκετή ηλιοφάνεια.</string>
+    <string name="dt_about_sun">Ανατολή και δύση είναι οι στιγμές που το πάνω άκρο του ήλιου αγγίζει τον ορίζοντα. Η διάρκεια ημέρας είναι ο χρόνος ανάμεσά τους· η ηλιοφάνεια είναι ο χρόνος με άμεσο ήλιο που δεν κρύβεται από σύννεφα.</string>
+    <string name="dt_about_moon">Η σελήνη ολοκληρώνει έναν πλήρη κύκλο φάσεων κάθε 29,5 ημέρες. Οι φάσεις υπολογίζονται στη συσκευή σας, οπότε λειτουργούν και χωρίς σύνδεση.</string>
+    <string name="dt_about_air">Ο Δείκτης Ποιότητας Αέρα μετατρέπει τις συγκεντρώσεις ρύπων σε έναν αριθμό. Βασίζεται στο μοντέλο της Υπηρεσίας Παρακολούθησης της Ατμόσφαιρας Copernicus (CAMS) και όχι σε τοπικό αισθητήρα, οπότε πολύ τοπικές πηγές ρύπανσης μπορεί να μην εμφανίζονται.</string>
+    <string name="dt_about_sea">Το ύψος κύματος είναι το σημαντικό ύψος κύματος: ο μέσος όρος του ψηλότερου ενός τρίτου των κυμάτων, περίπου όσο θα εκτιμούσε ένας έμπειρος παρατηρητής. Μεμονωμένα κύματα μπορεί να είναι έως και διπλάσια. Η αποθαλασσία προέρχεται από μακρινές καταιγίδες· τα κύματα ανέμου από τον τοπικό άνεμο. Δεδομένα: Open-Meteo Marine (μοντέλα κυμάτων και ωκεανών ECMWF, Météo-France, DWD και Copernicus Marine).</string>
+    <string name="dt_about_pollen">Συγκέντρωση γύρης σε κόκκους ανά κυβικό μέτρο αέρα, από το ευρωπαϊκό μοντέλο γύρης CAMS. Τα ευαίσθητα άτομα μπορεί να εμφανίσουν συμπτώματα από περίπου 10–20 κόκκους/m³ για τα αγρωστώδη και τη σημύδα.</string>
+
+    <!-- Scale legends on the metric screen: label (range + level) and explanation -->
+    <!-- UV index scale -->
+    <string name="dt_scale_uv_low">0–2 Χαμηλός</string>
+    <string name="dt_scale_uv_low_text">Δεν χρειάζεται προστασία.</string>
+    <string name="dt_scale_uv_moderate">3–5 Μέτριος</string>
+    <string name="dt_scale_uv_moderate_text">Αναζητήστε σκιά το μεσημέρι, βάλτε αντηλιακό.</string>
+    <string name="dt_scale_uv_high">6–7 Υψηλός</string>
+    <string name="dt_scale_uv_high_text">Απαραίτητη προστασία, περιορίστε τον μεσημεριανό ήλιο.</string>
+    <string name="dt_scale_uv_very_high">8–10 Πολύ υψηλός</string>
+    <string name="dt_scale_uv_very_high_text">Επιπλέον προστασία, αποφύγετε τον μεσημεριανό ήλιο.</string>
+    <string name="dt_scale_uv_extreme">11+ Ακραίος</string>
+    <string name="dt_scale_uv_extreme_text">Μείνετε σε εσωτερικό χώρο γύρω στο μεσημέρι.</string>
+    <!-- US AQI scale -->
+    <string name="dt_scale_aqi_good">0–50 Καλή</string>
+    <string name="dt_scale_aqi_good_text">Η ποιότητα του αέρα είναι ικανοποιητική.</string>
+    <string name="dt_scale_aqi_moderate">51–100 Μέτρια</string>
+    <string name="dt_scale_aqi_moderate_text">Αποδεκτή· ιδιαίτερα ευαίσθητα άτομα μπορεί να επηρεαστούν.</string>
+    <string name="dt_scale_aqi_sensitive">101–150 Ανθυγιεινή για ευαίσθητες ομάδες</string>
+    <string name="dt_scale_aqi_sensitive_text">Παιδιά, ηλικιωμένοι και άτομα με πνευμονοπάθειες να περιορίσουν την έντονη σωματική δραστηριότητα.</string>
+    <string name="dt_scale_aqi_unhealthy">151–200 Ανθυγιεινή</string>
+    <string name="dt_scale_aqi_unhealthy_text">Όλοι μπορεί να αρχίσουν να νιώθουν επιπτώσεις.</string>
+    <string name="dt_scale_aqi_very_unhealthy">201–300 Πολύ ανθυγιεινή</string>
+    <string name="dt_scale_aqi_very_unhealthy_text">Συναγερμός για την υγεία.</string>
+    <string name="dt_scale_aqi_hazardous">301+ Επικίνδυνη</string>
+    <string name="dt_scale_aqi_hazardous_text">Συνθήκες έκτακτης ανάγκης.</string>
+    <!-- Humidity (dew point) scale -->
+    <string name="dt_scale_hum_dry">Σημείο δρόσου &lt; 10°C · Ξηρός</string>
+    <string name="dt_scale_hum_dry_text">Καθαρός, ξηρός αέρας.</string>
+    <string name="dt_scale_hum_comfortable">10–15°C · Άνετος</string>
+    <string name="dt_scale_hum_comfortable_text">Δεν θα καταλάβετε την υγρασία.</string>
+    <string name="dt_scale_hum_noticeable">15–18°C · Αισθητή υγρασία</string>
+    <string name="dt_scale_hum_noticeable_text">Η υγρασία αρχίζει να γίνεται αισθητή.</string>
+    <string name="dt_scale_hum_sticky">18–21°C · Κολλώδης</string>
+    <string name="dt_scale_hum_sticky_text">Μουσκεμένη αίσθηση· η άσκηση κουράζει περισσότερο.</string>
+    <string name="dt_scale_hum_muggy">21–24°C · Αποπνικτικός</string>
+    <string name="dt_scale_hum_muggy_text">Δυσάρεστος για τους περισσότερους.</string>
+    <string name="dt_scale_hum_oppressive">24°C+ · Ασφυκτικός</string>
+    <string name="dt_scale_hum_oppressive_text">Πολύ δυσάρεστος.</string>
+    <!-- Sea state scale (wave height) -->
+    <string name="dt_scale_sea_calm">&lt; 0,1 m · Γαλήνη</string>
+    <string name="dt_scale_sea_calm_text">Θάλασσα σαν καθρέφτης.</string>
+    <string name="dt_scale_sea_rippled">0,1–0,5 m · Ρυτιδωμένη</string>
+    <string name="dt_scale_sea_rippled_text">Μικροί κυματισμοί, χωρίς αφρισμένες κορυφές.</string>
+    <string name="dt_scale_sea_slight">0,5–1,25 m · Ελαφρά κυματώδης</string>
+    <string name="dt_scale_sea_slight_text">Μικρά κύματα, λίγα προβατάκια.</string>
+    <string name="dt_scale_sea_moderate">1,25–2,5 m · Κυματώδης</string>
+    <string name="dt_scale_sea_moderate_text">Πολλά προβατάκια.</string>
+    <string name="dt_scale_sea_rough">2,5–4 m · Ταραγμένη</string>
+    <string name="dt_scale_sea_rough_text">Μεγάλα κύματα, αφρός και πιτσιλιές.</string>
+    <string name="dt_scale_sea_very_rough">4–6 m · Πολύ ταραγμένη</string>
+    <string name="dt_scale_sea_very_rough_text">Φουσκωμένη θάλασσα.</string>
+    <string name="dt_scale_sea_high">6 m+ · Θαλασσοταραχή</string>
+    <string name="dt_scale_sea_high_text">Επικίνδυνη θάλασσα.</string>
+    <!-- Fire weather index scale -->
+    <string name="dt_scale_fire_low">0–14 Χαμηλός</string>
+    <string name="dt_scale_fire_low_text">Οι φωτιές δύσκολα εξαπλώνονται γρήγορα.</string>
+    <string name="dt_scale_fire_moderate">15–29 Μέτριος</string>
+    <string name="dt_scale_fire_moderate_text">Προσοχή με τις φλόγες σε εξωτερικούς χώρους.</string>
+    <string name="dt_scale_fire_high">30–49 Υψηλός</string>
+    <string name="dt_scale_fire_high_text">Αποφύγετε τις ανοιχτές φωτιές κοντά σε ξερά χόρτα.</string>
+    <string name="dt_scale_fire_very_high">50–74 Πολύ υψηλός</string>
+    <string name="dt_scale_fire_very_high_text">Καμία ανοιχτή φωτιά.</string>
+    <string name="dt_scale_fire_extreme">75+ Ακραίος</string>
+    <string name="dt_scale_fire_extreme_text">Τηρήστε τις απαγορεύσεις· να είστε έτοιμοι να απομακρυνθείτε.</string>
+    <!-- Wind speed scale (labels are just km/h ranges) -->
+    <string name="dt_scale_wind_light_text">Ασθενής: θροΐζουν τα φύλλα, κυματίζουν οι σημαίες.</string>
+    <string name="dt_scale_wind_moderate_text">Μέτριος έως λαμπρός: κινούνται μικρά κλαδιά, σηκώνεται σκόνη.</string>
+    <string name="dt_scale_wind_strong_text">Ισχυρός: κινούνται μεγάλα κλαδιά, δύσκολο το περπάτημα κόντρα στον αέρα.</string>
+    <string name="dt_scale_wind_gale_text">Θυελλώδης: σπάνε κλαδάκια, πιθανές ζημιές σε κατασκευές.</string>
+
+    <!-- ============================================================ Humidity / cooling insight cards -->
+    <string name="dt_humidity_comfort">Άνεση υγρασίας</string>
+    <!-- Short labels under the 6-step humidity comfort scale (keep very short) -->
+    <string name="dt_hum_lvl_dry">Ξηρό</string>
+    <string name="dt_hum_lvl_comfy">Άνετο</string>
+    <string name="dt_hum_lvl_noticed">Αισθητό</string>
+    <string name="dt_hum_lvl_sticky">Κολλώδες</string>
+    <string name="dt_hum_lvl_muggy">Πνιγηρό</string>
+    <string name="dt_hum_lvl_heavy">Βαρύ</string>
+    <!-- %1$s = comfort level in lower case, %2$s = dew point -->
+    <string name="dt_hum_right_now">Αυτή τη στιγμή: %1$s, με σημείο δρόσου %2$s.</string>
+    <string name="dt_cooling_comfort">Άνεση ψύξης</string>
+    <!-- %1$s = explanation of current level, %2$s = peak level, %3$s = time -->
+    <string name="dt_cooling_body_peak">%1$s %2$s γύρω στις %3$s.</string>
+    <string name="dt_wetbulb_now">Υγρός βολβός τώρα</string>
+    <string name="dt_todays_peak">Σημερινό μέγιστο</string>
+    <string name="dt_feels_like">Αισθητή</string>
+
+    <!-- ============================================================ Pressure insight cards -->
+    <string name="dt_pressure_trend_title">Τάση 3 ωρών</string>
+    <string name="dt_week_ahead">Η εβδομάδα που έρχεται</string>
+    <string name="dt_pressure_steady">Σχετικά σταθερή</string>
+    <string name="dt_pressure_dip_rise">Πτώση και μετά άνοδος</string>
+    <string name="dt_pressure_rise_dip">Άνοδος και μετά πτώση</string>
+    <!-- %1$s = pressure unit -->
+    <string name="dt_pressure_steady_body">Η πίεση κινείται μέσα σε λίγα %1$s όλη την εβδομάδα — καμία μεγάλη αλλαγή μόνο από την πίεση.</string>
+    <!-- %1$s lowest day (lower case), %2$s value, %3$s unit, %4$s highest day (lower case), %5$s value -->
+    <string name="dt_pressure_week_body">Χαμηλότερη: %1$s (%2$s %3$s), άστατος καιρός. Υψηλότερη: %4$s (%5$s), πιθανώς πιο ήρεμος καιρός.</string>
+
+    <!-- ============================================================ Precipitation insight cards -->
+    <string name="dt_precip_so_far">%1$s μέχρι στιγμής.</string>
+    <string name="dt_precip_more">Αναμένονται ακόμα %1$s.</string>
+    <string name="dt_rain">Βροχή</string>
+    <string name="dt_rain_incl_showers">μαζί με μπόρες</string>
+    <string name="dt_snow">Χιόνι</string>
+    <string name="dt_fresh_snow">φρέσκο χιόνι</string>
+    <string name="dt_ice">Πάγος</string>
+    <string name="dt_freezing_rain">παγωμένη βροχή</string>
+    <string name="dt_this_week">Αυτή την εβδομάδα</string>
+    <string name="dt_dry_week">Μια ξηρή εβδομάδα</string>
+    <string name="dt_precip_in_7_days">%1$s σε 7 ημέρες</string>
+    <string name="dt_precip_no_wet_day">Καμία μέρα με πάνω από 1 mm.</string>
+    <string name="dt_precip_no_wet_day_in">Καμία μέρα με πάνω από 1 mm (0,04 in).</string>
+    <!-- %1$d wet days, %2$s wettest day (lower case), %3$s amount -->
+    <plurals name="dt_precip_wet_days">
+        <item quantity="one">%1$d βροχερή μέρα· η πιο βροχερή: %2$s, με %3$s.</item>
+        <item quantity="other">%1$d βροχερές μέρες· η πιο βροχερή: %2$s, με %3$s.</item>
+    </plurals>
+    <string name="dt_precip_snow_total">Έως %1$s χιόνι συνολικά.</string>
+
+    <!-- ============================================================ UV insight cards -->
+    <string name="dt_sun_protection">Αντηλιακή προστασία</string>
+    <string name="dt_uv_no_data">Δεν υπάρχουν δεδομένα UV σήμερα</string>
+    <string name="dt_uv_no_protection">Δεν χρειάζεται προστασία σήμερα</string>
+    <!-- %1$s start time, %2$s end time -->
+    <string name="dt_uv_protect">Προστασία %1$s–%2$s</string>
+    <string name="dt_uv_low_body">Ο δείκτης UV μένει χαμηλός. Τα γυαλιά ηλίου είναι πάντως καλή ιδέα τις φωτεινές μέρες ή κοντά σε χιόνι και νερό.</string>
+    <!-- %1$s start, %2$s end, %3$d peak UV index, %4$s peak time -->
+    <string name="dt_uv_window_body">Περιορίστε την έκθεση στον ήλιο από %1$s έως %2$s. Μέγιστος UV %3$d γύρω στις %4$s.</string>
+    <string name="dt_peak_today">Μέγιστο σήμερα</string>
+    <string name="dt_peak_tomorrow">Μέγιστο αύριο</string>
+
+    <!-- ============================================================ Air quality insight cards -->
+    <string name="dt_health">Υγεία</string>
+    <string name="dt_eu_guidance">Σύσταση ΕΕ: %1$s</string>
+    <string name="dt_pollutants_who">Ρύποι σε σχέση με τα όρια του ΠΟΥ</string>
+    <!-- %1$s = description of pollutant, %2$d = limit -->
+    <string name="dt_who_guideline">%1$s Όριο ΠΟΥ %2$d µg/m³.</string>
+
+    <!-- ============================================================ Clouds & visibility insight cards -->
+    <string name="dt_sky_outlook">Πρόγνωση ουρανού</string>
+    <string name="dt_visibility">Ορατότητα</string>
+    <string name="dt_sunshine_today">Ηλιοφάνεια σήμερα</string>
+    <!-- Hour with the least cloud -->
+    <string name="dt_clearest">Πιο αίθρια</string>
+    <string name="dt_cloud_pct">%1$d%% νέφωση</string>
+    <string name="dt_visibility_rating">Αξιολόγηση ορατότητας</string>
+    <!-- %1$s time, %2$s distance, %3$s unit, %4$s rating in lower case -->
+    <string name="dt_vis_lowest">Χαμηλότερη γύρω στις %1$s: %2$s %3$s (%4$s).</string>
+
+    <!-- ============================================================ Feels-like insight card -->
+    <string name="dt_compared_yesterday">Σε σύγκριση με χθες</string>
+    <string name="dt_tomorrow_prefix">Αύριο: %1$s</string>
+
+    <!-- ============================================================ Fire weather insight cards -->
+    <!-- Short labels under the 5-step fire danger scale (keep very short) -->
+    <string name="dt_fire_lvl_low">Χαμηλός</string>
+    <string name="dt_fire_lvl_moderate">Μέτρ.</string>
+    <string name="dt_fire_lvl_high">Υψηλός</string>
+    <string name="dt_fire_lvl_very_high">Π. υψηλός</string>
+    <string name="dt_fire_lvl_extreme">Ακραίος</string>
+    <string name="dt_temperature">Θερμοκρασία</string>
+    <string name="dt_humidity">Υγρασία</string>
+    <string name="dt_very_dry">πολύ ξηρός</string>
+    <string name="dt_wind">Άνεμος</string>
+    <string name="dt_gusts_lc">ριπές %1$s</string>
+
+    <!-- ============================================================ Sea detail -->
+    <!-- Under the big wave height number. %1$s = unit (m or ft) -->
+    <string name="dt_sea_unit_waves">%1$s ύψος κύματος</string>
+    <!-- %1$s = compass direction -->
+    <string name="dt_sea_waves_from">Κύματα από %1$s.</string>
+    <string name="dt_sea_water_temp">Νερό %1$s.</string>
+    <string name="dt_swell">Αποθαλασσία</string>
+    <string name="dt_wind_waves">Κύματα ανέμου</string>
+    <string name="dt_wave_period">Περίοδος κύματος</string>
+    <string name="dt_wave_similar">Παρόμοια όλη την εβδομάδα</string>
+    <!-- %1$s = "today", "tomorrow" or "on Monday" -->
+    <string name="dt_wave_roughest">Τα μεγαλύτερα κύματα: %1$s</string>
+    <string name="dt_wave_stay_around">Τα κύματα μένουν γύρω στα %1$s.</string>
+    <!-- %1$s max height, %2$s sea state (lower case), %3$s calmest day ("today"/"on Monday"), %4$s height -->
+    <string name="dt_wave_outlook_body">Έως %1$s (%2$s). Πιο ήρεμα: %3$s, με %4$s.</string>
+    <string name="dt_wave_outlook">Πρόγνωση κυμάτων</string>
+    <plurals name="dt_wave_reach">
+        <item quantity="one">Η πρόγνωση κυμάτων εδώ καλύπτει %d ημέρα.</item>
+        <item quantity="other">Η πρόγνωση κυμάτων εδώ καλύπτει %d ημέρες.</item>
+    </plurals>
+    <string name="dt_sea_temperature">Θερμοκρασία θάλασσας</string>
+    <!-- %1$s = wetsuit advice sentence -->
+    <string name="dt_sea_cold_shock">%1$s Πιθανό σοκ από το κρύο νερό — μπείτε σιγά σιγά.</string>
+    <string name="dt_air_now">Αέρας τώρα</string>
+    <string name="dt_water_now">Νερό τώρα</string>
+    <string name="dt_next_week">Επόμενη εβδομάδα</string>
+    <!-- Sea temperature trend -->
+    <string name="dt_trend_steady">Σταθερή</string>
+    <string name="dt_trend_warming">Ανεβαίνει</string>
+    <string name="dt_trend_cooling">Πέφτει</string>
+    <string name="dt_currents">Ρεύματα</string>
+    <string name="dt_current_flow">Ρέει προς %1$s.</string>
+    <string name="dt_current_caution">Προσοχή για κολυμβητές. Αν σας παρασύρει ρεύμα, μην το παλεύετε: κολυμπήστε παράλληλα με την ακτή και μετά προς τα μέσα.</string>
+    <string name="dt_tides">Παλίρροιες</string>
+    <!-- %1$s = time -->
+    <string name="dt_high_tide">Πλημμυρίδα %1$s</string>
+    <string name="dt_low_tide">Άμπωτη %1$s</string>
+    <string name="dt_tide_coming_in">Η στάθμη ανεβαίνει.</string>
+    <string name="dt_tide_going_out">Η στάθμη κατεβαίνει.</string>
+    <string name="dt_tide_range">Εύρος περίπου %1$s τις επόμενες δύο ημέρες. Περιλαμβάνει τη μετεωρολογική παλίρροια από το μοντέλο· οι τοπικοί πίνακες παλιρροιών είναι πιο ακριβείς.</string>
+    <!-- Tide chart labels. %1$s = height, e.g. "High +1.2 m" -->
+    <string name="dt_tide_high_short">Πλημ. %1$s</string>
+    <string name="dt_tide_low_short">Άμπ. %1$s</string>
+    <string name="dt_activities">Δραστηριότητες</string>
+
+    <!-- ============================================================ Sun detail -->
+    <string name="dt_first_light">Πρώτο φως</string>
+    <string name="dt_sunrise">Ανατολή</string>
+    <string name="dt_sunset">Δύση</string>
+    <string name="dt_last_light">Τελευταίο φως</string>
+    <string name="dt_sun_today">Ο ήλιος σήμερα</string>
+    <string name="dt_sunset_direction">Κατεύθυνση δύσης</string>
+    <!-- %1$s rise compass direction, %2$s rise bearing in degrees, %3$s set compass direction -->
+    <string name="dt_sun_rises_in">Ανατέλλει προς %1$s (%2$s°). Για το ηλιοβασίλεμα, κοιτάξτε προς %3$s.</string>
+    <string name="dt_solar_noon">Ηλιακό μεσημέρι</string>
+    <string name="dt_sun_highest">Ο ήλιος στο ψηλότερο σημείο</string>
+    <string name="dt_max_elevation">Μέγιστο ύψος</string>
+    <string name="dt_golden_hour">Χρυσή ώρα</string>
+    <string name="dt_before_sunset">πριν από τη δύση</string>
+    <string name="dt_midnight_sun">Μεσονύκτιος ήλιος: ο ήλιος μένει πάνω από τον ορίζοντα όλη μέρα.</string>
+    <string name="dt_polar_night">Πολική νύχτα: ο ήλιος μένει κάτω από τον ορίζοντα σήμερα.</string>
+    <string name="dt_daylight">Διάρκεια ημέρας</string>
+    <string name="dt_daylight_same">Περίπου ίδια με χθες</string>
+    <!-- %1$s = signed change, e.g. "+2 min 10 s" -->
+    <string name="dt_daylight_vs_yesterday">%1$s σε σχέση με χθες</string>
+    <!-- %1$s = duration -->
+    <string name="dt_daylight_today">%1$s φως ημέρας σήμερα.</string>
+    <string name="dt_daylight_barely">Η διάρκεια της ημέρας σχεδόν δεν αλλάζει αυτή την εβδομάδα.</string>
+    <string name="dt_daylight_longer">Οι μέρες μεγαλώνουν: %1$s από την περασμένη εβδομάδα.</string>
+    <string name="dt_daylight_shorter">Οι μέρες μικραίνουν: %1$s από την περασμένη εβδομάδα.</string>
+    <string name="dt_longest_day">Μεγαλύτερη μέρα</string>
+    <string name="dt_shortest_day">Μικρότερη μέρα</string>
+    <string name="dt_seasonal_highlights">Ορόσημα της εποχής</string>
+    <!-- %1$s = when (e.g. "Thu 14:20"), %2$s = daylight duration -->
+    <string name="dt_season_sub">%1$s · %2$s φως ημέρας</string>
+    <!-- Sun elevation at noon -->
+    <string name="dt_elev_very_low">Πολύ χαμηλός ήλιος</string>
+    <string name="dt_elev_low">Χαμηλός ήλιος</string>
+    <string name="dt_elev_mid">Μεσαίο ύψος</string>
+    <string name="dt_elev_high">Ψηλά στον ουρανό</string>
+    <!-- One-letter compass points drawn on the small sun compass -->
+    <string name="dt_compass_n">Β</string>
+    <string name="dt_compass_e">Α</string>
+    <string name="dt_compass_s">Ν</string>
+    <string name="dt_compass_w">Δ</string>
+    <!-- 12-hour reference line on the daylight chart -->
+    <string name="dt_chart_12h">12 ώ.</string>
+
+    <!-- ============================================================ Moon detail -->
+    <string name="dt_waxing">αύξουσα</string>
+    <string name="dt_waning">φθίνουσα</string>
+    <!-- %1$s illumination %, %2$s waxing/waning, %3$d altitude degrees, %4$s compass direction -->
+    <string name="dt_moon_line_up">%1$s φωτισμένη · %2$s · ορατή τώρα, σε ύψος %3$d° προς %4$s</string>
+    <string name="dt_moon_line_down">%1$s φωτισμένη · %2$s · κάτω από τον ορίζοντα</string>
+    <string name="dt_moonrise">Ανατολή σελήνης</string>
+    <string name="dt_moonset">Δύση σελήνης</string>
+    <string name="dt_up_all_day">Ορατή όλη μέρα</string>
+    <string name="dt_down_all_day">Κάτω από τον ορίζοντα όλη μέρα</string>
+    <string name="dt_stargazing_tonight">Παρατήρηση άστρων απόψε</string>
+    <!-- Short labels under the 4-step stargazing scale -->
+    <string name="dt_star_lvl_poor">Κακή</string>
+    <string name="dt_star_lvl_fair">Μέτρια</string>
+    <string name="dt_star_lvl_good">Καλή</string>
+    <string name="dt_star_lvl_excellent">Εξαιρετική</string>
+    <string name="dt_clouds">Σύννεφα</string>
+    <string name="dt_average_tonight">μέσος όρος απόψε</string>
+    <string name="dt_moonlight">Σεληνόφως</string>
+    <string name="dt_moon_down">χωρίς φεγγάρι</string>
+    <string name="dt_moon_up_pct">ορατή το %1$d%% της νύχτας</string>
+    <string name="dt_best_time">Καλύτερη ώρα</string>
+    <string name="dt_dark_from">σκοτάδι από τις %1$s</string>
+    <string name="dt_moon_facts">Στοιχεία για τη σελήνη</string>
+    <string name="dt_next_full_moon">Επόμενη πανσέληνος</string>
+    <string name="dt_next_new_moon">Επόμενη νέα σελήνη</string>
+    <string name="dt_distance">Απόσταση</string>
+    <string name="dt_moon_perigee">Κοντά στο περίγειο — η σελήνη φαίνεται λίγο μεγαλύτερη</string>
+    <string name="dt_moon_perigee_super">Κοντά στο περίγειο — η σελήνη φαίνεται λίγο μεγαλύτερη. Υπερπανσέληνος!</string>
+    <string name="dt_moon_apogee">Κοντά στο απόγειο — η σελήνη φαίνεται λίγο μικρότερη</string>
+    <string name="dt_moon_avg_distance">Μέση απόσταση 384.400 km</string>
+    <string name="dt_position_now">Θέση τώρα</string>
+    <string name="dt_alt_compass">Ύψος και κατεύθυνση</string>
+
+    <!-- ============================================================ Day detail screen -->
+    <string name="dt_through_the_day">Κατά τη διάρκεια της ημέρας</string>
+    <string name="dt_hour_by_hour">Ώρα με την ώρα</string>
+    <string name="dt_hourly_source">Ωριαία δεδομένα μοντέλου · Open-Meteo.com</string>
+    <!-- %1$s max feels-like, %2$s min feels-like -->
+    <string name="dt_feels_like_range">Αισθητή %1$s / %2$s</string>
+    <!-- Day summary. %1$s from hour, %2$s to hour, %3$s total amount -->
+    <string name="dt_day_precip_likely_total">Βροχόπτωση πιθανότερη %1$s–%2$s, συνολικά %3$s.</string>
+    <string name="dt_day_precip_likely">Βροχόπτωση πιθανότερη %1$s–%2$s.</string>
+    <string name="dt_day_dry">Αναμένεται ξηρή μέρα.</string>
+    <string name="dt_day_warmest">Πιο ζεστά γύρω στις %1$s, πιο δροσερά γύρω στις %2$s.</string>
+    <!-- %1$s wind speed, %2$s compass direction, %3$s gust speed -->
+    <string name="dt_day_wind_gusts">Άνεμος έως %1$s από %2$s, ριπές %3$s.</string>
+    <string name="dt_day_wind">Άνεμος έως %1$s από %2$s.</string>
+    <!-- Stat tile titles -->
+    <string name="dt_precipitation">Βροχόπτωση</string>
+    <string name="dt_uv_max">Μέγιστος UV</string>
+    <string name="dt_sunshine">Ηλιοφάνεια</string>
+    <string name="dt_dew_point">Σημείο δρόσου</string>
+    <string name="dt_pressure">Πίεση</string>
+    <string name="dt_cloud_cover">Νεφοκάλυψη</string>
+    <string name="dt_fire_weather">Κίνδυνος πυρκαγιάς</string>
+    <!-- Stat tile captions -->
+    <string name="dt_pct_chance">Πιθανότητα %1$d%%</string>
+    <string name="dt_hours_of_rain">%1$d ώρες βροχής</string>
+    <string name="dt_amount_of_snow">%1$s χιόνι</string>
+    <!-- Wind tile caption: %1$s gusts, %2$s compass direction, %3$s Beaufort description -->
+    <string name="dt_day_wind_caption_gusts">Ριπές %1$s · %2$s\n%3$s</string>
+    <string name="dt_day_wind_caption">%1$s\n%2$s</string>
+    <!-- UV tile caption: %1$s UV level, %2$s advice / peak time -->
+    <string name="dt_day_uv_caption">%1$s. %2$s</string>
+    <string name="dt_day_uv_caption_peak">%1$s, μέγιστο %2$s. %3$s</string>
+    <string name="dt_day_uv_caption_protect">%1$s, μέγιστο %2$s. Προστασία %3$s–%4$s.</string>
+    <!-- %1$d percent, %2$s daylight duration -->
+    <string name="dt_day_sunshine_pct">%1$d%% από %2$s φως ημέρας</string>
+    <!-- %1$s min, %2$s max -->
+    <string name="dt_range">Εύρος %1$s–%2$s</string>
+    <string name="dt_lowest_of_day">Χαμηλότερη της ημέρας · %1$s</string>
+    <string name="dt_average_over_day">Μέσος όρος ημέρας</string>
+    <string name="dt_feels_warmer_afternoon">Νιώθεται πάνω από %1$s το απόγευμα</string>
+    <string name="dt_feels_colder_coldest">Νιώθεται κάτω από %1$s στις πιο κρύες ώρες</string>
+    <string name="dt_feels_close_actual">Κοντά στην πραγματική %1$s – %2$s</string>
+    <!-- %1$s fire level, %2$s time -->
+    <string name="dt_fire_peak">%1$s, μέγιστο %2$s</string>
+    <!-- %1$s comfort level, %2$s time -->
+    <string name="dt_wetbulb_peak">%1$s · μέγιστο υγρού βολβού %2$s</string>
+    <string name="dt_sun_and_moon">Ήλιος &amp; σελήνη</string>
+    <!-- %1$s first light, %2$s last light, %3$d elevation, %4$s solar noon time -->
+    <string name="dt_sun_line">Πρώτο φως %1$s · τελευταίο φως %2$s · ήλιος σε ύψος %3$d° στις %4$s</string>
+    <string name="dt_pct_illuminated">%1$d%% φωτισμένη</string>
+    <!-- Moon rise / set times -->
+    <string name="dt_moon_rise">Ανατολή %1$s</string>
+    <string name="dt_moon_set">Δύση %1$s</string>
+    <!-- Hour row: %1$s wind speed, %2$s direction, %3$s relative humidity; RH = relative humidity -->
+    <string name="dt_hour_line">%1$s %2$s · υγρ. %3$s</string>
+    <string name="dt_hour_line_snow">%1$s %2$s · υγρ. %3$s · χιόνι %4$s</string>
+    <string name="dt_hour_line_precip">%1$s %2$s · υγρ. %3$s · %4$s</string>
+</resources>

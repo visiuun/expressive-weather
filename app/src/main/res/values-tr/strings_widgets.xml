@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_shape_label">Hava şekli</string>
+    <string name="widget_shape_desc">Etkileyici bir şeklin içinde sıcaklık ve gökyüzü. Şekli ve renkleri ayarlarından seçin.</string>
+    <string name="widget_shape_config_title">Hava şekli</string>
+    <string name="widget_stack_label">Tahmin yığını</string>
+    <string name="widget_stack_desc">Şu an, sonraki saatler ve sonraki günler üst üste paneller olarak.</string>
+    <string name="widget_tile_label">Veri kutucuğu</string>
+    <string name="widget_tile_desc">Tek bir değer, büyük: rüzgar, UV, hava kalitesi, nem, basınç, yağmur, güneş, ay ve daha fazlası. Widget ayarlarından seçin.</string>
+    <string name="widget_tile_config_title">Veri kutucuğu</string>
+
+    <!-- Home screen widgets: shared empty / loading states -->
+    <string name="w_pick_location">Uygulamada bir konum seçin</string>
+    <!-- %1$s = place name -->
+    <string name="w_loading_place">%1$s yükleniyor…</string>
+    <!-- %1$s = place name -->
+    <string name="w_tap_to_load_place">%1$s için yüklemeye dokunun</string>
+    <!-- Short versions for the small "Weather shape" widget -->
+    <string name="w_pick_place">Yer seçin</string>
+    <string name="w_loading">Yükleniyor…</string>
+    <string name="w_tap_to_load">Yüklemek için dokunun</string>
+
+    <!-- Home screen widgets: common labels -->
+    <!-- First column of an hourly forecast: the current hour -->
+    <string name="w_now">Şimdi</string>
+    <!-- Accessibility: tapping the pin icon switches the widget to the next saved place -->
+    <string name="w_switch_location">Konumu değiştir</string>
+    <!-- Accessibility: arrow showing where the wind blows from -->
+    <string name="w_wind_direction">Rüzgar yönü</string>
+    <!-- %1$s = feels-like temperature, e.g. "Feels 12°" -->
+    <string name="w_feels">Hissedilen %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high and low ("↑14°  ↓6°") -->
+    <string name="w_feels_hilo">Hissedilen %1$s · %2$s</string>
+    <!-- Accessibility: paging buttons in the hourly strip -->
+    <string name="w_earlier">Önceki</string>
+    <string name="w_later">Sonraki</string>
+
+    <!-- Forecast widget tabs -->
+    <string name="w_tab_hourly">Saatlik</string>
+    <string name="w_tab_daily">Günlük</string>
+    <string name="w_tab_details">Ayrıntılar</string>
+
+    <!-- Metric names (widget tile titles and the Data tile picker) -->
+    <string name="w_metric_wind">Rüzgar</string>
+    <string name="w_metric_uv">UV indeksi</string>
+    <string name="w_metric_air">Hava kalitesi</string>
+    <string name="w_metric_feels">Hissedilen</string>
+    <string name="w_metric_humidity">Nem</string>
+    <string name="w_metric_pressure">Basınç</string>
+    <string name="w_metric_rain">Yağmur olasılığı</string>
+    <string name="w_metric_sun">Gün doğumu ve batımı</string>
+    <string name="w_metric_moon">Ay</string>
+    <string name="w_metric_visibility">Görüş mesafesi</string>
+    <string name="w_metric_cloud">Bulutluluk</string>
+    <string name="w_sunrise">Gün doğumu</string>
+    <string name="w_sunset">Gün batımı</string>
+
+    <!-- Small notes under metric values. %1$s is a formatted value (temperature, time, amount) -->
+    <!-- %1$s = actual air temperature -->
+    <string name="w_note_actual">Gerçek %1$s</string>
+    <!-- Short form of "dew point", space is tight -->
+    <string name="w_note_dew">Çiy %1$s</string>
+    <string name="w_note_dew_point">Çiy noktası %1$s</string>
+    <!-- %1$s = compass direction, e.g. "From NW" -->
+    <string name="w_note_from">Yön: %1$s</string>
+    <!-- %1$s = today's total precipitation, e.g. "Today 3 mm" -->
+    <string name="w_note_today_precip">Bugün %1$s</string>
+    <!-- %1$s = sunset time, short for "sunset" -->
+    <string name="w_note_set">Batış %1$s</string>
+    <!-- %1$s = sunrise time -->
+    <string name="w_note_sunrise_at">Gün doğumu %1$s</string>
+    <!-- %1$s = sunset time -->
+    <string name="w_note_sunset_at">Gün batımı %1$s</string>
+
+    <!-- Data tile widget -->
+    <!-- %1$s = compass direction the wind comes from, e.g. "Wind from NW" -->
+    <string name="w_tile_wind_from">Rüzgar yönü: %1$s</string>
+    <!-- %1$s = gust speed with unit -->
+    <string name="w_tile_gusts">Hamle %1$s</string>
+    <!-- %1$d = today's highest UV index -->
+    <string name="w_tile_uv_max">Bugün en yüksek %1$d</string>
+    <string name="w_unavailable_here">Burada kullanılamıyor</string>
+    <string name="w_tile_feels_colder">Gerçek sıcaklıktan soğuk</string>
+    <string name="w_tile_feels_warmer">Gerçek sıcaklıktan sıcak</string>
+    <string name="w_tile_feels_close">Gerçeğe yakın</string>
+    <!-- Humidity comfort levels (based on dew point) -->
+    <string name="w_tile_humidity_dry">Kuru</string>
+    <string name="w_tile_humidity_comfortable">Rahat</string>
+    <string name="w_tile_humidity_humid">Nemli</string>
+    <string name="w_tile_humidity_muggy">Bunaltıcı</string>
+    <!-- Pressure trend -->
+    <string name="w_tile_pressure_rising">Yükseliyor</string>
+    <string name="w_tile_pressure_falling">Düşüyor</string>
+    <string name="w_tile_pressure_steady">Sabit</string>
+    <string name="w_tile_pressure_note">Son 3 saatte</string>
+    <!-- Rain chance; %1$s = hour, e.g. "Likely at 3 PM" -->
+    <string name="w_tile_rain_likely_at">Olası: %1$s</string>
+    <string name="w_tile_rain_possible">Mümkün</string>
+    <string name="w_tile_rain_unlikely">Düşük olasılık</string>
+    <!-- %1$s = total precipitation over the next 12 hours -->
+    <string name="w_tile_rain_note">Sonraki 12 sa · %1$s</string>
+    <!-- %1$s = length of daylight, e.g. "12 h 5 min daylight" -->
+    <string name="w_tile_daylight">%1$s gün ışığı</string>
+    <!-- Moon -->
+    <string name="w_tile_moon_full_tonight">Bu gece dolunay</string>
+    <!-- %1$d = days until full moon; "d" = days -->
+    <plurals name="w_tile_moon_full_in">
+        <item quantity="one">Dolunaya %1$d g</item>
+        <item quantity="other">Dolunaya %1$d g</item>
+    </plurals>
+    <!-- Shown under the moon's illuminated percentage -->
+    <string name="w_tile_moon_illuminated">Aydınlık</string>
+
+    <!-- Rain widget -->
+    <!-- Under the biggest rain chance of the next 12 hours -->
+    <string name="w_rain_max_chance">en yüksek olasılık</string>
+    <string name="w_rain_next_2h">En az 2 saat boyunca yağmur</string>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_stopping">
+        <item quantity="one">Yağmur ~%1$d dk içinde diniyor</item>
+        <item quantity="other">Yağmur ~%1$d dk içinde diniyor</item>
+    </plurals>
+    <!-- %1$d = minutes -->
+    <plurals name="w_rain_starting">
+        <item quantity="one">Yağmur ~%1$d dk içinde başlıyor</item>
+        <item quantity="other">Yağmur ~%1$d dk içinde başlıyor</item>
+    </plurals>
+    <!-- %1$s = hour -->
+    <string name="w_rain_likely_around">%1$s civarında yağmur olası</string>
+    <string name="w_rain_slight_chance">Sonraki 12 saatte hafif yağmur olasılığı</string>
+    <string name="w_rain_none">Sonraki 12 saatte yağmur beklenmiyor</string>
+
+    <!-- Sun & moon widget -->
+    <!-- %1$s = length of daylight -->
+    <string name="w_sun_of_daylight">%1$s gün ışığı</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="w_moon_full_tonight">%%%1$d · bu gece dolunay</string>
+    <!-- %1$d = illuminated percentage, %2$d = days until full moon ("d" = days) -->
+    <plurals name="w_moon_full_in">
+        <item quantity="one">%%%1$d · dolunaya %2$d g</item>
+        <item quantity="other">%%%1$d · dolunaya %2$d g</item>
+    </plurals>
+
+    <!-- Air quality widget -->
+    <!-- %1$s = pollen type (e.g. Grass), %2$s = level in lower case (e.g. high) -->
+    <string name="w_air_pollen">%1$s: %2$s</string>
+    <!-- Short US AQI levels that fit a pill -->
+    <string name="w_aqi_good">İyi</string>
+    <string name="w_aqi_moderate">Orta</string>
+    <string name="w_aqi_sensitive">Bazıları için sağlıksız</string>
+    <string name="w_aqi_unhealthy">Sağlıksız</string>
+    <string name="w_aqi_very_unhealthy">Çok sağlıksız</string>
+    <string name="w_aqi_hazardous">Tehlikeli</string>
+
+    <!-- Widget settings screens (Data tile and Weather shape) -->
+    <string name="w_cfg_cancel">İptal</string>
+    <string name="w_cfg_save">Kaydet</string>
+    <!-- Section header: what the widget shows -->
+    <string name="w_cfg_show">Göster</string>
+    <string name="w_cfg_location">Konum</string>
+    <string name="w_cfg_follow_app">Uygulamayı takip et</string>
+    <string name="w_cfg_follow_app_desc">Uygulamada açık olan yeri gösterir</string>
+    <string name="w_cfg_your_location">Konumunuz</string>
+    <!-- Weather shape settings -->
+    <string name="w_cfg_shape">Şekil</string>
+    <string name="w_cfg_colours">Renkler</string>
+    <string name="w_cfg_colour">Renk</string>
+    <!-- Colour mode name on Android 11 and older (no wallpaper colours) -->
+    <string name="w_cfg_app_colours">Uygulama renkleri</string>
+    <!-- Slider for the shape's background opacity -->
+    <string name="w_cfg_background_opacity">Arka plan</string>
+    <string name="w_cfg_background_caption">Duvar kağıdının şeklin içinden görünmesi için azaltın.</string>
+    <string name="w_cfg_hilo">En yüksek ve en düşük</string>
+    <string name="w_cfg_hilo_desc">Widget yeterince büyükse bugünün aralığı</string>
+    <string name="w_cfg_place_name">Yer adı</string>
+    <string name="w_cfg_place_name_desc">Daha büyük widget\'larda gösterilir</string>
+    <!-- Caption under the preview, which shows the widget on a dark / light wallpaper -->
+    <string name="w_cfg_dark_home">Koyu ana ekran</string>
+    <string name="w_cfg_light_home">Açık ana ekran</string>
+
+    <!-- Weather shape widget: shape names (Material 3 Expressive shapes). The number is the count of bumps / leaves. -->
+    <string name="w_shape_cookie_9">Kurabiye 9</string>
+    <string name="w_shape_circle">Daire</string>
+    <string name="w_shape_square">Kare</string>
+    <string name="w_shape_pill">Hap</string>
+    <string name="w_shape_cookie_4">Kurabiye 4</string>
+    <string name="w_shape_cookie_6">Kurabiye 6</string>
+    <string name="w_shape_cookie_7">Kurabiye 7</string>
+    <string name="w_shape_cookie_12">Kurabiye 12</string>
+    <string name="w_shape_clover_4">Yonca 4</string>
+    <string name="w_shape_clover_8">Yonca 8</string>
+    <!-- Sun-like shape with rays -->
+    <string name="w_shape_sunny">Güneşli</string>
+    <string name="w_shape_very_sunny">Çok güneşli</string>
+    <string name="w_shape_soft_burst">Yumuşak patlama</string>
+    <string name="w_shape_soft_boom">Yumuşak yıldız</string>
+    <string name="w_shape_flower">Çiçek</string>
+    <string name="w_shape_pixel_circle">Piksel daire</string>
+    <string name="w_shape_gem">Mücevher</string>
+    <string name="w_shape_pentagon">Beşgen</string>
+    <string name="w_shape_diamond">Elmas</string>
+    <string name="w_shape_slanted">Eğik</string>
+    <string name="w_shape_bun">Çörek</string>
+    <string name="w_shape_ghost">Hayalet</string>
+    <string name="w_shape_arch">Kemer</string>
+    <string name="w_shape_clamshell">İstiridye</string>
+    <string name="w_shape_oval">Oval</string>
+    <string name="w_shape_heart">Kalp</string>
+
+    <!-- Weather shape widget: colour choices -->
+    <!-- Colours taken from the wallpaper (Material You) -->
+    <string name="w_color_wallpaper">Duvar kağıdı</string>
+    <!-- A gradient following the current sky -->
+    <string name="w_color_sky">Gökyüzü</string>
+    <string name="w_color_black">Siyah</string>
+    <string name="w_color_white">Beyaz</string>
+    <string name="w_color_coral">Mercan</string>
+    <string name="w_color_amber">Kehribar</string>
+    <string name="w_color_mint">Nane</string>
+    <string name="w_color_sky_blue">Gök mavisi</string>
+    <string name="w_color_rose">Gül</string>
+    <string name="w_color_slate">Arduvaz</string>
+</resources>

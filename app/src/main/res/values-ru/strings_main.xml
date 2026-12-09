@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Shared words (used across the whole app) ===== -->
+    <!-- Day label in forecast lists for the current day -->
+    <string name="m_today">Сегодня</string>
+    <!-- Day label in forecast lists for the next day -->
+    <string name="m_tomorrow">Завтра</string>
+    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
+    <string name="m_duration_hm">%1$d ч %2$d мин</string>
+    <!-- Label for the current hour in hourly forecasts -->
+    <string name="m_now">Сейчас</string>
+    <string name="m_sunrise">Восход</string>
+    <string name="m_sunset">Закат</string>
+    <!-- Accessibility label of the back arrow in screen headers -->
+    <string name="m_back">Назад</string>
+
+    <!-- ===== Bottom navigation ===== -->
+    <string name="m_nav_weather">Погода</string>
+    <!-- Bottom navigation: the weather map tab -->
+    <string name="m_nav_map">Карта</string>
+    <string name="m_nav_alerts">Оповещения</string>
+    <!-- Shown on the map tab when no location has been chosen yet -->
+    <string name="m_choose_place_first">Сначала выберите место</string>
+
+    <!-- ===== Main screen: top bar ===== -->
+    <string name="m_current_location">Текущее местоположение</string>
+    <string name="m_choose_place">Выберите место</string>
+    <!-- Accessibility label of the settings button -->
+    <string name="m_settings">Настройки</string>
+
+    <!-- ===== Main screen: hero (current conditions) ===== -->
+    <!-- %1$s = apparent temperature, e.g. "Feels 12°" -->
+    <string name="m_hero_feels">Ощущается как %1$s</string>
+    <!-- %1$s = wet-bulb temperature -->
+    <string name="m_hero_wet_bulb">Влажный термометр %1$s</string>
+
+    <!-- ===== Main screen: highlight strip (labels under the round number shapes) ===== -->
+    <!-- %1$s = wind unit (km/h, mph…), %2$s = compass direction, e.g. "km/h NW" -->
+    <string name="m_hl_wind">%1$s %2$s</string>
+    <string name="m_hl_humidity">Влажность</string>
+    <!-- Highest chance of rain within the next 12 hours -->
+    <string name="m_hl_rain_12h">Дождь 12 ч</string>
+    <!-- %1$s = UV level in lower case, e.g. "UV moderate" -->
+    <string name="m_hl_uv">UV %1$s</string>
+    <string name="m_hl_air">Качество воздуха</string>
+    <!-- %1$s = distance unit (km or mi), e.g. "km visibility" -->
+    <string name="m_hl_visibility">Видимость, %1$s</string>
+
+    <!-- ===== Main screen: one-paragraph forecast summary ===== -->
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">Около %1$s вероятен дождь.</string>
+    <string name="m_summary_snow_likely">Около %1$s вероятен снег.</string>
+    <string name="m_summary_thunder_likely">Около %1$s вероятны грозы.</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">Сегодня: %1$s, до %2$s.</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">Завтра будет теплее (%1$s).</string>
+    <string name="m_summary_cooler">Завтра будет прохладнее (%1$s).</string>
+    <string name="m_summary_similar">Завтра температура почти не изменится.</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">Сильные порывы до %1$s.</string>
+
+    <!-- ===== Main screen: stale data banner and footer ===== -->
+    <!-- %1$s = error message (no trailing period), %2$s = time the data was fetched -->
+    <string name="m_error_showing_cached">%1$s. Показаны данные от %2$s.</string>
+    <string name="m_updated_just_now">Обновлено только что</string>
+    <!-- %1$s = time of the last update -->
+    <string name="m_updated_at">Обновлено в %1$s</string>
+    <string name="m_footer_credits">Данные о погоде: Open-Meteo.com (CC BY 4.0) · Качество воздуха: Copernicus CAMS · Места © участники OpenStreetMap</string>
+    <!-- %1$d = elevation in metres, %2$s = time-zone ID such as Europe/Berlin -->
+    <string name="m_footer_elevation">Высота %1$d м · %2$s</string>
+
+    <!-- ===== Main screen: loading / welcome / permission / error states ===== -->
+    <string name="m_loading">Загружаем прогноз…</string>
+    <string name="m_no_data_yet">Пока нет данных</string>
+    <string name="m_welcome_title">Привет, погода</string>
+    <string name="m_welcome_body">Подробные прогнозы на основе открытых данных. Используйте своё местоположение или найдите любое место на Земле.</string>
+    <string name="m_use_my_location">Моё местоположение</string>
+    <string name="m_search_place">Найти место</string>
+    <string name="m_permission_title">Доступ к местоположению</string>
+    <string name="m_permission_body">Разрешите доступ к местоположению, чтобы видеть прогноз там, где вы находитесь. Достаточно приблизительного.</string>
+    <string name="m_allow_location">Разрешить доступ</string>
+    <string name="m_open_app_settings">Открыть настройки приложения</string>
+    <string name="m_search_instead">Найти вручную</string>
+    <string name="m_error_title">Не удалось загрузить погоду</string>
+    <string name="m_try_again">Повторить</string>
+    <string name="m_choose_another_place">Выбрать другое место</string>
+
+    <!-- ===== Error / status messages ===== -->
+    <string name="m_err_no_internet">Нет подключения к интернету</string>
+    <string name="m_err_timeout">Погодный сервис не ответил вовремя</string>
+    <string name="m_err_generic">Что-то пошло не так</string>
+    <string name="m_err_location_off">Геолокация отключена. Включите её или найдите город.</string>
+    <string name="m_err_location_failed">Не удалось определить местоположение. Повторите попытку или найдите город.</string>
+    <string name="m_err_permission_denied">Доступ к местоположению запрещён. Вместо этого можно найти город.</string>
+    <string name="m_search_failed">Ошибка поиска. Проверьте подключение</string>
+    <!-- Toast. %1$s = name of the hidden theme that was unlocked -->
+    <string name="m_secret_theme_unlocked">Открыта секретная тема: %1$s</string>
+
+    <!-- ===== In-app updater ===== -->
+    <!-- %1$s = installed version number -->
+    <string name="m_update_latest">У вас последняя версия (%1$s)</string>
+    <!-- %1$s = new version number -->
+    <string name="m_update_available">Доступна версия %1$s</string>
+    <string name="m_update_check_failed">Не удалось проверить обновления</string>
+    <string name="m_update_allow_install">Разрешите установку приложений из Expressive Weather, затем снова нажмите «Обновить»</string>
+    <!-- %1$s = version number being installed -->
+    <string name="m_update_installing">Установка %1$s…</string>
+    <!-- %1$s = technical error message -->
+    <string name="m_update_failed">Ошибка обновления: %1$s</string>
+    <string name="m_unknown_error">неизвестная ошибка</string>
+
+    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
+    <string name="m_metric_wind">Ветер</string>
+    <string name="m_metric_humidity">Влажность</string>
+    <string name="m_metric_uv">УФ-индекс</string>
+    <string name="m_metric_feels">Ощущается как</string>
+    <!-- Air pressure -->
+    <string name="m_metric_pressure">Давление</string>
+    <string name="m_metric_visibility">Видимость</string>
+    <string name="m_metric_precip">Осадки</string>
+    <string name="m_metric_cloud">Облачность</string>
+    <string name="m_metric_sun">Солнце</string>
+    <string name="m_metric_moon">Луна</string>
+    <string name="m_metric_air">Качество воздуха</string>
+    <string name="m_metric_pollen">Пыльца</string>
+    <string name="m_metric_sea">Состояние моря</string>
+    <string name="m_metric_fire">Пожароопасность</string>
+
+    <!-- ===== Hourly / daily forecast cards ===== -->
+    <string name="m_next_48_hours">Ближайшие 48 часов</string>
+    <!-- Hourly graph switcher: short tab labels, keep very short -->
+    <string name="m_hourly_temp">Темп.</string>
+    <string name="m_hourly_rain">Дождь</string>
+    <string name="m_hourly_wind">Ветер</string>
+    <string name="m_hourly_uv">УФ</string>
+    <!-- Daily forecast card title, e.g. "16-day forecast" -->
+    <plurals name="m_daily_forecast_title">
+        <item quantity="one">Прогноз на %1$d день</item>
+        <item quantity="few">Прогноз на %1$d дня</item>
+        <item quantity="many">Прогноз на %1$d дней</item>
+        <item quantity="other">Прогноз на %1$d дня</item>
+    </plurals>
+    <!-- Rain nowcast card title. %1$s = time -->
+    <string name="m_nowcast_stop">Осадки прекратятся около %1$s</string>
+    <string name="m_nowcast_continue">Осадки продлятся ещё минимум 3 часа</string>
+    <!-- %1$s = time -->
+    <string name="m_nowcast_start">Осадки ожидаются примерно с %1$s</string>
+
+    <!-- ===== Detail tiles (grid on the main screen) ===== -->
+    <!-- Letter marking real north on the wind compass -->
+    <string name="m_compass_north">С</string>
+    <!-- %1$s = compass direction the wind comes from, %2$s = gust speed number -->
+    <string name="m_wind_from_gusts">%1$s · порывы %2$s</string>
+    <!-- %1$s = dew point temperature -->
+    <string name="m_dew_point">Точка росы %1$s</string>
+    <!-- %1$d = today's maximum UV index, %2$s = advice sentence -->
+    <string name="m_uv_today_max">Сегодня до %1$d. %2$s</string>
+    <!-- %1$s = actual air temperature -->
+    <string name="m_feels_actual">Фактически %1$s</string>
+    <string name="m_feels_wind_colder">Из-за ветра ощущается холоднее.</string>
+    <string name="m_feels_colder">Ощущается холоднее фактической температуры.</string>
+    <string name="m_feels_humid_warmer">Из-за влажности ощущается теплее.</string>
+    <string name="m_feels_warmer">Ощущается теплее фактической температуры.</string>
+    <string name="m_feels_similar">Близко к фактической температуре.</string>
+    <string name="m_pressure_headache">Риск головной боли у метеочувствительных</string>
+    <!-- Shown under the pressure trend, e.g. "Rising slowly / over the last 3 hours" -->
+    <string name="m_pressure_last_3h">за последние 3 часа</string>
+    <!-- Shown under the precipitation amount -->
+    <string name="m_precip_next_24h">ожидается за 24 ч</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_last_24h">%1$s за последние 24 ч</string>
+    <!-- %1$d = chance of precipitation in percent -->
+    <string name="m_precip_chance_today">Вероятность сегодня %1$d%%</string>
+    <!-- Cloud cover levels -->
+    <string name="m_cloud_clear">Ясно</string>
+    <string name="m_cloud_mostly_clear">Преимущественно ясно</string>
+    <string name="m_cloud_partly">Переменная облачность</string>
+    <string name="m_cloud_mostly_cloudy">Облачно</string>
+    <string name="m_cloud_overcast">Пасмурно</string>
+    <!-- Title of the tile showing today's precipitation total -->
+    <string name="m_tile_today_precip">Сегодня</string>
+    <!-- %1$s = snow amount with unit -->
+    <string name="m_snow_today">Снег сегодня: %1$s</string>
+    <!-- %1$s = precipitation amount with unit -->
+    <string name="m_precip_more_later">Ещё %1$s позже</string>
+    <!-- %1$s = fire danger level, %2$s = time -->
+    <string name="m_fire_peak_by">%1$s к %2$s</string>
+    <string name="m_fire_scale">Индекс Фосберга, 0–100</string>
+    <string name="m_tile_cooling">Теплоотдача тела</string>
+    <string name="m_wet_bulb_temp">Температура влажного термометра</string>
+    <!-- %1$s = comfort level, %2$s = time -->
+    <string name="m_cooling_peak_around">%1$s около %2$s</string>
+    <!-- %1$s = sea water temperature -->
+    <string name="m_sea_water">Вода %1$s</string>
+    <!-- %1$d = swell period in seconds -->
+    <string name="m_sea_swell">Зыбь %1$d с</string>
+    <!-- %1$s = compass direction the waves come from -->
+    <string name="m_sea_from">с %1$s</string>
+    <string name="m_next_24_hours">Ближайшие 24 часа</string>
+    <!-- %1$s = time of the next high tide -->
+    <string name="m_tide_high">Прилив %1$s</string>
+    <!-- %1$s = time of the next low tide -->
+    <string name="m_tide_low">Отлив %1$s</string>
+    <string name="m_sea_current_caution">Осторожно, сильное течение</string>
+    <!-- Length of the day (sunrise to sunset) -->
+    <string name="m_daylight">Световой день</string>
+    <!-- %1$s = duration, e.g. "6h 12m of sunshine expected today." -->
+    <string name="m_sunshine_today">Сегодня ожидается %1$s солнца.</string>
+    <plurals name="m_daylight_longer">
+        <item quantity="one">Завтра день длиннее на %1$d мин.</item>
+        <item quantity="few">Завтра день длиннее на %1$d мин.</item>
+        <item quantity="many">Завтра день длиннее на %1$d мин.</item>
+        <item quantity="other">Завтра день длиннее на %1$d мин.</item>
+    </plurals>
+    <plurals name="m_daylight_shorter">
+        <item quantity="one">Завтра день короче на %1$d мин.</item>
+        <item quantity="few">Завтра день короче на %1$d мин.</item>
+        <item quantity="many">Завтра день короче на %1$d мин.</item>
+        <item quantity="other">Завтра день короче на %1$d мин.</item>
+    </plurals>
+    <string name="m_daylight_same">Завтра продолжительность дня почти та же.</string>
+    <!-- %1$d = illuminated percentage of the moon -->
+    <string name="m_moon_illuminated">Освещено %1$d%%</string>
+    <!-- %1$s = short date of the next full moon -->
+    <string name="m_moon_full_on">Полнолуние %1$s</string>
+    <!-- %1$s = short date of the next new moon -->
+    <string name="m_moon_new_on">Новолуние %1$s</string>
+    <string name="m_aqi_us">US AQI</string>
+    <!-- %1$d = European AQI value, %2$s = European AQI level name -->
+    <string name="m_aqi_us_eu">US AQI · Европейский AQI %1$d (%2$s)</string>
+    <string name="m_pollen_footer">зёрен/м³ · только Европа</string>
+</resources>

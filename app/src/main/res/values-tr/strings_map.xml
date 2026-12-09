@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Map screen: weather layer names. *_title is the full name shown in the panel header and as
+         accessibility label; *_short is the compact label on the selected layer button in the bottom toolbar. -->
+    <string name="map_layer_none_title">Harita</string>
+    <string name="map_layer_none_short">Harita</string>
+    <string name="map_layer_radar_title">Radar</string>
+    <string name="map_layer_radar_short">Radar</string>
+    <string name="map_layer_temperature_title">Sıcaklık</string>
+    <string name="map_layer_temperature_short">Sıcaklık</string>
+    <string name="map_layer_wind_title">Rüzgar</string>
+    <string name="map_layer_wind_short">Rüzgar</string>
+    <string name="map_layer_clouds_title">Bulut örtüsü</string>
+    <string name="map_layer_clouds_short">Bulut</string>
+    <string name="map_layer_pressure_title">Basınç</string>
+    <string name="map_layer_pressure_short">Basınç</string>
+    <string name="map_layer_precipitation_title">Yağış</string>
+    <string name="map_layer_precipitation_short">Yağış</string>
+    <string name="map_layer_storms_title">Tropik fırtınalar</string>
+    <string name="map_layer_storms_short">Fırtına</string>
+
+    <!-- Map screen: error pill shown when a layer fails to download, with a Retry button. -->
+    <string name="map_error_radar">Radar yüklenemedi</string>
+    <string name="map_error_forecast">Tahmin haritası yüklenemedi</string>
+    <string name="map_error_storms">Fırtınalar yüklenemedi</string>
+    <string name="map_error_generic">Harita verileri yüklenemedi</string>
+    <string name="map_retry">Yeniden dene</string>
+
+    <!-- Map timeline labels, relative to now. %1$s is a sign character (+ or −), %2$d/%3$d are numbers.
+         Keep these very short (they sit under a slider). -->
+    <string name="map_now">Şu an</string>
+    <string name="map_rel_minutes">%1$s%2$d dk</string>
+    <string name="map_rel_hours">%1$s%2$d sa</string>
+    <string name="map_rel_hours_minutes">%1$s%2$d sa %3$d dk</string>
+    <!-- Forecast hour: %1$s = day name (e.g. Today, Tue), %2$s = time of day -->
+    <string name="map_day_time">%1$s %2$s</string>
+    <!-- Radar timeline: %1$s = time of a nowcast (future) radar frame -->
+    <string name="map_radar_forecast_time">Tahmin · %1$s</string>
+
+    <!-- Map top panel subtitle. %1$s = relative time (e.g. Now, −30 min), %2$s = clock time. RainViewer / Open-Meteo are brand names. -->
+    <string name="map_sub_radar">%1$s · %2$s · RainViewer</string>
+    <string name="map_sub_radar_empty">Şu anda radar görüntüsü yok</string>
+    <!-- %1$s = relative hour (e.g. +3h), %2$s = day and time -->
+    <string name="map_sub_model">%1$s · %2$s · Open-Meteo</string>
+    <plurals name="map_sub_storms_active">
+        <item quantity="one">%1$d aktif · NOAA NHC</item>
+        <item quantity="other">%1$d aktif · NOAA NHC</item>
+    </plurals>
+    <string name="map_loading">Yükleniyor…</string>
+    <string name="map_no_storms">Şu anda aktif tropik fırtına yok</string>
+
+    <!-- Map legend under the radar layer: precipitation intensity (light rain, moderate rain, heavy rain) -->
+    <string name="map_legend_radar_light">Hafif</string>
+    <string name="map_legend_radar_moderate">Orta</string>
+    <string name="map_legend_radar_heavy">Şiddetli</string>
+    <!-- Map legend under the cloud cover layer: clear sky, partly cloudy, overcast -->
+    <string name="map_legend_cloud_clear">Açık</string>
+    <string name="map_legend_cloud_partly">Parçalı</string>
+    <string name="map_legend_cloud_overcast">Kapalı</string>
+    <!-- Map legend precipitation rate: %1$s = amount with unit (e.g. 25 mm), "per hour" -->
+    <string name="map_legend_per_hour">%1$s/sa</string>
+
+    <!-- Map controls (accessibility labels) -->
+    <string name="map_cd_sources">Harita veri kaynakları</string>
+    <string name="map_cd_recenter">Konumuma ortala</string>
+    <string name="map_cd_play">Oynat</string>
+    <string name="map_cd_pause">Duraklat</string>
+    <string name="map_cd_back_to_now">Şu ana dön</string>
+
+    <!-- Map data sources sheet. Service and licence names (OpenStreetMap, CARTO, ODbL, CC BY 4.0...) stay untranslated. -->
+    <string name="map_sources_title">Harita verileri</string>
+    <string name="map_sources_body">Harita parçaları ve hava durumu verileri doğrudan bu hizmetlerden alınır. Hesap yok, API anahtarı yok; baktığınız harita alanı dışında sizinle ilgili hiçbir şey gönderilmez.</string>
+    <!-- %1$s = what the service provides, %2$s = its licence -->
+    <string name="map_source_line">%1$s · %2$s</string>
+    <string name="map_source_osm_what">Harita verileri ve standart harita parçaları</string>
+    <!-- Positron and Dark Matter are CARTO product names -->
+    <string name="map_source_carto_what">Positron ve Dark Matter altlık haritaları</string>
+    <string name="map_source_rainviewer_what">Radar görüntüleri</string>
+    <string name="map_source_rainviewer_license">Ücretsiz RainViewer API</string>
+    <string name="map_source_openmeteo_what">Sıcaklık, rüzgar, bulut, basınç ve yağış</string>
+    <string name="map_source_nhc_what">Tropik fırtınalar</string>
+    <string name="map_source_nhc_license">ABD kamu malı</string>
+
+    <!-- Tropical cyclone classifications (NOAA National Hurricane Center) -->
+    <string name="map_storm_td">Tropik çöküntü</string>
+    <string name="map_storm_std">Subtropik çöküntü</string>
+    <string name="map_storm_ts">Tropik fırtına</string>
+    <string name="map_storm_sts">Subtropik fırtına</string>
+    <string name="map_storm_hu">Kasırga</string>
+    <!-- %1$d = Saffir–Simpson category 1–5 -->
+    <string name="map_storm_hu_cat">Kasırga · Kategori %1$d</string>
+    <string name="map_storm_ty">Tayfun</string>
+    <!-- %1$d = Saffir–Simpson category 1–5 -->
+    <string name="map_storm_ty_cat">Tayfun · Kategori %1$d</string>
+    <string name="map_storm_ptc">Tropik sonrası siklon</string>
+    <string name="map_storm_pc">Olası tropik siklon</string>
+    <string name="map_storm_generic">Tropik siklon</string>
+    <!-- Fallback name for a storm the NHC has not named -->
+    <string name="map_storm_unnamed">Adsız</string>
+
+    <!-- Storm marker on the map. Label: %1$s = storm name, %2$s = short category (e.g. Cat 3) or classification code -->
+    <string name="map_storm_marker">%1$s · %2$s</string>
+    <!-- Short Saffir–Simpson category on the storm marker, %1$d = 1–5 -->
+    <string name="map_storm_cat_short">Kat. %1$d</string>
+    <!-- Accessibility label of a storm marker: %1$s = classification (e.g. Hurricane · Category 3), %2$s = storm name -->
+    <string name="map_storm_cd">%1$s %2$s</string>
+
+    <!-- Storm details sheet -->
+    <string name="map_storm_wind">Sürekli rüzgar</string>
+    <string name="map_storm_pressure">Basınç</string>
+    <string name="map_storm_moving">Hareket</string>
+    <string name="map_storm_stationary">Durağan veya bilinmiyor</string>
+    <!-- %1$s = compass direction (e.g. NW), %2$s = speed with unit -->
+    <string name="map_storm_moving_value">%1$s yönünde, %2$s</string>
+    <string name="map_storm_position">Konum</string>
+    <string name="map_storm_updated">Güncellendi</string>
+    <string name="map_storm_advisory">NHC bültenini okuyun</string>
+    <!-- Hemisphere letters in coordinates (e.g. 23.4°N, 71.2°W) -->
+    <string name="map_hemi_north">K</string>
+    <string name="map_hemi_south">G</string>
+    <string name="map_hemi_east">D</string>
+    <string name="map_hemi_west">B</string>
+
+</resources>

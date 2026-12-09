@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Expressive Weather</string>
+
+    <string name="widget_now_label">Зараз</string>
+    <string name="widget_now_desc">Поточна погода. Зменште до таблетки або збільште, щоб додати погодинний прогноз.</string>
+    <string name="widget_hourly_label">Погодинно</string>
+    <string name="widget_hourly_desc">Наступні 48 годин, гортайте сторінки стрілками.</string>
+    <string name="widget_daily_label">Прогноз на 16 днів</string>
+    <string name="widget_daily_desc">Прогноз по днях зі шкалами діапазону температур, який можна прокручувати.</string>
+    <string name="widget_forecast_label">Центр прогнозу</string>
+    <string name="widget_forecast_desc">Інтерактивний: перемикайтеся між вкладками «Погодинно», «По днях» і «Подробиці».</string>
+    <string name="widget_clock_label">Годинник і погода</string>
+    <string name="widget_clock_desc">Великий годинник і дата з поточною погодою. Торкніться часу, щоб відкрити будильники.</string>
+    <string name="widget_details_label">Подробиці</string>
+    <string name="widget_details_desc">Відчувається як, вітер, вологість, UV, якість повітря та інше. Торкніться плитки, щоб дізнатися більше.</string>
+    <string name="widget_rain_label">Дощ</string>
+    <string name="widget_rain_desc">Короткостроковий прогноз дощу та ймовірність опадів на найближчі години.</string>
+    <string name="widget_sunmoon_label">Сонце й Місяць</string>
+    <string name="widget_sunmoon_desc">Положення Сонця, схід, захід і фаза Місяця.</string>
+    <string name="widget_air_label">Якість повітря</string>
+    <string name="widget_air_desc">US AQI з рівнем, твердими частинками та пилком.</string>
+
+    <string name="shortcut_map">Карта</string>
+    <string name="shortcut_map_long">Карта погоди й радар</string>
+    <string name="shortcut_alerts">Сповіщення</string>
+    <string name="shortcut_alerts_long">Сповіщення й попередження</string>
+    <string name="shortcut_friends">Друзі</string>
+    <string name="shortcut_friends_long">Родина й друзі</string>
+
+    <string name="radar_title">Радар опадів</string>
+    <string name="radar_open_map">Карта</string>
+    <string name="radar_forecast">Прогноз</string>
+    <string name="radar_unavailable">Радар зараз недоступний</string>
+    <string name="radar_credit">Радар © RainViewer · Карта © учасники OpenStreetMap, © CARTO</string>
+    <string name="graph_wind_legend">Вітер (%1$s)</string>
+    <string name="graph_gust_legend">Пориви</string>
+</resources>

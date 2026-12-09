@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App icon picker (Settings > App icon): names of the launcher icon variants -->
+    <string name="d_icon_black">Siyah</string>
+    <string name="d_icon_white">Beyaz</string>
+    <string name="d_icon_color">Renkli</string>
+    <!-- Icon that changes with the current weather -->
+    <string name="d_icon_dynamic">Dinamik</string>
+    <string name="d_icon_sunny">Güneşli</string>
+    <string name="d_icon_clear_night">Açık gece</string>
+    <string name="d_icon_partly">Parçalı bulutlu</string>
+    <string name="d_icon_partly_night">Bulutlu gece</string>
+    <string name="d_icon_cloudy">Bulutlu</string>
+    <string name="d_icon_foggy">Sisli</string>
+    <string name="d_icon_rainy">Yağmurlu</string>
+    <string name="d_icon_snowy">Karlı</string>
+    <string name="d_icon_stormy">Fırtınalı</string>
+
+    <!-- Astronomy: solstices/equinoxes by calendar month (hemisphere-neutral) -->
+    <string name="d_astro_march_equinox">Mart ekinoksu</string>
+    <string name="d_astro_june_solstice">Haziran gündönümü</string>
+    <string name="d_astro_september_equinox">Eylül ekinoksu</string>
+    <string name="d_astro_december_solstice">Aralık gündönümü</string>
+    <!-- Astronomy: hemisphere-aware season event names -->
+    <string name="d_astro_spring_equinox">İlkbahar ekinoksu</string>
+    <string name="d_astro_summer_solstice">Yaz gündönümü</string>
+    <string name="d_astro_autumn_equinox">Sonbahar ekinoksu</string>
+    <string name="d_astro_winter_solstice">Kış gündönümü</string>
+    <!-- Moon phase names -->
+    <string name="d_moon_new">Yeni ay</string>
+    <string name="d_moon_waxing_crescent">Büyüyen hilal</string>
+    <string name="d_moon_first_quarter">İlk dördün</string>
+    <string name="d_moon_waxing_gibbous">Büyüyen şişkin ay</string>
+    <string name="d_moon_full">Dolunay</string>
+    <string name="d_moon_waning_gibbous">Küçülen şişkin ay</string>
+    <string name="d_moon_last_quarter">Son dördün</string>
+    <string name="d_moon_waning_crescent">Küçülen hilal</string>
+
+    <!-- Forecast model picker (Settings > Forecast model). Model and organisation names are brand names and stay untranslated. -->
+    <string name="d_model_auto_name">Otomatik (önerilen)</string>
+    <!-- Region where the automatic model choice applies -->
+    <string name="d_model_auto_region">Her yerde</string>
+    <string name="d_model_auto_detail">Konumunuz için en iyi yüksek çözünürlüklü ulusal modeli seçer ve sonraki günler için küresel modellerle harmanlar.</string>
+    <!-- Forecast models: region = where each model is strongest; detail = resolution · forecast range -->
+    <string name="d_model_ecmwf_ifs_region">Küresel · genellikle en isabetli küresel model</string>
+    <string name="d_model_ecmwf_ifs_detail">9 km · 15 gün</string>
+    <string name="d_model_ecmwf_aifs025_single_region">Küresel · yapay zekâ tabanlı model</string>
+    <string name="d_model_ecmwf_aifs025_single_detail">25 km · 15 gün · UV, görüş mesafesi ve yağmur olasılığı yok</string>
+    <string name="d_model_dwd_icon_region">Orta Avrupa (2 km), Avrupa (7 km), küresel</string>
+    <string name="d_model_dwd_icon_detail">2–13 km · 7,5 gün</string>
+    <string name="d_model_ncep_gfs_region">ABD (HRRR 3 km), küresel</string>
+    <string name="d_model_ncep_gfs_detail">3–25 km · 16 gün</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_ncep_gfs_licence">Kamu malı (ABD Hükümeti)</string>
+    <string name="d_model_meteofrance_region">Fransa (1,3 km), Avrupa, küresel</string>
+    <string name="d_model_meteofrance_detail">1,3–25 km · 4 gün</string>
+    <string name="d_model_ukmo_region">Birleşik Krallık ve İrlanda (2 km), küresel</string>
+    <string name="d_model_ukmo_detail">2–10 km · 7 gün</string>
+    <string name="d_model_knmi_region">Hollanda ve Belçika (2 km), Batı Avrupa</string>
+    <string name="d_model_knmi_detail">2–5,5 km · 2,5 gün, ardından ECMWF</string>
+    <string name="d_model_dmi_region">Danimarka, Kuzey Avrupa, İzlanda, Grönland</string>
+    <string name="d_model_dmi_detail">2 km · 2,5 gün, ardından ECMWF</string>
+    <string name="d_model_metno_region">Norveç, İsveç, Finlandiya, Danimarka, Baltık ülkeleri</string>
+    <string name="d_model_metno_detail">1 km · 2,5 gün, ardından ECMWF</string>
+    <string name="d_model_meteoswiss_icon_region">İsviçre ve Alpler</string>
+    <string name="d_model_meteoswiss_icon_detail">1–2 km · 5 gün, ardından ECMWF</string>
+    <string name="d_model_geosphere_region">Avusturya ve Doğu Alpler</string>
+    <string name="d_model_geosphere_detail">1–2,5 km · 2,5 gün, ardından ECMWF</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_region">İtalya</string>
+    <string name="d_model_italia_meteo_arpae_icon_2i_detail">2,2 km · 3 gün</string>
+    <string name="d_model_cmc_gem_region">Kanada ve Kuzey Amerika (2,5 km), küresel</string>
+    <string name="d_model_cmc_gem_detail">2,5–15 km · 10 gün</string>
+    <string name="d_model_jma_region">Japonya ve Doğu Asya (5 km), küresel</string>
+    <string name="d_model_jma_detail">5–55 km · 11 gün</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_jma_licence">JMA koşulları (atıf gerekli)</string>
+    <string name="d_model_cma_grapes_global_region">Küresel · Çin</string>
+    <string name="d_model_cma_grapes_global_detail">15 km · 10 gün</string>
+    <!-- Licence of the model's data -->
+    <string name="d_model_cma_grapes_global_licence">CMA açık veri koşulları</string>
+
+    <!-- Location labels (widget/notification location pickers, place names) -->
+    <!-- Follows whichever place is selected in the app -->
+    <string name="d_loc_selected_place">Seçili yer</string>
+    <!-- The device's GPS location -->
+    <string name="d_loc_current_location">Mevcut konum</string>
+    <string name="d_loc_saved_place">Kayıtlı yer</string>
+
+    <!-- Settings > Layout: names of the main-screen sections that can be reordered or hidden -->
+    <string name="d_card_warnings">Hava durumu uyarıları</string>
+    <string name="d_card_highlights">Öne çıkanlar</string>
+    <string name="d_card_nowcast">Sonraki saatlerde yağmur</string>
+    <string name="d_card_radar">Yağmur radarı</string>
+    <string name="d_card_hourly">Saatlik tahmin</string>
+    <string name="d_card_daily">Günlük tahmin</string>
+    <string name="d_card_wardrobe">Ne giymeli</string>
+    <string name="d_card_friends">Aile ve arkadaşlar</string>
+    <string name="d_card_details">Ayrıntı kutucukları</string>
+
+    <!-- App updater errors (shown after "Update failed: ") -->
+    <string name="d_update_http_error">GitHub HTTP %1$d döndürdü</string>
+    <string name="d_update_download_failed">İndirme başarısız oldu (HTTP %1$d)</string>
+
+    <!-- Weather condition names (WMO codes) -->
+    <string name="d_wx_sunny">Güneşli</string>
+    <string name="d_wx_clear">Açık</string>
+    <string name="d_wx_mostly_sunny">Çoğunlukla güneşli</string>
+    <string name="d_wx_mostly_clear">Çoğunlukla açık</string>
+    <string name="d_wx_partly_cloudy">Parçalı bulutlu</string>
+    <string name="d_wx_overcast">Kapalı</string>
+    <string name="d_wx_fog">Sis</string>
+    <string name="d_wx_freezing_fog">Donan sis</string>
+    <string name="d_wx_light_drizzle">Hafif çisenti</string>
+    <string name="d_wx_drizzle">Çisenti</string>
+    <string name="d_wx_heavy_drizzle">Yoğun çisenti</string>
+    <string name="d_wx_freezing_drizzle">Donan çisenti</string>
+    <string name="d_wx_light_rain">Hafif yağmur</string>
+    <string name="d_wx_rain">Yağmur</string>
+    <string name="d_wx_heavy_rain">Şiddetli yağmur</string>
+    <string name="d_wx_freezing_rain">Donan yağmur</string>
+    <string name="d_wx_light_snow">Hafif kar</string>
+    <string name="d_wx_snow">Kar</string>
+    <string name="d_wx_heavy_snow">Yoğun kar</string>
+    <string name="d_wx_snow_grains">Kar taneleri</string>
+    <string name="d_wx_light_showers">Hafif sağanak</string>
+    <string name="d_wx_showers">Sağanak</string>
+    <string name="d_wx_violent_showers">Şiddetli sağanak</string>
+    <string name="d_wx_snow_showers">Kar sağanağı</string>
+    <string name="d_wx_heavy_snow_showers">Yoğun kar sağanağı</string>
+    <string name="d_wx_thunderstorm">Gök gürültülü sağanak</string>
+    <string name="d_wx_thunderstorm_with_hail">Dolu ile gök gürültülü sağanak</string>
+    <string name="d_wx_unknown">Bilinmiyor</string>
+
+    <!-- Beaufort wind force names -->
+    <string name="d_bft_calm">Sakin</string>
+    <string name="d_bft_light_air">Esinti</string>
+    <string name="d_bft_light_breeze">Hafif rüzgar</string>
+    <string name="d_bft_gentle_breeze">Tatlı rüzgar</string>
+    <string name="d_bft_moderate_breeze">Mutedil rüzgar</string>
+    <string name="d_bft_fresh_breeze">Sert rüzgar</string>
+    <string name="d_bft_strong_breeze">Kuvvetli rüzgar</string>
+    <string name="d_bft_near_gale">Fırtınamsı rüzgar</string>
+    <string name="d_bft_gale">Fırtına</string>
+    <string name="d_bft_strong_gale">Kuvvetli fırtına</string>
+    <string name="d_bft_storm">Tam fırtına</string>
+    <string name="d_bft_violent_storm">Çok şiddetli fırtına</string>
+    <string name="d_bft_hurricane_force">Kasırga</string>
+
+    <!-- UV index levels -->
+    <string name="d_uv_low">Düşük</string>
+    <string name="d_uv_moderate">Orta</string>
+    <string name="d_uv_high">Yüksek</string>
+    <string name="d_uv_very_high">Çok yüksek</string>
+    <string name="d_uv_extreme">Aşırı</string>
+
+    <!-- UV index advice -->
+    <string name="d_uv_advice_low">Korunma gerekmez.</string>
+    <string name="d_uv_advice_moderate">Uzun süre dışarıdaysanız güneş kremi sürün.</string>
+    <string name="d_uv_advice_high">Öğle saatlerinde güneş kremi, şapka ve gölge.</string>
+    <string name="d_uv_advice_very_high">Öğle saatlerinde güneşten kaçının.</string>
+
+    <!-- Visibility levels -->
+    <string name="d_vis_fog_very_poor">Sis — çok zayıf</string>
+    <string name="d_vis_poor">Zayıf</string>
+    <string name="d_vis_moderate">Orta</string>
+    <string name="d_vis_good">İyi</string>
+    <string name="d_vis_excellent">Mükemmel</string>
+
+    <!-- US air quality index (AQI) levels and advice -->
+    <string name="d_usaqi_good">İyi</string>
+    <string name="d_usaqi_good_advice">Hava kalitesi açık hava etkinlikleri için çok iyi.</string>
+    <string name="d_usaqi_moderate">Orta</string>
+    <string name="d_usaqi_moderate_advice">Olağandışı hassas kişiler uzun süreli efor sarf etmeyi sınırlamalı.</string>
+    <string name="d_usaqi_sensitive">Hassas gruplar için sağlıksız</string>
+    <string name="d_usaqi_sensitive_advice">Hassas gruplar dış mekândaki eforu azaltmalı.</string>
+    <string name="d_usaqi_unhealthy">Sağlıksız</string>
+    <string name="d_usaqi_unhealthy_advice">Herkes dış mekândaki uzun süreli eforu azaltmalı.</string>
+    <string name="d_usaqi_very_unhealthy">Çok sağlıksız</string>
+    <string name="d_usaqi_very_unhealthy_advice">Dış mekânda uzun süreli efordan kaçının.</string>
+    <string name="d_usaqi_hazardous">Tehlikeli</string>
+    <string name="d_usaqi_hazardous_advice">İçeride kalın ve hareketi az tutun.</string>
+
+    <!-- European air quality index levels -->
+    <string name="d_euaqi_good">İyi</string>
+    <string name="d_euaqi_fair">Makul</string>
+    <string name="d_euaqi_moderate">Orta</string>
+    <string name="d_euaqi_poor">Kötü</string>
+    <string name="d_euaqi_very_poor">Çok kötü</string>
+    <string name="d_euaqi_extremely_poor">Son derece kötü</string>
+
+    <!-- Pollen levels -->
+    <string name="d_pollen_none">Yok</string>
+    <string name="d_pollen_low">Düşük</string>
+    <string name="d_pollen_moderate">Orta</string>
+    <string name="d_pollen_high">Yüksek</string>
+    <string name="d_pollen_very_high">Çok yüksek</string>
+
+    <!-- 16-point compass direction abbreviations (wind direction) -->
+    <string name="d_dir_n">K</string>
+    <string name="d_dir_nne">KKD</string>
+    <string name="d_dir_ne">KD</string>
+    <string name="d_dir_ene">DKD</string>
+    <string name="d_dir_e">D</string>
+    <string name="d_dir_ese">DGD</string>
+    <string name="d_dir_se">GD</string>
+    <string name="d_dir_sse">GGD</string>
+    <string name="d_dir_s">G</string>
+    <string name="d_dir_ssw">GGB</string>
+    <string name="d_dir_sw">GB</string>
+    <string name="d_dir_wsw">BGB</string>
+    <string name="d_dir_w">B</string>
+    <string name="d_dir_wnw">BKB</string>
+    <string name="d_dir_nw">KB</string>
+    <string name="d_dir_nnw">KKB</string>
+
+    <!-- Cooling comfort (how well sweat cools you, from wet-bulb temperature): level names and explanations -->
+    <string name="d_cool_normal">Normal</string>
+    <string name="d_cool_normal_text">Serinlemenin önem kazanacağı kadar sıcak değil.</string>
+    <string name="d_cool_good">İyi</string>
+    <string name="d_cool_good_text">Ter kolayca buharlaşır ve vücudunuz iyi serinler.</string>
+    <string name="d_cool_reduced">Azalmış</string>
+    <string name="d_cool_reduced_text">Terlemek sizi daha az serinletir. Egzersizde temponuzu düşürün ve su için.</string>
+    <string name="d_cool_difficult">Zor</string>
+    <string name="d_cool_difficult_text">Serinlemek zor. Günün sıcak saatlerinde yorucu etkinliklerden kaçının, gölge ve vantilatör arayın.</string>
+    <string name="d_cool_very_difficult">Çok zor</string>
+    <string name="d_cool_very_difficult_text">Risk grubundakiler için dinlenirken bile sıcak stresi olası. Serin yerlerde kalın.</string>
+    <string name="d_cool_critical">Kritik</string>
+    <string name="d_cool_critical_text">İnsan vücudunun serinleme sınırına yakın. Klimalı ortamda kalın ve başkalarını kontrol edin.</string>
+
+    <!-- Humidity comfort (from dew point): level names and explanations -->
+    <string name="d_humid_dry">Kuru</string>
+    <string name="d_humid_dry_text">Kuru, serin hava; cilt ve dudaklar kuruyabilir.</string>
+    <string name="d_humid_comfortable">Rahat</string>
+    <string name="d_humid_comfortable_damp_text">Serin ve nemli hava, ancak nem rahatsız etmez.</string>
+    <string name="d_humid_comfortable_text">Hoş; nemi fark etmezsiniz.</string>
+    <string name="d_humid_noticeable">Hissedilir</string>
+    <string name="d_humid_noticeable_text">Havadaki nemi hissetmeye başlayabilirsiniz.</string>
+    <string name="d_humid_sticky">Yapışkan</string>
+    <string name="d_humid_sticky_text">Terletici; egzersiz daha zor gelir.</string>
+    <string name="d_humid_muggy">Bunaltıcı</string>
+    <string name="d_humid_muggy_text">Çoğu kişi için ağır ve rahatsız edici hava.</string>
+    <string name="d_humid_oppressive">Boğucu</string>
+    <string name="d_humid_oppressive_text">Çok rahatsız edici; kendinizi zorlamayın.</string>
+
+    <!-- Fire weather danger levels and advice -->
+    <string name="d_fire_low">Düşük</string>
+    <string name="d_fire_low_text">Yangınların hızla yayılması beklenmez.</string>
+    <string name="d_fire_moderate">Orta</string>
+    <string name="d_fire_moderate_text">Kuru bitki örtüsünde yangın çıkabilir ve yayılabilir. Açık havada ateşle dikkatli olun.</string>
+    <string name="d_fire_high">Yüksek</string>
+    <string name="d_fire_high_text">Yangınlar hızla yayılabilir. Kuru otların yakınında açık ateş ve mangaldan kaçının.</string>
+    <string name="d_fire_very_high">Çok yüksek</string>
+    <string name="d_fire_very_high_text">Yangınlar çok hızlı yayılır ve kontrol etmesi zor olur. Açık ateş yakmayın.</string>
+    <string name="d_fire_extreme">Aşırı</string>
+    <string name="d_fire_extreme_text">Patlayıcı yangın havası. Yerel ateş yasaklarına uyun ve istenirse ayrılmaya hazır olun.</string>
+
+    <!-- Pollutant value compared to the WHO guideline limit -->
+    <string name="d_who_well_below_limit">Sınırın çok altında</string>
+    <string name="d_who_near_limit">Sınıra yakın</string>
+    <string name="d_who_above_limit">Sınırın üstünde</string>
+    <string name="d_who_well_above_limit">Sınırın çok üstünde</string>
+
+    <!-- European air quality index: levels and health advice -->
+    <string name="d_euaqib_good">İyi</string>
+    <string name="d_euaqib_good_text">Hava kalitesi iyi. Her zamanki açık hava etkinliklerinizin keyfini çıkarın.</string>
+    <string name="d_euaqib_fair">Makul</string>
+    <string name="d_euaqib_fair_text">Her zamanki açık hava etkinliklerinizin keyfini çıkarın.</string>
+    <string name="d_euaqib_moderate">Orta</string>
+    <string name="d_euaqib_moderate_text">Hassas kişiler belirti yaşıyorsa yoğun açık hava etkinliklerini azaltmayı düşünmeli.</string>
+    <string name="d_euaqib_poor">Kötü</string>
+    <string name="d_euaqib_poor_text">Göz yanması, öksürük veya boğaz ağrısı gibi belirtileriniz varsa dışarıdaki yoğun etkinlikleri azaltmayı düşünün.</string>
+    <string name="d_euaqib_very_poor">Çok kötü</string>
+    <string name="d_euaqib_very_poor_text">Özellikle belirti yaşıyorsanız dışarıdaki fiziksel etkinliği azaltın.</string>
+    <string name="d_euaqib_extremely_poor">Son derece kötü</string>
+    <string name="d_euaqib_extremely_poor_text">Dışarıda fiziksel etkinlikten kaçının; hassas gruplar içeride kalmalı.</string>
+
+    <!-- US air quality index: levels and health advice -->
+    <string name="d_usaqib_good">İyi</string>
+    <string name="d_usaqib_good_text">Hava kalitesi tatmin edici ve çok az risk taşıyor ya da hiç taşımıyor.</string>
+    <string name="d_usaqib_moderate">Orta</string>
+    <string name="d_usaqib_moderate_text">Kabul edilebilir. Olağandışı hassas kişiler uzun süreli eforu sınırlamayı düşünmeli.</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups">Hassas gruplar için sağlıksız</string>
+    <string name="d_usaqib_unhealthy_for_sensitive_groups_text">Çocuklar, yaşlılar ve kalp ya da akciğer hastalığı olanlar uzun süreli eforu azaltmalı.</string>
+    <string name="d_usaqib_unhealthy">Sağlıksız</string>
+    <string name="d_usaqib_unhealthy_text">Herkes etkileri hissetmeye başlayabilir; hassas gruplar uzun süreli efordan kaçınmalı.</string>
+    <string name="d_usaqib_very_unhealthy">Çok sağlıksız</string>
+    <string name="d_usaqib_very_unhealthy_text">Sağlık uyarısı: herkes dışarıda uzun süreli efordan kaçınmalı.</string>
+    <string name="d_usaqib_hazardous">Tehlikeli</string>
+    <string name="d_usaqib_hazardous_text">Acil durum: pencereler kapalı şekilde içeride kalın.</string>
+
+    <!-- Visibility rating: levels and descriptions -->
+    <string name="d_visr_dense_fog">Yoğun sis</string>
+    <string name="d_visr_dense_fog_text">Sis farlarıyla sürün ve takip mesafesini artırın.</string>
+    <string name="d_visr_fog">Sis</string>
+    <string name="d_visr_fog_text">Yolda yavaşlayın; çevredeki işaretler hızla kaybolur.</string>
+    <string name="d_visr_poor">Zayıf</string>
+    <string name="d_visr_poor_text">Pus, kirli hava veya yoğun yağış.</string>
+    <string name="d_visr_moderate">Orta</string>
+    <string name="d_visr_moderate_text">Hafif pus; uzaktaki tepeler soluk görünür.</string>
+    <string name="d_visr_good">İyi</string>
+    <string name="d_visr_good_text">Şehrin bir ucundan öbür ucuna net görüş.</string>
+    <string name="d_visr_excellent">Mükemmel</string>
+    <string name="d_visr_excellent_text">Kristal berraklığında — uzak ufuklar bile net.</string>
+
+    <!-- Explanations shown under the cooling comfort and fire weather details -->
+    <string name="d_cool_explainer">Vücudunuz terleyerek serinler. Yaş termometre sıcaklığı, sıcaklık ile nemi birleştirerek terin ne kadar iyi buharlaşabildiğini gösterir: cilt sıcaklığına (~35 °C) ne kadar yaklaşırsa o kadar az serinlersiniz. ~31 °C üzerinde sağlıklı insanlar bile uzun süre serin kalmakta zorlanır.</string>
+    <string name="d_fire_explainer">Fosberg Yangın Hava İndeksi, bir yangının yalnızca hava koşullarına göre ne kadar hızlı yayılabileceğini derecelendirir: sıcaklık ve kuru hava ot gibi ince yakıtları kurutur, rüzgar da alevleri besler. Toprağın son haftalarda ne kadar kuru olduğunu bilmez; bu yüzden her zaman resmî yangın tehlikesi derecelerine ve yasaklarına uyun.</string>
+
+    <!-- Pressure trend (change over the last 3 hours): label and explanation -->
+    <string name="d_press_dropping_fast">Hızla düşüyor</string>
+    <string name="d_press_dropping_fast_text">Basınç hızla düşüyor — yaklaşan bir fırtınanın veya kuvvetli rüzgarın işareti.</string>
+    <string name="d_press_falling">Düşüyor</string>
+    <string name="d_press_falling_text">Düşen basınç çoğu zaman bulut, yağmur ve rüzgarın habercisidir.</string>
+    <string name="d_press_rising_fast">Hızla yükseliyor</string>
+    <string name="d_press_rising_fast_text">Basınç hızla yükseliyor; hava açılıyor ama rüzgarlı olabilir.</string>
+    <string name="d_press_rising">Yükseliyor</string>
+    <string name="d_press_rising_text">Yükselen basınç genellikle durulan, daha kuru hava demektir.</string>
+    <string name="d_press_steady">Sabit</string>
+    <string name="d_press_steady_text">Yalnızca basınca bakılırsa büyük bir değişiklik yok.</string>
+    <string name="d_press_headache_sharp">Baş ağrısı riski: ani basınç düşüşleri hassas kişilerde baş ağrısı ve migreni tetikleyebilir.</string>
+    <!-- %1$d = pressure drop in hPa (5 or more) -->
+    <string name="d_press_headache_fall">Basınç önümüzdeki gün içinde %1$d hPa düşecek; bazı kişiler bunu baş ağrısı veya eklem ağrısı olarak hisseder.</string>
+
+    <!-- Air pollutants: what each one is (chemical symbols like PM2.5, NO₂ stay as they are) -->
+    <!-- O₃ is the chemical symbol; translate only the word Ozone -->
+    <string name="d_pollutant_o3">O₃ Ozon</string>
+    <string name="d_pollutant_pm25_about">Yanma ve trafikten kaynaklanan ince partiküller; akciğerlerin derinlerine ulaşır.</string>
+    <string name="d_pollutant_pm10_about">Daha iri partiküller: toz, polen, inşaat ve deniz tuzu.</string>
+    <string name="d_pollutant_o3_about">Güneş ışığında trafik emisyonlarından oluşur; sıcak öğleden sonraları zirve yapar.</string>
+    <string name="d_pollutant_no2_about">Çoğunlukla araç egzozundan; işlek yolların yakınında en yüksek.</string>
+    <string name="d_pollutant_so2_about">Kükürt içeren yakıtların yakılmasından ve deniz taşımacılığından.</string>
+    <string name="d_pollutant_co_about">Eksik yanmadan oluşan karbon monoksit.</string>
+
+    <!-- Cloud cover guidance (Clouds detail) -->
+    <string name="d_cloud_full_sun">Tam güneş — ışık harika, ama UV\'yi unutmayın.</string>
+    <string name="d_cloud_clear_night">Açık gökyüzü: yıldızlar için iyi, gece de daha soğuk olacak.</string>
+    <string name="d_cloud_mostly_sunny">Birkaç bulutla çoğunlukla güneşli.</string>
+    <string name="d_cloud_mostly_clear_night">Çoğunlukla açık bir gece.</string>
+    <string name="d_cloud_mixed">Güneş ve bulutlar sırayla.</string>
+    <string name="d_cloud_mostly_grey">Çoğunlukla gri, ara sıra aydınlık anlar.</string>
+    <string name="d_cloud_mostly_cloudy_night">Çoğunlukla bulutlu; bu da geceyi daha ılık tutar.</string>
+    <string name="d_cloud_overcast">Kapalı — düz ışık, doğrudan güneş yok.</string>
+    <string name="d_cloud_clearing">Önümüzdeki birkaç saatte gökyüzü açılıyor.</string>
+    <string name="d_cloud_building">Önümüzdeki birkaç saatte bulutlar artıyor.</string>
+
+    <!-- Temperature comparisons ("than yesterday" = today's high vs yesterday's; "than today" = tomorrow's high vs today's). Each group has 3 variants picked at random for variety; they may be translated the same. -->
+    <string name="d_cmp_yday_same_1">Düne benzer.</string>
+    <string name="d_cmp_yday_same_2">Dünle hemen hemen aynı.</string>
+    <string name="d_cmp_yday_same_3">Tıpkı dün gibi.</string>
+    <string name="d_cmp_yday_little_warmer_1">Dünden biraz daha sıcak.</string>
+    <string name="d_cmp_yday_little_warmer_2">Dünden hafifçe daha sıcak.</string>
+    <string name="d_cmp_yday_little_warmer_3">Dünden bir tık daha sıcak.</string>
+    <string name="d_cmp_yday_little_cooler_1">Dünden biraz daha serin.</string>
+    <string name="d_cmp_yday_little_cooler_2">Dünden hafifçe daha serin.</string>
+    <string name="d_cmp_yday_little_cooler_3">Dünden bir tık daha serin.</string>
+    <string name="d_cmp_yday_little_colder_1">Dünden biraz daha soğuk.</string>
+    <string name="d_cmp_yday_little_colder_2">Dünden hafifçe daha soğuk.</string>
+    <string name="d_cmp_yday_little_colder_3">Dünden bir tık daha soğuk.</string>
+    <string name="d_cmp_yday_few_warmer_1">Dünden birkaç derece daha sıcak.</string>
+    <string name="d_cmp_yday_few_warmer_2">Dünden belirgin şekilde daha sıcak.</string>
+    <string name="d_cmp_yday_few_warmer_3">Dünden daha sıcak.</string>
+    <string name="d_cmp_yday_few_cooler_1">Dünden birkaç derece daha serin.</string>
+    <string name="d_cmp_yday_few_cooler_2">Dünden belirgin şekilde daha serin.</string>
+    <string name="d_cmp_yday_few_cooler_3">Dünden daha serin.</string>
+    <string name="d_cmp_yday_few_colder_1">Dünden birkaç derece daha soğuk.</string>
+    <string name="d_cmp_yday_few_colder_2">Dünden belirgin şekilde daha soğuk.</string>
+    <string name="d_cmp_yday_few_colder_3">Dünden daha soğuk.</string>
+    <string name="d_cmp_yday_much_warmer_1">Dünden çok daha sıcak.</string>
+    <string name="d_cmp_yday_much_warmer_2">Dünden epey daha sıcak.</string>
+    <string name="d_cmp_yday_much_warmer_3">Dünden çok çok daha sıcak.</string>
+    <string name="d_cmp_yday_much_cooler_1">Dünden çok daha serin.</string>
+    <string name="d_cmp_yday_much_cooler_2">Dünden epey daha serin.</string>
+    <string name="d_cmp_yday_much_cooler_3">Dünden çok çok daha serin.</string>
+    <string name="d_cmp_yday_much_colder_1">Dünden çok daha soğuk.</string>
+    <string name="d_cmp_yday_much_colder_2">Dünden epey daha soğuk.</string>
+    <string name="d_cmp_yday_much_colder_3">Dünden çok çok daha soğuk.</string>
+    <string name="d_cmp_today_same_1">Bugüne benzer.</string>
+    <string name="d_cmp_today_same_2">Bugünle hemen hemen aynı.</string>
+    <string name="d_cmp_today_same_3">Tıpkı bugün gibi.</string>
+    <string name="d_cmp_today_little_warmer_1">Bugünden biraz daha sıcak.</string>
+    <string name="d_cmp_today_little_warmer_2">Bugünden hafifçe daha sıcak.</string>
+    <string name="d_cmp_today_little_warmer_3">Bugünden bir tık daha sıcak.</string>
+    <string name="d_cmp_today_little_cooler_1">Bugünden biraz daha serin.</string>
+    <string name="d_cmp_today_little_cooler_2">Bugünden hafifçe daha serin.</string>
+    <string name="d_cmp_today_little_cooler_3">Bugünden bir tık daha serin.</string>
+    <string name="d_cmp_today_little_colder_1">Bugünden biraz daha soğuk.</string>
+    <string name="d_cmp_today_little_colder_2">Bugünden hafifçe daha soğuk.</string>
+    <string name="d_cmp_today_little_colder_3">Bugünden bir tık daha soğuk.</string>
+    <string name="d_cmp_today_few_warmer_1">Bugünden birkaç derece daha sıcak.</string>
+    <string name="d_cmp_today_few_warmer_2">Bugünden belirgin şekilde daha sıcak.</string>
+    <string name="d_cmp_today_few_warmer_3">Bugünden daha sıcak.</string>
+    <string name="d_cmp_today_few_cooler_1">Bugünden birkaç derece daha serin.</string>
+    <string name="d_cmp_today_few_cooler_2">Bugünden belirgin şekilde daha serin.</string>
+    <string name="d_cmp_today_few_cooler_3">Bugünden daha serin.</string>
+    <string name="d_cmp_today_few_colder_1">Bugünden birkaç derece daha soğuk.</string>
+    <string name="d_cmp_today_few_colder_2">Bugünden belirgin şekilde daha soğuk.</string>
+    <string name="d_cmp_today_few_colder_3">Bugünden daha soğuk.</string>
+    <string name="d_cmp_today_much_warmer_1">Bugünden çok daha sıcak.</string>
+    <string name="d_cmp_today_much_warmer_2">Bugünden epey daha sıcak.</string>
+    <string name="d_cmp_today_much_warmer_3">Bugünden çok çok daha sıcak.</string>
+    <string name="d_cmp_today_much_cooler_1">Bugünden çok daha serin.</string>
+    <string name="d_cmp_today_much_cooler_2">Bugünden epey daha serin.</string>
+    <string name="d_cmp_today_much_cooler_3">Bugünden çok çok daha serin.</string>
+    <string name="d_cmp_today_much_colder_1">Bugünden çok daha soğuk.</string>
+    <string name="d_cmp_today_much_colder_2">Bugünden epey daha soğuk.</string>
+    <string name="d_cmp_today_much_colder_3">Bugünden çok çok daha soğuk.</string>
+
+    <!-- Precipitation today (Precipitation tile/detail) -->
+    <string name="d_prec_snowing_now">Şu an kar yağıyor</string>
+    <string name="d_prec_falling_now">Şu an yağıyor</string>
+    <string name="d_prec_fell_earlier">Bugün daha önce yağdı</string>
+    <string name="d_prec_none_so_far">Bugün henüz yağış yok</string>
+    <string name="d_prec_drying_out">Günün geri kalanında hava kuruyor.</string>
+    <string name="d_prec_staying_dry">Günün geri kalanında yağış yok.</string>
+    <string name="d_prec_more_overnight">Gece boyunca daha fazlası bekleniyor.</string>
+    <string name="d_prec_more_morning">Bu sabah daha fazlası bekleniyor.</string>
+    <string name="d_prec_more_afternoon">Bu öğleden sonra daha fazlası bekleniyor.</string>
+    <string name="d_prec_more_evening">Bu akşam daha fazlası bekleniyor.</string>
+
+    <!-- Precipitation guidance for the next hours -->
+    <string name="d_precg_freezing">Donan yağmur olası — yollar ve kaldırımlar buz tutabilir.</string>
+    <string name="d_precg_snow">Kar geliyor. Yolculuk için fazladan zaman ayırın.</string>
+    <string name="d_precg_heavy">Önümüzdeki saatlerde şiddetli yağmur. Yollarda su birikintileri ve sıçrayan su bekleyin.</string>
+    <string name="d_precg_umbrella">Dışarı çıkıyorsanız şemsiyenizi alın.</string>
+    <string name="d_precg_shower">Sağanak olası; ince bir ceket yeterli olur.</string>
+    <string name="d_precg_none">Önümüzdeki birkaç saat şemsiyeye gerek yok.</string>
+
+    <!-- Humidity through the day. %1$s = humidity level name (e.g. Sticky, Muggy), %2$s = another level name -->
+    <string name="d_humday_dry">Gün boyu kuru</string>
+    <string name="d_humday_dry_text">Havada nem az; cilt ve dudaklar kuruyabilir.</string>
+    <string name="d_humday_comfortable">Gün boyu rahat</string>
+    <string name="d_humday_comfortable_text">Nem fark edilmeyecek.</string>
+    <!-- e.g. "Sticky all day" -->
+    <string name="d_humday_all_day">%1$s, gün boyu</string>
+    <!-- e.g. "Sticky morning" -->
+    <string name="d_humday_morning">%1$s sabah</string>
+    <string name="d_humday_afternoon">%1$s öğleden sonra</string>
+    <string name="d_humday_evening">%1$s akşam</string>
+    <string name="d_humday_night">%1$s gece</string>
+    <!-- %1$s = a full sentence describing the worst period, %2$s = level name for the rest of the day, e.g. "Clammy; exercise feels harder. Comfortable at other times." -->
+    <string name="d_humday_other_times">%1$s Diğer saatlerde: %2$s.</string>
+
+    <!-- Stargazing rating and forecast sentence -->
+    <string name="d_star_excellent">Mükemmel</string>
+    <string name="d_star_good">İyi</string>
+    <string name="d_star_fair">Fena değil</string>
+    <string name="d_star_poor">Kötü</string>
+    <string name="d_star_fog">Sis veya alçak bulutlar bu gece gökyüzünün çoğunu gizleyecek.</string>
+    <string name="d_star_cloudy">Bulutlar bu gece gökyüzünün çoğunu gizleyecek.</string>
+    <string name="d_star_clear_dark">Açık gökyüzü ve karanlık ay — sönük yıldızları ve Samanyolu\'nu görmek için harika bir gece.</string>
+    <string name="d_star_mostly_clear_dark">Çoğunlukla açık gökyüzü ve karanlık ay — sönük yıldızları ve Samanyolu\'nu görmek için harika bir gece.</string>
+    <string name="d_star_patchy_dark">Yer yer bulutlu ama ay karanlık: bulut aralıklarını kollayın.</string>
+    <string name="d_star_clear_bright">Açık gökyüzü, ama parlak ay sönük yıldızları bastıracak. Yine de ayı izlemek için harika.</string>
+    <string name="d_star_mostly_clear_bright">Çoğunlukla açık gökyüzü, ama parlak ay sönük yıldızları bastıracak. Yine de ayı izlemek için harika.</string>
+    <string name="d_star_patchy_bright">Yer yer bulutlu, ama parlak ay sönük yıldızları bastıracak. Yine de ayı izlemek için harika.</string>
+    <string name="d_star_clear_partmoon">Açık gökyüzü; ay gecenin bir kısmında görünür — ay batıkken bakın.</string>
+    <string name="d_star_mostly_clear_partmoon">Çoğunlukla açık gökyüzü; ay gecenin bir kısmında görünür — ay batıkken bakın.</string>
+    <string name="d_star_patchy_partmoon">Yer yer bulutlu; ay gecenin bir kısmında görünür — ay batıkken bakın.</string>
+    <string name="d_star_clear_some">Açık gökyüzü, biraz ay ışığı; parlak yıldızlar ve gezegenler yine de öne çıkacak.</string>
+    <string name="d_star_mostly_clear_some">Çoğunlukla açık gökyüzü, biraz ay ışığı; parlak yıldızlar ve gezegenler yine de öne çıkacak.</string>
+    <string name="d_star_patchy_some">Yer yer bulutlu, biraz ay ışığı; parlak yıldızlar ve gezegenler yine de öne çıkacak.</string>
+
+    <!-- Sea: activity picker -->
+    <string name="d_sea_act_general">Genel</string>
+    <string name="d_sea_act_swimming">Yüzme</string>
+    <string name="d_sea_act_surfing">Sörf</string>
+    <string name="d_sea_act_sailing">Yelken</string>
+
+    <!-- Sea state (Douglas scale from wave height): name and description -->
+    <string name="d_sea_state_calm">Sakin</string>
+    <string name="d_sea_state_calm_text">Cam gibi, ayna düzgünlüğünde su.</string>
+    <string name="d_sea_state_rippled">Çırpıntılı</string>
+    <string name="d_sea_state_rippled_text">Kırılmayan küçük dalgacıklar.</string>
+    <string name="d_sea_state_slight">Hafif dalgalı</string>
+    <string name="d_sea_state_slight_text">Küçük dalgalar; yer yer beyaz köpük.</string>
+    <string name="d_sea_state_moderate">Orta dalgalı</string>
+    <string name="d_sea_state_moderate_text">Daha uzun dalgalar, bolca beyaz köpük.</string>
+    <string name="d_sea_state_rough">Dalgalı</string>
+    <string name="d_sea_state_rough_text">Büyük dalgalar, yaygın köpük ve serpinti.</string>
+    <string name="d_sea_state_very_rough">Çok dalgalı</string>
+    <string name="d_sea_state_very_rough_text">Kabaran deniz, köpük şeritleri.</string>
+    <string name="d_sea_state_high">Yüksek dalgalı</string>
+    <string name="d_sea_state_high_text">Yoğun köpüklü yüksek dalgalar; tehlikeli.</string>
+    <string name="d_sea_state_very_high">Çok yüksek dalgalı</string>
+    <string name="d_sea_state_very_high_text">Uzun kırılan tepeleri olan çok yüksek dalgalar.</string>
+    <string name="d_sea_state_phenomenal">Olağanüstü</string>
+    <string name="d_sea_state_phenomenal_text">İstisnai, son derece tehlikeli deniz.</string>
+
+    <!-- Swell quality (surfing) -->
+    <string name="d_swell_short">Kısa, çırpıntılı rüzgar dalgası</string>
+    <string name="d_swell_mixed">Orta kalitede karışık soluğan</string>
+    <string name="d_swell_clean">Temiz soluğan</string>
+    <string name="d_swell_long">Gerçek güce sahip uzun periyotlu soluğan</string>
+
+    <!-- Wave period explanation. %1$d = seconds between waves -->
+    <string name="d_period_short">Dalgalar %1$d saniyede bir geliyor: kısa ve engebeli, yerel rüzgarla oluşmuş.</string>
+    <string name="d_period_mixed">Dalgalar %1$d saniyede bir geliyor: yerel çırpıntı ile uzaklardan gelen soluğanın karışımı.</string>
+    <string name="d_period_long">Dalgalar %1$d saniyede bir geliyor: uzun yol kat etmişler ve yüksekliklerinin düşündürdüğünden fazla enerji taşıyorlar.</string>
+
+    <!-- Wetsuit advice by sea temperature -->
+    <string name="d_wetsuit_none">Dalış giysisi gerekmez.</string>
+    <string name="d_wetsuit_rash">Likra (rash vest) veya ince 0,5–2 mm üst.</string>
+    <string name="d_wetsuit_shorty">2 mm kısa kollu/kısa paçalı (shorty) giysi.</string>
+    <string name="d_wetsuit_32">3/2 mm tam boy giysi.</string>
+    <string name="d_wetsuit_43">4/3 mm tam boy giysi; patik isteğe bağlı.</string>
+    <string name="d_wetsuit_54">Patik ve eldivenle 5/4 mm giysi.</string>
+    <string name="d_wetsuit_65">Başlık, patik ve eldivenle 5/4–6/5 mm giysi.</string>
+
+    <!-- How sea water feels, by temperature (short label) -->
+    <string name="d_water_bath">Ilık banyo gibi</string>
+    <string name="d_water_warm">Ilık</string>
+    <string name="d_water_pleasant">Hoş</string>
+    <string name="d_water_fresh">Serin</string>
+    <string name="d_water_cold">Soğuk</string>
+    <string name="d_water_very_cold">Çok soğuk</string>
+
+    <!-- Ocean current strength: label and advice -->
+    <string name="d_current_weak">Zayıf</string>
+    <string name="d_current_weak_text">Neredeyse hissedilmeyen sürüklenme.</string>
+    <string name="d_current_moderate">Orta</string>
+    <string name="d_current_moderate_text">Yavaşça sürüklenirsiniz; karşı yüzmek kolay.</string>
+    <string name="d_current_strong">Güçlü</string>
+    <string name="d_current_strong_text">Yüzücüler dikkat: birçok insanın yüzme hızı kadar hızlı. Kıyıya yakın kalın.</string>
+    <string name="d_current_very_strong">Çok güçlü</string>
+    <string name="d_current_very_strong_text">Yüzücüler için tehlikeli: çoğu insanın yüzebileceğinden hızlı.</string>
+
+    <!-- Sea guidance: general -->
+    <string name="d_seag_no_data">Bu nokta için dalga verisi yok.</string>
+    <string name="d_seag_calm">Sakin deniz — denizde ya da kıyıda olmak için iyi bir zaman.</string>
+    <string name="d_seag_slight">Hafif dalgalı deniz. Çoğu etkinlik için uygun; küçük teknelerde biraz sallantı hissedilebilir.</string>
+    <string name="d_seag_moderate">Orta dalgalı deniz. Kumsalda serpinti, küçük teknelerde sarsıntılı bir yolculuk bekleyin.</string>
+    <string name="d_seag_rough">Dalgalı deniz. Dalgakıranlardan ve su kenarından uzak durun.</string>
+    <string name="d_seag_dangerous">Tehlikeli deniz. Açık kıyılardan, iskelelerden ve uçurum kenarlarından uzak durun.</string>
+
+    <!-- Sea guidance: swimming -->
+    <string name="d_seag_swim_no_data">Dalga verisi yok.</string>
+    <string name="d_seag_swim_gentle">Yüzmek için sakin su.</string>
+    <string name="d_seag_swim_some">Biraz dalga var; ayağınızın yere bastığı derinlikte kalın.</string>
+    <string name="d_seag_swim_choppy">Çırpıntılı. Yalnızca cankurtaranlı plajlarda yüzün.</string>
+    <string name="d_seag_swim_rough">Yüzmek için fazla dalgalı — güçlü kırılan dalgalar ve geri akıntılar olası.</string>
+    <string name="d_seag_swim_cold">Soğuk su: soğuk şok riski, suya yavaşça girin ve kısa yüzün.</string>
+    <!-- Sentence about the water temperature feel -->
+    <string name="d_seag_water_bath">Su banyo gibi ılık.</string>
+    <string name="d_seag_water_warm">Su ılık.</string>
+    <string name="d_seag_water_pleasant">Su hoş.</string>
+    <string name="d_seag_water_fresh">Su serin.</string>
+    <string name="d_seag_water_cold">Su soğuk.</string>
+    <string name="d_seag_water_very_cold">Su çok soğuk.</string>
+
+    <!-- Sea guidance: surfing -->
+    <string name="d_seag_surf_no_data">Soluğan verisi yok.</string>
+    <string name="d_seag_surf_flat">Düz. Binilecek pek bir şey yok.</string>
+    <string name="d_seag_surf_small_weak">Küçük ve zayıf — yalnızca longboard ve yeni başlayanlar için.</string>
+    <string name="d_seag_surf_small_clean">Küçük ama temiz. Longboard ve öğrenmek için iyi.</string>
+    <string name="d_seag_surf_good">Orta seviye sörfçüler için iyi, güçlü soluğan.</string>
+    <string name="d_seag_surf_decent">İyi boyutta, ama kısa periyotlu ve daha düzensiz.</string>
+    <string name="d_seag_surf_big">Büyük soluğan — yalnızca deneyimli sörfçüler için.</string>
+    <string name="d_seag_surf_chop">Soluğanın üzerinde rüzgar çırpıntısı var; dağınık dalga yüzleri bekleyin.</string>
+
+    <!-- Sea guidance: sailing -->
+    <string name="d_seag_sail_no_data">Rüzgar verisi yok.</string>
+    <string name="d_seag_sail_light">Çok hafif rüzgar — yavaş ilerleme, belki sürüklenme.</string>
+    <string name="d_seag_sail_good">Yelken için iyi rüzgar.</string>
+    <string name="d_seag_sail_fresh">Sertten kuvvetliye rüzgar. Erken camadan vurun; deneyimli mürettebat için.</string>
+    <string name="d_seag_sail_strong">Kuvvetli rüzgar — küçük tekneler limanda kalmalı.</string>
+    <string name="d_seag_sail_gusty">Hamleli: ani yön değişiklikleri bekleyin.</string>
+
+    <!-- Sea detail disclaimer -->
+    <string name="d_sea_disclaimer">Yalnızca model tahminidir; seyir veya güvenlik kararları için kullanmayın. Plajınızdaki koşullar farklı olabilir — yerel uyarıları, bayrakları ve cankurtaranları her zaman kontrol edin.</string>
+
+    <!-- Forecast download error. %1$d = HTTP status code, %2$s = server message (technical, may be empty) -->
+    <string name="d_api_http_error">Sunucu yanıtı: HTTP %1$d %2$s</string>
+    <!-- Pollen types (plants) -->
+    <string name="d_pollen_alder">Kızılağaç</string>
+    <string name="d_pollen_birch">Huş</string>
+    <string name="d_pollen_grass">Çimen</string>
+    <string name="d_pollen_mugwort">Pelin</string>
+    <string name="d_pollen_olive">Zeytin</string>
+    <string name="d_pollen_ragweed">Ambrosia</string>
+
+    <!-- Family & friends: main-screen card and screen -->
+    <string name="d_fr_title">Aile ve arkadaşlar</string>
+    <!-- Label for the user themself in the friends list/avatar -->
+    <string name="d_fr_you">Siz</string>
+    <!-- The user's own row. %1$s = their place name -->
+    <string name="d_fr_you_at">Siz · %1$s</string>
+    <string name="d_fr_card_empty">Değer verdiğiniz kişilerin yaşadığı yerdeki havayı görün ve onların uyarılarını alın.</string>
+    <string name="d_fr_add_someone">Birini ekle</string>
+    <string name="d_fr_similar">Herkes için benzer hava</string>
+    <!-- %1$s = name(s) of who is warmest, %2$s = name(s) of who is coldest -->
+    <string name="d_fr_warmest_coldest">En sıcak: %1$s · En soğuk: %2$s</string>
+    <!-- Two first names joined, e.g. "Anna and Ben" -->
+    <string name="d_fr_two_names">%1$s ve %2$s</string>
+    <!-- Compare picker -->
+    <string name="d_fr_cmp_temp">Sıcaklık</string>
+    <string name="d_fr_cmp_rain">Yağmur olasılığı</string>
+    <string name="d_fr_cmp_uv">UV indeksi</string>
+    <!-- Day picker -->
+    <string name="d_fr_now">Şimdi</string>
+    <string name="d_fr_today">Bugün</string>
+    <string name="d_fr_tomorrow">Yarın</string>
+    <!-- Button / action: add a person -->
+    <string name="d_fr_add">Ekle</string>
+    <string name="d_fr_intro_title">Aile ve arkadaşların havası</string>
+    <string name="d_fr_intro_compare">Değer verdiğiniz kişilerle sıcaklığı, yağmuru ve UV\'yi karşılaştırın</string>
+    <string name="d_fr_intro_warnings">Bulundukları yerler için resmî hava durumu uyarılarını alın</string>
+    <string name="d_fr_intro_map">Herkesi hava durumu haritasında görün</string>
+    <string name="d_fr_privacy">Adlar ve fotoğraflar seçtiğiniz kişilerden gelir ve bu cihazda kalır. Hava durumu hizmetine yalnızca bulundukları yerin koordinatları gönderilir.</string>
+    <string name="d_fr_see_on_map">Herkesi haritada gör</string>
+    <!-- Remove dialog. %1$s = person's name -->
+    <string name="d_fr_remove_title">%1$s kaldırılsın mı?</string>
+    <!-- %1$s = the person's place name -->
+    <string name="d_fr_remove_text">Bu kişi artık Aile ve arkadaşlar bölümünde görünmeyecek ve %1$s için uyarı almayacaksınız.</string>
+    <string name="d_fr_remove">Kaldır</string>
+    <string name="d_fr_cancel">İptal</string>
+    <!-- Warning chip. %1$s = severity colour (e.g. Yellow), %2$s = hazard in lower case (e.g. wind) -->
+    <string name="d_fr_warning">%1$s %2$s uyarısı</string>
+    <!-- Button: open the person's contact card -->
+    <string name="d_fr_contact">Kişi</string>
+    <!-- Add dialog -->
+    <string name="d_fr_add_title">Aile üyesi veya arkadaş ekle</string>
+    <string name="d_fr_name">Ad</string>
+    <string name="d_fr_pick_contact">Kişi seç</string>
+    <string name="d_fr_where">Nerede yaşıyor?</string>
+</resources>

@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared settings words -->
+    <string name="s_back">Geri</string>
+    <string name="s_apply">Uygula</string>
+    <string name="s_cancel">İptal</string>
+    <!-- Accessibility label for the tick on the selected item -->
+    <string name="s_selected">Seçili</string>
+    <string name="s_move_up">Yukarı taşı</string>
+    <string name="s_move_down">Aşağı taşı</string>
+    <!-- Accessibility label for the "open in browser" icon next to a data source -->
+    <string name="s_open_website">Web sitesini aç</string>
+
+    <!-- Settings main screen -->
+    <string name="s_settings_title">Ayarlar</string>
+    <string name="s_group_look">Görünüm ve his</string>
+    <string name="s_appearance">Görünüm</string>
+    <string name="s_appearance_sub">Renkler, tema, yazı tipleri ve hava efektleri</string>
+    <!-- Settings page title: arrangement of the forecast screen -->
+    <string name="s_layout">Düzen</string>
+    <string name="s_app_icon">Uygulama simgesi</string>
+    <string name="s_app_icon_sub">Sabit ya da havaya göre değişen</string>
+    <string name="s_widgets">Widget\'lar</string>
+    <string name="s_widgets_sub">Ana ekranınıza widget ekleyin</string>
+    <!-- Row that opens the system per-app language page -->
+    <string name="s_language">Dil</string>
+    <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
+    <string name="s_language_sub">%1$s · Telefonunuzun dilini izler</string>
+    <!-- Settings group header: weather-related settings -->
+    <string name="s_group_weather">Hava durumu</string>
+    <string name="s_alerts">Uyarılar ve bildirimler</string>
+    <string name="s_alerts_sub">Uyarılar, yağmur, günlük özetler ve fazlası</string>
+    <string name="s_friends">Aile ve arkadaşlar</string>
+    <string name="s_friends_sub">Sevdiklerinizin bulunduğu yerdeki hava</string>
+    <string name="s_units">Birimler</string>
+    <string name="s_units_sub">Metrik, emperyal ve saat</string>
+    <string name="s_data">Veri ve doğruluk</string>
+    <string name="s_data_sub">Tahmin modeli, yerel düzeltme ve kaynaklar</string>
+    <string name="s_activity">Etkinliğiniz</string>
+    <string name="s_activity_sub">Seriler, rekorlar ve gördüğünüz hava koşulları</string>
+    <string name="s_group_updates">Güncellemeler</string>
+    <string name="s_auto_update">Güncellemeleri otomatik kontrol et</string>
+    <string name="s_auto_update_sub">Uygulama açıldığında GitHub\'da yeni sürüm arar</string>
+    <!-- %1$d = download progress in percent -->
+    <string name="s_update_downloading">İndiriliyor… %%%1$d</string>
+    <string name="s_update_checking">Kontrol ediliyor…</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_installed">Yüklü sürüm %1$s</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_install">%1$s sürümünü yükle</string>
+    <string name="s_update_check">Güncellemeleri kontrol et</string>
+    <string name="s_group_about">Hakkında</string>
+    <string name="s_about_open_data">Açık veri, izleme yok</string>
+    <string name="s_about_open_data_body">Hesap, reklam, analiz veya Google Play Hizmetleri yok. Tahminler ulusal meteoroloji servislerinden Open-Meteo.com (CC BY 4.0) aracılığıyla; uyarılar NWS, ECCC, DWD ve MeteoAlarm\'dan; radar RainViewer\'dan; haritalar © OpenStreetMap katkıda bulunanlar © CARTO. Tüm kaynaklar için Veri ve doğruluk bölümüne bakın.</string>
+    <!-- %1$s = app version number -->
+    <string name="s_about_version">Sürüm %1$s · Material 3 Expressive</string>
+    <string name="s_source_code">Kaynak kodu</string>
+    <string name="s_report_bug">Hata bildir</string>
+    <string name="s_report_bug_sub">GitHub\'da yeni bir sorun kaydı açar</string>
+
+    <!-- Settings > Widgets: list of home screen widgets with a short description each -->
+    <string name="s_widgets_tap_to_add">Ana ekranınıza eklemek için dokunun</string>
+    <string name="s_widgets_add_from_picker">Ana ekranınızın widget seçicisinden ekleyin</string>
+    <string name="s_widgets_location">Konum</string>
+    <string name="s_widgets_follow_location">Konumunuzu takip et</string>
+    <string name="s_widgets_follow_location_desc">Konumunuza ayarlı widget\'lar uygulama kapalıyken de güncellenir. “Her zaman izin ver” konum erişimi gerekir.</string>
+    <string name="s_widgets_hint">Bir widget\'a dokunup basılı tutun, ardından boyutlandırmak için tutamaçlarını sürükleyin. Kayıtlı bir sonraki yerinize geçmek için widget üzerindeki yer adına dokunun.</string>
+    <!-- Widget name: current conditions -->
+    <string name="s_widget_now">Şimdi</string>
+    <string name="s_widget_now_desc">İnce bir haptan tam bir panoya kadar mevcut koşullar</string>
+    <string name="s_widget_hourly">Saatlik</string>
+    <string name="s_widget_hourly_desc">Sayfalar halinde sonraki 48 saat</string>
+    <string name="s_widget_daily">16 günlük tahmin</string>
+    <string name="s_widget_daily_desc">Aralık çubuklu, kaydırılabilir günlük liste</string>
+    <string name="s_widget_hub">Tahmin merkezi</string>
+    <string name="s_widget_hub_desc">Saatlik, günlük ve ayrıntılar sekmeleri</string>
+    <string name="s_widget_clock">Saat ve hava</string>
+    <string name="s_widget_clock_desc">Havanın yanında büyük saat ve tarih</string>
+    <string name="s_widget_details">Ayrıntılar</string>
+    <string name="s_widget_details_desc">Hissedilen, rüzgar, nem, UV, hava kalitesi ve fazlası</string>
+    <string name="s_widget_rain">Yağmur</string>
+    <string name="s_widget_rain_desc">Anlık tahmin ve yağmur olasılığı grafiği</string>
+    <string name="s_widget_sunmoon">Güneş ve ay</string>
+    <string name="s_widget_sunmoon_desc">Güneşin konumu ve ayın evresi</string>
+    <string name="s_widget_air">Hava kalitesi</string>
+    <string name="s_widget_air_desc">Büyük AQI, seviye, partiküller ve polen</string>
+    <string name="s_widget_shape">Hava şekli</string>
+    <string name="s_widget_shape_desc">Seçtiğiniz etkileyici bir şekil içinde sıcaklık</string>
+    <string name="s_widget_stack">Tahmin yığını</string>
+    <string name="s_widget_stack_desc">Şimdi, saatler ve günler üst üste paneller halinde</string>
+    <string name="s_widget_tile">Veri kutucuğu</string>
+    <string name="s_widget_tile_desc">Tek bir ölçüm, büyük: rüzgar, UV, hava, güneş, ay ve fazlası</string>
+
+    <!-- Settings > Layout -->
+    <!-- Hourly forecast style option: a temperature graph -->
+    <string name="s_layout_hourly_graph">Grafik</string>
+    <string name="s_layout_hourly_compact">Kompakt</string>
+    <string name="s_layout_hourly_cards">Kartlar</string>
+    <!-- Number of days shown in the daily forecast -->
+    <plurals name="s_layout_days">
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <!-- "Wet bulb" temperature: a heat-stress measure combining heat and humidity -->
+    <string name="s_wetbulb_group">Yaş termometre</string>
+    <string name="s_wetbulb_show">Yaş termometre sıcaklığını göster</string>
+    <string name="s_wetbulb_show_sub">“Hissedilen” sıcaklığın yanında: bu sıcaklık ve nemde terlemenin sizi ne kadar iyi serinletebileceği</string>
+    <string name="s_wetbulb_warn">Tehlikeli hale gelince beni uyar</string>
+    <string name="s_wetbulb_warn_sub">Yaş termometrenin tehlikeli bir seviyeye ulaşması öngörüldüğü anda bildirim</string>
+    <string name="s_layout_group_screen">Hava durumu ekranı</string>
+    <string name="s_layout_reset_order">Sıralamayı sıfırla</string>
+
+    <!-- Settings > Units -->
+    <string name="s_units_temperature">Sıcaklık</string>
+    <string name="s_units_wind">Rüzgar hızı</string>
+    <string name="s_units_precip">Yağış</string>
+    <string name="s_units_pressure">Basınç</string>
+    <string name="s_units_distance">Mesafe</string>
+    <string name="s_units_24h">24 saat biçimi</string>
+    <string name="s_units_presets">Hızlı ön ayarlar</string>
+    <string name="s_units_preset_metric">Metrik</string>
+    <string name="s_units_preset_imperial">Emperyal</string>
+    <!-- Unit preset as used in the United Kingdom (°C, mph, miles) -->
+    <string name="s_units_preset_uk">BK</string>
+
+    <!-- Settings > Appearance -->
+    <string name="s_ap_group_theme">Tema</string>
+    <string name="s_ap_theme">Tema</string>
+    <!-- Theme mode: follow the system light/dark setting -->
+    <string name="s_ap_theme_system">Sistem</string>
+    <!-- Theme mode: light (not dark) colours -->
+    <string name="s_ap_theme_light">Açık</string>
+    <!-- Theme mode: dark colours -->
+    <string name="s_ap_theme_dark">Koyu</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_dark_only">%1$s yalnızca koyu</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_light_only">%1$s yalnızca açık</string>
+    <string name="s_ap_oled">OLED siyahı</string>
+    <string name="s_ap_oled_sub">Koyu temada saf siyah arka plan, OLED ekranlarda pil tasarrufu sağlar</string>
+    <string name="s_ap_group_colour">Renk</string>
+    <string name="s_ap_colour_source">Renk kaynağı</string>
+    <!-- Colour source option: colours follow the current weather -->
+    <string name="s_ap_source_weather">Hava</string>
+    <!-- Colour source option: Material You colours from the wallpaper -->
+    <string name="s_ap_source_wallpaper">Duvar kağıdı</string>
+    <!-- Colour source option: a colour the user picks -->
+    <string name="s_ap_source_custom">Özel</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_source_overridden">%1$s gizli teması tarafından geçersiz kılındı</string>
+    <string name="s_ap_source_weather_sub">Gökyüzüyle değişir: altın güneş, arduvaz bulut, koyu mavi geceler</string>
+    <string name="s_ap_source_wallpaper_sub">Material You: duvar kağıdınızdan renkler</string>
+    <string name="s_ap_source_custom_sub">Aşağıda kendi renginiz</string>
+    <string name="s_ap_custom_colour_action">Özel renk…</string>
+    <string name="s_ap_palette">Palet stili</string>
+    <string name="s_ap_palette_balanced">Dengeli</string>
+    <string name="s_ap_palette_vibrant">Canlı</string>
+    <string name="s_ap_palette_expressive">Etkileyici</string>
+    <string name="s_ap_palette_sub">Hava ve özel temaların ne kadar renkli olduğu</string>
+    <string name="s_ap_group_secret">Gizli temalar</string>
+    <!-- %1$d = themes found, %2$d = total number of secret themes -->
+    <string name="s_ap_secret_found">%2$d temadan %1$d tanesi bulundu</string>
+    <string name="s_ap_secret_hint">Daha fazlası gizli. Şehir aramasına ilginç kelimeler yazmayı deneyin.</string>
+    <!-- The normal (non-secret) theme -->
+    <string name="s_ap_secret_default">Varsayılan</string>
+    <string name="s_ap_group_text">Metin</string>
+    <string name="s_ap_font_style">Yazı tipi stili</string>
+    <!-- Font style option: the standard font -->
+    <string name="s_ap_font_default">Varsayılan</string>
+    <!-- Font style option: wide and heavy letters -->
+    <string name="s_ap_font_chunky">Tombul</string>
+    <!-- Font style option: narrow, tall letters -->
+    <string name="s_ap_font_tall">Uzun</string>
+    <string name="s_ap_font_replaced">Okuma yazı tipiyle değiştirildi</string>
+    <!-- Letter corner style -->
+    <string name="s_ap_edges">Kenarlar</string>
+    <string name="s_ap_edges_sharp">Keskin</string>
+    <string name="s_ap_edges_rounded">Yuvarlak</string>
+    <string name="s_ap_reading_font">Okuma yazı tipi</string>
+    <!-- Reading font option: no special reading font -->
+    <string name="s_ap_reading_none">Yok</string>
+    <!-- Reading font option: short for the OpenDyslexic font -->
+    <string name="s_ap_reading_dyslexic">Disleksi</string>
+    <string name="s_ap_reading_sub">Lexend ve OpenDyslexic daha kolay okuma için tasarlanmıştır</string>
+    <string name="s_ap_hero">Üst kart arka planı</string>
+    <string name="s_ap_hero_sub">Mevcut koşulların arkasında renkli kart</string>
+    <string name="s_ap_card_style">Kart stili</string>
+    <string name="s_ap_card_filled">Dolgulu</string>
+    <string name="s_ap_card_outlined">Çerçeveli</string>
+    <!-- Card style option: no card background -->
+    <string name="s_ap_card_none">Yok</string>
+    <string name="s_ap_icons">Hava simgeleri</string>
+    <string name="s_ap_icons_mono">Siyah beyaz</string>
+    <!-- Weather icon option: coloured icons -->
+    <string name="s_ap_icons_colour">Renkli</string>
+    <string name="s_ap_group_effects">Hava efektleri</string>
+    <string name="s_ap_animations">Animasyonlar</string>
+    <string name="s_ap_animations_sub">Tahminin arkasında canlı yağmur, kar, sis, yıldızlar ve şimşek</string>
+    <string name="s_ap_battery_saver">Pil tasarrufunda duraklat</string>
+    <string name="s_ap_battery_saver_sub">Pil tasarrufu açıkken durağan bir gökyüzü göster</string>
+    <string name="s_ap_haptics">Dokunsal geri bildirim</string>
+    <string name="s_ap_haptics_sub">Gök gürültüsünü ve yağmur damlalarının tıpırtısını hissedin</string>
+    <!-- Live preview chip, %1$s = sample temperature like "21°" -->
+    <string name="s_ap_preview_feels">Hissedilen %1$s</string>
+    <string name="s_ap_weather_map">Tema hava haritası</string>
+    <string name="s_ap_weather_map_sub">Yukarıda önizlemek için bir gökyüzüne dokunun</string>
+    <string name="s_ap_presets">Hazır renkler</string>
+    <!-- Font sample: example weather condition -->
+    <string name="s_ap_sample_condition">Parçalı bulutlu</string>
+    <!-- Font sample: %1$s = sample temperature like "21°" -->
+    <string name="s_ap_sample_detail">Hissedilen %1$s · Hafif esinti</string>
+    <!-- Custom colour dialog -->
+    <string name="s_ap_custom_colour">Özel renk</string>
+    <!-- Preview chip: sunny weather -->
+    <string name="s_ap_sample_sunny">Güneşli</string>
+    <string name="s_ap_sample_wind">Rüzgar</string>
+    <string name="s_ap_hue">Ton</string>
+    <string name="s_ap_saturation">Doygunluk</string>
+    <string name="s_ap_brightness">Parlaklık</string>
+    <!-- Hexadecimal colour code field -->
+    <string name="s_ap_hex">Hex</string>
+
+    <!-- Sky looks used for theme previews (Appearance > Theme weather map) -->
+    <string name="s_sky_clear_day">Güneşli</string>
+    <string name="s_sky_clear_night">Açık gece</string>
+    <string name="s_sky_partly_day">Parçalı bulutlu</string>
+    <string name="s_sky_partly_night">Bulutlu gece</string>
+    <string name="s_sky_cloudy_day">Kapalı</string>
+    <string name="s_sky_cloudy_night">Kapalı gece</string>
+    <string name="s_sky_fog_day">Sis</string>
+    <string name="s_sky_fog_night">Gece sisi</string>
+    <string name="s_sky_drizzle_day">Çisenti</string>
+    <string name="s_sky_drizzle_night">Gece çisentisi</string>
+    <string name="s_sky_rain_day">Yağmur</string>
+    <string name="s_sky_rain_night">Gece yağmuru</string>
+    <string name="s_sky_freezing_day">Donan yağmur</string>
+    <string name="s_sky_freezing_night">Gece buzlanması</string>
+    <string name="s_sky_snow_day">Kar</string>
+    <string name="s_sky_snow_night">Gece karı</string>
+    <string name="s_sky_thunder_day">Gök gürültülü fırtına</string>
+    <string name="s_sky_thunder_night">Gece fırtınası</string>
+
+    <!-- Secret themes: hidden colour themes. Names and descriptions only; the unlock words are not translated. -->
+    <string name="s_secret_terminal">Terminal</string>
+    <string name="s_secret_terminal_blurb">Saf siyah üzerinde fosfor yeşili. İçinizdeki root kullanıcısı için.</string>
+    <string name="s_secret_ember">Kor</string>
+    <string name="s_secret_ember_blurb">Mat siyah ve tek bir kızgın kırmızı kor.</string>
+    <string name="s_secret_glacier">Buzul</string>
+    <string name="s_secret_glacier_blurb">Mavi buz, beyaz ışık ve çok soğuk hava.</string>
+    <string name="s_secret_sakura">Sakura</string>
+    <string name="s_secret_sakura_blurb">Taze bahar yapraklarıyla kiraz çiçeği pembesi.</string>
+    <string name="s_secret_neon_dusk">Neon Alacakaranlık</string>
+    <string name="s_secret_neon_dusk_blurb">Gece yarısı şehrinin üzerinde canlı pembe ve elektrik camgöbeği.</string>
+    <string name="s_secret_brass">Pirinç</string>
+    <string name="s_secret_brass_blurb">Parlatılmış pirinç, yeşil bakır pası ve gaz lambası ışığı.</string>
+    <string name="s_secret_moss">Yosun</string>
+    <string name="s_secret_moss_blurb">Orman zemininin yeşilleri ve ikindi altını.</string>
+    <string name="s_secret_paper">Kâğıt</string>
+    <string name="s_secret_paper_blurb">Kâğıt üzerinde mürekkep. Renk yok, dikkat dağıtan bir şey yok.</string>
+    <string name="s_secret_lagoon">Lagün</string>
+    <string name="s_secret_lagoon_blurb">Turkuaz sığlıklar ve mercan resifleri.</string>
+
+    <!-- Settings > App icon -->
+    <!-- Icon mode that changes with the current weather -->
+    <string name="s_icon_dynamic">Dinamik</string>
+    <string name="s_icon_dynamic_sub">Havaya göre değişir</string>
+    <!-- Group of weather-themed app icons -->
+    <string name="s_icon_group_weather">Hava</string>
+    <!-- Group of the classic app icons -->
+    <string name="s_icon_group_classic">Klasik</string>
+    <string name="s_icon_hint">Simge, uygulamadan çıktığınızda güncellenir; bazı başlatıcılarda bu biraz zaman alabilir.</string>
+    <string name="s_icon_hero_dynamic">Dinamik · şu anki havaya uyar</string>
+    <string name="s_icon_hero_fixed">Sabit simge</string>
+    <!-- Accessibility label: badge marking the icon the dynamic mode shows right now -->
+    <string name="s_icon_now_cd">Şimdi</string>
+
+    <!-- Settings > Data & accuracy -->
+    <string name="s_data_title">Veri</string>
+    <string name="s_data_intro">Tahmininiz nereden geliyor</string>
+    <string name="s_data_intro_body">Expressive Weather, ulusal meteoroloji servislerinin ücretsiz açık verilerini kullanır. Hesap yok, API anahtarı yok, izleme yok: aşağıdaki hizmetlere yalnızca görüntülediğiniz konum gönderilir.</string>
+    <string name="s_data_group_model">Tahmin modeli</string>
+    <string name="s_data_about_models">Modeller hakkında</string>
+    <string name="s_data_about_models_body">Otomatik, bölgeniz için en ayrıntılı modeli seçer (örneğin Almanya\'da ICON-D2, Fransa\'da AROME, ABD\'de HRRR veya Hollanda\'da Harmonie) ve sonraki günler için ECMWF ile GFS\'yi harmanlar. Kendiniz bir model seçmek karşılaştırma için idealdir; modelde bir veri yoksa (UV, görüş mesafesi, yağmur olasılığı veya sonraki günler) boşluğu Otomatik tahmin doldurur.</string>
+    <string name="s_data_group_accuracy">Doğruluk</string>
+    <string name="s_data_local_correction">Yerel düzeltme</string>
+    <!-- %1$d = search radius in km -->
+    <string name="s_data_local_correction_sub">Tahmini en yakın havalimanı meteoroloji istasyonuyla (METAR, %1$d km içinde) karşılaştırır ve sonraki 6 saati gerçekte ölçülen değerlere doğru ayarlar. Gizlilik: NOAA\'nın aviationweather.gov sitesine yalnızca çevrenizdeki kaba bir alan (yuvarlanmış, yaklaşık 70 km\'lik bir kutu) gönderilir; tam konumunuz asla gönderilmez.</string>
+    <string name="s_data_show_source">Veri kaynağını göster</string>
+    <string name="s_data_show_source_sub">Tahminin altında hangi model ve istasyonun kullanıldığını göster.</string>
+    <string name="s_data_group_sources">Veri kaynakları</string>
+    <!-- Data sources list: what each provider is used for, and its licence -->
+    <string name="s_src_openmeteo_use">Tahminler, hava kalitesi (Copernicus CAMS), deniz verileri ve yer arama</string>
+    <string name="s_src_national">Ulusal meteoroloji servisleri</string>
+    <string name="s_src_national_use">Otomatik modun kullandığı modeller: DWD, NOAA, ECMWF, Météo-France, Met Office, KNMI, DMI, MET Norway, MeteoSwiss, ECCC, JMA ve daha fazlası</string>
+    <string name="s_src_national_licence">Açık veri, çoğunlukla CC BY 4.0</string>
+    <!-- %1$s = forecast model name -->
+    <string name="s_src_model_use">Tahmin modeli: %1$s</string>
+    <string name="s_src_cams_use">Hava kalitesi ve polen modeli (Open-Meteo üzerinden)</string>
+    <string name="s_src_cams_licence">Copernicus lisansı</string>
+    <string name="s_src_marine_use">Dalgalar, soluğan, deniz sıcaklığı, akıntılar ve gelgit</string>
+    <string name="s_src_awc_use">Yerel düzeltme için canlı havalimanı gözlemleri (METAR)</string>
+    <string name="s_src_public_domain">Kamu malı</string>
+    <string name="s_src_nominatim_use">Mevcut konumunuzun adları</string>
+    <string name="s_src_nominatim_licence">ODbL, © OpenStreetMap katkıda bulunanlar</string>
+    <string name="s_src_rainviewer_use">Yağmur radarı görüntüleri</string>
+    <string name="s_src_rainviewer_licence">Ücretsiz API, atıf gerekli</string>
+    <string name="s_src_carto_use">Radarın altındaki harita karoları</string>
+    <string name="s_src_carto_licence">© CARTO, © OpenStreetMap katkıda bulunanlar</string>
+    <string name="s_src_nhc_use">Tropik fırtına ve kasırga rotaları</string>
+    <string name="s_src_nws_use">ABD\'deki hava uyarıları</string>
+    <string name="s_src_meteoalarm_use">Avrupa genelinde hava uyarıları</string>
+    <string name="s_src_dwd_use">Almanya\'daki hava uyarıları</string>
+    <string name="s_src_dwd_licence">DWD açık verisi, CC BY 4.0</string>
+    <string name="s_src_eccc_use">Kanada\'daki hava uyarıları</string>
+    <string name="s_src_eccc_licence">ECCC Açık Veri Lisansı</string>
+    <string name="s_src_github_use">Uygulama güncellemeleri</string>
+    <string name="s_src_github_licence">GitHub koşulları</string>
+
+    <!-- Settings > Your activity (usage stats) -->
+    <string name="s_stats_streak">Mevcut seri</string>
+    <string name="s_stats_best_streak">En iyi seri</string>
+    <!-- Unit shown under a streak number (the number itself is shown separately above) -->
+    <plurals name="s_stats_days_unit">
+        <item quantity="one">gün</item>
+        <item quantity="other">gün</item>
+    </plurals>
+    <string name="s_stats_hottest">Görülen en sıcak</string>
+    <string name="s_stats_coldest">Görülen en soğuk</string>
+    <string name="s_stats_days_checked_in">Bakılan gün sayısı</string>
+    <!-- %1$s = date, e.g. "3 Mar 2026" -->
+    <string name="s_stats_since">%1$s tarihinden beri</string>
+    <string name="s_stats_places">Keşfedilen yerler</string>
+    <!-- %1$d = conditions seen, %2$d = total number of conditions -->
+    <string name="s_stats_conditions">Gözlemlenen koşullar · %1$d / %2$d</string>
+    <string name="s_stats_privacy">Yalnızca bu cihazda saklanır. Buradaki hiçbir şey bir yere yüklenmez.</string>
+    <!-- Weather conditions collected in "Your activity" -->
+    <string name="s_stats_sky_clear">Açık</string>
+    <string name="s_stats_sky_partly">Parçalı</string>
+    <string name="s_stats_sky_cloudy">Bulutlu</string>
+    <string name="s_stats_sky_fog">Sis</string>
+    <string name="s_stats_sky_drizzle">Çisenti</string>
+    <string name="s_stats_sky_rain">Yağmur</string>
+    <string name="s_stats_sky_freezing">Don</string>
+    <string name="s_stats_sky_snow">Kar</string>
+    <string name="s_stats_sky_thunder">Gök gürültüsü</string>
+
+    <!-- Places screen (search and saved places) -->
+    <string name="s_loc_search_hint">Şehir ve yer ara</string>
+    <!-- Accessibility label: clear the search field -->
+    <string name="s_loc_clear">Temizle</string>
+    <!-- %1$s = what the user typed -->
+    <string name="s_loc_no_results">“%1$s” için yer bulunamadı</string>
+    <string name="s_loc_your_location">Konumunuz</string>
+    <string name="s_loc_current">Mevcut konum</string>
+    <string name="s_loc_current_sub">GPS / ağ konumunu kullan</string>
+    <string name="s_loc_saved">Kayıtlı yerler</string>
+    <string name="s_loc_empty">Yer eklemek için yukarıdan arayın.</string>
+    <!-- Accessibility label, %1$s = place name -->
+    <string name="s_loc_remove">%1$s konumunu kaldır</string>
+
+    <!-- App update dialog -->
+    <string name="s_upd_title">Güncelleme mevcut</string>
+    <!-- %1$s = new version, %2$s = installed version -->
+    <string name="s_upd_body">%1$s sürümü çıktı (sizdeki: %2$s).</string>
+    <!-- Button while downloading, %1$d = percent -->
+    <string name="s_upd_downloading">İndiriliyor %%%1$d</string>
+    <!-- Button: install the update -->
+    <string name="s_upd_update">Güncelle</string>
+    <string name="s_upd_later">Sonra</string>
+
+    <!-- Drop Dash: hidden mini game (you steer a raindrop) -->
+    <string name="s_game_exit">Çık</string>
+    <!-- %1$d = current score, %2$d = best score -->
+    <string name="s_game_score_best">%1$d   ·   En iyi %2$d</string>
+    <!-- Shown when the raindrop is lost (game over) -->
+    <string name="s_game_over">Buharlaştın!</string>
+    <string name="s_game_title">Drop Dash</string>
+    <!-- %1$d = final score -->
+    <string name="s_game_score">Skor %1$d</string>
+    <!-- %1$d = final score, which is a new personal best -->
+    <string name="s_game_score_new_best">Skor %1$d · yeni rekor!</string>
+    <string name="s_game_intro">Yağmur damlanı yönlendirmek için sürükle.\nDamlacıkları topla, güneş patlamalarından ve şimşeklerden kaç.</string>
+    <string name="s_game_play_again">Tekrar oyna</string>
+    <string name="s_game_start">Başla</string>
+</resources>

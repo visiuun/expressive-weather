@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared settings words -->
+    <string name="s_back">返回</string>
+    <string name="s_apply">应用</string>
+    <string name="s_cancel">取消</string>
+    <!-- Accessibility label for the tick on the selected item -->
+    <string name="s_selected">已选择</string>
+    <string name="s_move_up">上移</string>
+    <string name="s_move_down">下移</string>
+    <!-- Accessibility label for the "open in browser" icon next to a data source -->
+    <string name="s_open_website">打开网站</string>
+
+    <!-- Settings main screen -->
+    <string name="s_settings_title">设置</string>
+    <string name="s_group_look">外观与体验</string>
+    <string name="s_appearance">外观</string>
+    <string name="s_appearance_sub">颜色、主题、字体和天气效果</string>
+    <!-- Settings page title: arrangement of the forecast screen -->
+    <string name="s_layout">布局</string>
+    <string name="s_app_icon">应用图标</string>
+    <string name="s_app_icon_sub">固定或随天气变化</string>
+    <string name="s_widgets">微件</string>
+    <string name="s_widgets_sub">将微件添加到主屏幕</string>
+    <!-- Row that opens the system per-app language page -->
+    <string name="s_language">语言</string>
+    <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
+    <string name="s_language_sub">%1$s · 跟随手机语言</string>
+    <!-- Settings group header: weather-related settings -->
+    <string name="s_group_weather">天气</string>
+    <string name="s_alerts">预警和通知</string>
+    <string name="s_alerts_sub">预警、降雨、每日简报等</string>
+    <string name="s_friends">家人和朋友</string>
+    <string name="s_friends_sub">查看你关心的人那里的天气</string>
+    <string name="s_units">单位</string>
+    <string name="s_units_sub">公制、英制和时钟</string>
+    <string name="s_data">数据与准确性</string>
+    <string name="s_data_sub">预报模型、本地校正和数据来源</string>
+    <string name="s_activity">你的活动</string>
+    <string name="s_activity_sub">连续天数、纪录和见过的天气</string>
+    <string name="s_group_updates">更新</string>
+    <string name="s_auto_update">自动检查更新</string>
+    <string name="s_auto_update_sub">应用启动时在 GitHub 上查找新版本</string>
+    <!-- %1$d = download progress in percent -->
+    <string name="s_update_downloading">正在下载… %1$d%%</string>
+    <string name="s_update_checking">正在检查…</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_installed">已安装版本 %1$s</string>
+    <!-- %1$s = version number -->
+    <string name="s_update_install">安装版本 %1$s</string>
+    <string name="s_update_check">检查更新</string>
+    <string name="s_group_about">关于</string>
+    <string name="s_about_open_data">开放数据，无跟踪</string>
+    <string name="s_about_open_data_body">无需账号，没有广告、分析工具或 Google Play 服务。预报由 Open-Meteo.com（CC BY 4.0）提供，数据来自各国气象服务；预警来自 NWS、ECCC、DWD 和 MeteoAlarm；雷达来自 RainViewer；地图 © OpenStreetMap 贡献者 © CARTO。所有来源请参见“数据与准确性”。</string>
+    <!-- %1$s = app version number -->
+    <string name="s_about_version">版本 %1$s · Material 3 Expressive</string>
+    <string name="s_source_code">源代码</string>
+    <string name="s_report_bug">报告错误</string>
+    <string name="s_report_bug_sub">在 GitHub 上新建问题</string>
+
+    <!-- Settings > Widgets: list of home screen widgets with a short description each -->
+    <string name="s_widgets_tap_to_add">点按即可添加到主屏幕</string>
+    <string name="s_widgets_add_from_picker">请从主屏幕的微件选择器中添加</string>
+    <string name="s_widgets_location">位置</string>
+    <string name="s_widgets_follow_location">跟随你的位置</string>
+    <string name="s_widgets_follow_location_desc">设为你的位置的微件会在应用关闭时更新。需要将位置权限设为“始终允许”。</string>
+    <string name="s_widgets_hint">长按微件，然后拖动控制点即可调整大小。点按微件上的地名可切换到下一个已保存的地点。</string>
+    <!-- Widget name: current conditions -->
+    <string name="s_widget_now">当前</string>
+    <string name="s_widget_now_desc">当前天气，从细长胶囊到仪表盘</string>
+    <string name="s_widget_hourly">逐小时</string>
+    <string name="s_widget_hourly_desc">未来 48 小时，分页显示</string>
+    <string name="s_widget_daily">16 天预报</string>
+    <string name="s_widget_daily_desc">可滚动的每日列表，带温度范围条</string>
+    <string name="s_widget_hub">预报中心</string>
+    <string name="s_widget_hub_desc">逐小时、每日和详情标签页</string>
+    <string name="s_widget_clock">时钟和天气</string>
+    <string name="s_widget_clock_desc">大号时钟和日期，旁边显示天气</string>
+    <string name="s_widget_details">详情</string>
+    <string name="s_widget_details_desc">体感温度、风、湿度、紫外线、空气质量等</string>
+    <string name="s_widget_rain">降雨</string>
+    <string name="s_widget_rain_desc">短时预报和降雨概率图表</string>
+    <string name="s_widget_sunmoon">太阳和月亮</string>
+    <string name="s_widget_sunmoon_desc">太阳位置和月相</string>
+    <string name="s_widget_air">空气质量</string>
+    <string name="s_widget_air_desc">大号 AQI、等级、颗粒物和花粉</string>
+    <string name="s_widget_shape">天气形状</string>
+    <string name="s_widget_shape_desc">以你选择的个性形状显示气温</string>
+    <string name="s_widget_stack">预报堆叠</string>
+    <string name="s_widget_stack_desc">当前、逐小时和每日，层叠显示</string>
+    <string name="s_widget_tile">数据卡片</string>
+    <string name="s_widget_tile_desc">单项指标大字显示：风、紫外线、空气、太阳、月亮等</string>
+
+    <!-- Settings > Layout -->
+    <!-- Hourly forecast style option: a temperature graph -->
+    <string name="s_layout_hourly_graph">图表</string>
+    <string name="s_layout_hourly_compact">紧凑</string>
+    <string name="s_layout_hourly_cards">卡片</string>
+    <!-- Number of days shown in the daily forecast -->
+    <plurals name="s_layout_days">
+        <item quantity="other">%1$d 天</item>
+    </plurals>
+    <!-- "Wet bulb" temperature: a heat-stress measure combining heat and humidity -->
+    <string name="s_wetbulb_group">湿球温度</string>
+    <string name="s_wetbulb_show">显示湿球温度</string>
+    <string name="s_wetbulb_show_sub">显示在“体感温度”旁边：在当前的炎热和湿度下，出汗能多有效地为你降温</string>
+    <string name="s_wetbulb_warn">达到危险水平时提醒我</string>
+    <string name="s_wetbulb_warn_sub">一旦预报湿球温度将达到危险水平，就会发送通知</string>
+    <string name="s_layout_group_screen">天气界面</string>
+    <string name="s_layout_reset_order">重置顺序</string>
+
+    <!-- Settings > Units -->
+    <string name="s_units_temperature">温度</string>
+    <string name="s_units_wind">风速</string>
+    <string name="s_units_precip">降水</string>
+    <string name="s_units_pressure">气压</string>
+    <string name="s_units_distance">距离</string>
+    <string name="s_units_24h">24 小时制</string>
+    <string name="s_units_presets">快速预设</string>
+    <string name="s_units_preset_metric">公制</string>
+    <string name="s_units_preset_imperial">英制</string>
+    <!-- Unit preset as used in the United Kingdom (°C, mph, miles) -->
+    <string name="s_units_preset_uk">英国</string>
+
+    <!-- Settings > Appearance -->
+    <string name="s_ap_group_theme">主题</string>
+    <string name="s_ap_theme">主题</string>
+    <!-- Theme mode: follow the system light/dark setting -->
+    <string name="s_ap_theme_system">跟随系统</string>
+    <!-- Theme mode: light (not dark) colours -->
+    <string name="s_ap_theme_light">浅色</string>
+    <!-- Theme mode: dark colours -->
+    <string name="s_ap_theme_dark">深色</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_dark_only">%1$s 仅支持深色</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_secret_light_only">%1$s 仅支持浅色</string>
+    <string name="s_ap_oled">OLED 纯黑</string>
+    <string name="s_ap_oled_sub">深色主题下使用纯黑背景，在 OLED 屏幕上更省电</string>
+    <string name="s_ap_group_colour">颜色</string>
+    <string name="s_ap_colour_source">颜色来源</string>
+    <!-- Colour source option: colours follow the current weather -->
+    <string name="s_ap_source_weather">天气</string>
+    <!-- Colour source option: Material You colours from the wallpaper -->
+    <string name="s_ap_source_wallpaper">壁纸</string>
+    <!-- Colour source option: a colour the user picks -->
+    <string name="s_ap_source_custom">自定义</string>
+    <!-- %1$s = secret theme name -->
+    <string name="s_ap_source_overridden">已被隐藏主题“%1$s”覆盖</string>
+    <string name="s_ap_source_weather_sub">随天空变化：金色阳光、石板灰云层、深蓝夜晚</string>
+    <string name="s_ap_source_wallpaper_sub">Material You：取自壁纸的颜色</string>
+    <string name="s_ap_source_custom_sub">你自己的颜色，在下方选择</string>
+    <string name="s_ap_custom_colour_action">自定义颜色…</string>
+    <string name="s_ap_palette">调色板风格</string>
+    <string name="s_ap_palette_balanced">均衡</string>
+    <string name="s_ap_palette_vibrant">鲜艳</string>
+    <string name="s_ap_palette_expressive">个性</string>
+    <string name="s_ap_palette_sub">天气主题和自定义主题的色彩丰富程度</string>
+    <string name="s_ap_group_secret">隐藏主题</string>
+    <!-- %1$d = themes found, %2$d = total number of secret themes -->
+    <string name="s_ap_secret_found">已发现 %1$d / %2$d 个</string>
+    <string name="s_ap_secret_hint">还有更多隐藏主题。试着在城市搜索中输入一些奇特的词。</string>
+    <!-- The normal (non-secret) theme -->
+    <string name="s_ap_secret_default">默认</string>
+    <string name="s_ap_group_text">文字</string>
+    <string name="s_ap_font_style">字体风格</string>
+    <!-- Font style option: the standard font -->
+    <string name="s_ap_font_default">默认</string>
+    <!-- Font style option: wide and heavy letters -->
+    <string name="s_ap_font_chunky">粗壮</string>
+    <!-- Font style option: narrow, tall letters -->
+    <string name="s_ap_font_tall">修长</string>
+    <string name="s_ap_font_replaced">已被阅读字体取代</string>
+    <!-- Letter corner style -->
+    <string name="s_ap_edges">边角</string>
+    <string name="s_ap_edges_sharp">锐利</string>
+    <string name="s_ap_edges_rounded">圆润</string>
+    <string name="s_ap_reading_font">阅读字体</string>
+    <!-- Reading font option: no special reading font -->
+    <string name="s_ap_reading_none">无</string>
+    <!-- Reading font option: short for the OpenDyslexic font -->
+    <string name="s_ap_reading_dyslexic">读写障碍</string>
+    <string name="s_ap_reading_sub">Lexend 和 OpenDyslexic 专为更轻松地阅读而设计</string>
+    <string name="s_ap_hero">主卡片背景</string>
+    <string name="s_ap_hero_sub">当前天气后面的彩色卡片</string>
+    <string name="s_ap_card_style">卡片样式</string>
+    <string name="s_ap_card_filled">填充</string>
+    <string name="s_ap_card_outlined">描边</string>
+    <!-- Card style option: no card background -->
+    <string name="s_ap_card_none">无</string>
+    <string name="s_ap_icons">天气图标</string>
+    <string name="s_ap_icons_mono">黑白</string>
+    <!-- Weather icon option: coloured icons -->
+    <string name="s_ap_icons_colour">彩色</string>
+    <string name="s_ap_group_effects">天气效果</string>
+    <string name="s_ap_animations">动画</string>
+    <string name="s_ap_animations_sub">在预报背后呈现动态的雨、雪、雾、星星和闪电</string>
+    <string name="s_ap_battery_saver">省电模式下暂停</string>
+    <string name="s_ap_battery_saver_sub">开启省电模式时显示静态天空</string>
+    <string name="s_ap_haptics">触感反馈</string>
+    <string name="s_ap_haptics_sub">感受雷声隆隆和雨滴滴答</string>
+    <!-- Live preview chip, %1$s = sample temperature like "21°" -->
+    <string name="s_ap_preview_feels">体感 %1$s</string>
+    <string name="s_ap_weather_map">主题天气一览</string>
+    <string name="s_ap_weather_map_sub">点按某种天空，即可在上方预览</string>
+    <string name="s_ap_presets">预设颜色</string>
+    <!-- Font sample: example weather condition -->
+    <string name="s_ap_sample_condition">局部多云</string>
+    <!-- Font sample: %1$s = sample temperature like "21°" -->
+    <string name="s_ap_sample_detail">体感 %1$s · 轻风</string>
+    <!-- Custom colour dialog -->
+    <string name="s_ap_custom_colour">自定义颜色</string>
+    <!-- Preview chip: sunny weather -->
+    <string name="s_ap_sample_sunny">晴</string>
+    <string name="s_ap_sample_wind">风</string>
+    <string name="s_ap_hue">色相</string>
+    <string name="s_ap_saturation">饱和度</string>
+    <string name="s_ap_brightness">亮度</string>
+    <!-- Hexadecimal colour code field -->
+    <string name="s_ap_hex">十六进制</string>
+
+    <!-- Sky looks used for theme previews (Appearance > Theme weather map) -->
+    <string name="s_sky_clear_day">晴</string>
+    <string name="s_sky_clear_night">晴朗夜晚</string>
+    <string name="s_sky_partly_day">局部多云</string>
+    <string name="s_sky_partly_night">多云夜晚</string>
+    <string name="s_sky_cloudy_day">阴</string>
+    <string name="s_sky_cloudy_night">阴天夜晚</string>
+    <string name="s_sky_fog_day">雾</string>
+    <string name="s_sky_fog_night">夜雾</string>
+    <string name="s_sky_drizzle_day">毛毛雨</string>
+    <string name="s_sky_drizzle_night">夜间毛毛雨</string>
+    <string name="s_sky_rain_day">雨</string>
+    <string name="s_sky_rain_night">夜雨</string>
+    <string name="s_sky_freezing_day">冻雨</string>
+    <string name="s_sky_freezing_night">夜间结冰</string>
+    <string name="s_sky_snow_day">雪</string>
+    <string name="s_sky_snow_night">夜雪</string>
+    <string name="s_sky_thunder_day">雷暴</string>
+    <string name="s_sky_thunder_night">夜间雷暴</string>
+
+    <!-- Secret themes: hidden colour themes. Names and descriptions only; the unlock words are not translated. -->
+    <string name="s_secret_terminal">终端</string>
+    <string name="s_secret_terminal_blurb">纯黑底色上的荧光绿。献给你内心的 root 用户。</string>
+    <string name="s_secret_ember">余烬</string>
+    <string name="s_secret_ember_blurb">哑光黑，加一块炽热的红炭。</string>
+    <string name="s_secret_glacier">冰川</string>
+    <string name="s_secret_glacier_blurb">蓝色冰川、白色光芒和凛冽寒气。</string>
+    <string name="s_secret_sakura">樱花</string>
+    <string name="s_secret_sakura_blurb">樱花粉配上春日新叶。</string>
+    <string name="s_secret_neon_dusk">霓虹黄昏</string>
+    <string name="s_secret_neon_dusk_blurb">午夜都市上空的亮粉与电光青。</string>
+    <string name="s_secret_brass">黄铜</string>
+    <string name="s_secret_brass_blurb">抛光黄铜、绿色铜锈和煤气灯光。</string>
+    <string name="s_secret_moss">苔藓</string>
+    <string name="s_secret_moss_blurb">森林地表的绿意与午后的金光。</string>
+    <string name="s_secret_paper">纸张</string>
+    <string name="s_secret_paper_blurb">纸上墨迹。没有色彩，没有干扰。</string>
+    <string name="s_secret_lagoon">泻湖</string>
+    <string name="s_secret_lagoon_blurb">碧绿浅滩与珊瑚礁。</string>
+
+    <!-- Settings > App icon -->
+    <!-- Icon mode that changes with the current weather -->
+    <string name="s_icon_dynamic">动态</string>
+    <string name="s_icon_dynamic_sub">随天气变化</string>
+    <!-- Group of weather-themed app icons -->
+    <string name="s_icon_group_weather">天气</string>
+    <!-- Group of the classic app icons -->
+    <string name="s_icon_group_classic">经典</string>
+    <string name="s_icon_hint">图标会在你离开应用时更新；部分启动器需要稍等片刻。</string>
+    <string name="s_icon_hero_dynamic">动态 · 与当前天气相符</string>
+    <string name="s_icon_hero_fixed">固定图标</string>
+    <!-- Accessibility label: badge marking the icon the dynamic mode shows right now -->
+    <string name="s_icon_now_cd">当前</string>
+
+    <!-- Settings > Data & accuracy -->
+    <string name="s_data_title">数据</string>
+    <string name="s_data_intro">你的预报从何而来</string>
+    <string name="s_data_intro_body">Expressive Weather 使用各国气象服务提供的免费开放数据。无需账号、无需 API 密钥、无跟踪：只有你正在查看的位置会发送给以下服务。</string>
+    <string name="s_data_group_model">预报模型</string>
+    <string name="s_data_about_models">关于模型</string>
+    <string name="s_data_about_models_body">“自动”会为你所在的地区选择最精细的模型，例如德国的 ICON-D2、法国的 AROME、美国的 HRRR 或荷兰的 Harmonie，并在较远的日期中融合 ECMWF 和 GFS。自行选择模型非常适合用来对比；当所选模型缺少某项数据（紫外线、能见度、降雨概率或较远的日期）时，会由“自动”预报补全。</string>
+    <string name="s_data_group_accuracy">准确性</string>
+    <string name="s_data_local_correction">本地校正</string>
+    <!-- %1$d = search radius in km -->
+    <string name="s_data_local_correction_sub">将预报与最近的机场气象站（METAR，%1$d 公里以内）进行比较，并将未来 6 小时的预报向实测值微调。隐私：只会将你周围的大致区域（约 70 公里的方框，已取整）发送给 NOAA 的 aviationweather.gov，绝不会发送你的确切位置。</string>
+    <string name="s_data_show_source">显示数据来源</string>
+    <string name="s_data_show_source_sub">在预报底部显示所用的模型和气象站。</string>
+    <string name="s_data_group_sources">数据来源</string>
+    <!-- Data sources list: what each provider is used for, and its licence -->
+    <string name="s_src_openmeteo_use">预报、空气质量（Copernicus CAMS）、海洋数据和地点搜索</string>
+    <string name="s_src_national">各国气象服务</string>
+    <string name="s_src_national_use">“自动”使用的模型：DWD、NOAA、ECMWF、Météo-France、Met Office、KNMI、DMI、MET Norway、MeteoSwiss、ECCC、JMA 等</string>
+    <string name="s_src_national_licence">开放数据，大多为 CC BY 4.0</string>
+    <!-- %1$s = forecast model name -->
+    <string name="s_src_model_use">预报模型：%1$s</string>
+    <string name="s_src_cams_use">空气质量和花粉模型（经由 Open-Meteo）</string>
+    <string name="s_src_cams_licence">Copernicus 许可</string>
+    <string name="s_src_marine_use">海浪、涌浪、海水温度、海流和潮汐</string>
+    <string name="s_src_awc_use">用于本地校正的机场实时观测（METAR）</string>
+    <string name="s_src_public_domain">公有领域</string>
+    <string name="s_src_nominatim_use">当前位置的地名</string>
+    <string name="s_src_nominatim_licence">ODbL，© OpenStreetMap 贡献者</string>
+    <string name="s_src_rainviewer_use">降雨雷达图</string>
+    <string name="s_src_rainviewer_licence">免费 API，需署名</string>
+    <string name="s_src_carto_use">雷达下方的地图图块</string>
+    <string name="s_src_carto_licence">© CARTO，© OpenStreetMap 贡献者</string>
+    <string name="s_src_nhc_use">热带风暴和飓风路径</string>
+    <string name="s_src_nws_use">美国天气预警</string>
+    <string name="s_src_meteoalarm_use">欧洲各地天气预警</string>
+    <string name="s_src_dwd_use">德国天气预警</string>
+    <string name="s_src_dwd_licence">DWD 开放数据，CC BY 4.0</string>
+    <string name="s_src_eccc_use">加拿大天气预警</string>
+    <string name="s_src_eccc_licence">ECCC 开放数据许可</string>
+    <string name="s_src_github_use">应用更新</string>
+    <string name="s_src_github_licence">GitHub 条款</string>
+
+    <!-- Settings > Your activity (usage stats) -->
+    <string name="s_stats_streak">当前连续</string>
+    <string name="s_stats_best_streak">最长连续</string>
+    <!-- Unit shown under a streak number (the number itself is shown separately above) -->
+    <plurals name="s_stats_days_unit">
+        <item quantity="other">天</item>
+    </plurals>
+    <string name="s_stats_hottest">见过最热</string>
+    <string name="s_stats_coldest">见过最冷</string>
+    <string name="s_stats_days_checked_in">签到天数</string>
+    <!-- %1$s = date, e.g. "3 Mar 2026" -->
+    <string name="s_stats_since">自 %1$s 起</string>
+    <string name="s_stats_places">探索过的地点</string>
+    <!-- %1$d = conditions seen, %2$d = total number of conditions -->
+    <string name="s_stats_conditions">见过的天气 · %1$d / %2$d</string>
+    <string name="s_stats_privacy">仅保存在此设备上，不会上传到任何地方。</string>
+    <!-- Weather conditions collected in "Your activity" -->
+    <string name="s_stats_sky_clear">晴</string>
+    <string name="s_stats_sky_partly">多云</string>
+    <string name="s_stats_sky_cloudy">阴</string>
+    <string name="s_stats_sky_fog">雾</string>
+    <string name="s_stats_sky_drizzle">毛毛雨</string>
+    <string name="s_stats_sky_rain">雨</string>
+    <string name="s_stats_sky_freezing">冻雨</string>
+    <string name="s_stats_sky_snow">雪</string>
+    <string name="s_stats_sky_thunder">雷暴</string>
+
+    <!-- Places screen (search and saved places) -->
+    <string name="s_loc_search_hint">搜索城市和地点</string>
+    <!-- Accessibility label: clear the search field -->
+    <string name="s_loc_clear">清除</string>
+    <!-- %1$s = what the user typed -->
+    <string name="s_loc_no_results">未找到与“%1$s”相关的地点</string>
+    <string name="s_loc_your_location">你的位置</string>
+    <string name="s_loc_current">当前位置</string>
+    <string name="s_loc_current_sub">使用 GPS / 网络定位</string>
+    <string name="s_loc_saved">已保存的地点</string>
+    <string name="s_loc_empty">在上方搜索以添加地点。</string>
+    <!-- Accessibility label, %1$s = place name -->
+    <string name="s_loc_remove">移除%1$s</string>
+
+    <!-- App update dialog -->
+    <string name="s_upd_title">有可用更新</string>
+    <!-- %1$s = new version, %2$s = installed version -->
+    <string name="s_upd_body">版本 %1$s 已发布（你的版本为 %2$s）。</string>
+    <!-- Button while downloading, %1$d = percent -->
+    <string name="s_upd_downloading">正在下载 %1$d%%</string>
+    <!-- Button: install the update -->
+    <string name="s_upd_update">更新</string>
+    <string name="s_upd_later">稍后</string>
+
+    <!-- Drop Dash: hidden mini game (you steer a raindrop) -->
+    <string name="s_game_exit">退出</string>
+    <!-- %1$d = current score, %2$d = best score -->
+    <string name="s_game_score_best">%1$d   ·   最佳 %2$d</string>
+    <!-- Shown when the raindrop is lost (game over) -->
+    <string name="s_game_over">蒸发了！</string>
+    <string name="s_game_title">雨滴冲刺</string>
+    <!-- %1$d = final score -->
+    <string name="s_game_score">得分 %1$d</string>
+    <!-- %1$d = final score, which is a new personal best -->
+    <string name="s_game_score_new_best">得分 %1$d · 新纪录！</string>
+    <string name="s_game_intro">拖动来操控你的雨滴。\n吸收水滴，躲开太阳耀斑和闪电。</string>
+    <string name="s_game_play_again">再玩一次</string>
+    <string name="s_game_start">开始</string>
+</resources>

@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Shared (detail screens) -->
+    <!-- Content description of the back button in the top bar -->
+    <string name="dt_back">Zpět</string>
+    <!-- Capitalised day words used as titles/labels -->
+    <string name="dt_today">Dnes</string>
+    <string name="dt_tomorrow">Zítra</string>
+    <string name="dt_tonight">Dnes v noci</string>
+    <!-- Label for the current hour in charts -->
+    <string name="dt_now">Teď</string>
+    <!-- Lower-case day words used in the middle of a sentence, e.g. "Roughest tomorrow", "In 3 days" -->
+    <string name="dt_today_lc">dnes</string>
+    <string name="dt_tomorrow_lc">zítra</string>
+    <!-- Used mid-sentence: "Roughest on Monday". %1$s = full weekday name -->
+    <string name="dt_on_weekday">v den %1$s</string>
+    <!-- Generic "A · B" join of two values -->
+    <string name="dt_dot_pair">%1$s · %2$s</string>
+    <!-- Generic "label: value" -->
+    <string name="dt_label_value">%1$s: %2$s</string>
+    <!-- "<level> around <time>", e.g. "High around 15:00" -->
+    <string name="dt_label_around">%1$s kolem %2$s</string>
+    <!-- Wave period / seconds value, e.g. "8 s" -->
+    <string name="dt_seconds_short">%1$d s</string>
+    <!-- Direction something comes from, e.g. "from SW" -->
+    <string name="dt_from_dir">od %1$s</string>
+    <string name="dt_below_horizon">Pod obzorem</string>
+
+    <!-- ============================================================ Formatting helpers -->
+    <!-- "Today 14:20" etc. %1$s = time -->
+    <string name="dt_when_today">Dnes %1$s</string>
+    <string name="dt_when_tomorrow">Zítra %1$s</string>
+    <string name="dt_when_yesterday">Včera %1$s</string>
+    <!-- %1$s = short weekday, %2$s = time -->
+    <string name="dt_when_day">%1$s %2$s</string>
+    <!-- Relative day count, lower case, used mid-sentence and capitalised at start -->
+    <plurals name="dt_in_days">
+        <item quantity="one">za %d den</item>
+        <item quantity="few">za %d dny</item>
+        <item quantity="many">za %d dne</item>
+        <item quantity="other">za %d dní</item>
+    </plurals>
+    <!-- Signed durations, %1$s = sign (+ or −) -->
+    <string name="dt_signed_s">%1$s%2$d s</string>
+    <string name="dt_signed_h_min">%1$s%2$d h %3$d min</string>
+    <string name="dt_signed_min_s">%1$s%2$d min %3$d s</string>
+    <!-- Signed pressure change in 3 hours: %1$s = sign, %2$s = number, %3$s = unit -->
+    <string name="dt_pressure_delta">%1$s%2$s %3$s za 3 h</string>
+
+    <!-- ============================================================ Data source line / observation badge -->
+    <!-- %1$s = station code (e.g. EHAM), %2$s = distance -->
+    <string name="dt_obs_label">Ověřeno lokálně · %1$s %2$s</string>
+    <!-- %1$s station name, %2$s station code, %3$s distance, %4$s temperature, %5$d minutes, %6$s temperature correction -->
+    <plurals name="dt_obs_detail">
+        <item quantity="one">%1$s (%2$s), vzdálenost %3$s, hlásí %4$s před %5$d min. Nejbližší hodiny byly upraveny o %6$s a během 6 hodin se postupně vrátí k modelu.</item>
+        <item quantity="few">%1$s (%2$s), vzdálenost %3$s, hlásí %4$s před %5$d min. Nejbližší hodiny byly upraveny o %6$s a během 6 hodin se postupně vrátí k modelu.</item>
+        <item quantity="many">%1$s (%2$s), vzdálenost %3$s, hlásí %4$s před %5$d min. Nejbližší hodiny byly upraveny o %6$s a během 6 hodin se postupně vrátí k modelu.</item>
+        <item quantity="other">%1$s (%2$s), vzdálenost %3$s, hlásí %4$s před %5$d min. Nejbližší hodiny byly upraveny o %6$s a během 6 hodin se postupně vrátí k modelu.</item>
+    </plurals>
+    <!-- %1$s = forecast model name -->
+    <string name="dt_src_forecast">Předpověď: %1$s přes Open-Meteo</string>
+    <string name="dt_src_best_model">Nejlepší regionální model</string>
+    <string name="dt_src_gaps">mezery doplněny automaticky</string>
+    <!-- %1$s = station code, %2$s = distance -->
+    <string name="dt_src_corrected">upraveno podle %1$s (%2$s)</string>
+    <string name="dt_src_sea">moře: Open-Meteo Marine</string>
+
+    <!-- ============================================================ Metric detail screen -->
+    <plurals name="dt_next_hours">
+        <item quantity="one">Příští %d hodina</item>
+        <item quantity="few">Příští %d hodiny</item>
+        <item quantity="many">Příštích %d hodiny</item>
+        <item quantity="other">Příštích %d hodin</item>
+    </plurals>
+    <plurals name="dt_next_days">
+        <item quantity="one">Příští %d den</item>
+        <item quantity="few">Příští %d dny</item>
+        <item quantity="many">Příštích %d dne</item>
+        <item quantity="other">Příštích %d dní</item>
+    </plurals>
+    <plurals name="dt_next_nights">
+        <item quantity="one">Příští %d noc</item>
+        <item quantity="few">Příští %d noci</item>
+        <item quantity="many">Příštích %d noci</item>
+        <item quantity="other">Příštích %d nocí</item>
+    </plurals>
+    <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
+    <string name="dt_about_metric">O veličině %1$s</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Nárazy</string>
+    <!-- Chart legend: actual temperature (vs feels-like) -->
+    <string name="dt_actual">Skutečná</string>
+
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">Od %1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Nárazy až %1$s.</string>
+    <string name="dt_wind_compass_note">Šipka ukazuje, kam vítr fouká. Řídí se kompasem telefonu, takže odpovídá skutečnosti.</string>
+    <string name="dt_wind_no_compass">Toto zařízení nemá kompas, sever je proto nahoře.</string>
+    <!-- Humidity hero -->
+    <string name="dt_hum_hero_sub">Rosný bod %1$s. Nakloňte nebo zatřeste telefonem — voda se pohne s ním.</string>
+    <!-- Feels-like hero. %1$s = actual temperature -->
+    <string name="dt_feels_actual">Skutečná %1$s</string>
+    <string name="dt_feels_wind_chill">Vítr způsobuje, že je pocitově chladněji.</string>
+    <string name="dt_feels_colder">Pocitově chladněji, než ukazuje teploměr.</string>
+    <string name="dt_feels_humid">Vlhkost způsobuje, že je pocitově tepleji.</string>
+    <string name="dt_feels_warmer">Slunce a bezvětří způsobují, že je pocitově tepleji.</string>
+    <string name="dt_feels_close">Blízko skutečné teplotě.</string>
+    <!-- Visibility hero -->
+    <string name="dt_vis_hero_sub">Jak daleko jasně vidíte předměty. Snižuje ji mlha, déšť, sníh a opar.</string>
+    <!-- Precipitation hero -->
+    <string name="dt_precip_hero_caption">Očekáváno za příštích 24 h</string>
+    <string name="dt_precip_hero_chance">Nejvyšší hodinová pravděpodobnost %1$d %%.</string>
+    <!-- Cloud hero -->
+    <string name="dt_cloud_hero_sub">Podíl oblohy zakrytý mraky.</string>
+    <!-- Sun hero. %1$s = daylight duration, %2$s = sunshine duration -->
+    <string name="dt_sun_hero_sub">Den trvá %1$s, očekávaný sluneční svit %2$s.</string>
+    <!-- Air quality -->
+    <string name="dt_us_aqi">US AQI</string>
+    <string name="dt_eu_aqi">Evropský AQI</string>
+    <!-- Appended after US AQI advice. %1$d = value, %2$s = level -->
+    <string name="dt_air_eu_suffix">Evropský AQI %1$d (%2$s).</string>
+    <!-- Pollen -->
+    <string name="dt_pollen_unit">zrn/m³</string>
+    <string name="dt_pollen_grains">%1$d zrn/m³</string>
+    <string name="dt_pollen_none">Žádná data o pylu</string>
+    <string name="dt_pollen_europe_only">Pylové předpovědi Copernicus CAMS pokrývají pouze Evropu.</string>
+    <string name="dt_by_plant">Podle rostlin</string>
+    <!-- Pollen plant names (only the first 5 letters are shown under the chart) -->
+    <string name="dt_pollen_alder">Olše</string>
+    <string name="dt_pollen_birch">Bříza</string>
+    <string name="dt_pollen_grass">Trávy</string>
+    <string name="dt_pollen_mugwort">Pelyněk</string>
+    <string name="dt_pollen_olive">Olivovník</string>
+    <string name="dt_pollen_ragweed">Ambrozie</string>
+    <!-- Sun table -->
+    <string name="dt_sunrise_sunset">Východ a západ slunce</string>
+    <!-- %1$s = sunshine duration -->
+    <string name="dt_sun_duration">%1$s slunce</string>
+
+    <!-- Cloud cover words (sky condition) -->
+    <string name="dt_cloud_clear">Jasno</string>
+    <string name="dt_cloud_mostly_clear">Skoro jasno</string>
+    <string name="dt_cloud_partly">Polojasno</string>
+    <string name="dt_cloud_mostly_cloudy">Oblačno</string>
+    <string name="dt_cloud_overcast">Zataženo</string>
+
+    <!-- "About ..." explanations on the metric screen -->
+    <string name="dt_about_wind">Rychlost větru je průměr za 10 minut ve výšce 10 m nad zemí. Nárazy jsou krátké poryvy, které mohou být mnohem silnější. Směr udává, ODKUD vítr vane: severní vítr vane od severu k jihu.</string>
+    <string name="dt_about_humidity">Relativní vlhkost udává, kolik vodní páry vzduch obsahuje v porovnání s maximem při dané teplotě. Rosný bod lépe vystihuje, jak dusno je: čím je vyšší, tím je vzduch lepkavější.</string>
+    <string name="dt_about_uv">UV index měří sílu ultrafialového záření, které způsobuje spálení. Vrcholí kolem slunečního poledne a je vyšší v horách, u vody, na sněhu a na písku. Mraky ho snižují, ale ne vždy výrazně.</string>
+    <string name="dt_about_feels">Pocitová teplota kombinuje teplotu vzduchu s větrem, vlhkostí a slunečním svitem a odhaduje, jak počasí vnímáte na kůži.</string>
+    <string name="dt_about_pressure">Tlak vzduchu přepočtený na hladinu moře. Normální tlak je 1013 hPa. Tlaková výše obvykle přináší stálé, klidné počasí, tlaková níže mraky, vítr a déšť. Rychlý pokles je znamením blížící se bouře.</string>
+    <string name="dt_about_visibility">Vodorovná vzdálenost, na kterou lze jasně rozeznat předměty. Pod 1 km jde o mlhu, pod 10 km obvykle o kouřmo, opar nebo srážky.</string>
+    <string name="dt_about_precip">Celkový úhrn deště, přeháněk a sněhu (ve vodní hodnotě) za hodinu. Procento je pravděpodobnost, že v dané hodině spadne alespoň 0,1 mm, spojená z několika meteorologických modelů.</string>
+    <string name="dt_about_cloud">Podíl oblohy pokrytý oblačností ve všech výškách. Nízká oblačnost blokuje nejvíc slunce, vysoká tenká oblačnost může propustit ještě hodně slunečního svitu.</string>
+    <string name="dt_about_sun">Východ a západ slunce jsou okamžiky, kdy se horní okraj slunce dotkne obzoru. Délka dne je doba mezi nimi, sluneční svit je doba s přímým sluncem nezakrytým mraky.</string>
+    <string name="dt_about_moon">Měsíc projde úplným cyklem fází každých 29,5 dne. Fáze se počítají ve vašem zařízení, takže fungují i offline.</string>
+    <string name="dt_about_air">Index kvality ovzduší převádí koncentrace znečišťujících látek na jedno číslo. Vychází z modelu Copernicus Atmosphere Monitoring Service (CAMS), nikoli z místního čidla, takže velmi lokální zdroje se nemusí projevit.</string>
+    <string name="dt_about_sea">Výška vln je významná výška vln: průměr nejvyšší třetiny vln, zhruba to, co by odhadl zkušený pozorovatel. Jednotlivé vlny mohou být až dvakrát vyšší. Vlnobití (swell) vzniká při vzdálených bouřích, větrové vlny místním větrem. Data: Open-Meteo Marine (modely vln a oceánu ECMWF, Météo-France, DWD a Copernicus Marine).</string>
+    <string name="dt_about_pollen">Koncentrace pylu v zrnech na metr krychlový vzduchu z evropského pylového modelu CAMS. Citliví lidé mohou pociťovat příznaky zhruba od 10–20 zrn/m³ u trav a břízy.</string>
+
+    <!-- Scale legends on the metric screen: label (range + level) and explanation -->
+    <!-- UV index scale -->
+    <string name="dt_scale_uv_low">0–2 Nízký</string>
+    <string name="dt_scale_uv_low_text">Ochrana není potřeba.</string>
+    <string name="dt_scale_uv_moderate">3–5 Střední</string>
+    <string name="dt_scale_uv_moderate_text">V poledne vyhledejte stín, použijte opalovací krém.</string>
+    <string name="dt_scale_uv_high">6–7 Vysoký</string>
+    <string name="dt_scale_uv_high_text">Ochrana nutná, omezte polední slunce.</string>
+    <string name="dt_scale_uv_very_high">8–10 Velmi vysoký</string>
+    <string name="dt_scale_uv_very_high_text">Zvýšená ochrana, vyhněte se polednímu slunci.</string>
+    <string name="dt_scale_uv_extreme">11+ Extrémní</string>
+    <string name="dt_scale_uv_extreme_text">Kolem poledne zůstaňte uvnitř.</string>
+    <!-- US AQI scale -->
+    <string name="dt_scale_aqi_good">0–50 Dobrá</string>
+    <string name="dt_scale_aqi_good_text">Kvalita ovzduší je uspokojivá.</string>
+    <string name="dt_scale_aqi_moderate">51–100 Přijatelná</string>
+    <string name="dt_scale_aqi_moderate_text">Přijatelná; mimořádně citliví lidé mohou být ovlivněni.</string>
+    <string name="dt_scale_aqi_sensitive">101–150 Nezdravá pro citlivé skupiny</string>
+    <string name="dt_scale_aqi_sensitive_text">Děti, starší lidé a lidé s plicním onemocněním by měli omezit námahu.</string>
+    <string name="dt_scale_aqi_unhealthy">151–200 Nezdravá</string>
+    <string name="dt_scale_aqi_unhealthy_text">Účinky může začít pociťovat každý.</string>
+    <string name="dt_scale_aqi_very_unhealthy">201–300 Velmi nezdravá</string>
+    <string name="dt_scale_aqi_very_unhealthy_text">Zdravotní výstraha.</string>
+    <string name="dt_scale_aqi_hazardous">301+ Nebezpečná</string>
+    <string name="dt_scale_aqi_hazardous_text">Mimořádná situace.</string>
+    <!-- Humidity (dew point) scale -->
+    <string name="dt_scale_hum_dry">Rosný bod &lt; 10°C · Sucho</string>
+    <string name="dt_scale_hum_dry_text">Svěží vzduch.</string>
+    <string name="dt_scale_hum_comfortable">10–15°C · Příjemně</string>
+    <string name="dt_scale_hum_comfortable_text">Vlhkost nepocítíte.</string>
+    <string name="dt_scale_hum_noticeable">15–18°C · Znatelně</string>
+    <string name="dt_scale_hum_noticeable_text">Vlhkost začíná být cítit.</string>
+    <string name="dt_scale_hum_sticky">18–21°C · Lepkavě</string>
+    <string name="dt_scale_hum_sticky_text">Vlhko; pohyb je náročnější.</string>
+    <string name="dt_scale_hum_muggy">21–24°C · Dusno</string>
+    <string name="dt_scale_hum_muggy_text">Pro většinu lidí nepříjemné.</string>
+    <string name="dt_scale_hum_oppressive">24°C+ · Tíživě</string>
+    <string name="dt_scale_hum_oppressive_text">Velmi nepříjemné.</string>
+    <!-- Sea state scale (wave height) -->
+    <string name="dt_scale_sea_calm">&lt; 0,1 m · Klidné</string>
+    <string name="dt_scale_sea_calm_text">Hladina jako zrcadlo.</string>
+    <string name="dt_scale_sea_rippled">0,1–0,5 m · Čeřené</string>
+    <string name="dt_scale_sea_rippled_text">Drobné vlnky bez lámajících se hřebenů.</string>
+    <string name="dt_scale_sea_slight">0,5–1,25 m · Mírně zvlněné</string>
+    <string name="dt_scale_sea_slight_text">Malé vlny, ojedinělé bílé čepice.</string>
+    <string name="dt_scale_sea_moderate">1,25–2,5 m · Zvlněné</string>
+    <string name="dt_scale_sea_moderate_text">Mnoho bílých čepic.</string>
+    <string name="dt_scale_sea_rough">2,5–4 m · Rozbouřené</string>
+    <string name="dt_scale_sea_rough_text">Velké vlny, pěna a tříšť.</string>
+    <string name="dt_scale_sea_very_rough">4–6 m · Velmi rozbouřené</string>
+    <string name="dt_scale_sea_very_rough_text">Vzdouvající se moře.</string>
+    <string name="dt_scale_sea_high">6 m+ · Vysoké</string>
+    <string name="dt_scale_sea_high_text">Nebezpečné moře.</string>
+    <!-- Fire weather index scale -->
+    <string name="dt_scale_fire_low">0–14 Nízké</string>
+    <string name="dt_scale_fire_low_text">Požáry se pravděpodobně nebudou šířit rychle.</string>
+    <string name="dt_scale_fire_moderate">15–29 Střední</string>
+    <string name="dt_scale_fire_moderate_text">Opatrně s ohněm venku.</string>
+    <string name="dt_scale_fire_high">30–49 Vysoké</string>
+    <string name="dt_scale_fire_high_text">Nerozdělávejte oheň u suché trávy.</string>
+    <string name="dt_scale_fire_very_high">50–74 Velmi vysoké</string>
+    <string name="dt_scale_fire_very_high_text">Žádný otevřený oheň.</string>
+    <string name="dt_scale_fire_extreme">75+ Extrémní</string>
+    <string name="dt_scale_fire_extreme_text">Dodržujte zákazy rozdělávání ohně; buďte připraveni odejít.</string>
+    <!-- Wind speed scale (labels are just km/h ranges) -->
+    <string name="dt_scale_wind_light_text">Slabý: listí šelestí, vlajky se třepotají.</string>
+    <string name="dt_scale_wind_moderate_text">Mírný až čerstvý: pohybují se menší větve, víří prach.</string>
+    <string name="dt_scale_wind_strong_text">Silný: pohybují se velké větve, chůze proti větru je obtížná.</string>
+    <string name="dt_scale_wind_gale_text">Bouřlivý: lámou se větvičky, možné škody na stavbách.</string>
+
+    <!-- ============================================================ Humidity / cooling insight cards -->
+    <string name="dt_humidity_comfort">Komfort vlhkosti</string>
+    <!-- Short labels under the 6-step humidity comfort scale (keep very short) -->
+    <string name="dt_hum_lvl_dry">Sucho</string>
+    <string name="dt_hum_lvl_comfy">Příjemně</string>
+    <string name="dt_hum_lvl_noticed">Znatelně</string>
+    <string name="dt_hum_lvl_sticky">Lepkavě</string>
+    <string name="dt_hum_lvl_muggy">Dusno</string>
+    <string name="dt_hum_lvl_heavy">Tíživě</string>
+    <!-- %1$s = comfort level in lower case, %2$s = dew point -->
+    <string name="dt_hum_right_now">Právě teď: %1$s, rosný bod %2$s.</string>
+    <string name="dt_cooling_comfort">Komfort ochlazování</string>
+    <!-- %1$s = explanation of current level, %2$s = peak level, %3$s = time -->
+    <string name="dt_cooling_body_peak">%1$s %2$s kolem %3$s.</string>
+    <string name="dt_wetbulb_now">Vlhký teploměr teď</string>
+    <string name="dt_todays_peak">Dnešní maximum</string>
+    <string name="dt_feels_like">Pocitově</string>
+
+    <!-- ============================================================ Pressure insight cards -->
+    <string name="dt_pressure_trend_title">Trend za 3 hodiny</string>
+    <string name="dt_week_ahead">Příští týden</string>
+    <string name="dt_pressure_steady">Celkem stálý</string>
+    <string name="dt_pressure_dip_rise">Klesá, pak stoupá</string>
+    <string name="dt_pressure_rise_dip">Stoupá, pak klesá</string>
+    <!-- %1$s = pressure unit -->
+    <string name="dt_pressure_steady_body">Tlak se celý týden drží v rozmezí několika %1$s — samotný tlak velké změny nevěstí.</string>
+    <!-- %1$s lowest day (lower case), %2$s value, %3$s unit, %4$s highest day (lower case), %5$s value -->
+    <string name="dt_pressure_week_body">Nejnižší %1$s (%2$s %3$s): nestálé počasí. Nejvyšší %4$s (%5$s): pravděpodobně klidnější počasí.</string>
+
+    <!-- ============================================================ Precipitation insight cards -->
+    <string name="dt_precip_so_far">Zatím %1$s.</string>
+    <string name="dt_precip_more">Očekává se ještě %1$s.</string>
+    <string name="dt_rain">Déšť</string>
+    <string name="dt_rain_incl_showers">vč. přeháněk</string>
+    <string name="dt_snow">Sníh</string>
+    <string name="dt_fresh_snow">nový sníh</string>
+    <string name="dt_ice">Led</string>
+    <string name="dt_freezing_rain">mrznoucí déšť</string>
+    <string name="dt_this_week">Tento týden</string>
+    <string name="dt_dry_week">Suchý týden</string>
+    <string name="dt_precip_in_7_days">%1$s za 7 dní</string>
+    <string name="dt_precip_no_wet_day">Žádný den s více než 1 mm se neočekává.</string>
+    <string name="dt_precip_no_wet_day_in">Žádný den s více než 1 mm (0.04 in) se neočekává.</string>
+    <!-- %1$d wet days, %2$s wettest day (lower case), %3$s amount -->
+    <plurals name="dt_precip_wet_days">
+        <item quantity="one">%1$d den se srážkami; nejvíc %2$s, %3$s.</item>
+        <item quantity="few">%1$d dny se srážkami; nejvíc %2$s, %3$s.</item>
+        <item quantity="many">%1$d dne se srážkami; nejvíc %2$s, %3$s.</item>
+        <item quantity="other">%1$d dní se srážkami; nejvíc %2$s, %3$s.</item>
+    </plurals>
+    <string name="dt_precip_snow_total">Celkem až %1$s sněhu.</string>
+
+    <!-- ============================================================ UV insight cards -->
+    <string name="dt_sun_protection">Ochrana před sluncem</string>
+    <string name="dt_uv_no_data">Dnes nejsou data o UV</string>
+    <string name="dt_uv_no_protection">Dnes ochrana není potřeba</string>
+    <!-- %1$s start time, %2$s end time -->
+    <string name="dt_uv_protect">Chraňte se %1$s–%2$s</string>
+    <string name="dt_uv_low_body">UV zůstává nízké. Sluneční brýle se přesto hodí za jasných dní nebo u sněhu a vody.</string>
+    <!-- %1$s start, %2$s end, %3$d peak UV index, %4$s peak time -->
+    <string name="dt_uv_window_body">Mezi %1$s a %2$s omezte pobyt na slunci. Maximum UV %3$d kolem %4$s.</string>
+    <string name="dt_peak_today">Maximum dnes</string>
+    <string name="dt_peak_tomorrow">Maximum zítra</string>
+
+    <!-- ============================================================ Air quality insight cards -->
+    <string name="dt_health">Zdraví</string>
+    <string name="dt_eu_guidance">Doporučení EU: %1$s</string>
+    <string name="dt_pollutants_who">Znečišťující látky vs. limity WHO</string>
+    <!-- %1$s = description of pollutant, %2$d = limit -->
+    <string name="dt_who_guideline">%1$s Doporučený limit WHO %2$d µg/m³.</string>
+
+    <!-- ============================================================ Clouds & visibility insight cards -->
+    <string name="dt_sky_outlook">Výhled oblohy</string>
+    <string name="dt_visibility">Viditelnost</string>
+    <string name="dt_sunshine_today">Sluneční svit dnes</string>
+    <!-- Hour with the least cloud -->
+    <string name="dt_clearest">Nejjasněji</string>
+    <string name="dt_cloud_pct">%1$d %% oblačnost</string>
+    <string name="dt_visibility_rating">Hodnocení viditelnosti</string>
+    <!-- %1$s time, %2$s distance, %3$s unit, %4$s rating in lower case -->
+    <string name="dt_vis_lowest">Nejnižší kolem %1$s: %2$s %3$s (%4$s).</string>
+
+    <!-- ============================================================ Feels-like insight card -->
+    <string name="dt_compared_yesterday">Ve srovnání se včerejškem</string>
+    <string name="dt_tomorrow_prefix">Zítra: %1$s</string>
+
+    <!-- ============================================================ Fire weather insight cards -->
+    <!-- Short labels under the 5-step fire danger scale (keep very short) -->
+    <string name="dt_fire_lvl_low">Nízké</string>
+    <string name="dt_fire_lvl_moderate">Stř.</string>
+    <string name="dt_fire_lvl_high">Vysoké</string>
+    <string name="dt_fire_lvl_very_high">V. vys.</string>
+    <string name="dt_fire_lvl_extreme">Extrém</string>
+    <string name="dt_temperature">Teplota</string>
+    <string name="dt_humidity">Vlhkost</string>
+    <string name="dt_very_dry">velmi sucho</string>
+    <string name="dt_wind">Vítr</string>
+    <string name="dt_gusts_lc">nárazy %1$s</string>
+
+    <!-- ============================================================ Sea detail -->
+    <!-- Under the big wave height number. %1$s = unit (m or ft) -->
+    <string name="dt_sea_unit_waves">%1$s vlny</string>
+    <!-- %1$s = compass direction -->
+    <string name="dt_sea_waves_from">Vlny od %1$s.</string>
+    <string name="dt_sea_water_temp">Voda %1$s.</string>
+    <string name="dt_swell">Vlnobití</string>
+    <string name="dt_wind_waves">Větrové vlny</string>
+    <string name="dt_wave_period">Perioda vln</string>
+    <string name="dt_wave_similar">Celý týden podobně</string>
+    <!-- %1$s = "today", "tomorrow" or "on Monday" -->
+    <string name="dt_wave_roughest">Nejvyšší vlny %1$s</string>
+    <string name="dt_wave_stay_around">Vlny se drží kolem %1$s.</string>
+    <!-- %1$s max height, %2$s sea state (lower case), %3$s calmest day ("today"/"on Monday"), %4$s height -->
+    <string name="dt_wave_outlook_body">Až %1$s (%2$s). Nejklidněji %3$s, %4$s.</string>
+    <string name="dt_wave_outlook">Výhled vln</string>
+    <plurals name="dt_wave_reach">
+        <item quantity="one">Předpověď vln zde sahá %d den dopředu.</item>
+        <item quantity="few">Předpověď vln zde sahá %d dny dopředu.</item>
+        <item quantity="many">Předpověď vln zde sahá %d dne dopředu.</item>
+        <item quantity="other">Předpověď vln zde sahá %d dní dopředu.</item>
+    </plurals>
+    <string name="dt_sea_temperature">Teplota moře</string>
+    <!-- %1$s = wetsuit advice sentence -->
+    <string name="dt_sea_cold_shock">%1$s Hrozí šok ze studené vody — vstupujte pomalu.</string>
+    <string name="dt_air_now">Vzduch teď</string>
+    <string name="dt_water_now">Voda teď</string>
+    <string name="dt_next_week">Příští týden</string>
+    <!-- Sea temperature trend -->
+    <string name="dt_trend_steady">Stálá</string>
+    <string name="dt_trend_warming">Otepluje se</string>
+    <string name="dt_trend_cooling">Ochlazuje se</string>
+    <string name="dt_currents">Proudy</string>
+    <string name="dt_current_flow">Proudí směrem na %1$s.</string>
+    <string name="dt_current_caution">Pozor při plavání. Pokud vás strhne proud, nebojujte s ním: plavte souběžně se břehem a pak zpět ke břehu.</string>
+    <string name="dt_tides">Příliv a odliv</string>
+    <!-- %1$s = time -->
+    <string name="dt_high_tide">Příliv %1$s</string>
+    <string name="dt_low_tide">Odliv %1$s</string>
+    <string name="dt_tide_coming_in">Nastává příliv.</string>
+    <string name="dt_tide_going_out">Nastává odliv.</string>
+    <string name="dt_tide_range">Rozdíl hladin zhruba %1$s během příštích dvou dnů. Zahrnuje bouřkový příboj z modelu; místní tabulky přílivu jsou přesnější.</string>
+    <!-- Tide chart labels. %1$s = height, e.g. "High +1.2 m" -->
+    <string name="dt_tide_high_short">Příliv %1$s</string>
+    <string name="dt_tide_low_short">Odliv %1$s</string>
+    <string name="dt_activities">Aktivity</string>
+
+    <!-- ============================================================ Sun detail -->
+    <string name="dt_first_light">Svítání</string>
+    <string name="dt_sunrise">Východ slunce</string>
+    <string name="dt_sunset">Západ slunce</string>
+    <string name="dt_last_light">Soumrak</string>
+    <string name="dt_sun_today">Slunce dnes</string>
+    <string name="dt_sunset_direction">Směr západu slunce</string>
+    <!-- %1$s rise compass direction, %2$s rise bearing in degrees, %3$s set compass direction -->
+    <string name="dt_sun_rises_in">Vychází na %1$s (%2$s°). Na západ slunce se dívejte na %3$s.</string>
+    <string name="dt_solar_noon">Sluneční poledne</string>
+    <string name="dt_sun_highest">Slunce nejvýš</string>
+    <string name="dt_max_elevation">Max. výška</string>
+    <string name="dt_golden_hour">Zlatá hodinka</string>
+    <string name="dt_before_sunset">před západem slunce</string>
+    <string name="dt_midnight_sun">Půlnoční slunce: slunce zůstává celý den nad obzorem.</string>
+    <string name="dt_polar_night">Polární noc: slunce dnes zůstává pod obzorem.</string>
+    <string name="dt_daylight">Délka dne</string>
+    <string name="dt_daylight_same">Skoro stejně jako včera</string>
+    <!-- %1$s = signed change, e.g. "+2 min 10 s" -->
+    <string name="dt_daylight_vs_yesterday">%1$s oproti včerejšku</string>
+    <!-- %1$s = duration -->
+    <string name="dt_daylight_today">Dnes je den dlouhý %1$s.</string>
+    <string name="dt_daylight_barely">Délka dne se tento týden téměř nemění.</string>
+    <string name="dt_daylight_longer">Dny se prodlužují: %1$s od minulého týdne.</string>
+    <string name="dt_daylight_shorter">Dny se zkracují: %1$s od minulého týdne.</string>
+    <string name="dt_longest_day">Nejdelší den</string>
+    <string name="dt_shortest_day">Nejkratší den</string>
+    <string name="dt_seasonal_highlights">Významné dny roku</string>
+    <!-- %1$s = when (e.g. "Thu 14:20"), %2$s = daylight duration -->
+    <string name="dt_season_sub">%1$s · den trvá %2$s</string>
+    <!-- Sun elevation at noon -->
+    <string name="dt_elev_very_low">Velmi nízko</string>
+    <string name="dt_elev_low">Nízko</string>
+    <string name="dt_elev_mid">Středně vysoko</string>
+    <string name="dt_elev_high">Vysoko</string>
+    <!-- One-letter compass points drawn on the small sun compass -->
+    <string name="dt_compass_n">S</string>
+    <string name="dt_compass_e">V</string>
+    <string name="dt_compass_s">J</string>
+    <string name="dt_compass_w">Z</string>
+    <!-- 12-hour reference line on the daylight chart -->
+    <string name="dt_chart_12h">12 h</string>
+
+    <!-- ============================================================ Moon detail -->
+    <string name="dt_waxing">dorůstá</string>
+    <string name="dt_waning">couvá</string>
+    <!-- %1$s illumination %, %2$s waxing/waning, %3$d altitude degrees, %4$s compass direction -->
+    <string name="dt_moon_line_up">Osvětleno %1$s · %2$s · nad obzorem, %3$d° vysoko na %4$s</string>
+    <string name="dt_moon_line_down">Osvětleno %1$s · %2$s · pod obzorem</string>
+    <string name="dt_moonrise">Východ Měsíce</string>
+    <string name="dt_moonset">Západ Měsíce</string>
+    <string name="dt_up_all_day">Celý den nad obzorem</string>
+    <string name="dt_down_all_day">Celý den pod obzorem</string>
+    <string name="dt_stargazing_tonight">Pozorování hvězd dnes v noci</string>
+    <!-- Short labels under the 4-step stargazing scale -->
+    <string name="dt_star_lvl_poor">Špatné</string>
+    <string name="dt_star_lvl_fair">Ucházející</string>
+    <string name="dt_star_lvl_good">Dobré</string>
+    <string name="dt_star_lvl_excellent">Výborné</string>
+    <string name="dt_clouds">Oblačnost</string>
+    <string name="dt_average_tonight">průměr dnes v noci</string>
+    <string name="dt_moonlight">Měsíční svit</string>
+    <string name="dt_moon_down">Měsíc pod obzorem</string>
+    <string name="dt_moon_up_pct">nad obzorem %1$d %% noci</string>
+    <string name="dt_best_time">Nejlepší doba</string>
+    <string name="dt_dark_from">tma od %1$s</string>
+    <string name="dt_moon_facts">O Měsíci</string>
+    <string name="dt_next_full_moon">Příští úplněk</string>
+    <string name="dt_next_new_moon">Příští nov</string>
+    <string name="dt_distance">Vzdálenost</string>
+    <string name="dt_moon_perigee">Blízko přízemí — Měsíc vypadá o něco větší</string>
+    <string name="dt_moon_perigee_super">Blízko přízemí — Měsíc vypadá o něco větší. Superúplněk!</string>
+    <string name="dt_moon_apogee">Blízko odzemí — Měsíc vypadá o něco menší</string>
+    <string name="dt_moon_avg_distance">Průměrná vzdálenost 384 400 km</string>
+    <string name="dt_position_now">Aktuální poloha</string>
+    <string name="dt_alt_compass">Výška a světová strana</string>
+
+    <!-- ============================================================ Day detail screen -->
+    <string name="dt_through_the_day">Během dne</string>
+    <string name="dt_hour_by_hour">Po hodinách</string>
+    <string name="dt_hourly_source">Hodinová data modelu · Open-Meteo.com</string>
+    <!-- %1$s max feels-like, %2$s min feels-like -->
+    <string name="dt_feels_like_range">Pocitově %1$s / %2$s</string>
+    <!-- Day summary. %1$s from hour, %2$s to hour, %3$s total amount -->
+    <string name="dt_day_precip_likely_total">Srážky nejpravděpodobněji %1$s–%2$s, celkem %3$s.</string>
+    <string name="dt_day_precip_likely">Srážky nejpravděpodobněji %1$s–%2$s.</string>
+    <string name="dt_day_dry">Očekává se suchý den.</string>
+    <string name="dt_day_warmest">Nejtepleji kolem %1$s, nejchladněji kolem %2$s.</string>
+    <!-- %1$s wind speed, %2$s compass direction, %3$s gust speed -->
+    <string name="dt_day_wind_gusts">Vítr až %1$s od %2$s, nárazy %3$s.</string>
+    <string name="dt_day_wind">Vítr až %1$s od %2$s.</string>
+    <!-- Stat tile titles -->
+    <string name="dt_precipitation">Srážky</string>
+    <string name="dt_uv_max">Max. UV</string>
+    <string name="dt_sunshine">Sluneční svit</string>
+    <string name="dt_dew_point">Rosný bod</string>
+    <string name="dt_pressure">Tlak</string>
+    <string name="dt_cloud_cover">Oblačnost</string>
+    <string name="dt_fire_weather">Riziko požárů</string>
+    <!-- Stat tile captions -->
+    <string name="dt_pct_chance">Pravděpodobnost %1$d %%</string>
+    <string name="dt_hours_of_rain">%1$d h deště</string>
+    <string name="dt_amount_of_snow">%1$s sněhu</string>
+    <!-- Wind tile caption: %1$s gusts, %2$s compass direction, %3$s Beaufort description -->
+    <string name="dt_day_wind_caption_gusts">Nárazy %1$s · %2$s\n%3$s</string>
+    <string name="dt_day_wind_caption">%1$s\n%2$s</string>
+    <!-- UV tile caption: %1$s UV level, %2$s advice / peak time -->
+    <string name="dt_day_uv_caption">%1$s. %2$s</string>
+    <string name="dt_day_uv_caption_peak">%1$s, maximum %2$s. %3$s</string>
+    <string name="dt_day_uv_caption_protect">%1$s, maximum %2$s. Chraňte se %3$s–%4$s.</string>
+    <!-- %1$d percent, %2$s daylight duration -->
+    <string name="dt_day_sunshine_pct">%1$d %% z %2$s denního světla</string>
+    <!-- %1$s min, %2$s max -->
+    <string name="dt_range">Rozsah %1$s–%2$s</string>
+    <string name="dt_lowest_of_day">Denní minimum · %1$s</string>
+    <string name="dt_average_over_day">Průměr za den</string>
+    <string name="dt_feels_warmer_afternoon">Odpoledne pocitově tepleji než %1$s</string>
+    <string name="dt_feels_colder_coldest">V nejchladnější době pocitově chladněji než %1$s</string>
+    <string name="dt_feels_close_actual">Blízko skutečné teplotě %1$s – %2$s</string>
+    <!-- %1$s fire level, %2$s time -->
+    <string name="dt_fire_peak">%1$s, maximum %2$s</string>
+    <!-- %1$s comfort level, %2$s time -->
+    <string name="dt_wetbulb_peak">%1$s · max. vlhkého teploměru %2$s</string>
+    <string name="dt_sun_and_moon">Slunce a Měsíc</string>
+    <!-- %1$s first light, %2$s last light, %3$d elevation, %4$s solar noon time -->
+    <string name="dt_sun_line">Svítání %1$s · soumrak %2$s · slunce %3$d° vysoko v %4$s</string>
+    <string name="dt_pct_illuminated">Osvětleno %1$d %%</string>
+    <!-- Moon rise / set times -->
+    <string name="dt_moon_rise">Východ %1$s</string>
+    <string name="dt_moon_set">Západ %1$s</string>
+    <!-- Hour row: %1$s wind speed, %2$s direction, %3$s relative humidity; RH = relative humidity -->
+    <string name="dt_hour_line">%1$s %2$s · RV %3$s</string>
+    <string name="dt_hour_line_snow">%1$s %2$s · RV %3$s · %4$s sněhu</string>
+    <string name="dt_hour_line_precip">%1$s %2$s · RV %3$s · %4$s</string>
+</resources>

@@ -1,0 +1,656 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Alert groups (section headers on the Alerts screen) -->
+    <string name="al_group_safety">Предупреждения и дождь</string>
+    <string name="al_group_daily">Ежедневные сводки</string>
+    <string name="al_group_health">Здоровье и комфорт</string>
+    <string name="al_group_more">Прочее</string>
+
+    <!-- ============================================================ Alert types: title, one-line subtitle, long description -->
+    <string name="al_type_warnings_title">Погодные предупреждения</string>
+    <string name="al_type_warnings_subtitle">Официальные жёлтые, оранжевые и красные предупреждения</string>
+    <string name="al_type_warnings_desc">Получайте уведомление, как только национальная метеослужба выпустит предупреждение для вашего места, а также при повышении его уровня. Поддерживаются США (NWS), Канада (ECCC), Германия (DWD) и ещё 36 европейских стран (MeteoAlarm).</string>
+
+    <string name="al_type_nowcast_title">Скорый дождь и снег</string>
+    <string name="al_type_nowcast_subtitle">За несколько минут до начала дождя или снега</string>
+    <string name="al_type_nowcast_desc">Предупреждение незадолго до начала дождя или снега с живым обратным отсчётом, который обновляется до самого начала осадков и сообщает, когда они закончатся. Используется 15-минутный краткосрочный прогноз на основе радарных данных высокого разрешения в Европе и Северной Америке.</string>
+
+    <string name="al_type_rain_title">Оповещение о дожде</string>
+    <string name="al_type_rain_subtitle">Дождь в ближайшие несколько часов</string>
+    <string name="al_type_rain_desc">Не забудьте зонт: получайте уведомление, когда в ближайшие часы вероятен дождь. Проверка раз в день в заданное время или весь день в выбранные часы.</string>
+
+    <string name="al_type_storm_title">Ветер и гроза</string>
+    <string name="al_type_storm_subtitle">Сильные порывы или грозы</string>
+    <string name="al_type_storm_desc">Получайте уведомление, когда в ближайшие 12 часов прогнозируются порывы сильнее заданного порога или грозы, даже если официального предупреждения нет.</string>
+
+    <string name="al_type_today_title">Утренняя сводка</string>
+    <string name="al_type_today_subtitle">Погода на день с первого взгляда</string>
+    <string name="al_type_today_desc">Краткая сводка каждое утро: погода, максимум и минимум, когда ждать дождя, ветер и всё примечательное в сравнении со вчерашним днём.</string>
+
+    <string name="al_type_tomorrow_title">Погода на завтра</string>
+    <string name="al_type_tomorrow_subtitle">Вечерняя сводка на завтра</string>
+    <string name="al_type_tomorrow_desc">Каждый вечер — понятная сводка на завтра, чтобы вы могли всё спланировать: сравнение с сегодняшним днём, дождь, ветер и снег.</string>
+
+    <string name="al_type_wardrobe_title">Что надеть</string>
+    <string name="al_type_wardrobe_subtitle">Советы по одежде и что взять с собой</string>
+    <string name="al_type_wardrobe_desc">Ежедневные советы, что надеть и что взять с собой, с учётом вашей дороги на работу, того, как вы переносите холод, и погоды дома и на работе.</string>
+
+    <string name="al_type_frost_title">Оповещение о заморозках</string>
+    <string name="al_type_frost_subtitle">Ночная температура около нуля или ниже</string>
+    <string name="al_type_frost_desc">Получайте уведомление накануне вечером, если ночью температура опустится до вашего порога, чтобы успеть защитить растения, трубы и питомцев и заложить время на очистку машины ото льда.</string>
+
+    <string name="al_type_uv_title">Оповещение об УФ</string>
+    <string name="al_type_uv_subtitle">УФ-индекс выше вашего порога</string>
+    <string name="al_type_uv_desc">Каждое утро — напоминание защитить кожу, если УФ-индекс превысит ваш порог, с указанием часов, когда нужна защита.</string>
+
+    <string name="al_type_heat_title">Опасная влажная жара</string>
+    <string name="al_type_heat_subtitle">Когда жара и влажность становятся опасными</string>
+    <string name="al_type_heat_desc">Температура по влажному термометру объединяет жару и влажность и показывает, насколько хорошо пот может охлаждать тело. Получайте предупреждение, как только она достигнет опасного уровня по прогнозу, чтобы снизить нагрузку, найти тень или прохладное место и пить больше воды.</string>
+
+    <string name="al_type_air_title">Оповещение о качестве воздуха</string>
+    <string name="al_type_air_subtitle">Качество воздуха на уровне вашего порога или хуже</string>
+    <string name="al_type_air_desc">В заданное время проверяется прогноз Европейского индекса качества воздуха. Если он достигнет вашего порога или будет хуже, вы получите предупреждение, чтобы ограничить нагрузки на улице.</string>
+
+    <string name="al_type_pollen_title">Оповещение о пыльце</string>
+    <string name="al_type_pollen_subtitle">Повышенный уровень пыльцы для аллергиков</string>
+    <string name="al_type_pollen_desc">Каждое утро проверяется прогноз пыльцы для выбранных аллергенов, и вы узнаете, когда уровень превысит вашу чувствительность. Прогноз пыльцы доступен для Европы.</string>
+
+    <string name="al_type_tablet_title">Напоминание о таблетке от аллергии</string>
+    <string name="al_type_tablet_subtitle">Ежедневное напоминание принять таблетку</string>
+    <string name="al_type_tablet_desc">Простое ежедневное напоминание в выбранное время. При желании — только в дни, когда достигнут порог оповещения о пыльце.</string>
+
+    <string name="al_type_pressure_title">Падение давления</string>
+    <string name="al_type_pressure_subtitle">Быстрое падение атмосферного давления</string>
+    <string name="al_type_pressure_desc">Резкое падение давления часто предшествует ненастью и у некоторых людей может вызывать головную боль или мигрень. Получайте уведомление, когда за 3 часа давление по прогнозу быстро упадёт.</string>
+
+    <string name="al_type_friends_title">Семья и друзья</string>
+    <string name="al_type_friends_subtitle">Предупреждения там, где ваши близкие</string>
+    <string name="al_type_friends_desc">Получайте уведомление, когда официальное предупреждение выпущено для места кого-то из вашего списка «Семья и друзья».</string>
+
+    <string name="al_type_ongoing_title">Погода в строке состояния</string>
+    <string name="al_type_ongoing_subtitle">Текущая температура всегда на виду</string>
+    <string name="al_type_ongoing_desc">Показывает текущую температуру в строке состояния и беззвучное уведомление с прогнозом на сегодня, которое обновляется в фоновом режиме.</string>
+
+    <!-- ============================================================ Notification channels (shown in Android system settings) -->
+    <string name="al_channel_warnings_title">Погодные предупреждения</string>
+    <string name="al_channel_warnings_desc">Официальные предупреждения об опасной погоде</string>
+    <string name="al_channel_nowcast_title">Скорый дождь и снег</string>
+    <string name="al_channel_nowcast_desc">Дождь или снег начнётся в течение часа</string>
+    <string name="al_channel_alerts_title">Погодные оповещения</string>
+    <string name="al_channel_alerts_desc">Оповещения о дожде, ветре, заморозках, УФ, качестве воздуха, пыльце и давлении</string>
+    <string name="al_channel_daily_title">Ежедневные сводки</string>
+    <string name="al_channel_daily_desc">Утренняя сводка, погода на завтра и что надеть</string>
+    <string name="al_channel_reminders_title">Напоминания</string>
+    <string name="al_channel_reminders_desc">Напоминание о таблетке от аллергии</string>
+    <string name="al_channel_friends_title">Семья и друзья</string>
+    <string name="al_channel_friends_desc">Предупреждения там, где находятся ваши близкие</string>
+    <string name="al_channel_ongoing_title">Погода в строке состояния</string>
+    <string name="al_channel_ongoing_desc">Текущая погода, всегда на виду</string>
+
+    <!-- Silent notification shown while a daily alert is being prepared (older Android versions) -->
+    <string name="al_checking_weather">Проверяем погоду…</string>
+
+    <!-- ============================================================ Official warnings -->
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">Незначительная</string>
+    <string name="al_severity_moderate">Умеренная</string>
+    <string name="al_severity_severe">Сильная</string>
+    <string name="al_severity_extreme">Экстремальная</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">Синий</string>
+    <string name="al_level_yellow">Жёлтый</string>
+    <string name="al_level_amber">Оранжевый</string>
+    <string name="al_level_red">Красный</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">Гроза</string>
+    <string name="al_hazard_wind">Ветер</string>
+    <string name="al_hazard_rain">Дождь</string>
+    <string name="al_hazard_flood">Наводнение</string>
+    <string name="al_hazard_snow_ice">Снег и гололёд</string>
+    <string name="al_hazard_fog">Туман</string>
+    <string name="al_hazard_heat">Жара</string>
+    <string name="al_hazard_cold">Холод</string>
+    <string name="al_hazard_coastal">Прибрежные явления</string>
+    <string name="al_hazard_fire">Пожароопасность</string>
+    <string name="al_hazard_avalanche">Лавины</string>
+    <string name="al_hazard_tornado">Торнадо</string>
+    <string name="al_hazard_hurricane">Ураган</string>
+    <string name="al_hazard_dust">Пыль</string>
+    <string name="al_hazard_weather">Погода</string>
+
+    <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
+    <string name="al_warning_title">%1$s уровень: %2$s</string>
+    <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
+    <string name="al_warning_title_friend">%1$s: %2$s уровень, %3$s</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">С %1$s до %2$s</string>
+    <string name="al_warning_until">До %1$s</string>
+    <!-- %1$s = issuing weather service -->
+    <string name="al_warning_issued_by">Источник: %1$s</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">Источник: %1$s · через %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s уровень · %2$s</string>
+    <string name="al_warning_what_to_do">Что делать</string>
+
+    <!-- Test warning notification (sent by "Send a test notification") -->
+    <string name="al_test_warning_event">Жёлтый уровень: ветер</string>
+    <string name="al_test_warning_headline">Это проверка уведомлений о погодных предупреждениях.</string>
+    <!-- %1$s = place name -->
+    <string name="al_test_warning_desc">Сейчас для места «%1$s» нет действующих предупреждений. Так выглядят настоящие предупреждения.</string>
+    <string name="al_test_source">Проверка</string>
+
+    <!-- ============================================================ Imminent rain & snow (nowcast) notifications -->
+    <!-- Short status bar chip text while it is raining / snowing -->
+    <string name="al_nowcast_chip_rain">Дождь</string>
+    <string name="al_nowcast_chip_snow">Снег</string>
+    <!-- Short status bar chip: minutes until rain starts, e.g. "20m" -->
+    <string name="al_nowcast_chip_minutes">%1$d мин</string>
+    <string name="al_nowcast_raining_now">Сейчас идёт дождь</string>
+    <string name="al_nowcast_snowing_now">Сейчас идёт снег</string>
+    <!-- %1$s = place name -->
+    <string name="al_nowcast_raining_now_in">Сейчас идёт дождь · %1$s</string>
+    <string name="al_nowcast_snowing_now_in">Сейчас идёт снег · %1$s</string>
+    <plurals name="al_nowcast_ending_in">
+        <item quantity="one">Закончится через ~%1$d мин</item>
+        <item quantity="few">Закончится через ~%1$d мин</item>
+        <item quantity="many">Закончится через ~%1$d мин</item>
+        <item quantity="other">Закончится через ~%1$d мин</item>
+    </plurals>
+    <string name="al_nowcast_continuing">Продлится ещё какое-то время</string>
+    <!-- Kind of precipitation approaching; used as %1$s in al_nowcast_approaching -->
+    <string name="al_nowcast_kind_light_rain">Небольшой дождь</string>
+    <string name="al_nowcast_kind_rain">Дождь</string>
+    <string name="al_nowcast_kind_heavy_rain">Сильный дождь</string>
+    <string name="al_nowcast_kind_light_snow">Небольшой снег</string>
+    <string name="al_nowcast_kind_snow">Снег</string>
+    <string name="al_nowcast_kind_heavy_snow">Сильный снег</string>
+    <!-- %1$s = kind, e.g. "Heavy rain" -->
+    <string name="al_nowcast_approaching">%1$s приближается</string>
+    <!-- %1$s = kind, e.g. "Heavy rain", %2$s = place name -->
+    <string name="al_nowcast_approaching_place">%1$s приближается · %2$s</string>
+    <string name="al_nowcast_rain_any_moment">Дождь начнётся с минуты на минуту</string>
+    <string name="al_nowcast_snow_any_moment">Снег начнётся с минуты на минуту</string>
+    <plurals name="al_nowcast_starting_in">
+        <item quantity="one">Начнётся через ~%1$d мин</item>
+        <item quantity="few">Начнётся через ~%1$d мин</item>
+        <item quantity="many">Начнётся через ~%1$d мин</item>
+        <item quantity="other">Начнётся через ~%1$d мин</item>
+    </plurals>
+    <string name="al_nowcast_test_title">Приближается дождь (проверка)</string>
+
+    <!-- ============================================================ Rain alert notification -->
+    <!-- %1$s = time -->
+    <string name="al_rain_expected_at">Дождь ожидается в %1$s</string>
+    <string name="al_snow_expected_at">Снег ожидается в %1$s</string>
+    <string name="al_rain_advice">Возьмите зонт, прежде чем выходить.</string>
+    <string name="al_snow_advice">Оденьтесь потеплее и заложите больше времени на дорогу.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent, %3$s = amount (e.g. "3 mm"), %4$d = hours -->
+    <string name="al_rain_big_amount">%1$s Вероятность %2$d%%, около %3$s в ближайшие %4$d ч.</string>
+    <!-- %1$s = advice sentence above, %2$d = chance in percent -->
+    <string name="al_rain_big">%1$s Вероятность %2$d%%.</string>
+    <string name="al_no_rain_title">Дождя не ожидается</string>
+    <plurals name="al_no_rain_text">
+        <item quantity="one">В ближайший %1$d час будет сухо. Если дождь станет вероятен, вы получите уведомление здесь.</item>
+        <item quantity="few">В ближайшие %1$d часа будет сухо. Если дождь станет вероятен, вы получите уведомление здесь.</item>
+        <item quantity="many">В ближайшие %1$d часов будет сухо. Если дождь станет вероятен, вы получите уведомление здесь.</item>
+        <item quantity="other">В ближайшие %1$d часа будет сухо. Если дождь станет вероятен, вы получите уведомление здесь.</item>
+    </plurals>
+
+    <!-- ============================================================ Wind & storm notification -->
+    <!-- %1$s = time -->
+    <string name="al_storm_thunder_title">Возможны грозы с %1$s</string>
+    <string name="al_storm_thunder_text">Возможны молнии, сильные ливни и порывы ветра. Постарайтесь оставаться в помещении.</string>
+    <!-- %1$s = wind speed, %2$s = time -->
+    <string name="al_storm_gust_title">Порывы до %1$s около %2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_storm_gust_text">Ветрено с %1$s. Закрепите незакреплённые предметы и будьте осторожны на велосипеде и в высоких автомобилях.</string>
+
+    <!-- ============================================================ Pressure drop notification -->
+    <!-- %1$s = amount with unit, e.g. "5 hPa" -->
+    <string name="al_pressure_rapid">Резкое падение давления (−%1$s)</string>
+    <string name="al_pressure_significant">Значительное падение давления (−%1$s)</string>
+    <string name="al_pressure_moderate">Умеренное падение давления (−%1$s)</string>
+    <!-- %1$s = amount with unit, %2$s = time -->
+    <string name="al_pressure_text">По прогнозу давление упадёт на %1$s за 3 часа начиная с %2$s. Возможно, стоит спланировать день с учётом этого.</string>
+
+    <!-- ============================================================ Dangerous wet bulb notification -->
+    <string name="al_heat_safe">Температура по влажному термометру пока безопасна</string>
+    <!-- %1$s = temperature -->
+    <string name="al_heat_danger_now">Опасная температура по влажному термометру: %1$s</string>
+    <!-- %1$s = time -->
+    <string name="al_heat_danger_from">Опасная температура по влажному термометру с %1$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level (e.g. "Difficult"), %3$s = time, %4$s = guidance sentence -->
+    <string name="al_heat_text_at">Температура по влажному термометру до %1$s (охлаждение: %2$s) около %3$s. %4$s</string>
+    <!-- %1$s = temperature, %2$s = cooling level, %3$s = guidance sentence -->
+    <string name="al_heat_text">Температура по влажному термометру до %1$s (охлаждение: %2$s). %3$s</string>
+
+    <!-- ============================================================ Status bar weather (ongoing notification) -->
+    <!-- %1$s = feels-like temperature -->
+    <string name="al_ongoing_feels">Ощущается как %1$s</string>
+    <!-- %1$s = feels-like temperature, %2$s = today's high, %3$s = today's low -->
+    <string name="al_ongoing_feels_high_low">Ощущается как %1$s · ↑%2$s ↓%3$s</string>
+    <!-- %1$s = wind speed, %2$s = compass direction -->
+    <string name="al_ongoing_wind">Ветер %1$s %2$s</string>
+
+    <!-- ============================================================ Daily alerts -->
+    <string name="al_wardrobe_title_today">Что надеть сегодня</string>
+    <string name="al_wardrobe_title_tomorrow">Что надеть завтра</string>
+    <string name="al_frost_title">Ночью заморозки</string>
+    <string name="al_frost_none_title">Ночью заморозков не ожидается</string>
+    <!-- %1$s = temperature -->
+    <string name="al_frost_low">Минимум %1$s.</string>
+    <string name="al_frost_low_advice">Минимум %1$s. Защитите растения и трубы и заложите время на очистку машины ото льда.</string>
+    <!-- %1$d = UV index, %2$s = UV level (e.g. "High") -->
+    <string name="al_uv_title">УФ-индекс: %1$d (%2$s)</string>
+    <!-- %1$s = time -->
+    <string name="al_uv_peaks">Пик около %1$s.</string>
+    <!-- %1$s = peak time, %2$s = start time, %3$s = end time -->
+    <string name="al_uv_peaks_protect">Пик около %1$s. Защищайте кожу с %2$s до %3$s.</string>
+    <!-- %1$s = air quality level, e.g. "Poor" -->
+    <string name="al_air_title">Качество воздуха: %1$s</string>
+    <!-- %1$d = AQI value, %2$s = time -->
+    <string name="al_air_text">Европейский AQI до %1$d около %2$s.</string>
+    <string name="al_air_text_advice">Европейский AQI до %1$d около %2$s. Постарайтесь ограничить интенсивную активность на улице.</string>
+    <string name="al_tablet_title">Напоминание о таблетке от аллергии</string>
+    <string name="al_tablet_text">Пора принять ежедневную дозу.</string>
+
+    <!-- Pollen categories as modifiers ("tree pollen", "grass pollen", "weed pollen") -->
+    <!-- In Russian these are nominative plural nouns, used after a colon or at the start of a sentence -->
+    <string name="al_pollen_tree">деревья</string>
+    <string name="al_pollen_grass">злаки</string>
+    <string name="al_pollen_weed">сорные травы</string>
+    <!-- Pollen categories as plural nouns (lists such as "trees, grass, weeds") -->
+    <string name="al_pollen_trees">деревья</string>
+    <string name="al_pollen_grasses">злаки</string>
+    <string name="al_pollen_weeds">сорные травы</string>
+    <string name="al_pollen_low_title">Сегодня мало пыльцы</string>
+    <!-- %1$s = list of pollen categories -->
+    <string name="al_pollen_low_text">Уровень ниже вашего порога: %1$s.</string>
+    <!-- %1$s = pollen category modifier (e.g. "tree") -->
+    <string name="al_pollen_one_very_high_title">Сегодня очень много пыльцы: %1$s</string>
+    <string name="al_pollen_one_high_title">Сегодня много пыльцы: %1$s</string>
+    <string name="al_pollen_one_elevated_title">Сегодня повышен уровень пыльцы: %1$s</string>
+    <!-- %1$s = pollen category modifier, capitalised (e.g. "Tree") -->
+    <string name="al_pollen_one_very_high_text">%1$s: очень высокий уровень пыльцы. Подготовьтесь, прежде чем выходить из дома.</string>
+    <string name="al_pollen_one_high_text">%1$s: высокий уровень пыльцы. Лучше держать окна закрытыми.</string>
+    <string name="al_pollen_one_elevated_text">%1$s: сегодня повышенный уровень пыльцы.</string>
+    <string name="al_pollen_many_very_high_title">Сегодня очень высокий уровень пыльцы</string>
+    <string name="al_pollen_many_high_title">Сегодня высокий уровень пыльцы</string>
+    <string name="al_pollen_many_elevated_title">Сегодня повышенный уровень пыльцы</string>
+    <!-- %1$s = list of pollen categories (e.g. "tree, grass") -->
+    <string name="al_pollen_many_text">Повышенный уровень: %1$s. Лучше держать окна закрытыми.</string>
+
+    <!-- Results of "Send a test notification" -->
+    <string name="al_test_choose_place">Сначала выберите место</string>
+    <string name="al_test_load_failed">Не удалось загрузить прогноз</string>
+    <string name="al_test_no_wet_bulb">Для этого места нет данных о температуре по влажному термометру</string>
+    <string name="al_test_nothing_now">Сейчас сообщать не о чем</string>
+    <string name="al_test_nothing_title">Сообщать не о чем</string>
+    <string name="al_test_nothing_text">В ближайшие часы условия ниже вашего порога.</string>
+    <string name="al_test_sent">Отправлено. Проверьте уведомления.</string>
+
+    <!-- ============================================================ Briefings: comparison with yesterday (3 variants each) -->
+    <string name="al_cmp_same_1">Примерно как вчера.</string>
+    <string name="al_cmp_same_2">Похоже на вчерашний день.</string>
+    <string name="al_cmp_same_3">Почти так же, как вчера.</string>
+    <string name="al_cmp_warmer_slight_1">Чуть теплее, чем вчера.</string>
+    <string name="al_cmp_warmer_slight_2">Немного теплее, чем вчера.</string>
+    <string name="al_cmp_warmer_slight_3">Слегка мягче, чем вчера.</string>
+    <string name="al_cmp_cooler_slight_1">Чуть прохладнее, чем вчера.</string>
+    <string name="al_cmp_cooler_slight_2">Немного прохладнее, чем вчера.</string>
+    <string name="al_cmp_cooler_slight_3">Слегка прохладнее, чем вчера.</string>
+    <string name="al_cmp_warmer_1">На несколько градусов теплее, чем вчера.</string>
+    <string name="al_cmp_warmer_2">Заметно теплее, чем вчера.</string>
+    <string name="al_cmp_warmer_3">Теплее, чем вчера.</string>
+    <string name="al_cmp_cooler_1">На несколько градусов прохладнее, чем вчера.</string>
+    <string name="al_cmp_cooler_2">Заметно прохладнее, чем вчера.</string>
+    <string name="al_cmp_cooler_3">Прохладнее, чем вчера.</string>
+    <string name="al_cmp_warmer_big_1">Значительно теплее, чем вчера.</string>
+    <string name="al_cmp_warmer_big_2">Намного теплее, чем вчера.</string>
+    <string name="al_cmp_warmer_big_3">Резкое потепление по сравнению со вчерашним днём.</string>
+    <string name="al_cmp_colder_big_1">Значительно холоднее, чем вчера.</string>
+    <string name="al_cmp_colder_big_2">Намного холоднее, чем вчера.</string>
+    <string name="al_cmp_colder_big_3">Резкое похолодание по сравнению со вчерашним днём.</string>
+
+    <!-- Briefings: overall conditions of a day -->
+    <string name="al_cond_thunder">Возможны грозы.</string>
+    <string name="al_cond_snow">Вероятен снег.</string>
+    <string name="al_cond_freezing">Возможен ледяной дождь, смотрите под ноги.</string>
+    <string name="al_cond_heavy_rain">Ожидается сильный дождь, возьмите зонт.</string>
+    <string name="al_cond_rain">Ожидается дождь, возьмите зонт.</string>
+    <string name="al_cond_drizzle">Вероятна лёгкая морось.</string>
+    <string name="al_cond_fog">Туман, ведите машину осторожно.</string>
+    <string name="al_cond_windy">Заметно ветреный день, возможны порывы.</string>
+    <string name="al_cond_cloudy">Пасмурно большую часть дня.</string>
+    <string name="al_cond_partly">Преимущественно солнечно, местами облачно.</string>
+    <string name="al_cond_clear">Ожидается ясное небо.</string>
+    <string name="al_cond_mixed">Ожидается переменная погода.</string>
+
+    <!-- Briefings: rain timing. %1$s = start time, %2$s = end time, %3$d = chance in percent -->
+    <string name="al_timing_rain_until">Вероятен дождь с %1$s до %2$s (%3$d%%).</string>
+    <string name="al_timing_snow_until">Вероятен снег с %1$s до %2$s (%3$d%%).</string>
+    <string name="al_timing_thunder_until">Вероятны грозы с %1$s до %2$s (%3$d%%).</string>
+    <string name="al_timing_drizzle_until">Вероятна морось с %1$s до %2$s (%3$d%%).</string>
+    <!-- %1$s = start time, %2$d = chance in percent -->
+    <string name="al_timing_rain">Вероятен дождь с %1$s (%2$d%%).</string>
+    <string name="al_timing_snow">Вероятен снег с %1$s (%2$d%%).</string>
+    <string name="al_timing_thunder">Вероятны грозы с %1$s (%2$d%%).</string>
+    <string name="al_timing_drizzle">Вероятна морось с %1$s (%2$d%%).</string>
+
+    <!-- Briefings: morning / tomorrow -->
+    <!-- %1$s = wind speed -->
+    <string name="al_brief_gusts">Порывы до %1$s.</string>
+    <!-- %1$d = UV index, %2$s = UV level in lower case -->
+    <string name="al_brief_uv">УФ-индекс %1$d (%2$s) около полудня.</string>
+    <!-- %1$s = condition (e.g. "Partly cloudy"), %2$s = high, %3$s = low -->
+    <string name="al_brief_today_title">Сегодня: %1$s, %2$s / %3$s</string>
+    <string name="al_brief_tomorrow_title">Завтра: %1$s, %2$s / %3$s</string>
+    <string name="al_tmr_unknown">Полный прогноз смотрите в приложении.</string>
+    <string name="al_tmr_much_warmer">Завтра будет намного теплее, чем сегодня.</string>
+    <string name="al_tmr_warmer">Завтра будет немного теплее, чем сегодня.</string>
+    <string name="al_tmr_much_colder">Завтра будет заметно холоднее.</string>
+    <string name="al_tmr_colder">Завтра будет немного холоднее, чем сегодня.</string>
+    <string name="al_tmr_similar">Температура примерно как сегодня.</string>
+    <!-- %1$s = low temperature -->
+    <string name="al_tmr_snow">Оденьтесь потеплее, минимум около %1$s.</string>
+    <string name="al_tmr_umbrella_must">Без зонта не обойтись.</string>
+    <string name="al_tmr_umbrella_maybe">Зонт может пригодиться.</string>
+    <string name="al_tmr_gusty">Держите шляпу крепче, будет порывистый ветер.</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_tmr_highs">Днём около %1$s, ночью до %2$s.</string>
+
+    <!-- Wet-bulb cooling levels (how well the body can cool itself) and guidance -->
+    <!-- In Russian these describe "охлаждение" (cooling, neuter), e.g. "охлаждение: затруднено" -->
+    <string name="al_cool_critical">Критическое</string>
+    <string name="al_cool_critical_text">Опасные условия. Не находитесь долго на улице и ищите помещения с кондиционером.</string>
+    <string name="al_cool_very_difficult">Сильно затруднено</string>
+    <string name="al_cool_very_difficult_text">Серьёзная нагрузка на организм. Избегайте напряжённой активности и отдыхайте в тени.</string>
+    <string name="al_cool_difficult">Затруднено</string>
+    <string name="al_cool_difficult_text">Ограничьте напряжённую активность на улице. Отдыхайте в прохладных затенённых местах и пейте много воды.</string>
+    <string name="al_cool_reduced">Снижено</string>
+    <string name="al_cool_reduced_text">В самые жаркие часы регулярно отдыхайте в тени и пейте достаточно воды.</string>
+    <string name="al_cool_good">Хорошее</string>
+    <string name="al_cool_good_text">Комфортно для активности на улице. Пейте воду как обычно.</string>
+    <string name="al_cool_normal">Нормальное</string>
+    <string name="al_cool_normal_text">Меры предосторожности не нужны. Наслаждайтесь прогулками и активным отдыхом.</string>
+
+    <!-- European Air Quality Index levels -->
+    <!-- In Russian these agree with "качество" (neuter), e.g. "Качество воздуха: плохое" -->
+    <string name="al_eaqi_good">Хорошее</string>
+    <string name="al_eaqi_fair">Удовлетворительное</string>
+    <string name="al_eaqi_moderate">Умеренное</string>
+    <string name="al_eaqi_poor">Плохое</string>
+    <string name="al_eaqi_very_poor">Очень плохое</string>
+    <string name="al_eaqi_extremely_poor">Крайне плохое</string>
+
+    <!-- ============================================================ What to wear: clothing items -->
+    <string name="al_wear_winter_coat">Зимнее пальто</string>
+    <string name="al_wear_hat_gloves">Шапка и перчатки</string>
+    <string name="al_wear_thermal_layers">Термобельё</string>
+    <string name="al_wear_warm_sweater">Тёплый свитер</string>
+    <string name="al_wear_light_jacket">Лёгкая куртка</string>
+    <string name="al_wear_long_sleeve">Длинный рукав</string>
+    <string name="al_wear_light_top">Лёгкий верх</string>
+    <string name="al_wear_layers">Многослойная одежда</string>
+    <string name="al_wear_breathable_shoes">Дышащая обувь</string>
+    <string name="al_wear_snow_boots">Зимние сапоги</string>
+    <string name="al_wear_raincoat">Плащ-дождевик</string>
+    <string name="al_wear_waterproof_shoes">Непромокаемая обувь</string>
+    <string name="al_wear_rain_jacket">Дождевая куртка</string>
+    <string name="al_wear_water_resistant_shoes">Водоотталкивающая обувь</string>
+    <string name="al_wear_umbrella">Зонт</string>
+    <string name="al_wear_waterproof_hood">Непромокаемый капюшон</string>
+    <string name="al_wear_windbreaker">Ветровка</string>
+    <string name="al_wear_sun">Очки и SPF</string>
+    <!-- %1$s = high, %2$s = low -->
+    <string name="al_wear_summary">Максимум %1$s, минимум %2$s.</string>
+    <!-- Day choice on the "What to wear" card -->
+    <string name="al_day_today">Сегодня</string>
+    <string name="al_day_tomorrow">Завтра</string>
+
+    <!-- ============================================================ Alerts screen -->
+    <string name="al_screen_title">Оповещения</string>
+    <string name="al_screen_subtitle">Уведомления о предупреждениях, дожде и ваших планах на день</string>
+    <!-- Alert on/off state -->
+    <string name="al_on">Вкл.</string>
+    <string name="al_off">Выкл.</string>
+    <!-- Alert row status. %1$s = start time, %2$s = end time -->
+    <string name="al_status_all_day">Весь день, %1$s–%2$s</string>
+    <!-- %1$s = time -->
+    <string name="al_status_daily_at">Ежедневно в %1$s</string>
+    <string name="al_status_always_on">Всегда включено</string>
+    <plurals name="al_status_checks_every">
+        <item quantity="one">Проверка раз в %1$d мин</item>
+        <item quantity="few">Проверка раз в %1$d мин</item>
+        <item quantity="many">Проверка раз в %1$d мин</item>
+        <item quantity="other">Проверка раз в %1$d мин</item>
+    </plurals>
+    <string name="al_banner_notif_title">Уведомления отключены</string>
+    <string name="al_banner_notif_body">Разрешите уведомления, чтобы предупреждения и оповещения приходили вовремя.</string>
+    <string name="al_banner_notif_action">Разрешить уведомления</string>
+    <string name="al_banner_exact_title">Для точного времени</string>
+    <string name="al_banner_exact_body">Предоставьте разрешение «Будильники и напоминания», чтобы ежедневные оповещения приходили точно в заданное время (иначе — с погрешностью до ~10 минут).</string>
+    <string name="al_banner_exact_action">Открыть настройки</string>
+    <string name="al_not_now">Не сейчас</string>
+    <string name="al_active_warnings">Действующие предупреждения</string>
+    <!-- %1$s = place name -->
+    <string name="al_active_warnings_place">Действующие предупреждения · %1$s</string>
+    <string name="al_no_warnings">Действующих предупреждений нет</string>
+    <!-- %1$s = weather service name, e.g. "MeteoAlarm" -->
+    <string name="al_checked_with">Проверено через %1$s</string>
+    <string name="al_coverage">Официальные предупреждения доступны для США, Канады и 37 европейских стран</string>
+    <string name="al_recent">Недавние уведомления</string>
+    <!-- Button: clear notification history -->
+    <string name="al_clear">Очистить</string>
+    <string name="al_quiet_hours">Тихие часы</string>
+    <string name="al_quiet_hours_desc">Ночью оповещения приходят без звука. Оранжевые и красные предупреждения всё равно звучат.</string>
+    <!-- Time chips for the start/end of quiet hours -->
+    <string name="al_quiet_from">С</string>
+    <string name="al_quiet_until">До</string>
+    <!-- Time picker dialog buttons -->
+    <string name="al_ok">ОК</string>
+    <string name="al_cancel">Отмена</string>
+
+    <!-- ============================================================ Alert detail screen -->
+    <string name="al_how_it_works">Как это работает</string>
+    <string name="al_active_hours">Активные часы</string>
+    <string name="al_notification_time">Время уведомления</string>
+    <!-- Choice: how often the rain alert checks -->
+    <string name="al_check">Проверка</string>
+    <string name="al_all_day">Весь день</string>
+    <string name="al_once_daily">Раз в день</string>
+    <!-- Time chips -->
+    <string name="al_start">Начало</string>
+    <string name="al_end">Конец</string>
+    <string name="al_reminder_time">Время напоминания</string>
+    <string name="al_alert_time">Время оповещения</string>
+    <string name="al_location">Место</string>
+    <string name="al_home_location">Дом</string>
+    <string name="al_work_location">Работа</string>
+    <string name="al_checking_forecast">Проверяем прогноз…</string>
+    <string name="al_send_test">Отправить тестовое уведомление</string>
+
+    <!-- Location picker -->
+    <string name="al_loc_not_set">Не задано</string>
+    <string name="al_loc_not_set_sub">Использовать дом на весь день</string>
+    <string name="al_loc_auto">Как в приложении</string>
+    <string name="al_loc_auto_sub">Место, которое вы просматриваете</string>
+    <string name="al_loc_current">Текущее местоположение</string>
+    <string name="al_loc_current_sub">Местоположение устройства</string>
+
+    <!-- Disclaimers at the bottom of the detail screen -->
+    <string name="al_disclaimer_warnings">Погодные предупреждения носят справочный характер. Всегда следуйте официальным рекомендациям национальной метеослужбы и местных властей.</string>
+    <string name="al_disclaimer_pollen">Данные о пыльце носят справочный характер и не заменяют консультацию специалиста.</string>
+    <string name="al_disclaimer_health">Это не медицинская консультация. По вопросам здоровья обращайтесь к врачу.</string>
+    <string name="al_disclaimer_precip">Прогнозы осадков приблизительны и могут отличаться от фактической погоды.</string>
+
+    <!-- Warning level legend -->
+    <string name="al_legend_yellow">Возможна опасная погода. Будьте внимательны и готовы.</string>
+    <string name="al_legend_amber">Вероятна опасная погода. Примите меры для своей безопасности.</string>
+    <string name="al_legend_red">Экстремальная погода. Угроза жизни — действуйте немедленно.</string>
+
+    <!-- Options: warnings / friends -->
+    <string name="al_opt_alert_levels">Уровни предупреждений</string>
+    <string name="al_opt_notify_from">Уведомлять начиная с</string>
+    <string name="al_opt_saved_locations">Сохранённые места</string>
+    <string name="al_opt_saved_locations_sub">Также уведомлять о предупреждениях для текущего местоположения и всех сохранённых мест</string>
+    <string name="al_opt_manage_friends">Семья и друзья</string>
+    <!-- Options: nowcast -->
+    <string name="al_opt_sensitivity">Чувствительность</string>
+    <string name="al_opt_intensity">Интенсивность</string>
+    <!-- Rain intensity choice -->
+    <string name="al_opt_intensity_any">Любая</string>
+    <string name="al_opt_intensity_moderate">Умеренная+</string>
+    <string name="al_opt_intensity_heavy">Сильная</string>
+    <string name="al_opt_heads_up">Предупредить</string>
+    <plurals name="al_opt_min_before">
+        <item quantity="one">За %1$d мин</item>
+        <item quantity="few">За %1$d мин</item>
+        <item quantity="many">За %1$d мин</item>
+        <item quantity="other">За %1$d мин</item>
+    </plurals>
+    <string name="al_opt_include_snow">Учитывать снег</string>
+    <!-- Options: rain -->
+    <string name="al_opt_rain">Дождь</string>
+    <string name="al_opt_lookahead_window">Период прогноза</string>
+    <!-- Number of hours, short form, e.g. "4 h" -->
+    <string name="al_opt_hours_short">%1$d ч</string>
+    <string name="al_opt_chance_of_rain">Вероятность дождя</string>
+    <!-- %1$d = percent -->
+    <string name="al_opt_percent_or_more">%1$d%% и больше</string>
+    <!-- Options: storm / frost / UV / heat / air -->
+    <string name="al_opt_thresholds">Пороги</string>
+    <string name="al_opt_threshold">Порог</string>
+    <string name="al_opt_gusts">Порывы</string>
+    <string name="al_opt_look_ahead">Период прогноза</string>
+    <string name="al_opt_frost_low">Ночной минимум не выше</string>
+    <string name="al_opt_uv_above">УФ-индекс выше</string>
+    <string name="al_opt_uv_caption">Передвиньте ползунок, чтобы задать минимальный УФ-индекс для оповещения.</string>
+    <string name="al_opt_warn_from">Предупреждать от</string>
+    <string name="al_opt_heat_caption">При температуре по влажному термометру около 31° организм больше не может охлаждаться, даже в покое и в тени.</string>
+    <string name="al_opt_alert_from">Оповещать от</string>
+    <!-- Options: pollen -->
+    <string name="al_opt_my_allergies">Мои аллергии</string>
+    <string name="al_opt_allergy_trees">Деревья (ольха, берёза, олива)</string>
+    <string name="al_opt_allergy_grass">Злаки</string>
+    <string name="al_opt_allergy_weeds">Сорные травы (полынь, амброзия)</string>
+    <!-- Pollen sensitivity choice -->
+    <string name="al_opt_sens_low">Низкая</string>
+    <string name="al_opt_sens_moderate">Средняя</string>
+    <string name="al_opt_sens_high">Высокая</string>
+    <!-- Options: tablet -->
+    <string name="al_opt_options">Параметры</string>
+    <string name="al_opt_pollen_days">Только в дни с высоким уровнем пыльцы</string>
+    <string name="al_opt_pollen_days_sub">Использует аллергии и чувствительность из оповещения о пыльце</string>
+    <!-- Options: pressure. %1$s = threshold number (hPa per 3 hours) -->
+    <string name="al_opt_drop_threshold">Порог падения</string>
+    <string name="al_opt_drop_low">Низкий (%1$s hPa/3 ч)</string>
+    <string name="al_opt_drop_medium">Средний (%1$s hPa/3 ч)</string>
+    <string name="al_opt_drop_high">Высокий (%1$s hPa/3 ч)</string>
+    <string name="al_opt_drop_sub">Более чувствительные оповещения при меньшем падении</string>
+    <!-- Options: what to wear -->
+    <string name="al_opt_you">Вы</string>
+    <string name="al_opt_commute">Дорога на работу</string>
+    <string name="al_opt_commute_walk">Пешком и на велосипеде</string>
+    <string name="al_opt_commute_transit">Транспорт и машина</string>
+    <string name="al_opt_commute_mixed">Смешанный</string>
+    <string name="al_opt_commute_walk_sub">Активная дорога, много ветра, брызг и холода</string>
+    <string name="al_opt_commute_transit_sub">Метро, автобус или машина, в основном под защитой от погоды</string>
+    <string name="al_opt_commute_mixed_sub">Пешком до транспорта, смешанный маршрут или общие советы</string>
+    <string name="al_opt_temp_sensitivity">Чувствительность к температуре</string>
+    <string name="al_opt_feel_cold">Мерзну</string>
+    <string name="al_opt_feel_normal">Обычно</string>
+    <string name="al_opt_feel_warm">Мне жарко</string>
+    <string name="al_opt_temp_sensitivity_sub">Учитывает, насколько легко вы мёрзнете или перегреваетесь</string>
+
+    <!-- "How it works" explanations. Times like %1$s are clock times. -->
+    <string name="al_how_warnings">Примерно каждые 30 минут приложение проверяет данные национальной метеослужбы для вашего места. Уведомление приходит один раз на каждое предупреждение и ещё раз, если его уровень повышается. Оранжевые и красные предупреждения приходят и в тихие часы.</string>
+    <string name="al_how_warnings_saved">Примерно каждые 30 минут приложение проверяет данные национальной метеослужбы для вашего места и сохранённых мест. Уведомление приходит один раз на каждое предупреждение и ещё раз, если его уровень повышается. Оранжевые и красные предупреждения приходят и в тихие часы.</string>
+    <!-- What the nowcast watches for; used as %2$s in al_how_nowcast -->
+    <string name="al_how_nowcast_rain">дождь</string>
+    <string name="al_how_nowcast_rain_snow">дождь или снег</string>
+    <string name="al_how_nowcast_moderate_rain">умеренный дождь</string>
+    <string name="al_how_nowcast_moderate_rain_snow">умеренный дождь или снег</string>
+    <string name="al_how_nowcast_heavy_rain">сильный дождь</string>
+    <string name="al_how_nowcast_heavy_rain_snow">сильный дождь или снег</string>
+    <!-- %1$d = minutes, %2$s = what is watched (e.g. "heavy rain or snow") -->
+    <plurals name="al_how_nowcast">
+        <item quantity="one">Каждые 15 минут приложение проверяет 15-минутный краткосрочный прогноз осадков. Если %2$s ожидается в течение %1$d минуты, включается живой обратный отсчёт, который обновляется до начала осадков, а затем сообщает, когда они должны закончиться. В Android 16 он отображается как чип Live Update в строке состояния.</item>
+        <item quantity="few">Каждые 15 минут приложение проверяет 15-минутный краткосрочный прогноз осадков. Если %2$s ожидается в течение %1$d минут, включается живой обратный отсчёт, который обновляется до начала осадков, а затем сообщает, когда они должны закончиться. В Android 16 он отображается как чип Live Update в строке состояния.</item>
+        <item quantity="many">Каждые 15 минут приложение проверяет 15-минутный краткосрочный прогноз осадков. Если %2$s ожидается в течение %1$d минут, включается живой обратный отсчёт, который обновляется до начала осадков, а затем сообщает, когда они должны закончиться. В Android 16 он отображается как чип Live Update в строке состояния.</item>
+        <item quantity="other">Каждые 15 минут приложение проверяет 15-минутный краткосрочный прогноз осадков. Если %2$s ожидается в течение %1$d минуты, включается живой обратный отсчёт, который обновляется до начала осадков, а затем сообщает, когда они должны закончиться. В Android 16 он отображается как чип Live Update в строке состояния.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = start time, %3$s = end time, %4$d = percent -->
+    <plurals name="al_how_rain_all_day">
+        <item quantity="one">Примерно каждые 15 минут с %2$s до %3$s приложение проверяет прогноз на %1$d час вперёд. Когда вероятность дождя достигает %4$d%%, вы получаете предупреждение, но не чаще раза в 3 часа.</item>
+        <item quantity="few">Примерно каждые 15 минут с %2$s до %3$s приложение проверяет прогноз на %1$d часа вперёд. Когда вероятность дождя достигает %4$d%%, вы получаете предупреждение, но не чаще раза в 3 часа.</item>
+        <item quantity="many">Примерно каждые 15 минут с %2$s до %3$s приложение проверяет прогноз на %1$d часов вперёд. Когда вероятность дождя достигает %4$d%%, вы получаете предупреждение, но не чаще раза в 3 часа.</item>
+        <item quantity="other">Примерно каждые 15 минут с %2$s до %3$s приложение проверяет прогноз на %1$d часа вперёд. Когда вероятность дождя достигает %4$d%%, вы получаете предупреждение, но не чаще раза в 3 часа.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = time, %3$d = percent -->
+    <plurals name="al_how_rain_once">
+        <item quantity="one">В %2$s приложение проверяет прогноз на ближайший %1$d час. Если вероятность дождя достигает %3$d%%, вы получите уведомление с ожидаемым временем начала.</item>
+        <item quantity="few">В %2$s приложение проверяет прогноз на ближайшие %1$d часа. Если вероятность дождя достигает %3$d%%, вы получите уведомление с ожидаемым временем начала.</item>
+        <item quantity="many">В %2$s приложение проверяет прогноз на ближайшие %1$d часов. Если вероятность дождя достигает %3$d%%, вы получите уведомление с ожидаемым временем начала.</item>
+        <item quantity="other">В %2$s приложение проверяет прогноз на ближайшие %1$d часа. Если вероятность дождя достигает %3$d%%, вы получите уведомление с ожидаемым временем начала.</item>
+    </plurals>
+    <!-- %1$d = hours, %2$s = wind speed -->
+    <plurals name="al_how_storm">
+        <item quantity="one">Каждые 30 минут приложение проверяет прогноз на %1$d час вперёд: порывы от %2$s или грозы. Не больше одного оповещения за 8 часов.</item>
+        <item quantity="few">Каждые 30 минут приложение проверяет прогноз на %1$d часа вперёд: порывы от %2$s или грозы. Не больше одного оповещения за 8 часов.</item>
+        <item quantity="many">Каждые 30 минут приложение проверяет прогноз на %1$d часов вперёд: порывы от %2$s или грозы. Не больше одного оповещения за 8 часов.</item>
+        <item quantity="other">Каждые 30 минут приложение проверяет прогноз на %1$d часа вперёд: порывы от %2$s или грозы. Не больше одного оповещения за 8 часов.</item>
+    </plurals>
+    <string name="al_how_today">В %1$s вы получаете краткую сводку: погода, максимум и минимум, когда вероятен дождь, заметный ветер или УФ и сравнение со вчерашним днём.</string>
+    <string name="al_how_tomorrow">В %1$s приложение смотрит прогноз на завтра и присылает краткую понятную сводку: чего ожидать и как это соотносится с сегодняшним днём.</string>
+    <string name="al_how_wardrobe">В %1$s (или накануне вечером, если время позже 15:00) приложение смотрит прогноз на часы, когда вы вне дома, учитывает, как вы переносите холод и как добираетесь, и подсказывает, что надеть и что взять с собой.</string>
+    <string name="al_how_wardrobe_work">С 09:00 до 17:00 используется прогноз для места работы.</string>
+    <!-- %1$s = time, %2$s = temperature -->
+    <string name="al_how_frost">В %1$s приложение проверяет минимальную температуру ночью до 10:00 завтрашнего дня. Если она опустится до %2$s или ниже, вы получите предупреждение о заморозках.</string>
+    <!-- %1$s = time, %2$d = UV index -->
+    <string name="al_how_uv">В %1$s приложение проверяет прогноз УФ на сегодня. Если индекс превысит %2$d, вы узнаете время пика и когда нужно защищать кожу.</string>
+    <!-- %1$d = hours, %2$s = temperature, %3$s = cooling level in lower case -->
+    <plurals name="al_how_heat">
+        <item quantity="one">Каждые 30 минут приложение проверяет температуру по влажному термометру сейчас и на ближайший %1$d час. Когда она достигает %2$s (охлаждение: %3$s), вы сразу получаете предупреждение, а повторно в тот же день — только если станет хуже. Эти оповещения звучат даже в тихие часы.</item>
+        <item quantity="few">Каждые 30 минут приложение проверяет температуру по влажному термометру сейчас и на ближайшие %1$d часа. Когда она достигает %2$s (охлаждение: %3$s), вы сразу получаете предупреждение, а повторно в тот же день — только если станет хуже. Эти оповещения звучат даже в тихие часы.</item>
+        <item quantity="many">Каждые 30 минут приложение проверяет температуру по влажному термометру сейчас и на ближайшие %1$d часов. Когда она достигает %2$s (охлаждение: %3$s), вы сразу получаете предупреждение, а повторно в тот же день — только если станет хуже. Эти оповещения звучат даже в тихие часы.</item>
+        <item quantity="other">Каждые 30 минут приложение проверяет температуру по влажному термометру сейчас и на ближайшие %1$d часа. Когда она достигает %2$s (охлаждение: %3$s), вы сразу получаете предупреждение, а повторно в тот же день — только если станет хуже. Эти оповещения звучат даже в тихие часы.</item>
+    </plurals>
+    <!-- %1$s = time, %2$s = air quality level in lower case -->
+    <string name="al_how_air">В %1$s приложение проверяет Европейский индекс качества воздуха на ближайшие 18 часов. Если качество будет «%2$s» или хуже, вы получите оповещение.</string>
+    <!-- %1$s = time, %2$s = list of allergens -->
+    <string name="al_how_pollen">В %1$s приложение проверяет прогноз пыльцы (%2$s).</string>
+    <string name="al_how_pollen_fallback">ваши аллергены</string>
+    <string name="al_how_pollen_low">При низкой чувствительности оповещение приходит при очень высоком уровне.</string>
+    <string name="al_how_pollen_moderate">При средней чувствительности оповещение приходит при высоком уровне.</string>
+    <string name="al_how_pollen_high">При высокой чувствительности оповещение приходит уже при умеренном уровне.</string>
+    <!-- %1$s = time -->
+    <string name="al_how_tablet">Ежедневное напоминание в %1$s.</string>
+    <string name="al_how_tablet_pollen">Ежедневное напоминание в %1$s, только в дни, когда достигнут порог оповещения о пыльце.</string>
+    <!-- %1$d = pressure drop in hPa -->
+    <string name="al_how_pressure">Каждые 30 минут приложение проверяет прогноз на 12 часов вперёд: падение давления на %1$d hPa или больше за 3 часа. Не больше одного оповещения за 18 часов.</string>
+    <!-- %1$s = warning colour level in lower case (e.g. "amber") -->
+    <string name="al_how_friends">Примерно каждые 40 минут приложение проверяет официальные предупреждения для каждого места из списка «Семья и друзья» и сообщает о предупреждениях уровня «%1$s» и выше.</string>
+    <string name="al_how_ongoing">Беззвучное уведомление показывает текущую температуру в строке состояния, а также максимум и минимум на сегодня, время дождя и прогноз на ближайшие часы. Оно обновляется в фоновом режиме каждые 15–30 минут.</string>
+
+    <!-- ============================================================ Home cards & warnings screen -->
+    <plurals name="al_more_warnings">
+        <item quantity="one">Ещё %1$d предупреждение</item>
+        <item quantity="few">Ещё %1$d предупреждения</item>
+        <item quantity="many">Ещё %1$d предупреждений</item>
+        <item quantity="other">Ещё %1$d предупреждения</item>
+    </plurals>
+    <string name="al_warnings_title">Погодные предупреждения</string>
+    <!-- Icon button description -->
+    <string name="al_warning_notifications">Уведомления о предупреждениях</string>
+    <string name="al_no_warnings_sentence">Действующих предупреждений нет.</string>
+    <!-- %1$s = place name -->
+    <string name="al_no_warnings_for">Для места «%1$s» действующих предупреждений нет.</string>
+    <string name="al_warnings_sources">Предупреждения поступают от национальной метеослужбы каждого места: NWS (США), Environment and Climate Change Canada, Deutscher Wetterdienst (через Bright Sky) и MeteoAlarm/EUMETNET ещё для 36 европейских стран. Они носят справочный характер. Всегда следуйте официальным рекомендациям национальной метеослужбы и местных властей.</string>
+    <string name="al_wardrobe_card_title">Что надеть</string>
+    <!-- Icon button description -->
+    <string name="al_wardrobe_settings">Настройки гардероба</string>
+    <string name="al_wardrobe_no_data">Недостаточно данных прогноза на часы, когда вы вне дома.</string>
+</resources>

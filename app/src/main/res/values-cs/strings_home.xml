@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Customize home (Settings → Layout, and the button at the bottom of the main screen) -->
+    <string name="h_customize_home">Upravit domovskou obrazovku</string>
+    <string name="h_sections_hint">Sekce seřaďte přetažením za úchyty. Co nepotřebujete, vypněte, a klepnutím na sekci ji upravíte.</string>
+    <string name="h_customize_sub">Seřaďte sekce a dlaždice, skryjte, co nepotřebujete</string>
+    <string name="h_drag_handle">Přetažením změníte pořadí</string>
+    <string name="h_options">Možnosti</string>
+    <!-- Subtitle of the weather warnings section, which can't be hidden -->
+    <string name="h_warnings_always">Zobrazí se vždy, když platí výstraha</string>
+    <!-- Subtitle of the detail tiles section: "12 of 16 tiles" -->
+    <string name="h_tiles_shown">%1$d z %2$d dlaždic</string>
+    <string name="h_tiles_hint">Vyberte a seřaďte dlaždice. Některé se zobrazí, jen když mají co říct, například nebezpečí požárů, komfort ochlazování, moře a pyl.</string>
+    <!-- Marks a tile that spans the full width -->
+    <string name="h_tile_wide">Široká</string>
+    <!-- Detail tile: today\'s total precipitation -->
+    <string name="h_tile_today_precip">Dnešní srážky</string>
+</resources>

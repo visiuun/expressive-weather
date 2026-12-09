@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ============================================================ Shared (detail screens) -->
+    <!-- Content description of the back button in the top bar -->
+    <string name="dt_back">Tillbaka</string>
+    <!-- Capitalised day words used as titles/labels -->
+    <string name="dt_today">I dag</string>
+    <string name="dt_tomorrow">I morgon</string>
+    <string name="dt_tonight">I kväll</string>
+    <!-- Label for the current hour in charts -->
+    <string name="dt_now">Nu</string>
+    <!-- Lower-case day words used in the middle of a sentence, e.g. "Roughest tomorrow", "In 3 days" -->
+    <string name="dt_today_lc">i dag</string>
+    <string name="dt_tomorrow_lc">i morgon</string>
+    <!-- Used mid-sentence: "Roughest on Monday". %1$s = full weekday name -->
+    <string name="dt_on_weekday">på %1$s</string>
+    <!-- Generic "A · B" join of two values -->
+    <string name="dt_dot_pair">%1$s · %2$s</string>
+    <!-- Generic "label: value" -->
+    <string name="dt_label_value">%1$s: %2$s</string>
+    <!-- "<level> around <time>", e.g. "High around 15:00" -->
+    <string name="dt_label_around">%1$s runt %2$s</string>
+    <!-- Wave period / seconds value, e.g. "8 s" -->
+    <string name="dt_seconds_short">%1$d s</string>
+    <!-- Direction something comes from, e.g. "from SW" -->
+    <string name="dt_from_dir">från %1$s</string>
+    <string name="dt_below_horizon">Under horisonten</string>
+
+    <!-- ============================================================ Formatting helpers -->
+    <!-- "Today 14:20" etc. %1$s = time -->
+    <string name="dt_when_today">I dag %1$s</string>
+    <string name="dt_when_tomorrow">I morgon %1$s</string>
+    <string name="dt_when_yesterday">I går %1$s</string>
+    <!-- %1$s = short weekday, %2$s = time -->
+    <string name="dt_when_day">%1$s %2$s</string>
+    <!-- Relative day count, lower case, used mid-sentence and capitalised at start -->
+    <plurals name="dt_in_days">
+        <item quantity="one">om %d dag</item>
+        <item quantity="other">om %d dagar</item>
+    </plurals>
+    <!-- Signed durations, %1$s = sign (+ or −) -->
+    <string name="dt_signed_s">%1$s%2$d s</string>
+    <string name="dt_signed_h_min">%1$s%2$d h %3$d min</string>
+    <string name="dt_signed_min_s">%1$s%2$d min %3$d s</string>
+    <!-- Signed pressure change in 3 hours: %1$s = sign, %2$s = number, %3$s = unit -->
+    <string name="dt_pressure_delta">%1$s%2$s %3$s på 3 h</string>
+
+    <!-- ============================================================ Data source line / observation badge -->
+    <!-- %1$s = station code (e.g. EHAM), %2$s = distance -->
+    <string name="dt_obs_label">Lokalt verifierad · %1$s %2$s</string>
+    <!-- %1$s station name, %2$s station code, %3$s distance, %4$s temperature, %5$d minutes, %6$s temperature correction -->
+    <plurals name="dt_obs_detail">
+        <item quantity="one">%1$s (%2$s), %3$s bort, rapporterade %4$s för %5$d min sedan. De närmaste timmarna justerades med %6$s och glider tillbaka mot modellen under 6 timmar.</item>
+        <item quantity="other">%1$s (%2$s), %3$s bort, rapporterade %4$s för %5$d min sedan. De närmaste timmarna justerades med %6$s och glider tillbaka mot modellen under 6 timmar.</item>
+    </plurals>
+    <!-- %1$s = forecast model name -->
+    <string name="dt_src_forecast">Prognos: %1$s via Open-Meteo</string>
+    <string name="dt_src_best_model">Bästa regionala modell</string>
+    <string name="dt_src_gaps">luckor fylls automatiskt</string>
+    <!-- %1$s = station code, %2$s = distance -->
+    <string name="dt_src_corrected">korrigerad med %1$s (%2$s)</string>
+    <string name="dt_src_sea">hav: Open-Meteo Marine</string>
+
+    <!-- ============================================================ Metric detail screen -->
+    <plurals name="dt_next_hours">
+        <item quantity="one">Närmaste %d timmen</item>
+        <item quantity="other">Närmaste %d timmarna</item>
+    </plurals>
+    <plurals name="dt_next_days">
+        <item quantity="one">Närmaste %d dagen</item>
+        <item quantity="other">Närmaste %d dagarna</item>
+    </plurals>
+    <plurals name="dt_next_nights">
+        <item quantity="one">Närmaste %d natten</item>
+        <item quantity="other">Närmaste %d nätterna</item>
+    </plurals>
+    <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
+    <string name="dt_about_metric">Om %1$s</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Byar</string>
+    <!-- Chart legend: actual temperature (vs feels-like) -->
+    <string name="dt_actual">Faktisk</string>
+
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">Från %1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Byar upp till %1$s.</string>
+    <string name="dt_wind_compass_note">Pilen pekar åt det håll vinden blåser – den följer telefonens kompass, så den stämmer med verkligheten.</string>
+    <string name="dt_wind_no_compass">Enheten saknar kompass, så norr är uppåt.</string>
+    <!-- Humidity hero -->
+    <string name="dt_hum_hero_sub">Daggpunkt %1$s. Luta eller skaka telefonen – vattnet rör sig med den.</string>
+    <!-- Feels-like hero. %1$s = actual temperature -->
+    <string name="dt_feels_actual">Faktisk %1$s</string>
+    <string name="dt_feels_wind_chill">Vindens avkylning gör att det känns kallare.</string>
+    <string name="dt_feels_colder">Känns kallare än termometern visar.</string>
+    <string name="dt_feels_humid">Luftfuktigheten gör att det känns varmare.</string>
+    <string name="dt_feels_warmer">Sol och stilla luft gör att det känns varmare.</string>
+    <string name="dt_feels_close">Nära den faktiska temperaturen.</string>
+    <!-- Visibility hero -->
+    <string name="dt_vis_hero_sub">Hur långt du ser föremål tydligt. Dimma, regn, snö och dis minskar sikten.</string>
+    <!-- Precipitation hero -->
+    <string name="dt_precip_hero_caption">Väntas de närmaste 24 h</string>
+    <string name="dt_precip_hero_chance">Högsta sannolikhet per timme %1$d%%.</string>
+    <!-- Cloud hero -->
+    <string name="dt_cloud_hero_sub">Andel av himlen som täcks av moln.</string>
+    <!-- Sun hero. %1$s = daylight duration, %2$s = sunshine duration -->
+    <string name="dt_sun_hero_sub">%1$s dagsljus, %2$s solsken väntas.</string>
+    <!-- Air quality -->
+    <string name="dt_us_aqi">US AQI</string>
+    <string name="dt_eu_aqi">Europeiskt AQI</string>
+    <!-- Appended after US AQI advice. %1$d = value, %2$s = level -->
+    <string name="dt_air_eu_suffix">Europeiskt AQI %1$d (%2$s).</string>
+    <!-- Pollen -->
+    <string name="dt_pollen_unit">korn/m³</string>
+    <string name="dt_pollen_grains">%1$d korn/m³</string>
+    <string name="dt_pollen_none">Inga pollendata</string>
+    <string name="dt_pollen_europe_only">Pollenprognoser från Copernicus CAMS täcker bara Europa.</string>
+    <string name="dt_by_plant">Per växt</string>
+    <!-- Pollen plant names (only the first 5 letters are shown under the chart) -->
+    <string name="dt_pollen_alder">Al</string>
+    <string name="dt_pollen_birch">Björk</string>
+    <string name="dt_pollen_grass">Gräs</string>
+    <string name="dt_pollen_mugwort">Gråbo</string>
+    <string name="dt_pollen_olive">Oliv</string>
+    <string name="dt_pollen_ragweed">Ambrosia</string>
+    <!-- Sun table -->
+    <string name="dt_sunrise_sunset">Soluppgång och solnedgång</string>
+    <!-- %1$s = sunshine duration -->
+    <string name="dt_sun_duration">%1$s sol</string>
+
+    <!-- Cloud cover words (sky condition) -->
+    <string name="dt_cloud_clear">Klart</string>
+    <string name="dt_cloud_mostly_clear">Mestadels klart</string>
+    <string name="dt_cloud_partly">Halvklart</string>
+    <string name="dt_cloud_mostly_cloudy">Mestadels molnigt</string>
+    <string name="dt_cloud_overcast">Mulet</string>
+
+    <!-- "About ..." explanations on the metric screen -->
+    <string name="dt_about_wind">Vindhastigheten är medelvärdet under 10 minuter på 10 m höjd över marken. Byar är korta vindstötar som kan vara betydligt starkare. Riktningen anger varifrån vinden kommer: en nordlig vind blåser från norr mot söder.</string>
+    <string name="dt_about_humidity">Relativ luftfuktighet är hur mycket vattenånga luften innehåller jämfört med vad den maximalt kan hålla vid den temperaturen. Daggpunkten är ett bättre mått på hur kvavt det känns: ju högre den är, desto klibbigare luft.</string>
+    <string name="dt_about_uv">UV-index mäter styrkan hos den ultravioletta strålning som orsakar solbränna. Det är som högst runt soltimmen mitt på dagen och högre på hög höjd samt nära vatten, snö och sand. Moln minskar det, men inte alltid särskilt mycket.</string>
+    <string name="dt_about_feels">Upplevd temperatur kombinerar lufttemperaturen med vind, luftfuktighet och solsken för att uppskatta hur vädret känns mot huden.</string>
+    <string name="dt_about_pressure">Lufttryck vid havsytans nivå. Normaltrycket är 1013 hPa. Högtryck ger oftast stabilt, lugnt väder; lågtryck ger moln, vind och regn. Snabbt fallande tryck är ett tecken på att ett oväder närmar sig.</string>
+    <string name="dt_about_visibility">Det horisontella avstånd på vilket föremål syns tydligt. Under 1 km räknas som dimma; under 10 km innebär oftast dis, töcken eller nederbörd.</string>
+    <string name="dt_about_precip">Total mängd regn, skurar och snö (som vatten) per timme. Procentsatsen är sannolikheten att minst 0,1 mm faller under timmen, sammanvägd från flera vädermodeller.</string>
+    <string name="dt_about_cloud">Andel av himlen som täcks av moln på alla höjder. Låga moln stänger ute mest sol; höga, tunna moln kan fortfarande släppa igenom mycket solsken.</string>
+    <string name="dt_about_sun">Soluppgång och solnedgång är när solens överkant når horisonten. Dagsljus är tiden mellan dem; solsken är tiden med direkt sol som inte skyms av moln.</string>
+    <string name="dt_about_moon">Månen går igenom en hel cykel av faser var 29,5:e dag. Faserna beräknas på enheten, så de fungerar även offline.</string>
+    <string name="dt_about_air">Luftkvalitetsindex (AQI) omvandlar halterna av luftföroreningar till ett enda tal. Det bygger på modellen från Copernicus Atmosphere Monitoring Service (CAMS), inte på en lokal sensor, så mycket lokala källor kanske inte syns.</string>
+    <string name="dt_about_sea">Våghöjden är den signifikanta våghöjden: medelvärdet av den högsta tredjedelen av vågorna, ungefär vad en erfaren observatör skulle uppskatta. Enstaka vågor kan bli upp till dubbelt så höga. Dyning skapas av avlägsna stormar; vindvågor av lokal vind. Data: Open-Meteo Marine (våg- och havsmodeller från ECMWF, Météo-France, DWD och Copernicus Marine).</string>
+    <string name="dt_about_pollen">Pollenhalt i korn per kubikmeter luft, från CAMS europeiska pollenmodell. Känsliga personer kan märka symtom från ungefär 10–20 korn/m³ för gräs och björk.</string>
+
+    <!-- Scale legends on the metric screen: label (range + level) and explanation -->
+    <!-- UV index scale -->
+    <string name="dt_scale_uv_low">0–2 Låg</string>
+    <string name="dt_scale_uv_low_text">Inget skydd behövs.</string>
+    <string name="dt_scale_uv_moderate">3–5 Måttlig</string>
+    <string name="dt_scale_uv_moderate_text">Sök skugga mitt på dagen, använd solskydd.</string>
+    <string name="dt_scale_uv_high">6–7 Hög</string>
+    <string name="dt_scale_uv_high_text">Skydd nödvändigt, undvik sol mitt på dagen.</string>
+    <string name="dt_scale_uv_very_high">8–10 Mycket hög</string>
+    <string name="dt_scale_uv_very_high_text">Extra skydd, undvik solen mitt på dagen.</string>
+    <string name="dt_scale_uv_extreme">11+ Extrem</string>
+    <string name="dt_scale_uv_extreme_text">Håll dig inomhus mitt på dagen.</string>
+    <!-- US AQI scale -->
+    <string name="dt_scale_aqi_good">0–50 Bra</string>
+    <string name="dt_scale_aqi_good_text">Luftkvaliteten är tillfredsställande.</string>
+    <string name="dt_scale_aqi_moderate">51–100 Måttlig</string>
+    <string name="dt_scale_aqi_moderate_text">Acceptabel; särskilt känsliga personer kan påverkas.</string>
+    <string name="dt_scale_aqi_sensitive">101–150 Ohälsosam för känsliga grupper</string>
+    <string name="dt_scale_aqi_sensitive_text">Barn, äldre och personer med lungsjukdom bör begränsa ansträngning.</string>
+    <string name="dt_scale_aqi_unhealthy">151–200 Ohälsosam</string>
+    <string name="dt_scale_aqi_unhealthy_text">Alla kan börja känna av effekter.</string>
+    <string name="dt_scale_aqi_very_unhealthy">201–300 Mycket ohälsosam</string>
+    <string name="dt_scale_aqi_very_unhealthy_text">Hälsovarning.</string>
+    <string name="dt_scale_aqi_hazardous">301+ Farlig</string>
+    <string name="dt_scale_aqi_hazardous_text">Nödläge.</string>
+    <!-- Humidity (dew point) scale -->
+    <string name="dt_scale_hum_dry">Daggpunkt &lt; 10°C · Torrt</string>
+    <string name="dt_scale_hum_dry_text">Krispig luft.</string>
+    <string name="dt_scale_hum_comfortable">10–15°C · Behagligt</string>
+    <string name="dt_scale_hum_comfortable_text">Du märker inte av luftfuktigheten.</string>
+    <string name="dt_scale_hum_noticeable">15–18°C · Märkbart</string>
+    <string name="dt_scale_hum_noticeable_text">Fukten börjar kännas.</string>
+    <string name="dt_scale_hum_sticky">18–21°C · Klibbigt</string>
+    <string name="dt_scale_hum_sticky_text">Fuktigt; träning känns tyngre.</string>
+    <string name="dt_scale_hum_muggy">21–24°C · Kvavt</string>
+    <string name="dt_scale_hum_muggy_text">Obehagligt för de flesta.</string>
+    <string name="dt_scale_hum_oppressive">24°C+ · Tryckande</string>
+    <string name="dt_scale_hum_oppressive_text">Mycket obehagligt.</string>
+    <!-- Sea state scale (wave height) -->
+    <string name="dt_scale_sea_calm">&lt; 0,1 m · Stilla</string>
+    <string name="dt_scale_sea_calm_text">Spegelblankt vatten.</string>
+    <string name="dt_scale_sea_rippled">0,1–0,5 m · Krusningar</string>
+    <string name="dt_scale_sea_rippled_text">Småvågor utan brytande kammar.</string>
+    <string name="dt_scale_sea_slight">0,5–1,25 m · Lätt sjö</string>
+    <string name="dt_scale_sea_slight_text">Små vågor, enstaka vita gäss.</string>
+    <string name="dt_scale_sea_moderate">1,25–2,5 m · Måttlig sjö</string>
+    <string name="dt_scale_sea_moderate_text">Många vita gäss.</string>
+    <string name="dt_scale_sea_rough">2,5–4 m · Grov sjö</string>
+    <string name="dt_scale_sea_rough_text">Stora vågor, skum och vattenrök.</string>
+    <string name="dt_scale_sea_very_rough">4–6 m · Mycket grov sjö</string>
+    <string name="dt_scale_sea_very_rough_text">Upptornad sjö.</string>
+    <string name="dt_scale_sea_high">6 m+ · Hög sjö</string>
+    <string name="dt_scale_sea_high_text">Farlig sjö.</string>
+    <!-- Fire weather index scale -->
+    <string name="dt_scale_fire_low">0–14 Låg</string>
+    <string name="dt_scale_fire_low_text">Bränder sprids sannolikt inte snabbt.</string>
+    <string name="dt_scale_fire_moderate">15–29 Måttlig</string>
+    <string name="dt_scale_fire_moderate_text">Var försiktig med öppen eld utomhus.</string>
+    <string name="dt_scale_fire_high">30–49 Hög</string>
+    <string name="dt_scale_fire_high_text">Undvik öppen eld nära torrt gräs.</string>
+    <string name="dt_scale_fire_very_high">50–74 Mycket hög</string>
+    <string name="dt_scale_fire_very_high_text">Ingen öppen eld.</string>
+    <string name="dt_scale_fire_extreme">75+ Extrem</string>
+    <string name="dt_scale_fire_extreme_text">Följ eldningsförbud; var redo att lämna platsen.</string>
+    <!-- Wind speed scale (labels are just km/h ranges) -->
+    <string name="dt_scale_wind_light_text">Svag: löv prasslar, flaggor fladdrar.</string>
+    <string name="dt_scale_wind_moderate_text">Måttlig till frisk: små grenar rör sig, damm virvlar upp.</string>
+    <string name="dt_scale_wind_strong_text">Hård: stora grenar rör sig, svårt att gå mot vinden.</string>
+    <string name="dt_scale_wind_gale_text">Storm: kvistar bryts, skador på byggnader möjliga.</string>
+
+    <!-- ============================================================ Humidity / cooling insight cards -->
+    <string name="dt_humidity_comfort">Fuktkomfort</string>
+    <!-- Short labels under the 6-step humidity comfort scale (keep very short) -->
+    <string name="dt_hum_lvl_dry">Torrt</string>
+    <string name="dt_hum_lvl_comfy">Skönt</string>
+    <string name="dt_hum_lvl_noticed">Märks</string>
+    <string name="dt_hum_lvl_sticky">Klibbigt</string>
+    <string name="dt_hum_lvl_muggy">Kvavt</string>
+    <string name="dt_hum_lvl_heavy">Tungt</string>
+    <!-- %1$s = comfort level in lower case, %2$s = dew point -->
+    <string name="dt_hum_right_now">Just nu: %1$s med en daggpunkt på %2$s.</string>
+    <string name="dt_cooling_comfort">Avkylningskomfort</string>
+    <!-- %1$s = explanation of current level, %2$s = peak level, %3$s = time -->
+    <string name="dt_cooling_body_peak">%1$s %2$s runt %3$s.</string>
+    <string name="dt_wetbulb_now">Våttemperatur nu</string>
+    <string name="dt_todays_peak">Dagens topp</string>
+    <string name="dt_feels_like">Känns som</string>
+
+    <!-- ============================================================ Pressure insight cards -->
+    <string name="dt_pressure_trend_title">Trend 3 timmar</string>
+    <string name="dt_week_ahead">Veckan framåt</string>
+    <string name="dt_pressure_steady">Ganska stabilt</string>
+    <string name="dt_pressure_dip_rise">Sjunker, sedan stiger</string>
+    <string name="dt_pressure_rise_dip">Stiger, sedan sjunker</string>
+    <!-- %1$s = pressure unit -->
+    <string name="dt_pressure_steady_body">Trycket håller sig inom några få %1$s hela veckan – inga stora förändringar utifrån trycket ensamt.</string>
+    <!-- %1$s lowest day (lower case), %2$s value, %3$s unit, %4$s highest day (lower case), %5$s value -->
+    <string name="dt_pressure_week_body">Lägst %1$s (%2$s %3$s): ostadigt. Högst %4$s (%5$s): troligen lugnare väder.</string>
+
+    <!-- ============================================================ Precipitation insight cards -->
+    <string name="dt_precip_so_far">%1$s hittills.</string>
+    <string name="dt_precip_more">%1$s till väntas.</string>
+    <string name="dt_rain">Regn</string>
+    <string name="dt_rain_incl_showers">inkl. skurar</string>
+    <string name="dt_snow">Snö</string>
+    <string name="dt_fresh_snow">nysnö</string>
+    <string name="dt_ice">Is</string>
+    <string name="dt_freezing_rain">underkylt regn</string>
+    <string name="dt_this_week">Den här veckan</string>
+    <string name="dt_dry_week">En torr vecka</string>
+    <string name="dt_precip_in_7_days">%1$s på 7 dagar</string>
+    <string name="dt_precip_no_wet_day">Ingen dag med mer än 1 mm väntas.</string>
+    <string name="dt_precip_no_wet_day_in">Ingen dag med mer än 1 mm (0,04 in) väntas.</string>
+    <!-- %1$d wet days, %2$s wettest day (lower case), %3$s amount -->
+    <plurals name="dt_precip_wet_days">
+        <item quantity="one">%1$d dag med nederbörd; blötast %2$s med %3$s.</item>
+        <item quantity="other">%1$d dagar med nederbörd; blötast %2$s med %3$s.</item>
+    </plurals>
+    <string name="dt_precip_snow_total">Upp till %1$s snö totalt.</string>
+
+    <!-- ============================================================ UV insight cards -->
+    <string name="dt_sun_protection">Solskydd</string>
+    <string name="dt_uv_no_data">Inga UV-data i dag</string>
+    <string name="dt_uv_no_protection">Inget skydd behövs i dag</string>
+    <!-- %1$s start time, %2$s end time -->
+    <string name="dt_uv_protect">Skydda dig %1$s–%2$s</string>
+    <string name="dt_uv_low_body">UV-strålningen är låg. Solglasögon är ändå en bra idé på ljusa dagar eller nära snö och vatten.</string>
+    <!-- %1$s start, %2$s end, %3$d peak UV index, %4$s peak time -->
+    <string name="dt_uv_window_body">Begränsa tiden i solen mellan %1$s och %2$s. Högsta UV %3$d runt %4$s.</string>
+    <string name="dt_peak_today">Topp i dag</string>
+    <string name="dt_peak_tomorrow">Topp i morgon</string>
+
+    <!-- ============================================================ Air quality insight cards -->
+    <string name="dt_health">Hälsa</string>
+    <string name="dt_eu_guidance">EU-råd: %1$s</string>
+    <string name="dt_pollutants_who">Föroreningar jämfört med WHO:s gränser</string>
+    <!-- %1$s = description of pollutant, %2$d = limit -->
+    <string name="dt_who_guideline">%1$s WHO:s riktvärde %2$d µg/m³.</string>
+
+    <!-- ============================================================ Clouds & visibility insight cards -->
+    <string name="dt_sky_outlook">Himlen framåt</string>
+    <string name="dt_visibility">Sikt</string>
+    <string name="dt_sunshine_today">Solsken i dag</string>
+    <!-- Hour with the least cloud -->
+    <string name="dt_clearest">Klarast</string>
+    <string name="dt_cloud_pct">%1$d%% moln</string>
+    <string name="dt_visibility_rating">Siktbedömning</string>
+    <!-- %1$s time, %2$s distance, %3$s unit, %4$s rating in lower case -->
+    <string name="dt_vis_lowest">Sämst runt %1$s: %2$s %3$s (%4$s).</string>
+
+    <!-- ============================================================ Feels-like insight card -->
+    <string name="dt_compared_yesterday">Jämfört med i går</string>
+    <string name="dt_tomorrow_prefix">I morgon: %1$s</string>
+
+    <!-- ============================================================ Fire weather insight cards -->
+    <!-- Short labels under the 5-step fire danger scale (keep very short) -->
+    <string name="dt_fire_lvl_low">Låg</string>
+    <string name="dt_fire_lvl_moderate">Måttl.</string>
+    <string name="dt_fire_lvl_high">Hög</string>
+    <string name="dt_fire_lvl_very_high">Myck. hög</string>
+    <string name="dt_fire_lvl_extreme">Extrem</string>
+    <string name="dt_temperature">Temperatur</string>
+    <string name="dt_humidity">Luftfuktighet</string>
+    <string name="dt_very_dry">mycket torrt</string>
+    <string name="dt_wind">Vind</string>
+    <string name="dt_gusts_lc">byar %1$s</string>
+
+    <!-- ============================================================ Sea detail -->
+    <!-- Under the big wave height number. %1$s = unit (m or ft) -->
+    <string name="dt_sea_unit_waves">%1$s vågor</string>
+    <!-- %1$s = compass direction -->
+    <string name="dt_sea_waves_from">Vågor från %1$s.</string>
+    <string name="dt_sea_water_temp">Vatten %1$s.</string>
+    <string name="dt_swell">Dyning</string>
+    <string name="dt_wind_waves">Vindvågor</string>
+    <string name="dt_wave_period">Vågperiod</string>
+    <string name="dt_wave_similar">Likartat hela veckan</string>
+    <!-- %1$s = "today", "tomorrow" or "on Monday" -->
+    <string name="dt_wave_roughest">Högst vågor %1$s</string>
+    <string name="dt_wave_stay_around">Vågorna ligger kvar runt %1$s.</string>
+    <!-- %1$s max height, %2$s sea state (lower case), %3$s calmest day ("today"/"on Monday"), %4$s height -->
+    <string name="dt_wave_outlook_body">Upp till %1$s (%2$s). Lugnast %3$s med %4$s.</string>
+    <string name="dt_wave_outlook">Vågprognos</string>
+    <plurals name="dt_wave_reach">
+        <item quantity="one">Vågprognoserna sträcker sig %d dag framåt här.</item>
+        <item quantity="other">Vågprognoserna sträcker sig %d dagar framåt här.</item>
+    </plurals>
+    <string name="dt_sea_temperature">Vattentemperatur</string>
+    <!-- %1$s = wetsuit advice sentence -->
+    <string name="dt_sea_cold_shock">%1$s Köldchock är möjlig – gå i långsamt.</string>
+    <string name="dt_air_now">Luft nu</string>
+    <string name="dt_water_now">Vatten nu</string>
+    <string name="dt_next_week">Nästa vecka</string>
+    <!-- Sea temperature trend -->
+    <string name="dt_trend_steady">Stabil</string>
+    <string name="dt_trend_warming">Blir varmare</string>
+    <string name="dt_trend_cooling">Blir kallare</string>
+    <string name="dt_currents">Strömmar</string>
+    <string name="dt_current_flow">Strömmar mot %1$s.</string>
+    <string name="dt_current_caution">Var försiktig om du badar. Om du fastnar i en ström, kämpa inte emot: simma parallellt med stranden och sedan tillbaka in.</string>
+    <string name="dt_tides">Tidvatten</string>
+    <!-- %1$s = time -->
+    <string name="dt_high_tide">Högvatten %1$s</string>
+    <string name="dt_low_tide">Lågvatten %1$s</string>
+    <string name="dt_tide_coming_in">Vattnet stiger.</string>
+    <string name="dt_tide_going_out">Vattnet sjunker.</string>
+    <string name="dt_tide_range">Skillnad cirka %1$s de närmaste två dagarna. Inkluderar stormflod från modellen; lokala tidvattentabeller är mer exakta.</string>
+    <!-- Tide chart labels. %1$s = height, e.g. "High +1.2 m" -->
+    <string name="dt_tide_high_short">Hög %1$s</string>
+    <string name="dt_tide_low_short">Låg %1$s</string>
+    <string name="dt_activities">Aktiviteter</string>
+
+    <!-- ============================================================ Sun detail -->
+    <string name="dt_first_light">Gryning</string>
+    <string name="dt_sunrise">Soluppgång</string>
+    <string name="dt_sunset">Solnedgång</string>
+    <string name="dt_last_light">Skymning</string>
+    <string name="dt_sun_today">Solen i dag</string>
+    <string name="dt_sunset_direction">Solnedgångens riktning</string>
+    <!-- %1$s rise compass direction, %2$s rise bearing in degrees, %3$s set compass direction -->
+    <string name="dt_sun_rises_in">Går upp i %1$s (%2$s°). Vänd dig mot %3$s för solnedgången.</string>
+    <string name="dt_solar_noon">Sann middag</string>
+    <string name="dt_sun_highest">Solen står som högst</string>
+    <string name="dt_max_elevation">Maxhöjd</string>
+    <string name="dt_golden_hour">Gyllene timmen</string>
+    <string name="dt_before_sunset">före solnedgången</string>
+    <string name="dt_midnight_sun">Midnattssol: solen är ovanför horisonten hela dygnet.</string>
+    <string name="dt_polar_night">Polarnatt: solen stannar under horisonten i dag.</string>
+    <string name="dt_daylight">Dagsljus</string>
+    <string name="dt_daylight_same">Ungefär som i går</string>
+    <!-- %1$s = signed change, e.g. "+2 min 10 s" -->
+    <string name="dt_daylight_vs_yesterday">%1$s jämfört med i går</string>
+    <!-- %1$s = duration -->
+    <string name="dt_daylight_today">%1$s dagsljus i dag.</string>
+    <string name="dt_daylight_barely">Dagslängden ändras knappt den här veckan.</string>
+    <string name="dt_daylight_longer">Dagarna blir längre: %1$s sedan förra veckan.</string>
+    <string name="dt_daylight_shorter">Dagarna blir kortare: %1$s sedan förra veckan.</string>
+    <string name="dt_longest_day">Längsta dagen</string>
+    <string name="dt_shortest_day">Kortaste dagen</string>
+    <string name="dt_seasonal_highlights">Årets höjdpunkter</string>
+    <!-- %1$s = when (e.g. "Thu 14:20"), %2$s = daylight duration -->
+    <string name="dt_season_sub">%1$s · %2$s dagsljus</string>
+    <!-- Sun elevation at noon -->
+    <string name="dt_elev_very_low">Mycket låg sol</string>
+    <string name="dt_elev_low">Låg sol</string>
+    <string name="dt_elev_mid">Medelhög</string>
+    <string name="dt_elev_high">Högt på himlen</string>
+    <!-- One-letter compass points drawn on the small sun compass -->
+    <string name="dt_compass_n">N</string>
+    <string name="dt_compass_e">Ö</string>
+    <string name="dt_compass_s">S</string>
+    <string name="dt_compass_w">V</string>
+    <!-- 12-hour reference line on the daylight chart -->
+    <string name="dt_chart_12h">12 h</string>
+
+    <!-- ============================================================ Moon detail -->
+    <string name="dt_waxing">tilltagande</string>
+    <string name="dt_waning">avtagande</string>
+    <!-- %1$s illumination %, %2$s waxing/waning, %3$d altitude degrees, %4$s compass direction -->
+    <string name="dt_moon_line_up">%1$s belyst · %2$s · uppe nu, %3$d° högt i %4$s</string>
+    <string name="dt_moon_line_down">%1$s belyst · %2$s · under horisonten</string>
+    <string name="dt_moonrise">Månuppgång</string>
+    <string name="dt_moonset">Månnedgång</string>
+    <string name="dt_up_all_day">Uppe hela dagen</string>
+    <string name="dt_down_all_day">Nere hela dagen</string>
+    <string name="dt_stargazing_tonight">Stjärnskådning i natt</string>
+    <!-- Short labels under the 4-step stargazing scale -->
+    <string name="dt_star_lvl_poor">Dåligt</string>
+    <string name="dt_star_lvl_fair">Okej</string>
+    <string name="dt_star_lvl_good">Bra</string>
+    <string name="dt_star_lvl_excellent">Utmärkt</string>
+    <string name="dt_clouds">Moln</string>
+    <string name="dt_average_tonight">i snitt i natt</string>
+    <string name="dt_moonlight">Månljus</string>
+    <string name="dt_moon_down">månen nere</string>
+    <string name="dt_moon_up_pct">uppe %1$d%% av natten</string>
+    <string name="dt_best_time">Bästa tid</string>
+    <string name="dt_dark_from">mörkt från %1$s</string>
+    <string name="dt_moon_facts">Fakta om månen</string>
+    <string name="dt_next_full_moon">Nästa fullmåne</string>
+    <string name="dt_next_new_moon">Nästa nymåne</string>
+    <string name="dt_distance">Avstånd</string>
+    <string name="dt_moon_perigee">Nära perigeum – månen ser lite större ut</string>
+    <string name="dt_moon_perigee_super">Nära perigeum – månen ser lite större ut. Supermåne!</string>
+    <string name="dt_moon_apogee">Nära apogeum – månen ser lite mindre ut</string>
+    <string name="dt_moon_avg_distance">Medelavstånd 384 400 km</string>
+    <string name="dt_position_now">Position nu</string>
+    <string name="dt_alt_compass">Höjd och kompassriktning</string>
+
+    <!-- ============================================================ Day detail screen -->
+    <string name="dt_through_the_day">Under dagen</string>
+    <string name="dt_hour_by_hour">Timme för timme</string>
+    <string name="dt_hourly_source">Modelldata per timme · Open-Meteo.com</string>
+    <!-- %1$s max feels-like, %2$s min feels-like -->
+    <string name="dt_feels_like_range">Känns som %1$s / %2$s</string>
+    <!-- Day summary. %1$s from hour, %2$s to hour, %3$s total amount -->
+    <string name="dt_day_precip_likely_total">Nederbörd troligast %1$s–%2$s, totalt %3$s.</string>
+    <string name="dt_day_precip_likely">Nederbörd troligast %1$s–%2$s.</string>
+    <string name="dt_day_dry">En torr dag väntas.</string>
+    <string name="dt_day_warmest">Varmast runt %1$s, svalast runt %2$s.</string>
+    <!-- %1$s wind speed, %2$s compass direction, %3$s gust speed -->
+    <string name="dt_day_wind_gusts">Vind upp till %1$s från %2$s, byar %3$s.</string>
+    <string name="dt_day_wind">Vind upp till %1$s från %2$s.</string>
+    <!-- Stat tile titles -->
+    <string name="dt_precipitation">Nederbörd</string>
+    <string name="dt_uv_max">UV max</string>
+    <string name="dt_sunshine">Solsken</string>
+    <string name="dt_dew_point">Daggpunkt</string>
+    <string name="dt_pressure">Lufttryck</string>
+    <string name="dt_cloud_cover">Molnighet</string>
+    <string name="dt_fire_weather">Brandrisk</string>
+    <!-- Stat tile captions -->
+    <string name="dt_pct_chance">%1$d%% risk</string>
+    <string name="dt_hours_of_rain">%1$d h regn</string>
+    <string name="dt_amount_of_snow">%1$s snö</string>
+    <!-- Wind tile caption: %1$s gusts, %2$s compass direction, %3$s Beaufort description -->
+    <string name="dt_day_wind_caption_gusts">Byar %1$s · %2$s\n%3$s</string>
+    <string name="dt_day_wind_caption">%1$s\n%2$s</string>
+    <!-- UV tile caption: %1$s UV level, %2$s advice / peak time -->
+    <string name="dt_day_uv_caption">%1$s. %2$s</string>
+    <string name="dt_day_uv_caption_peak">%1$s, topp %2$s. %3$s</string>
+    <string name="dt_day_uv_caption_protect">%1$s, topp %2$s. Skydda dig %3$s–%4$s.</string>
+    <!-- %1$d percent, %2$s daylight duration -->
+    <string name="dt_day_sunshine_pct">%1$d%% av %2$s dagsljus</string>
+    <!-- %1$s min, %2$s max -->
+    <string name="dt_range">Spann %1$s–%2$s</string>
+    <string name="dt_lowest_of_day">Dagens lägsta · %1$s</string>
+    <string name="dt_average_over_day">Medel under dagen</string>
+    <string name="dt_feels_warmer_afternoon">Känns varmare än %1$s på eftermiddagen</string>
+    <string name="dt_feels_colder_coldest">Känns kallare än %1$s när det är som kallast</string>
+    <string name="dt_feels_close_actual">Nära den faktiska %1$s – %2$s</string>
+    <!-- %1$s fire level, %2$s time -->
+    <string name="dt_fire_peak">%1$s, topp %2$s</string>
+    <!-- %1$s comfort level, %2$s time -->
+    <string name="dt_wetbulb_peak">%1$s · våttemperatur topp %2$s</string>
+    <string name="dt_sun_and_moon">Sol och måne</string>
+    <!-- %1$s first light, %2$s last light, %3$d elevation, %4$s solar noon time -->
+    <string name="dt_sun_line">Gryning %1$s · skymning %2$s · solen %3$d° högt kl. %4$s</string>
+    <string name="dt_pct_illuminated">%1$d%% belyst</string>
+    <!-- Moon rise / set times -->
+    <string name="dt_moon_rise">Upp %1$s</string>
+    <string name="dt_moon_set">Ned %1$s</string>
+    <!-- Hour row: %1$s wind speed, %2$s direction, %3$s relative humidity; RH = relative humidity -->
+    <string name="dt_hour_line">%1$s %2$s · %3$s RF</string>
+    <string name="dt_hour_line_snow">%1$s %2$s · %3$s RF · %4$s snö</string>
+    <string name="dt_hour_line_precip">%1$s %2$s · %3$s RF · %4$s</string>
+</resources>

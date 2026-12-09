@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Expressive Weather</string>
+
+    <string name="widget_now_label">Τώρα</string>
+    <string name="widget_now_desc">Τρέχουσες συνθήκες. Μικρύνετέ το σε κάψουλα ή μεγαλώστε το για ωριαία πρόγνωση.</string>
+    <string name="widget_hourly_label">Ωριαία</string>
+    <string name="widget_hourly_desc">Επόμενες 48 ώρες, αλλάξτε σελίδα με τα βέλη.</string>
+    <string name="widget_daily_label">Πρόγνωση 16 ημερών</string>
+    <string name="widget_daily_desc">Ημερήσια πρόγνωση με κύλιση και μπάρες εύρους θερμοκρασίας.</string>
+    <string name="widget_forecast_label">Κέντρο πρόγνωσης</string>
+    <string name="widget_forecast_desc">Διαδραστικό: εναλλαγή ανάμεσα σε ωριαία, ημερήσια πρόγνωση και λεπτομέρειες.</string>
+    <string name="widget_clock_label">Ρολόι &amp; καιρός</string>
+    <string name="widget_clock_desc">Μεγάλο ρολόι και ημερομηνία με τον τρέχοντα καιρό. Πατήστε την ώρα για ξυπνητήρια.</string>
+    <string name="widget_details_label">Λεπτομέρειες</string>
+    <string name="widget_details_desc">Αίσθηση, άνεμος, υγρασία, UV, ποιότητα αέρα και άλλα. Πατήστε ένα πλακίδιο για λεπτομέρειες.</string>
+    <string name="widget_rain_label">Βροχή</string>
+    <string name="widget_rain_desc">Βραχυπρόθεσμη πρόγνωση βροχής και πιθανότητα υετού για τις επόμενες ώρες.</string>
+    <string name="widget_sunmoon_label">Ήλιος &amp; σελήνη</string>
+    <string name="widget_sunmoon_desc">Θέση του ήλιου, ανατολή, δύση και φάση της σελήνης.</string>
+    <string name="widget_air_label">Ποιότητα αέρα</string>
+    <string name="widget_air_desc">Δείκτης US AQI με το επίπεδό του, σωματίδια και γύρη.</string>
+
+    <string name="shortcut_map">Χάρτης</string>
+    <string name="shortcut_map_long">Χάρτης καιρού &amp; ραντάρ</string>
+    <string name="shortcut_alerts">Ειδοποιήσεις</string>
+    <string name="shortcut_alerts_long">Ειδοποιήσεις &amp; προειδοποιήσεις</string>
+    <string name="shortcut_friends">Φίλοι</string>
+    <string name="shortcut_friends_long">Οικογένεια &amp; φίλοι</string>
+
+    <string name="radar_title">Ραντάρ βροχής</string>
+    <string name="radar_open_map">Χάρτης</string>
+    <string name="radar_forecast">Πρόγνωση</string>
+    <string name="radar_unavailable">Το ραντάρ δεν είναι διαθέσιμο αυτή τη στιγμή</string>
+    <string name="radar_credit">Ραντάρ © RainViewer · Χάρτης © συντελεστές OpenStreetMap, © CARTO</string>
+    <string name="graph_wind_legend">Άνεμος (%1$s)</string>
+    <string name="graph_gust_legend">Ριπές</string>
+</resources>

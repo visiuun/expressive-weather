@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Customize home (Settings → Layout, and the button at the bottom of the main screen) -->
+    <string name="h_customize_home">홈 화면 맞춤설정</string>
+    <string name="h_sections_hint">핸들을 드래그해 섹션 순서를 바꾸세요. 필요 없는 섹션은 끄고, 섹션을 탭하면 세부 설정을 할 수 있습니다.</string>
+    <string name="h_customize_sub">섹션과 타일 정렬, 필요 없는 항목 숨기기</string>
+    <string name="h_drag_handle">드래그하여 순서 변경</string>
+    <string name="h_options">옵션</string>
+    <!-- Subtitle of the weather warnings section, which can't be hidden -->
+    <string name="h_warnings_always">기상특보가 발효 중일 때 항상 표시</string>
+    <!-- Subtitle of the detail tiles section: "12 of 16 tiles" -->
+    <string name="h_tiles_shown">타일 %2$d개 중 %1$d개</string>
+    <string name="h_tiles_hint">타일을 선택하고 정렬하세요. 화재 위험, 냉방 쾌적도, 바다, 꽃가루처럼 일부 타일은 표시할 정보가 있을 때만 나타납니다.</string>
+    <!-- Marks a tile that spans the full width -->
+    <string name="h_tile_wide">넓게</string>
+    <!-- Detail tile: today\'s total precipitation -->
+    <string name="h_tile_today_precip">오늘 강수량</string>
+</resources>

@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Ubicación</string>
     <string name="s_widgets_follow_location">Seguir tu ubicación</string>
     <string name="s_widgets_follow_location_desc">Los widgets con tu ubicación se actualizan aunque la app esté cerrada. Requiere acceso a la ubicación «Permitir todo el tiempo».</string>
+    <string name="s_widgets_display">Pantalla</string>
+    <string name="s_widgets_update_time">Mostrar hora de actualización</string>
+    <string name="s_widgets_update_time_desc">Muestra junto al nombre del lugar cuándo se actualizó el tiempo por última vez.</string>
     <string name="s_widgets_hint">Mantén presionado un widget y arrastra sus controles para cambiar su tamaño. Toca el nombre del lugar en un widget para pasar al siguiente lugar guardado.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Ahora</string>

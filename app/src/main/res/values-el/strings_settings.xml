@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Τοποθεσία</string>
     <string name="s_widgets_follow_location">Ακολούθηση της τοποθεσίας σας</string>
     <string name="s_widgets_follow_location_desc">Τα γραφικά στοιχεία που χρησιμοποιούν την τοποθεσία σας ενημερώνονται ενώ η εφαρμογή είναι κλειστή. Απαιτείται πρόσβαση στην τοποθεσία «Να επιτρέπεται πάντα».</string>
+    <string name="s_widgets_display">Εμφάνιση</string>
+    <string name="s_widgets_update_time">Εμφάνιση ώρας ενημέρωσης</string>
+    <string name="s_widgets_update_time_desc">Δείχνει δίπλα στο όνομα της τοποθεσίας πότε ενημερώθηκε τελευταία φορά ο καιρός.</string>
     <string name="s_widgets_hint">Πατήστε παρατεταμένα ένα γραφικό στοιχείο και σύρετε τις λαβές του για να αλλάξετε το μέγεθός του. Πατήστε το όνομα της τοποθεσίας στο γραφικό στοιχείο για να μεταβείτε στην επόμενη αποθηκευμένη τοποθεσία.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Τώρα</string>

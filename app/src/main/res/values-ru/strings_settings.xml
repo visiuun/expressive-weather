@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Местоположение</string>
     <string name="s_widgets_follow_location">Следовать за местоположением</string>
     <string name="s_widgets_follow_location_desc">Виджеты с вашим местоположением обновляются, даже когда приложение закрыто. Нужен доступ к местоположению «Разрешить в любом режиме».</string>
+    <string name="s_widgets_display">Отображение</string>
+    <string name="s_widgets_update_time">Показывать время обновления</string>
+    <string name="s_widgets_update_time_desc">Показывать рядом с названием места, когда погода обновлялась в последний раз.</string>
     <string name="s_widgets_hint">Нажмите на виджет и удерживайте его, затем потяните за маркеры, чтобы изменить размер. Нажмите на название места в виджете, чтобы переключиться на следующее сохранённое место.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Сейчас</string>

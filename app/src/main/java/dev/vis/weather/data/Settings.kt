@@ -134,6 +134,8 @@ data class Settings(
     /** Nudge the next hours toward the nearest live station observation (METAR). */
     val localCorrection: Boolean = true,
     val showDataSource: Boolean = false,
+    /** Widgets: show when the data was last fetched next to the place name. */
+    val widgetUpdateTime: Boolean = false,
     // Misc
     val autoUpdate: Boolean = true,
 ) {

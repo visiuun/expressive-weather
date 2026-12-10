@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Location</string>
     <string name="s_widgets_follow_location">Follow your location</string>
     <string name="s_widgets_follow_location_desc">Widgets set to your location update while the app is closed. Needs location access “Allow all the time”.</string>
+    <string name="s_widgets_display">Display</string>
+    <string name="s_widgets_update_time">Show update time</string>
+    <string name="s_widgets_update_time_desc">Show when the weather was last updated, next to the place name.</string>
     <string name="s_widgets_hint">Touch and hold a widget, then drag its handles to resize it. Tap the place name on a widget to switch it to your next saved place.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Now</string>

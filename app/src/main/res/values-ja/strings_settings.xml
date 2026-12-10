@@ -64,6 +64,9 @@
     <string name="s_widgets_location">場所</string>
     <string name="s_widgets_follow_location">現在地に合わせる</string>
     <string name="s_widgets_follow_location_desc">現在地に設定したウィジェットは、アプリを閉じている間も更新されます。位置情報へのアクセスを「常に許可」にする必要があります。</string>
+    <string name="s_widgets_display">表示</string>
+    <string name="s_widgets_update_time">更新時刻を表示</string>
+    <string name="s_widgets_update_time_desc">地名の横に、天気が最後に更新された時刻を表示します。</string>
     <string name="s_widgets_hint">ウィジェットを長押ししてから、ハンドルをドラッグするとサイズを変更できます。ウィジェット上の地名をタップすると、次の保存済みの場所に切り替わります。</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">現在</string>

@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Місце</string>
     <string name="s_widgets_follow_location">Стежити за місцезнаходженням</string>
     <string name="s_widgets_follow_location_desc">Віджети з вашим місцезнаходженням оновлюються, навіть коли додаток закрито. Потрібен доступ до геоданих «Дозволити завжди».</string>
+    <string name="s_widgets_display">Відображення</string>
+    <string name="s_widgets_update_time">Показувати час оновлення</string>
+    <string name="s_widgets_update_time_desc">Показувати поруч із назвою місця, коли погоду востаннє оновлено.</string>
     <string name="s_widgets_hint">Натисніть і утримуйте віджет, потім перетягніть маркери, щоб змінити розмір. Торкніться назви місця на віджеті, щоб перейти до наступного збереженого місця.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Зараз</string>

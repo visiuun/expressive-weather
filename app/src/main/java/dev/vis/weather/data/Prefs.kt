@@ -70,6 +70,7 @@ class Prefs(context: Context) {
             forecastModel = sp.getString("forecast_model", d.forecastModel) ?: d.forecastModel,
             localCorrection = sp.getBoolean("local_correction", d.localCorrection),
             showDataSource = sp.getBoolean("show_source", d.showDataSource),
+            widgetUpdateTime = sp.getBoolean("widget_update_time", d.widgetUpdateTime),
             autoUpdate = sp.getBoolean("auto_update", d.autoUpdate),
         )
     }
@@ -112,6 +113,7 @@ class Prefs(context: Context) {
             putString("forecast_model", s.forecastModel)
             putBoolean("local_correction", s.localCorrection)
             putBoolean("show_source", s.showDataSource)
+            putBoolean("widget_update_time", s.widgetUpdateTime)
             putBoolean("auto_update", s.autoUpdate)
         }
     }

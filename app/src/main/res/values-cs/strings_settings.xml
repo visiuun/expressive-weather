@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Poloha</string>
     <string name="s_widgets_follow_location">Sledovat polohu</string>
     <string name="s_widgets_follow_location_desc">Widgety nastavené na vaši polohu se aktualizují i při zavřené aplikaci. Vyžaduje přístup k poloze „Povolit vždy“.</string>
+    <string name="s_widgets_display">Zobrazení</string>
+    <string name="s_widgets_update_time">Zobrazit čas aktualizace</string>
+    <string name="s_widgets_update_time_desc">Vedle názvu místa ukáže, kdy bylo počasí naposledy aktualizováno.</string>
     <string name="s_widgets_hint">Podržte widget a tažením za úchyty změňte jeho velikost. Klepnutím na název místa ve widgetu přepnete na další uložené místo.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Teď</string>

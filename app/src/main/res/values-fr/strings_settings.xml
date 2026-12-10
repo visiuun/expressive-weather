@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Position</string>
     <string name="s_widgets_follow_location">Suivre votre position</string>
     <string name="s_widgets_follow_location_desc">Les widgets réglés sur votre position se mettent à jour même lorsque l\'appli est fermée. Nécessite l\'accès à la position « Toujours autoriser ».</string>
+    <string name="s_widgets_display">Affichage</string>
+    <string name="s_widgets_update_time">Afficher l\'heure de mise à jour</string>
+    <string name="s_widgets_update_time_desc">Indique à côté du nom du lieu quand la météo a été mise à jour pour la dernière fois.</string>
     <string name="s_widgets_hint">Appuyez de manière prolongée sur un widget, puis faites glisser ses poignées pour le redimensionner. Appuyez sur le nom du lieu d\'un widget pour passer au lieu enregistré suivant.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Maintenant</string>

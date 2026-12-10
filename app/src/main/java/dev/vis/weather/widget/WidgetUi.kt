@@ -400,10 +400,15 @@ fun PlaceLabel(
             Spacer(GlanceModifier.width(6.dp))
             LocalTime(d, zone, size, color)
         }
-        if (d.stale) {
-            // Data older than 3 h: say when it's from rather than pretending it's current.
+        // Data older than 3 h always says when it's from (in red) rather than pretending it's current;
+        // otherwise the time is shown only when the user turned it on in Settings > Widgets.
+        if (d.stale || d.s.widgetUpdateTime) {
+            val tint = if (d.stale) GlanceTheme.colors.error else GlanceTheme.colors.onSurfaceVariant
+            val small = (size.value - 2).sp
             Spacer(GlanceModifier.width(6.dp))
-            Txt(d.updated, (size.value - 2).sp, GlanceTheme.colors.error)
+            Glyph(R.drawable.ic_w_refresh, (small.value + 1).dp, tint)
+            Spacer(GlanceModifier.width(2.dp))
+            Txt(d.updated, small, tint)
         }
     }
 }

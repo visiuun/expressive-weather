@@ -210,7 +210,7 @@ fun SettingsScreen(
 }
 
 @Composable
-fun WidgetsScreen(onBack: () -> Unit) {
+fun WidgetsScreen(settings: Settings, update: ((Settings) -> Settings) -> Unit, onBack: () -> Unit) {
     val context = LocalContext.current
     val pinnable = Build.VERSION.SDK_INT >= 26 && AppWidgetManager.getInstance(context).isRequestPinAppWidgetSupported
     val requestBackgroundLocation = rememberBackgroundLocationRequest()
@@ -227,6 +227,14 @@ fun WidgetsScreen(onBack: () -> Unit) {
                     stringResource(R.string.s_widgets_follow_location), stringResource(R.string.s_widgets_follow_location_desc),
                     Icons.Rounded.NearMe, MaterialShapes.Circle, 0, 1, background,
                 ) { on -> if (on) requestBackgroundLocation() else openAppDetails(context) }
+            }
+        }
+        item {
+            Group(stringResource(R.string.s_widgets_display), w) {
+                SwitchItem(
+                    stringResource(R.string.s_widgets_update_time), stringResource(R.string.s_widgets_update_time_desc),
+                    Icons.Rounded.Update, MaterialShapes.Cookie9Sided, 0, 1, settings.widgetUpdateTime,
+                ) { v -> update { it.copy(widgetUpdateTime = v) } }
             }
         }
         item {

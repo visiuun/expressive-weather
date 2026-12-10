@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Standort</string>
     <string name="s_widgets_follow_location">Deinem Standort folgen</string>
     <string name="s_widgets_follow_location_desc">Widgets mit deinem Standort aktualisieren sich auch bei geschlossener App. Benötigt Standortzugriff „Immer zulassen“.</string>
+    <string name="s_widgets_display">Anzeige</string>
+    <string name="s_widgets_update_time">Aktualisierungszeit zeigen</string>
+    <string name="s_widgets_update_time_desc">Zeigt neben dem Ortsnamen, wann das Wetter zuletzt aktualisiert wurde.</string>
     <string name="s_widgets_hint">Halte ein Widget gedrückt und ziehe an den Griffen, um die Größe zu ändern. Tippe auf den Ortsnamen in einem Widget, um zum nächsten gespeicherten Ort zu wechseln.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Jetzt</string>

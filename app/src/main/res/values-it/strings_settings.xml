@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Posizione</string>
     <string name="s_widgets_follow_location">Segui la tua posizione</string>
     <string name="s_widgets_follow_location_desc">I widget impostati sulla tua posizione si aggiornano anche ad app chiusa. Richiede l\'accesso alla posizione “Consenti sempre”.</string>
+    <string name="s_widgets_display">Visualizzazione</string>
+    <string name="s_widgets_update_time">Mostra ora di aggiornamento</string>
+    <string name="s_widgets_update_time_desc">Mostra accanto al nome del luogo quando il meteo è stato aggiornato l\'ultima volta.</string>
     <string name="s_widgets_hint">Tieni premuto un widget, poi trascina le maniglie per ridimensionarlo. Tocca il nome del luogo su un widget per passare al luogo salvato successivo.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Ora</string>

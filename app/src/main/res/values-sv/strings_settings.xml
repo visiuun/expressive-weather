@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Plats</string>
     <string name="s_widgets_follow_location">Följ din plats</string>
     <string name="s_widgets_follow_location_desc">Widgetar som är inställda på din plats uppdateras även när appen är stängd. Kräver platsåtkomsten ”Tillåt alltid”.</string>
+    <string name="s_widgets_display">Visning</string>
+    <string name="s_widgets_update_time">Visa uppdateringstid</string>
+    <string name="s_widgets_update_time_desc">Visar bredvid platsnamnet när vädret senast uppdaterades.</string>
     <string name="s_widgets_hint">Tryck länge på en widget och dra sedan i handtagen för att ändra storlek. Tryck på platsnamnet i en widget för att byta till nästa sparade plats.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Nu</string>

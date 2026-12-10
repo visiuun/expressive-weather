@@ -77,6 +77,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.ui.Alignment
@@ -389,10 +390,30 @@ private fun Hero(f: Forecast, fmt: Fmt, settings: Settings, modifier: Modifier) 
                 Spacer(Modifier.height(10.dp))
                 dev.vis.weather.ui.detail.ObservationBadge(f, fmt)
             }
+            Spacer(Modifier.height(10.dp))
+            UpdatedLabel(f, fmt, if (withBg) fg.copy(alpha = 0.8f) else cs.onSurfaceVariant)
         }
     }
     // With the sky backdrop on, the hero sits directly on the live sky (see MainScreen); otherwise on the surface.
     Box(modifier) { body() }
+}
+
+/** "Updated just now" / "Updated 14:05", re-checked every 30 s so "just now" doesn't linger on screen. */
+@Composable
+private fun UpdatedLabel(f: Forecast, fmt: Fmt, color: androidx.compose.ui.graphics.Color) {
+    var now by remember { mutableLongStateOf(System.currentTimeMillis()) }
+    LaunchedEffect(f.fetchedAt) {
+        while (true) {
+            now = System.currentTimeMillis()
+            kotlinx.coroutines.delay(30_000)
+        }
+    }
+    Text(
+        if (now - f.fetchedAt < 60_000) stringResource(R.string.m_updated_just_now)
+        else stringResource(R.string.m_updated_at, fmt.time(f.fetchedAt / 1000)),
+        style = MaterialTheme.typography.labelLarge,
+        color = color,
+    )
 }
 
 @Composable
@@ -521,7 +542,6 @@ private fun summary(f: Forecast, fmt: Fmt): String {
 
 @Composable
 private fun Footer(f: Forecast, fmt: Fmt, modifier: Modifier, onCustomize: () -> Unit) {
-    val mins = ((System.currentTimeMillis() - f.fetchedAt) / 60000).toInt()
     Column(modifier.padding(top = 4.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         androidx.compose.material3.FilledTonalButton(onClick = onCustomize) {
             Icon(Icons.Rounded.Tune, null, Modifier.size(18.dp))
@@ -529,12 +549,6 @@ private fun Footer(f: Forecast, fmt: Fmt, modifier: Modifier, onCustomize: () ->
             Text(stringResource(R.string.h_customize_home))
         }
         Spacer(Modifier.height(14.dp))
-        Text(
-            if (mins < 1) stringResource(R.string.m_updated_just_now) else stringResource(R.string.m_updated_at, fmt.time(f.fetchedAt / 1000)),
-            style = MaterialTheme.typography.labelMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-        )
-        Spacer(Modifier.height(4.dp))
         Text(
             stringResource(R.string.m_footer_credits),
             style = MaterialTheme.typography.labelSmall,

@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Lokalizacja</string>
     <string name="s_widgets_follow_location">Śledź swoją lokalizację</string>
     <string name="s_widgets_follow_location_desc">Widżety ustawione na Twoją lokalizację aktualizują się nawet przy zamkniętej aplikacji. Wymaga dostępu do lokalizacji „Zezwalaj zawsze”.</string>
+    <string name="s_widgets_display">Wyświetlanie</string>
+    <string name="s_widgets_update_time">Pokazuj godzinę aktualizacji</string>
+    <string name="s_widgets_update_time_desc">Pokazuje obok nazwy miejsca, kiedy pogoda była ostatnio aktualizowana.</string>
     <string name="s_widgets_hint">Przytrzymaj widżet i przeciągnij uchwyty, by zmienić jego rozmiar. Kliknij nazwę miejsca na widżecie, by przełączyć go na kolejne zapisane miejsce.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Teraz</string>

@@ -64,6 +64,9 @@
     <string name="s_widgets_location">위치</string>
     <string name="s_widgets_follow_location">내 위치 따라가기</string>
     <string name="s_widgets_follow_location_desc">내 위치로 설정된 위젯은 앱이 닫혀 있어도 업데이트됩니다. 위치 액세스를 ‘항상 허용’으로 설정해야 해요.</string>
+    <string name="s_widgets_display">표시</string>
+    <string name="s_widgets_update_time">업데이트 시간 표시</string>
+    <string name="s_widgets_update_time_desc">장소 이름 옆에 날씨가 마지막으로 업데이트된 시간을 표시해요.</string>
     <string name="s_widgets_hint">위젯을 길게 누른 다음 핸들을 드래그해 크기를 조절하세요. 위젯의 장소 이름을 탭하면 저장된 다음 장소로 전환됩니다.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">현재</string>

@@ -64,6 +64,9 @@
     <string name="s_widgets_location">Konum</string>
     <string name="s_widgets_follow_location">Konumunuzu takip et</string>
     <string name="s_widgets_follow_location_desc">Konumunuza ayarlı widget\'lar uygulama kapalıyken de güncellenir. “Her zaman izin ver” konum erişimi gerekir.</string>
+    <string name="s_widgets_display">Görünüm</string>
+    <string name="s_widgets_update_time">Güncelleme saatini göster</string>
+    <string name="s_widgets_update_time_desc">Yer adının yanında havanın en son ne zaman güncellendiğini gösterir.</string>
     <string name="s_widgets_hint">Bir widget\'a dokunup basılı tutun, ardından boyutlandırmak için tutamaçlarını sürükleyin. Kayıtlı bir sonraki yerinize geçmek için widget üzerindeki yer adına dokunun.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Şimdi</string>

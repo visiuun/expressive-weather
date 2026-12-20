@@ -13,4 +13,7 @@
     <string name="wr_tile_description">Aktuální počasí tam, kde jste.</string>
     <string name="wr_tile_setup">Otevřete aplikaci a uvidíte počasí.</string>
     <string name="wr_open">Otevřít</string>
+    <string name="wr_now">Právě teď</string>
+    <string name="wr_tile_hourly_label">Příští hodiny</string>
+    <string name="wr_tile_hourly_description">Teplota na několik příštích hodin.</string>
 </resources>

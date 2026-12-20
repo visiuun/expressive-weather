@@ -13,4 +13,7 @@
     <string name="wr_tile_description">Текущая погода там, где вы находитесь.</string>
     <string name="wr_tile_setup">Откройте приложение, чтобы увидеть погоду.</string>
     <string name="wr_open">Открыть</string>
+    <string name="wr_now">Сейчас</string>
+    <string name="wr_tile_hourly_label">Ближайшие часы</string>
+    <string name="wr_tile_hourly_description">Температура на ближайшие часы.</string>
 </resources>

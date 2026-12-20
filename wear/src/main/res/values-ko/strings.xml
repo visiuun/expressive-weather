@@ -13,4 +13,7 @@
     <string name="wr_tile_description">현재 위치의 지금 날씨.</string>
     <string name="wr_tile_setup">앱을 열어 날씨를 확인하세요.</string>
     <string name="wr_open">열기</string>
+    <string name="wr_now">지금</string>
+    <string name="wr_tile_hourly_label">다음 몇 시간</string>
+    <string name="wr_tile_hourly_description">앞으로 몇 시간의 기온.</string>
 </resources>

@@ -27,4 +27,9 @@
     <string name="wr_tile_setup">Open the app to see the weather.</string>
     <!-- Tile button that opens the app -->
     <string name="wr_open">Open</string>
+    <!-- Header above the current wind, humidity, UV and so on -->
+    <string name="wr_now">Right now</string>
+    <!-- Name of the second Tile, which shows the next hours -->
+    <string name="wr_tile_hourly_label">Next hours</string>
+    <string name="wr_tile_hourly_description">The temperature for the next few hours.</string>
 </resources>

@@ -13,4 +13,7 @@
     <string name="wr_tile_description">Det aktuella vädret där du är.</string>
     <string name="wr_tile_setup">Öppna appen för att se vädret.</string>
     <string name="wr_open">Öppna</string>
+    <string name="wr_now">Just nu</string>
+    <string name="wr_tile_hourly_label">Kommande timmar</string>
+    <string name="wr_tile_hourly_description">Temperaturen de närmaste timmarna.</string>
 </resources>

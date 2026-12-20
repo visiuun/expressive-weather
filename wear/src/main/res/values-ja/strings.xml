@@ -13,4 +13,7 @@
     <string name="wr_tile_description">現在地の今の天気。</string>
     <string name="wr_tile_setup">アプリを開いて天気を表示します。</string>
     <string name="wr_open">開く</string>
+    <string name="wr_now">現在</string>
+    <string name="wr_tile_hourly_label">この先の数時間</string>
+    <string name="wr_tile_hourly_description">この先数時間の気温。</string>
 </resources>

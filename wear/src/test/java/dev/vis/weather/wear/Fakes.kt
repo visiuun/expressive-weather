@@ -30,8 +30,10 @@ fun fakeForecast(
     )
     val hours = (-24 until 48).map { i ->
         Hour(
-            time = NOW - NOW % 3600 + i * 3600L, temp = temp, feelsLike = temp - 3, humidity = humidity, dewPoint = 4.0,
-            precipProb = if (i in 3..6) rain else 5.0, precip = 0.0, code = code, isDay = isDay,
+            time = NOW - NOW % 3600 + i * 3600L, temp = temp + HOUR_SHAPE[(i + 24) % 24], feelsLike = temp - 3, humidity = humidity, dewPoint = 4.0,
+            precipProb = if (i in 3..6) rain else 5.0, precip = 0.0,
+            code = if (i in 3..6 && rain >= 40) (if (code >= 71) code else 61) else if (i in 1..2) maxOf(code, 2) else code,
+            isDay = if (i <= 3) isDay else (i + 13) % 24 in 7..16,
             windSpeed = wind, windDir = 200.0, windGust = wind * 1.6, uv = uv, pressure = 1016.0,
             visibility = 24000.0, cloudCover = 20.0,
         )
@@ -39,9 +41,10 @@ fun fakeForecast(
     val today = Instant.ofEpochSecond(NOW).atZone(ZONE).toLocalDate()
     val days = (0 until 7).map { d ->
         Day(
-            date = today.plusDays(d.toLong()), code = code, max = high, min = low, feelsMax = high - 2, feelsMin = low - 3,
+            date = today.plusDays(d.toLong()), code = DAY_CODES[d].takeIf { d > 0 && code < 71 } ?: code,
+            max = high + DAY_SHAPE[d], min = low + DAY_SHAPE[d] / 2, feelsMax = high - 2, feelsMin = low - 3,
             sunrise = NOW - 5 * 3600, sunset = NOW + 3 * 3600, daylight = 8 * 3600.0, sunshine = 4 * 3600.0, uvMax = uv,
-            precipSum = 1.2, precipHours = 2.0, precipProbMax = rain, windMax = wind, gustMax = wind * 1.6, windDir = 200.0,
+            precipSum = 1.2, precipHours = 2.0, precipProbMax = if (d == 0) rain else DAY_RAIN[d], windMax = wind, gustMax = wind * 1.6, windDir = 200.0,
         )
     }
     return Forecast(
@@ -49,6 +52,12 @@ fun fakeForecast(
         hourlyAll = hours, daily = days, minutely = emptyList(), air = null, fetchedAt = (NOW - 300) * 1000,
     )
 }
+
+/** Temperature change over the next hours and days, so the rows aren't all the same. */
+private val HOUR_SHAPE = doubleArrayOf(0.0, 0.4, 0.6, 0.3, -0.5, -1.4, -2.3, -3.0, -3.6, -4.1, -4.5, -4.8, -5.0, -5.2, -5.3, -5.4, -5.2, -4.6, -3.5, -2.2, -1.0, -0.2, 0.2, 0.1)
+private val DAY_SHAPE = doubleArrayOf(0.0, -1.0, 2.0, 4.0, 3.0, -2.0, -3.0)
+private val DAY_CODES = intArrayOf(0, 3, 61, 1, 0, 80, 95)
+private val DAY_RAIN = doubleArrayOf(0.0, 15.0, 85.0, 10.0, 0.0, 60.0, 70.0)
 
 val GHENT = Place("Ghent", "East Flanders, Belgium", 51.05, 3.72)
 

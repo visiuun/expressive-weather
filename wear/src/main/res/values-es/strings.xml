@@ -13,4 +13,7 @@
     <string name="wr_tile_description">El tiempo actual donde estás.</string>
     <string name="wr_tile_setup">Abre la app para ver el tiempo.</string>
     <string name="wr_open">Abrir</string>
+    <string name="wr_now">Ahora mismo</string>
+    <string name="wr_tile_hourly_label">Próximas horas</string>
+    <string name="wr_tile_hourly_description">La temperatura de las próximas horas.</string>
 </resources>

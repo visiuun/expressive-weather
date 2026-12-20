@@ -13,4 +13,7 @@
     <string name="wr_tile_description">您所在地的当前天气。</string>
     <string name="wr_tile_setup">打开应用查看天气。</string>
     <string name="wr_open">打开</string>
+    <string name="wr_now">当前</string>
+    <string name="wr_tile_hourly_label">未来几小时</string>
+    <string name="wr_tile_hourly_description">未来几小时的气温。</string>
 </resources>

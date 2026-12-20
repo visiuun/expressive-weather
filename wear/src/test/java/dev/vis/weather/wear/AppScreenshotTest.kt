@@ -37,8 +37,12 @@ class AppScreenshotTest(private val watch: Watch) {
         WeatherApp(state, onRefresh = {}, onAllowLocation = {}, onImperial = {}, nowSec = NOW)
     }
 
-    // The list has 11 items: header, hero, condition, range, 5 stats, units, updated.
-    private val lastIndex = 10
+    // header, hero, condition, range, "Hourly" + rows of hours, "Daily" + 7 days, "Right now" + 5 stats, units, updated.
+    // 12 hours make 3 rows of 4 on the large watch and 4 rows of 3 otherwise.
+    private val hourRows get() = if (watch == Watch.LARGE) 3 else 4
+    private val dailyIndex get() = 5 + hourRows
+    private val nowIndex get() = dailyIndex + 8
+    private val lastIndex get() = nowIndex + 7
 
     @Test
     fun sunnyTop() {
@@ -51,6 +55,41 @@ class AppScreenshotTest(private val watch: Watch) {
         show(ready(GHENT, fakeForecast()))
         rule.scrollToEnd(lastIndex)
         rule.captureRound(watch, "app_sunny_bottom")
+    }
+
+    @Test
+    fun sunnyHourly() {
+        show(ready(GHENT, fakeForecast()))
+        rule.scrollToEnd(5)
+        rule.captureRound(watch, "app_sunny_hourly")
+    }
+
+    @Test
+    fun sunnyDaily() {
+        show(ready(GHENT, fakeForecast()))
+        rule.scrollToEnd(dailyIndex + 2)
+        rule.captureRound(watch, "app_sunny_daily")
+    }
+
+    @Test
+    fun sunnyDetails() {
+        show(ready(GHENT, fakeForecast()))
+        rule.scrollToEnd(nowIndex + 2)
+        rule.captureRound(watch, "app_sunny_details")
+    }
+
+    @Test
+    fun snowImperialDaily() {
+        show(ready(GHENT, fakeForecast(temp = -27.0, code = 73, high = -21.0, low = -31.0, wind = 61.0, rain = 90.0), imperial))
+        rule.scrollToEnd(dailyIndex + 2)
+        rule.captureRound(watch, "app_snow_imperial_daily")
+    }
+
+    @Test
+    fun rainNightHourly() {
+        show(ready(LONG_PLACE, fakeForecast(temp = 6.0, code = 63, isDay = false, high = 8.0, low = 4.0, rain = 100.0, uv = 0.0), twelveHour))
+        rule.scrollToEnd(5)
+        rule.captureRound(watch, "app_rain_night_hourly_12h")
     }
 
     @Test

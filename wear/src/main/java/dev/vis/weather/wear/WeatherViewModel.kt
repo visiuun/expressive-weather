@@ -9,7 +9,6 @@ import dev.vis.weather.data.LocationProvider
 import dev.vis.weather.data.Place
 import dev.vis.weather.data.Prefs
 import dev.vis.weather.data.Settings
-import dev.vis.weather.wear.tile.WeatherTileService
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -77,13 +76,13 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
                 place, forecast, prefs.settings.value, refreshing = false,
                 failed = System.currentTimeMillis() - forecast.fetchedAt > STALE_MS,
             )
-            WeatherTileService.requestUpdate(ctx)
+            Refresh.redraw(ctx)
         }
     }
 
     fun setImperial(imperial: Boolean) {
         prefs.updateSettings { WatchSettings.withUnits(it, imperial) }
         _state.update { s -> if (s is WeatherUiState.Ready) s.copy(settings = prefs.settings.value) else s }
-        WeatherTileService.requestUpdate(getApplication())
+        Refresh.redraw(getApplication())
     }
 }

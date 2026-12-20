@@ -13,4 +13,7 @@
     <string name="wr_tile_description">Ο τρέχων καιρός εκεί που βρίσκεστε.</string>
     <string name="wr_tile_setup">Ανοίξτε την εφαρμογή για να δείτε τον καιρό.</string>
     <string name="wr_open">Άνοιγμα</string>
+    <string name="wr_now">Αυτή τη στιγμή</string>
+    <string name="wr_tile_hourly_label">Επόμενες ώρες</string>
+    <string name="wr_tile_hourly_description">Η θερμοκρασία για τις επόμενες ώρες.</string>
 </resources>

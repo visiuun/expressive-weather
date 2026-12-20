@@ -13,4 +13,7 @@
     <string name="wr_tile_description">Het huidige weer waar je bent.</string>
     <string name="wr_tile_setup">Open de app om het weer te zien.</string>
     <string name="wr_open">Openen</string>
+    <string name="wr_now">Nu</string>
+    <string name="wr_tile_hourly_label">Komende uren</string>
+    <string name="wr_tile_hourly_description">De temperatuur voor de komende uren.</string>
 </resources>

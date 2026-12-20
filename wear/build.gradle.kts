@@ -95,6 +95,8 @@ dependencies {
 
     // Tile
     implementation("androidx.wear.tiles:tiles:1.6.2")
+    implementation("androidx.wear.watchface:watchface-complications-data-source-ktx:1.3.0")
+    implementation("androidx.work:work-runtime:2.11.0")
     implementation("androidx.wear.protolayout:protolayout:1.4.2")
     implementation("androidx.wear.protolayout:protolayout-material3:1.4.2")
     implementation("androidx.concurrent:concurrent-futures-ktx:1.3.0")
@@ -105,6 +107,10 @@ dependencies {
     testImplementation("org.robolectric:robolectric:4.18.1")
     testImplementation("androidx.test.ext:junit:1.3.0")
     testImplementation("androidx.compose.ui:ui-test-junit4")
+    testImplementation("androidx.wear.tiles:tiles-testing:1.6.2")
+    // Draws complications like a watch face does, for the screenshot tests. Debug-only because
+    // its resources have to be merged into the app for Robolectric (same as tiles-renderer).
+    debugImplementation("androidx.wear.watchface:watchface-complications-rendering:1.2.1")
     testImplementation("io.github.takahirom.roborazzi:roborazzi:1.82.0")
     testImplementation("io.github.takahirom.roborazzi:roborazzi-compose:1.82.0")
     // Debug only: the screenshot tests render the Tile with it (its resources must be in the APK under test).

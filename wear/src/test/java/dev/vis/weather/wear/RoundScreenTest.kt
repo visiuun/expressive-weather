@@ -82,6 +82,8 @@ fun screenshotPath(watch: Watch, name: String) = "src/test/screenshots/${watch.n
 
 val metric = Settings()
 val imperial = WatchSettings.withUnits(Settings(), imperial = true)
+/** Metric with a 12-hour clock: "11 PM" is the widest hour label. */
+val twelveHour = Settings().copy(use24h = false)
 
 /** Capture the whole screen, check it for clipping and save it. */
 fun androidx.compose.ui.test.junit4.ComposeContentTestRule.captureRound(watch: Watch, name: String) {

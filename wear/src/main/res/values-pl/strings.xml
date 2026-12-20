@@ -13,4 +13,7 @@
     <string name="wr_tile_description">Aktualna pogoda tam, gdzie jesteś.</string>
     <string name="wr_tile_setup">Otwórz aplikację, aby zobaczyć pogodę.</string>
     <string name="wr_open">Otwórz</string>
+    <string name="wr_now">Teraz</string>
+    <string name="wr_tile_hourly_label">Najbliższe godziny</string>
+    <string name="wr_tile_hourly_description">Temperatura na najbliższe godziny.</string>
 </resources>

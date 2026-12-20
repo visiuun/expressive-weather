@@ -13,4 +13,7 @@
     <string name="wr_tile_description">Поточна погода там, де ви є.</string>
     <string name="wr_tile_setup">Відкрийте застосунок, щоб побачити погоду.</string>
     <string name="wr_open">Відкрити</string>
+    <string name="wr_now">Зараз</string>
+    <string name="wr_tile_hourly_label">Найближчі години</string>
+    <string name="wr_tile_hourly_description">Температура на найближчі години.</string>
 </resources>

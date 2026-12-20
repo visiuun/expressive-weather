@@ -13,4 +13,7 @@
     <string name="wr_tile_description">O clima atual onde você está.</string>
     <string name="wr_tile_setup">Abra o app para ver o clima.</string>
     <string name="wr_open">Abrir</string>
+    <string name="wr_now">Agora</string>
+    <string name="wr_tile_hourly_label">Próximas horas</string>
+    <string name="wr_tile_hourly_description">A temperatura das próximas horas.</string>
 </resources>

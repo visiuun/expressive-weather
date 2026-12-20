@@ -55,6 +55,13 @@ import androidx.wear.compose.material3.Text
 import androidx.wear.compose.material3.lazy.TransformationSpec
 import androidx.wear.compose.material3.lazy.rememberTransformationSpec
 import androidx.wear.compose.material3.lazy.transformedHeight
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.ui.platform.LocalConfiguration
+import dev.vis.weather.data.Day
+import dev.vis.weather.data.Hour
+import dev.vis.weather.wear.nextDays
+import dev.vis.weather.wear.nextHours
+import java.time.LocalDate
 import dev.vis.weather.core.R as CoreR
 import dev.vis.weather.data.WeatherInfo
 import dev.vis.weather.ui.Fmt
@@ -65,7 +72,7 @@ import dev.vis.weather.wear.WeatherUiState
 import dev.vis.weather.wear.weatherArt
 
 /**
- * The watch app: one scrolling screen with the current conditions.
+ * The watch app: one scrolling screen with the current conditions, the next hours and days.
  *
  * Round screens clip anything near the edge, so nothing here is positioned by hand:
  * [ScreenScaffold] gives the list the Material padding for the screen size (a percentage of it,
@@ -125,6 +132,12 @@ private fun WeatherList(
     val fmt = Fmt(state.settings, f.zone)
     val now = Conditions.of(f, nowSec)
     val spec = rememberTransformationSpec()
+    val config = LocalConfiguration.current
+    // Four hours a row where there's room, three on small watches and at large font sizes.
+    val perRow = if (config.screenWidthDp >= 225 && config.fontScale <= 1.1f) 4 else 3
+    val hourRows = nextHours(f, nowSec, 12).chunked(perRow)
+    val today = fmt.localDate(nowSec)
+    val days = nextDays(f, nowSec, 7)
     val stats = listOf(
         Stat(Icons.Rounded.Thermostat, stringResource(CoreR.string.m_metric_feels), fmt.temp(now.feelsLike)),
         Stat(Icons.Rounded.Air, stringResource(CoreR.string.m_metric_wind), "${fmt.wind(now.windKmh)} ${WeatherInfo.compass(now.windDir)}"),
@@ -179,6 +192,19 @@ private fun WeatherList(
                     maxLines = 2,
                 )
             }
+            item { SectionHeader(stringResource(CoreR.string.d_card_hourly), spec) }
+            hourRows.forEach { row ->
+                item {
+                    HourCard(row, perRow, fmt, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec))
+                }
+            }
+            item { SectionHeader(stringResource(CoreR.string.d_card_daily), spec) }
+            days.forEach { d ->
+                item {
+                    DayCard(d, fmt, today, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec))
+                }
+            }
+            item { SectionHeader(stringResource(R.string.wr_now), spec) }
             stats.forEach { s ->
                 item {
                     StatCard(s, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec))
@@ -267,6 +293,93 @@ private fun StatCard(stat: Stat, modifier: Modifier, transformation: SurfaceTran
                     overflow = TextOverflow.Ellipsis,
                 )
                 Text(stat.value, style = MaterialTheme.typography.titleMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
+            }
+        }
+    }
+}
+
+@Composable
+private fun TransformingLazyColumnItemScope.SectionHeader(text: String, spec: TransformationSpec) {
+    ListHeader(
+        modifier = Modifier.fillMaxWidth().transformedHeight(this, spec),
+        transformation = SurfaceTransformation(spec),
+    ) {
+        Text(text, textAlign = TextAlign.Center, maxLines = 2, overflow = TextOverflow.Ellipsis)
+    }
+}
+
+/** Shown under an hour or a day when rain is likely enough to matter. */
+private fun rainText(fmt: Fmt, chance: Double): String = if (chance.isNaN() || chance < 20) "" else fmt.pct(chance)
+
+/** A row of hours: time, weather glyph, temperature and the chance of rain. */
+@Composable
+private fun HourCard(hours: List<Hour>, perRow: Int, fmt: Fmt, modifier: Modifier, transformation: SurfaceTransformation) {
+    Card(
+        modifier = modifier,
+        transformation = transformation,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
+        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp),
+    ) {
+        Row(Modifier.fillMaxWidth()) {
+            hours.forEach { h ->
+                Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
+                    Text(
+                        fmt.hour(h.time),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis,
+                    )
+                    WeatherGlyph(h.code, h.isDay, Modifier.padding(vertical = 3.dp).size(22.dp))
+                    Text(fmt.temp(h.temp), style = MaterialTheme.typography.titleSmall, maxLines = 1)
+                    Text(
+                        rainText(fmt, h.precipProb),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.primary,
+                        maxLines = 1,
+                    )
+                }
+            }
+            // Keep the last row's columns as wide as the others.
+            repeat(perRow - hours.size) { Spacer(Modifier.weight(1f)) }
+        }
+    }
+}
+
+/** One day: name and chance of rain, the glyph, then the high above the low. */
+@Composable
+private fun DayCard(day: Day, fmt: Fmt, today: LocalDate, modifier: Modifier, transformation: SurfaceTransformation) {
+    Card(
+        // Slightly inset and flatter than the other cards: with two lines on each side a full-width
+        // day card would touch the curve of the screen before the list starts shrinking it.
+        modifier = modifier.padding(horizontal = 4.dp),
+        transformation = transformation,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Text(
+                    fmt.dayName(day.date, today),
+                    style = MaterialTheme.typography.titleSmall,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                val rain = rainText(fmt, day.precipProbMax)
+                if (rain.isNotEmpty()) {
+                    Text(rain, style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.primary, maxLines = 1)
+                }
+            }
+            WeatherGlyph(day.code, true, Modifier.size(24.dp))
+            Spacer(Modifier.width(8.dp))
+            Column(horizontalAlignment = Alignment.End) {
+                Text(fmt.temp(day.max), style = MaterialTheme.typography.titleSmall, maxLines = 1)
+                Text(
+                    fmt.temp(day.min),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                )
             }
         }
     }

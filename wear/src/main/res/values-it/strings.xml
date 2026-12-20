@@ -13,4 +13,7 @@
     <string name="wr_tile_description">Il meteo attuale dove ti trovi.</string>
     <string name="wr_tile_setup">Apri l\'app per vedere il meteo.</string>
     <string name="wr_open">Apri</string>
+    <string name="wr_now">In questo momento</string>
+    <string name="wr_tile_hourly_label">Prossime ore</string>
+    <string name="wr_tile_hourly_description">La temperatura delle prossime ore.</string>
 </resources>

@@ -14,6 +14,8 @@ import androidx.wear.protolayout.expression.VersionBuilders
 import androidx.wear.tiles.renderer.TileRenderer
 import com.github.takahirom.roborazzi.captureRoboImage
 import dev.vis.weather.wear.tile.TileData
+import dev.vis.weather.wear.tile.TileHour
+import dev.vis.weather.wear.tile.hourlyTileLayout
 import dev.vis.weather.wear.tile.tileLayout
 import dev.vis.weather.wear.ui.Look
 import org.junit.Before
@@ -34,7 +36,11 @@ class TileScreenshotTest(private val watch: Watch) {
     @Before
     fun setUp() = watch.apply()
 
-    private fun render(name: String, data: TileData?) {
+    private fun render(
+        name: String,
+        data: TileData?,
+        layout: (Context, DeviceParametersBuilders.DeviceParameters, ProtoLayoutScope, TileData?) -> LayoutElementBuilders.LayoutElement = ::tileLayout,
+    ) {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val metrics = context.resources.displayMetrics
         val config = context.resources.configuration
@@ -48,7 +54,7 @@ class TileScreenshotTest(private val watch: Watch) {
             .setRendererSchemaVersion(VersionBuilders.VersionInfo.Builder().setMajor(1).setMinor(500).build())
             .build()
         val scope = ProtoLayoutScope(device.rendererSchemaVersion)
-        val root = tileLayout(context, device, scope, data)
+        val root = layout(context, device, scope, data)
         val layout = LayoutElementBuilders.Layout.Builder().setRoot(root).build()
         val resources = scope.collectResources()
 
@@ -71,12 +77,36 @@ class TileScreenshotTest(private val watch: Watch) {
     }
 
     @Test
-    fun sunny() = render("tile_sunny", TileData("Ghent", "12°", "Sunny", "↑14° ↓3°", Look.CLEAR_DAY, R.drawable.ic_launcher_mono_sunny))
+    fun sunny() = render("tile_sunny", TileData("Ghent", "12°", "Sunny", "↑14° ↓3°", Look.CLEAR_DAY, R.drawable.ic_glyph_sunny))
 
     @Test
     fun longTextsImperial() = render(
         "tile_long_texts",
-        TileData(LONG_PLACE.name, "-17°", "Thunderstorm with hail", "↑-6° ↓-24°", Look.THUNDER_NIGHT, R.drawable.ic_launcher_mono_stormy),
+        TileData(LONG_PLACE.name, "-17°", "Thunderstorm with hail", "↑-6° ↓-24°", Look.THUNDER_NIGHT, R.drawable.ic_glyph_stormy),
+    )
+
+    private val hours = listOf(
+        TileHour("14:00", "12°", R.drawable.ic_glyph_partly),
+        TileHour("15:00", "11°", R.drawable.ic_glyph_rainy),
+        TileHour("16:00", "9°", R.drawable.ic_glyph_rainy),
+        TileHour("17:00", "8°", R.drawable.ic_glyph_partly_night),
+    )
+
+    @Test
+    fun hourly() = render(
+        "tile_hourly",
+        TileData("Ghent", "12°", "Sunny", "↑14° ↓3°", Look.RAIN_DAY, R.drawable.ic_glyph_rainy, hours),
+        ::hourlyTileLayout,
+    )
+
+    @Test
+    fun hourlyWidest() = render(
+        "tile_hourly_12h_long",
+        TileData(
+            LONG_PLACE.name, "-17°", "Snow", "", Look.SNOW_DAY, R.drawable.ic_glyph_snowy,
+            listOf("10 PM", "11 PM", "12 AM", "1 AM").map { TileHour(it, "-17°", R.drawable.ic_glyph_snowy) },
+        ),
+        ::hourlyTileLayout,
     )
 
     @Test

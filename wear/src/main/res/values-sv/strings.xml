@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Tillåt plats för att se vädret där du är.</string>
+    <string name="wr_allow">Tillåt</string>
+    <string name="wr_no_location">Hittade inte din plats. Kontrollera att platstjänster är på.</string>
+    <string name="wr_retry">Försök igen</string>
+    <string name="wr_refresh">Uppdatera</string>
+    <string name="wr_updated">Uppdaterad %1$s</string>
+    <string name="wr_offline">Kunde inte uppdatera</string>
+    <string name="wr_imperial">Brittiska enheter</string>
+    <string name="wr_rain_chance">Risk för regn</string>
+    <string name="wr_tile_label">Väder</string>
+    <string name="wr_tile_description">Det aktuella vädret där du är.</string>
+    <string name="wr_tile_setup">Öppna appen för att se vädret.</string>
+    <string name="wr_open">Öppna</string>
+</resources>

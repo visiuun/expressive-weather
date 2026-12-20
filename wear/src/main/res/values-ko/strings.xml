@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">현재 위치의 날씨를 보려면 위치 권한을 허용하세요.</string>
+    <string name="wr_allow">허용</string>
+    <string name="wr_no_location">위치를 찾을 수 없습니다. 위치가 켜져 있는지 확인하세요.</string>
+    <string name="wr_retry">다시 시도</string>
+    <string name="wr_refresh">새로고침</string>
+    <string name="wr_updated">%1$s 업데이트됨</string>
+    <string name="wr_offline">업데이트하지 못함</string>
+    <string name="wr_imperial">야드파운드법</string>
+    <string name="wr_rain_chance">강수 확률</string>
+    <string name="wr_tile_label">날씨</string>
+    <string name="wr_tile_description">현재 위치의 지금 날씨.</string>
+    <string name="wr_tile_setup">앱을 열어 날씨를 확인하세요.</string>
+    <string name="wr_open">열기</string>
+</resources>

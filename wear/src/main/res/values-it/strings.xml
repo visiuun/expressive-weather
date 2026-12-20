@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Consenti la posizione per vedere il meteo dove ti trovi.</string>
+    <string name="wr_allow">Consenti</string>
+    <string name="wr_no_location">Impossibile trovare la posizione. Controlla che la posizione sia attiva.</string>
+    <string name="wr_retry">Riprova</string>
+    <string name="wr_refresh">Aggiorna</string>
+    <string name="wr_updated">Aggiornato alle %1$s</string>
+    <string name="wr_offline">Aggiornamento non riuscito</string>
+    <string name="wr_imperial">Unità imperiali</string>
+    <string name="wr_rain_chance">Probabilità di pioggia</string>
+    <string name="wr_tile_label">Meteo</string>
+    <string name="wr_tile_description">Il meteo attuale dove ti trovi.</string>
+    <string name="wr_tile_setup">Apri l\'app per vedere il meteo.</string>
+    <string name="wr_open">Apri</string>
+</resources>

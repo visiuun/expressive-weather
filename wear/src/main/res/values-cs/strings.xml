@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Povolte polohu, abyste viděli počasí tam, kde jste.</string>
+    <string name="wr_allow">Povolit</string>
+    <string name="wr_no_location">Polohu se nepodařilo zjistit. Zkontrolujte, zda je poloha zapnutá.</string>
+    <string name="wr_retry">Zkusit znovu</string>
+    <string name="wr_refresh">Obnovit</string>
+    <string name="wr_updated">Aktualizováno %1$s</string>
+    <string name="wr_offline">Aktualizace se nezdařila</string>
+    <string name="wr_imperial">Imperiální jednotky</string>
+    <string name="wr_rain_chance">Šance na déšť</string>
+    <string name="wr_tile_label">Počasí</string>
+    <string name="wr_tile_description">Aktuální počasí tam, kde jste.</string>
+    <string name="wr_tile_setup">Otevřete aplikaci a uvidíte počasí.</string>
+    <string name="wr_open">Otevřít</string>
+</resources>

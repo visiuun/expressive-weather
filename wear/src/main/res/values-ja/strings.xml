@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">現在地の天気を表示するには位置情報を許可してください。</string>
+    <string name="wr_allow">許可</string>
+    <string name="wr_no_location">現在地が見つかりません。位置情報がオンか確認してください。</string>
+    <string name="wr_retry">再試行</string>
+    <string name="wr_refresh">更新</string>
+    <string name="wr_updated">%1$s に更新</string>
+    <string name="wr_offline">更新できませんでした</string>
+    <string name="wr_imperial">ヤード・ポンド法</string>
+    <string name="wr_rain_chance">降水確率</string>
+    <string name="wr_tile_label">天気</string>
+    <string name="wr_tile_description">現在地の今の天気。</string>
+    <string name="wr_tile_setup">アプリを開いて天気を表示します。</string>
+    <string name="wr_open">開く</string>
+</resources>

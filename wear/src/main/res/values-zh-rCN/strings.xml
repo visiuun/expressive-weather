@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">允许位置权限以查看您所在地的天气。</string>
+    <string name="wr_allow">允许</string>
+    <string name="wr_no_location">找不到您的位置。请检查位置信息是否已开启。</string>
+    <string name="wr_retry">重试</string>
+    <string name="wr_refresh">刷新</string>
+    <string name="wr_updated">%1$s 更新</string>
+    <string name="wr_offline">无法更新</string>
+    <string name="wr_imperial">英制单位</string>
+    <string name="wr_rain_chance">降雨概率</string>
+    <string name="wr_tile_label">天气</string>
+    <string name="wr_tile_description">您所在地的当前天气。</string>
+    <string name="wr_tile_setup">打开应用查看天气。</string>
+    <string name="wr_open">打开</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expressive Weather</string>
+    <!-- Shown on the watch before location access is granted -->
+    <string name="wr_location_needed">Allow location to see the weather where you are.</string>
+    <!-- Button that asks for location access -->
+    <string name="wr_allow">Allow</string>
+    <!-- Shown when the watch has no location fix and no saved place -->
+    <string name="wr_no_location">Couldn\'t find your location. Check that location is on.</string>
+    <string name="wr_retry">Try again</string>
+    <!-- Content description of the refresh button -->
+    <string name="wr_refresh">Refresh</string>
+    <!-- %1$s = time of the last update, e.g. "14:05" -->
+    <string name="wr_updated">Updated %1$s</string>
+    <!-- Shown under the time when the last refresh failed and older data is shown -->
+    <string name="wr_offline">Couldn\'t update</string>
+    <!-- Switch: Fahrenheit, mph, inches and miles instead of metric units -->
+    <string name="wr_imperial">Imperial units</string>
+    <!-- Highest and lowest temperature today, e.g. "↑14° ↓3°" -->
+    <string name="wr_high_low">↑%1$s ↓%2$s</string>
+    <!-- Highest chance of rain in the next 12 hours -->
+    <string name="wr_rain_chance">Chance of rain</string>
+    <!-- Name of the Tile in the watch's tile picker -->
+    <string name="wr_tile_label">Weather</string>
+    <string name="wr_tile_description">The current weather where you are.</string>
+    <!-- Tile text before the app has a place -->
+    <string name="wr_tile_setup">Open the app to see the weather.</string>
+    <!-- Tile button that opens the app -->
+    <string name="wr_open">Open</string>
+</resources>

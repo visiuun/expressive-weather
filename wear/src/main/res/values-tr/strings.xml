@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Bulunduğunuz yerin hava durumunu görmek için konuma izin verin.</string>
+    <string name="wr_allow">İzin ver</string>
+    <string name="wr_no_location">Konumunuz bulunamadı. Konumun açık olduğunu kontrol edin.</string>
+    <string name="wr_retry">Tekrar dene</string>
+    <string name="wr_refresh">Yenile</string>
+    <string name="wr_updated">%1$s güncellendi</string>
+    <string name="wr_offline">Güncellenemedi</string>
+    <string name="wr_imperial">İngiliz ölçü birimleri</string>
+    <string name="wr_rain_chance">Yağmur olasılığı</string>
+    <string name="wr_tile_label">Hava durumu</string>
+    <string name="wr_tile_description">Bulunduğunuz yerdeki güncel hava durumu.</string>
+    <string name="wr_tile_setup">Hava durumunu görmek için uygulamayı açın.</string>
+    <string name="wr_open">Aç</string>
+</resources>

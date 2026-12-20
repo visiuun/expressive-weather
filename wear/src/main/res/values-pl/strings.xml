@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Zezwól na dostęp do lokalizacji, aby zobaczyć pogodę tam, gdzie jesteś.</string>
+    <string name="wr_allow">Zezwól</string>
+    <string name="wr_no_location">Nie znaleziono lokalizacji. Sprawdź, czy lokalizacja jest włączona.</string>
+    <string name="wr_retry">Spróbuj ponownie</string>
+    <string name="wr_refresh">Odśwież</string>
+    <string name="wr_updated">Zaktualizowano %1$s</string>
+    <string name="wr_offline">Nie udało się zaktualizować</string>
+    <string name="wr_imperial">Jednostki imperialne</string>
+    <string name="wr_rain_chance">Szansa na deszcz</string>
+    <string name="wr_tile_label">Pogoda</string>
+    <string name="wr_tile_description">Aktualna pogoda tam, gdzie jesteś.</string>
+    <string name="wr_tile_setup">Otwórz aplikację, aby zobaczyć pogodę.</string>
+    <string name="wr_open">Otwórz</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Erlaube den Standortzugriff, um das Wetter an deinem Ort zu sehen.</string>
+    <string name="wr_allow">Erlauben</string>
+    <string name="wr_no_location">Standort nicht gefunden. Prüfe, ob der Standort aktiviert ist.</string>
+    <string name="wr_retry">Erneut versuchen</string>
+    <string name="wr_refresh">Aktualisieren</string>
+    <string name="wr_updated">Aktualisiert %1$s</string>
+    <string name="wr_offline">Aktualisierung fehlgeschlagen</string>
+    <string name="wr_imperial">Imperiale Einheiten</string>
+    <string name="wr_rain_chance">Regenwahrscheinlichkeit</string>
+    <string name="wr_tile_label">Wetter</string>
+    <string name="wr_tile_description">Das aktuelle Wetter an deinem Ort.</string>
+    <string name="wr_tile_setup">Öffne die App, um das Wetter zu sehen.</string>
+    <string name="wr_open">Öffnen</string>
+</resources>

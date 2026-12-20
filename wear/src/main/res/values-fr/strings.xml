@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Autorisez la localisation pour voir la météo là où vous êtes.</string>
+    <string name="wr_allow">Autoriser</string>
+    <string name="wr_no_location">Position introuvable. Vérifiez que la localisation est activée.</string>
+    <string name="wr_retry">Réessayer</string>
+    <string name="wr_refresh">Actualiser</string>
+    <string name="wr_updated">Mis à jour à %1$s</string>
+    <string name="wr_offline">Échec de la mise à jour</string>
+    <string name="wr_imperial">Unités impériales</string>
+    <string name="wr_rain_chance">Risque de pluie</string>
+    <string name="wr_tile_label">Météo</string>
+    <string name="wr_tile_description">La météo actuelle là où vous êtes.</string>
+    <string name="wr_tile_setup">Ouvrez l\'appli pour voir la météo.</string>
+    <string name="wr_open">Ouvrir</string>
+</resources>

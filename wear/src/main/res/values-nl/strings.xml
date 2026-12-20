@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Sta locatie toe om het weer te zien waar je bent.</string>
+    <string name="wr_allow">Toestaan</string>
+    <string name="wr_no_location">Je locatie is niet gevonden. Controleer of locatie aanstaat.</string>
+    <string name="wr_retry">Opnieuw</string>
+    <string name="wr_refresh">Vernieuwen</string>
+    <string name="wr_updated">Bijgewerkt %1$s</string>
+    <string name="wr_offline">Bijwerken mislukt</string>
+    <string name="wr_imperial">Imperiale eenheden</string>
+    <string name="wr_rain_chance">Kans op regen</string>
+    <string name="wr_tile_label">Weer</string>
+    <string name="wr_tile_description">Het huidige weer waar je bent.</string>
+    <string name="wr_tile_setup">Open de app om het weer te zien.</string>
+    <string name="wr_open">Openen</string>
+</resources>

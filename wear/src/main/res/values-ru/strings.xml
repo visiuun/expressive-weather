@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Разрешите доступ к местоположению, чтобы видеть погоду там, где вы находитесь.</string>
+    <string name="wr_allow">Разрешить</string>
+    <string name="wr_no_location">Не удалось определить местоположение. Проверьте, что геолокация включена.</string>
+    <string name="wr_retry">Повторить</string>
+    <string name="wr_refresh">Обновить</string>
+    <string name="wr_updated">Обновлено в %1$s</string>
+    <string name="wr_offline">Не удалось обновить</string>
+    <string name="wr_imperial">Имперские единицы</string>
+    <string name="wr_rain_chance">Вероятность дождя</string>
+    <string name="wr_tile_label">Погода</string>
+    <string name="wr_tile_description">Текущая погода там, где вы находитесь.</string>
+    <string name="wr_tile_setup">Откройте приложение, чтобы увидеть погоду.</string>
+    <string name="wr_open">Открыть</string>
+</resources>

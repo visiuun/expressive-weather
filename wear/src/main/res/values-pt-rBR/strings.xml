@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Permita a localização para ver o clima onde você está.</string>
+    <string name="wr_allow">Permitir</string>
+    <string name="wr_no_location">Não foi possível encontrar sua localização. Verifique se a localização está ativada.</string>
+    <string name="wr_retry">Tentar de novo</string>
+    <string name="wr_refresh">Atualizar</string>
+    <string name="wr_updated">Atualizado às %1$s</string>
+    <string name="wr_offline">Não foi possível atualizar</string>
+    <string name="wr_imperial">Unidades imperiais</string>
+    <string name="wr_rain_chance">Chance de chuva</string>
+    <string name="wr_tile_label">Clima</string>
+    <string name="wr_tile_description">O clima atual onde você está.</string>
+    <string name="wr_tile_setup">Abra o app para ver o clima.</string>
+    <string name="wr_open">Abrir</string>
+</resources>

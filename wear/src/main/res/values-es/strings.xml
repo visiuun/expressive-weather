@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Permite la ubicación para ver el tiempo donde estás.</string>
+    <string name="wr_allow">Permitir</string>
+    <string name="wr_no_location">No se encontró tu ubicación. Comprueba que la ubicación esté activada.</string>
+    <string name="wr_retry">Reintentar</string>
+    <string name="wr_refresh">Actualizar</string>
+    <string name="wr_updated">Actualizado %1$s</string>
+    <string name="wr_offline">No se pudo actualizar</string>
+    <string name="wr_imperial">Unidades imperiales</string>
+    <string name="wr_rain_chance">Probabilidad de lluvia</string>
+    <string name="wr_tile_label">Tiempo</string>
+    <string name="wr_tile_description">El tiempo actual donde estás.</string>
+    <string name="wr_tile_setup">Abre la app para ver el tiempo.</string>
+    <string name="wr_open">Abrir</string>
+</resources>

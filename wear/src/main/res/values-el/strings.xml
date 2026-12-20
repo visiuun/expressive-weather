@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Επιτρέψτε την τοποθεσία για να δείτε τον καιρό εκεί που βρίσκεστε.</string>
+    <string name="wr_allow">Αποδοχή</string>
+    <string name="wr_no_location">Δεν βρέθηκε η τοποθεσία σας. Ελέγξτε ότι η τοποθεσία είναι ενεργή.</string>
+    <string name="wr_retry">Δοκιμή ξανά</string>
+    <string name="wr_refresh">Ανανέωση</string>
+    <string name="wr_updated">Ενημέρωση %1$s</string>
+    <string name="wr_offline">Η ενημέρωση απέτυχε</string>
+    <string name="wr_imperial">Αγγλοσαξονικές μονάδες</string>
+    <string name="wr_rain_chance">Πιθανότητα βροχής</string>
+    <string name="wr_tile_label">Καιρός</string>
+    <string name="wr_tile_description">Ο τρέχων καιρός εκεί που βρίσκεστε.</string>
+    <string name="wr_tile_setup">Ανοίξτε την εφαρμογή για να δείτε τον καιρό.</string>
+    <string name="wr_open">Άνοιγμα</string>
+</resources>

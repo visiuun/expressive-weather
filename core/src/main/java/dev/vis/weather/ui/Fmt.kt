@@ -1,6 +1,6 @@
 package dev.vis.weather.ui
 
-import dev.vis.weather.R
+import dev.vis.weather.core.R
 import dev.vis.weather.L
 import dev.vis.weather.data.PrecipUnit
 import dev.vis.weather.data.PressureUnit

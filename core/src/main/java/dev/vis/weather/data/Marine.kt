@@ -2,7 +2,7 @@ package dev.vis.weather.data
 
 import androidx.annotation.StringRes
 import dev.vis.weather.L
-import dev.vis.weather.R
+import dev.vis.weather.core.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
@@ -50,7 +50,7 @@ data class Marine(val hourly: List<MarineHour>, val daily: List<MarineDay>) {
                 "swell_wave_period,swell_wave_direction,sea_surface_temperature,ocean_current_velocity," +
                 "ocean_current_direction,sea_level_height_msl"
 
-        private val USER_AGENT = "ExpressiveWeather/${dev.vis.weather.BuildConfig.VERSION_NAME} (+${Updater.REPO_URL})"
+        private val USER_AGENT get() = UserAgent.value
 
         /** Raw Marine API JSON (cache it next to the forecast), or null on failure. Inland points return all-null data. */
         suspend fun fetchJson(lat: Double, lon: Double): String? = withContext(Dispatchers.IO) {

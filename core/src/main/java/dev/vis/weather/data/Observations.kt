@@ -57,7 +57,7 @@ object Observations {
     /** Larger differences are more likely a bad report or a very different site than a model error. */
     private const val MAX_BIAS = 6.0
 
-    private val USER_AGENT = "ExpressiveWeather/${dev.vis.weather.BuildConfig.VERSION_NAME} (+${Updater.REPO_URL})"
+    private val USER_AGENT get() = UserAgent.value
 
     private fun Double.c() = String.format(Locale.US, "%.1f", this)
 

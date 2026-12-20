@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Shared words (used across the whole app) ===== -->
+    <!-- Day label in forecast lists for the current day -->
+    <string name="m_today">今日</string>
+    <!-- Day label in forecast lists for the next day -->
+    <string name="m_tomorrow">明日</string>
+    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
+    <string name="m_duration_hm">%1$d時間%2$d分</string>
+    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
+    <string name="m_metric_wind">風</string>
+    <string name="m_metric_humidity">湿度</string>
+    <string name="m_metric_uv">UV 指数</string>
+    <string name="m_metric_feels">体感温度</string>
+    <!-- Air pressure -->
+    <string name="m_metric_pressure">気圧</string>
+    <string name="m_metric_visibility">視程</string>
+    <string name="m_metric_precip">降水量</string>
+    <string name="m_metric_cloud">雲量</string>
+    <string name="m_metric_sun">太陽</string>
+    <string name="m_metric_moon">月</string>
+    <string name="m_metric_air">大気質</string>
+    <string name="m_metric_pollen">花粉</string>
+    <string name="m_metric_sea">海況</string>
+    <string name="m_metric_fire">火災気象</string>
+    <string name="m_tile_cooling">暑さの快適度</string>
+</resources>

@@ -5,6 +5,7 @@ package dev.vis.weather.ui.components
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.pluralStringResource
 import dev.vis.weather.R
+import dev.vis.weather.core.R as CoreR
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.ui.draw.clip
@@ -239,7 +240,7 @@ fun DetailGrid(f: Forecast, fmt: Fmt) {
 @Composable
 private fun WindTile(f: Forecast, fmt: Fmt, modifier: Modifier) {
     val c = f.current
-    Tile(stringResource(R.string.m_metric_wind), Icons.Rounded.Air, MaterialShapes.Cookie6Sided, modifier, metric = Metric.WIND) {
+    Tile(stringResource(CoreR.string.m_metric_wind), Icons.Rounded.Air, MaterialShapes.Cookie6Sided, modifier, metric = Metric.WIND) {
         val heading by rememberHeading(f.latitude, if (f.longitude.isNaN()) 0.0 else f.longitude)
         BigValue(fmt.windNum(c.windSpeed), fmt.windUnit)
         Caption(stringResource(R.string.m_wind_from_gusts, WeatherInfo.compass(c.windDir), fmt.windNum(c.windGust)))
@@ -257,7 +258,7 @@ private fun WindTile(f: Forecast, fmt: Fmt, modifier: Modifier) {
 @Composable
 private fun HumidityTile(f: Forecast, fmt: Fmt, modifier: Modifier) {
     val c = f.current
-    Tile(stringResource(R.string.m_metric_humidity), Icons.Rounded.WaterDrop, MaterialShapes.Cookie7Sided, modifier, metric = Metric.HUMIDITY) {
+    Tile(stringResource(CoreR.string.m_metric_humidity), Icons.Rounded.WaterDrop, MaterialShapes.Cookie7Sided, modifier, metric = Metric.HUMIDITY) {
         BigValue(if (c.humidity.isNaN()) "–" else c.humidity.roundToInt().toString(), "%")
         Caption(stringResource(R.string.m_dew_point, fmt.temp(c.dewPoint)))
         Spacer(Modifier.weight(1f))
@@ -285,7 +286,7 @@ private fun UvTile(f: Forecast, modifier: Modifier) {
     val max = f.today?.uvMax ?: Double.NaN
     val ring = cardBackdrop()
     val dot = MaterialTheme.colorScheme.onSurface
-    Tile(stringResource(R.string.m_metric_uv), Icons.Rounded.WbSunny, MaterialShapes.Sunny, modifier, metric = Metric.UV) {
+    Tile(stringResource(CoreR.string.m_metric_uv), Icons.Rounded.WbSunny, MaterialShapes.Sunny, modifier, metric = Metric.UV) {
         BigValue(if (uv.isNaN()) "–" else uv.roundToInt().toString())
         Text(WeatherInfo.uvLevel(uv), style = MaterialTheme.typography.titleMedium)
         Spacer(Modifier.weight(1f))
@@ -314,7 +315,7 @@ private fun UvTile(f: Forecast, modifier: Modifier) {
 private fun FeelsLikeTile(f: Forecast, fmt: Fmt, modifier: Modifier) {
     val c = f.current
     val diff = c.feelsLike - c.temp
-    Tile(stringResource(R.string.m_metric_feels), Icons.Rounded.Thermostat, MaterialShapes.Arch, modifier, metric = Metric.FEELS) {
+    Tile(stringResource(CoreR.string.m_metric_feels), Icons.Rounded.Thermostat, MaterialShapes.Arch, modifier, metric = Metric.FEELS) {
         BigValue(fmt.temp(c.feelsLike))
         Caption(stringResource(R.string.m_feels_actual, fmt.temp(c.temp)))
         Spacer(Modifier.weight(1f))
@@ -339,7 +340,7 @@ private fun PressureTile(f: Forecast, fmt: Fmt, modifier: Modifier) {
     val p = f.current.pressure
     val trend = remember(f) { Indices.pressureTrend(f) }
     val cs = MaterialTheme.colorScheme
-    Tile(stringResource(R.string.m_metric_pressure), Icons.Rounded.Compress, MaterialShapes.Gem, modifier, metric = Metric.PRESSURE) {
+    Tile(stringResource(CoreR.string.m_metric_pressure), Icons.Rounded.Compress, MaterialShapes.Gem, modifier, metric = Metric.PRESSURE) {
         Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.TopCenter) {
             Canvas(Modifier.size(140.dp, 112.dp)) {
                 val stroke = 10.dp.toPx()
@@ -375,7 +376,7 @@ private fun PressureTile(f: Forecast, fmt: Fmt, modifier: Modifier) {
 
 @Composable
 private fun VisibilityTile(m: Double, fmt: Fmt, modifier: Modifier) {
-    Tile(stringResource(R.string.m_metric_visibility), Icons.Rounded.Visibility, MaterialShapes.Oval, modifier, metric = Metric.VISIBILITY) {
+    Tile(stringResource(CoreR.string.m_metric_visibility), Icons.Rounded.Visibility, MaterialShapes.Oval, modifier, metric = Metric.VISIBILITY) {
         BigValue(fmt.distanceNum(m), fmt.distanceUnit)
         Text(WeatherInfo.visibilityLevel(m), style = MaterialTheme.typography.titleMedium)
         Spacer(Modifier.weight(1f))
@@ -395,7 +396,7 @@ private fun PrecipTile(f: Forecast, fmt: Fmt, modifier: Modifier) {
     val next24 = f.upcoming.take(24).sumOf { if (it.precip.isNaN()) 0.0 else it.precip }
     val nowIdx = f.hourlyAll.indexOfLast { it.time <= f.current.time }
     val last24 = if (nowIdx > 0) f.hourlyAll.subList(maxOf(0, nowIdx - 23), nowIdx + 1).sumOf { if (it.precip.isNaN()) 0.0 else it.precip } else Double.NaN
-    Tile(stringResource(R.string.m_metric_precip), Icons.Rounded.Grain, MaterialShapes.Clover8Leaf, modifier, metric = Metric.PRECIP) {
+    Tile(stringResource(CoreR.string.m_metric_precip), Icons.Rounded.Grain, MaterialShapes.Clover8Leaf, modifier, metric = Metric.PRECIP) {
         BigValue(fmt.precip(next24).substringBefore(' '), fmt.precip(next24).substringAfter(' ', ""))
         Caption(stringResource(R.string.m_precip_next_24h))
         Spacer(Modifier.weight(1f))
@@ -409,7 +410,7 @@ private fun PrecipTile(f: Forecast, fmt: Fmt, modifier: Modifier) {
 
 @Composable
 private fun CloudTile(cover: Double, modifier: Modifier) {
-    Tile(stringResource(R.string.m_metric_cloud), Icons.Rounded.Cloud, MaterialShapes.Bun, modifier, metric = Metric.CLOUD) {
+    Tile(stringResource(CoreR.string.m_metric_cloud), Icons.Rounded.Cloud, MaterialShapes.Bun, modifier, metric = Metric.CLOUD) {
         Box(Modifier.fillMaxWidth().padding(top = 4.dp), contentAlignment = Alignment.Center) {
             CircularWavyProgressIndicator(
                 progress = { ((if (cover.isNaN()) 0.0 else cover) / 100).toFloat() },
@@ -459,7 +460,7 @@ private fun FireTile(f: Forecast, fmt: Fmt, modifier: Modifier) {
     val peakV = peak?.let { Indices.fireIndex(it) } ?: Double.NaN
     val ring = cardBackdrop()
     val dot = MaterialTheme.colorScheme.onSurface
-    Tile(stringResource(R.string.m_metric_fire), Icons.Rounded.LocalFireDepartment, MaterialShapes.SoftBurst, modifier, metric = Metric.FIRE) {
+    Tile(stringResource(CoreR.string.m_metric_fire), Icons.Rounded.LocalFireDepartment, MaterialShapes.SoftBurst, modifier, metric = Metric.FIRE) {
         BigValue(if (now.isNaN()) "–" else now.roundToInt().toString())
         Text(band.label, style = MaterialTheme.typography.titleMedium)
         Spacer(Modifier.weight(1f))
@@ -493,7 +494,7 @@ private fun CoolingTile(f: Forecast, fmt: Fmt, modifier: Modifier) {
     val band = Indices.coolingComfort(wb, c.temp)
     val today = fmt.localDate(c.time)
     val peak = f.hourlyAll.filter { fmt.localDate(it.time) == today && !it.wetBulb.isNaN() }.maxByOrNull { it.wetBulb }
-    Tile(stringResource(R.string.m_tile_cooling), Icons.Rounded.Thermostat, MaterialShapes.Cookie7Sided, modifier, metric = Metric.HUMIDITY) {
+    Tile(stringResource(CoreR.string.m_tile_cooling), Icons.Rounded.Thermostat, MaterialShapes.Cookie7Sided, modifier, metric = Metric.HUMIDITY) {
         BigValue(fmt.temp(wb))
         Row(verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.size(12.dp).clip(MaterialShapes.Cookie4Sided.toShape()).background(Color(band.color)))
@@ -521,7 +522,7 @@ private fun SeaTile(f: Forecast, fmt: Fmt) {
     val tides = remember(m, f.current.time) { if (m.hasTides) MarineInfo.tides(m.hourly.filter { it.time >= f.current.time - 3 * 3600 }.take(36)) else emptyList() }
     val nextTide = tides.firstOrNull { it.time > f.current.time }
     val track = MaterialTheme.colorScheme.surfaceContainerHighest
-    Tile(stringResource(R.string.m_metric_sea), Icons.Rounded.Waves, MaterialShapes.Clover8Leaf, Modifier.fillMaxWidth(), metric = Metric.SEA) {
+    Tile(stringResource(CoreR.string.m_metric_sea), Icons.Rounded.Waves, MaterialShapes.Clover8Leaf, Modifier.fillMaxWidth(), metric = Metric.SEA) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Box(
                 Modifier.size(76.dp).clip(MaterialShapes.Cookie12Sided.toShape()).background(seaColor(state.level).copy(alpha = 0.3f)),
@@ -584,7 +585,7 @@ private fun SunTile(f: Forecast, fmt: Fmt) {
     val progress = if (d.sunset > d.sunrise) ((now - d.sunrise).toFloat() / (d.sunset - d.sunrise)).coerceIn(0f, 1f) else 0f
     val tomorrow = f.daily.getOrNull(1)
     val dayDelta = if (tomorrow != null && !tomorrow.daylight.isNaN() && !d.daylight.isNaN()) (tomorrow.daylight - d.daylight) / 60 else Double.NaN
-    Tile(stringResource(R.string.m_metric_sun), Icons.Rounded.WbTwilight, MaterialShapes.SoftBurst, Modifier.fillMaxWidth(), metric = Metric.SUN) {
+    Tile(stringResource(CoreR.string.m_metric_sun), Icons.Rounded.WbTwilight, MaterialShapes.SoftBurst, Modifier.fillMaxWidth(), metric = Metric.SUN) {
         Canvas(Modifier.fillMaxWidth().height(110.dp)) {
             val pad = 16.dp.toPx()
             val w = size.width - pad * 2
@@ -649,7 +650,7 @@ private fun SunTile(f: Forecast, fmt: Fmt) {
 private fun MoonTile(f: Forecast, fmt: Fmt) {
     val moon = WeatherInfo.moon(f.current.time)
     val lat = f.latitude
-    Tile(stringResource(R.string.m_metric_moon), Icons.Rounded.DarkMode, MaterialShapes.Cookie9Sided, Modifier.fillMaxWidth(), metric = Metric.MOON) {
+    Tile(stringResource(CoreR.string.m_metric_moon), Icons.Rounded.DarkMode, MaterialShapes.Cookie9Sided, Modifier.fillMaxWidth(), metric = Metric.MOON) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             MoonPhase(moon.phase, southern = lat < 0, modifier = Modifier.size(84.dp))
             Spacer(Modifier.width(18.dp))
@@ -676,7 +677,7 @@ private fun AirQualityTile(air: dev.vis.weather.data.AirQuality) {
     val band = WeatherInfo.usAqi(if (air.usAqi.isNaN()) 0.0 else air.usAqi)
     val ring = cardBackdrop()
     val dot = MaterialTheme.colorScheme.onSurface
-    Tile(stringResource(R.string.m_metric_air), Icons.Rounded.Masks, MaterialShapes.Flower, Modifier.fillMaxWidth(), metric = Metric.AIR) {
+    Tile(stringResource(CoreR.string.m_metric_air), Icons.Rounded.Masks, MaterialShapes.Flower, Modifier.fillMaxWidth(), metric = Metric.AIR) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Box(
                 Modifier
@@ -748,7 +749,7 @@ private fun Pollutant(label: String, v: Double, modifier: Modifier) {
 
 @Composable
 private fun PollenTile(pollen: List<Pair<String, Double>>) {
-    Tile(stringResource(R.string.m_metric_pollen), Icons.Rounded.LocalFlorist, MaterialShapes.Clover4Leaf, Modifier.fillMaxWidth(), metric = Metric.POLLEN) {
+    Tile(stringResource(CoreR.string.m_metric_pollen), Icons.Rounded.LocalFlorist, MaterialShapes.Clover4Leaf, Modifier.fillMaxWidth(), metric = Metric.POLLEN) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             pollen.forEach { (name, v) ->
                 val (level, frac) = WeatherInfo.pollenLevel(v)

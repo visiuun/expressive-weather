@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Shared words (used across the whole app) ===== -->
+    <!-- Day label in forecast lists for the current day -->
+    <string name="m_today">Dnes</string>
+    <!-- Day label in forecast lists for the next day -->
+    <string name="m_tomorrow">Zítra</string>
+    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
+    <string name="m_duration_hm">%1$d h %2$d min</string>
+    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
+    <string name="m_metric_wind">Vítr</string>
+    <string name="m_metric_humidity">Vlhkost</string>
+    <string name="m_metric_uv">UV index</string>
+    <string name="m_metric_feels">Pocitová teplota</string>
+    <!-- Air pressure -->
+    <string name="m_metric_pressure">Tlak</string>
+    <string name="m_metric_visibility">Viditelnost</string>
+    <string name="m_metric_precip">Srážky</string>
+    <string name="m_metric_cloud">Oblačnost</string>
+    <string name="m_metric_sun">Slunce</string>
+    <string name="m_metric_moon">Měsíc</string>
+    <string name="m_metric_air">Kvalita ovzduší</string>
+    <string name="m_metric_pollen">Pyl</string>
+    <string name="m_metric_sea">Stav moře</string>
+    <string name="m_metric_fire">Riziko požárů</string>
+    <string name="m_tile_cooling">Komfort ochlazování</string>
+</resources>

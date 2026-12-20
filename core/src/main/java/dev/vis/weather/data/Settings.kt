@@ -2,7 +2,7 @@ package dev.vis.weather.data
 
 import androidx.annotation.StringRes
 import dev.vis.weather.L
-import dev.vis.weather.R
+import dev.vis.weather.core.R
 
 enum class ThemeMode { SYSTEM, LIGHT, DARK }
 enum class TempUnit { C, F }

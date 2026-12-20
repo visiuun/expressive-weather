@@ -3,7 +3,7 @@ package dev.vis.weather.data
 import android.content.Context
 import android.location.Geocoder
 import dev.vis.weather.L
-import dev.vis.weather.R
+import dev.vis.weather.core.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
@@ -23,7 +23,7 @@ import java.util.Locale
  *  - OpenStreetMap Nominatim for reverse geocoding (ODbL data)
  */
 object WeatherApi {
-    private val USER_AGENT = "ExpressiveWeather/${dev.vis.weather.BuildConfig.VERSION_NAME} (+${Updater.REPO_URL})"
+    private val USER_AGENT get() = UserAgent.value
 
     private fun get(url: String): String {
         val conn = URL(url).openConnection() as HttpURLConnection

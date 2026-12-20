@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- ===== Shared words (used across the whole app) ===== -->
-    <!-- Day label in forecast lists for the current day -->
-    <string name="m_today">Сьогодні</string>
-    <!-- Day label in forecast lists for the next day -->
-    <string name="m_tomorrow">Завтра</string>
-    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
-    <string name="m_duration_hm">%1$d год %2$d хв</string>
     <!-- Label for the current hour in hourly forecasts -->
     <string name="m_now">Зараз</string>
     <string name="m_sunrise">Схід сонця</string>
@@ -110,23 +103,6 @@
     <string name="m_update_failed">Помилка оновлення: %1$s</string>
     <string name="m_unknown_error">невідома помилка</string>
 
-    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
-    <string name="m_metric_wind">Вітер</string>
-    <string name="m_metric_humidity">Вологість</string>
-    <string name="m_metric_uv">УФ-індекс</string>
-    <string name="m_metric_feels">Відчувається як</string>
-    <!-- Air pressure -->
-    <string name="m_metric_pressure">Тиск</string>
-    <string name="m_metric_visibility">Видимість</string>
-    <string name="m_metric_precip">Опади</string>
-    <string name="m_metric_cloud">Хмарність</string>
-    <string name="m_metric_sun">Сонце</string>
-    <string name="m_metric_moon">Місяць</string>
-    <string name="m_metric_air">Якість повітря</string>
-    <string name="m_metric_pollen">Пилок</string>
-    <string name="m_metric_sea">Стан моря</string>
-    <string name="m_metric_fire">Пожежна небезпека</string>
-
     <!-- ===== Hourly / daily forecast cards ===== -->
     <string name="m_next_48_hours">Наступні 48 годин</string>
     <!-- Hourly graph switcher: short tab labels, keep very short -->
@@ -187,7 +163,6 @@
     <!-- %1$s = fire danger level, %2$s = time -->
     <string name="m_fire_peak_by">%1$s до %2$s</string>
     <string name="m_fire_scale">Індекс Фосберга, 0–100</string>
-    <string name="m_tile_cooling">Охолодження тіла</string>
     <string name="m_wet_bulb_temp">Температура вологого термометра</string>
     <!-- %1$s = comfort level, %2$s = time -->
     <string name="m_cooling_peak_around">%1$s близько %2$s</string>

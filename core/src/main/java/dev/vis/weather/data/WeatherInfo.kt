@@ -1,7 +1,7 @@
 package dev.vis.weather.data
 
 import dev.vis.weather.L
-import dev.vis.weather.R
+import dev.vis.weather.core.R
 import java.time.Instant
 
 enum class Sky { CLEAR, PARTLY, CLOUDY, FOG, DRIZZLE, RAIN, FREEZING, SNOW, THUNDER }

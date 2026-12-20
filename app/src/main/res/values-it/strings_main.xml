@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- ===== Shared words (used across the whole app) ===== -->
-    <!-- Day label in forecast lists for the current day -->
-    <string name="m_today">Oggi</string>
-    <!-- Day label in forecast lists for the next day -->
-    <string name="m_tomorrow">Domani</string>
-    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
-    <string name="m_duration_hm">%1$d h %2$d min</string>
     <!-- Label for the current hour in hourly forecasts -->
     <string name="m_now">Ora</string>
     <string name="m_sunrise">Alba</string>
@@ -110,23 +103,6 @@
     <string name="m_update_failed">Aggiornamento non riuscito: %1$s</string>
     <string name="m_unknown_error">errore sconosciuto</string>
 
-    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
-    <string name="m_metric_wind">Vento</string>
-    <string name="m_metric_humidity">Umidità</string>
-    <string name="m_metric_uv">Indice UV</string>
-    <string name="m_metric_feels">Percepita</string>
-    <!-- Air pressure -->
-    <string name="m_metric_pressure">Pressione</string>
-    <string name="m_metric_visibility">Visibilità</string>
-    <string name="m_metric_precip">Precipitazioni</string>
-    <string name="m_metric_cloud">Nuvolosità</string>
-    <string name="m_metric_sun">Sole</string>
-    <string name="m_metric_moon">Luna</string>
-    <string name="m_metric_air">Qualità dell\'aria</string>
-    <string name="m_metric_pollen">Pollini</string>
-    <string name="m_metric_sea">Condizioni del mare</string>
-    <string name="m_metric_fire">Rischio incendi</string>
-
     <!-- ===== Hourly / daily forecast cards ===== -->
     <string name="m_next_48_hours">Prossime 48 ore</string>
     <!-- Hourly graph switcher: short tab labels, keep very short -->
@@ -186,7 +162,6 @@
     <!-- %1$s = fire danger level, %2$s = time -->
     <string name="m_fire_peak_by">%1$s entro le %2$s</string>
     <string name="m_fire_scale">Indice di Fosberg, 0–100</string>
-    <string name="m_tile_cooling">Comfort termico</string>
     <string name="m_wet_bulb_temp">Temperatura di bulbo umido</string>
     <!-- %1$s = comfort level, %2$s = time -->
     <string name="m_cooling_peak_around">%1$s verso le %2$s</string>

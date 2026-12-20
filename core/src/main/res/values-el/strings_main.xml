@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Shared words (used across the whole app) ===== -->
+    <!-- Day label in forecast lists for the current day -->
+    <string name="m_today">Σήμερα</string>
+    <!-- Day label in forecast lists for the next day -->
+    <string name="m_tomorrow">Αύριο</string>
+    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
+    <string name="m_duration_hm">%1$d ώ. %2$d λ.</string>
+    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
+    <string name="m_metric_wind">Άνεμος</string>
+    <string name="m_metric_humidity">Υγρασία</string>
+    <string name="m_metric_uv">Δείκτης UV</string>
+    <string name="m_metric_feels">Αισθητή θερμοκρασία</string>
+    <!-- Air pressure -->
+    <string name="m_metric_pressure">Πίεση</string>
+    <string name="m_metric_visibility">Ορατότητα</string>
+    <string name="m_metric_precip">Βροχόπτωση</string>
+    <string name="m_metric_cloud">Νεφοκάλυψη</string>
+    <string name="m_metric_sun">Ήλιος</string>
+    <string name="m_metric_moon">Σελήνη</string>
+    <string name="m_metric_air">Ποιότητα αέρα</string>
+    <string name="m_metric_pollen">Γύρη</string>
+    <string name="m_metric_sea">Κατάσταση θάλασσας</string>
+    <string name="m_metric_fire">Κίνδυνος πυρκαγιάς</string>
+    <string name="m_tile_cooling">Άνεση ψύξης</string>
+</resources>

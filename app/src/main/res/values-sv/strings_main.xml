@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- ===== Shared words (used across the whole app) ===== -->
-    <!-- Day label in forecast lists for the current day -->
-    <string name="m_today">I dag</string>
-    <!-- Day label in forecast lists for the next day -->
-    <string name="m_tomorrow">I morgon</string>
-    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
-    <string name="m_duration_hm">%1$d h %2$d min</string>
     <!-- Label for the current hour in hourly forecasts -->
     <string name="m_now">Nu</string>
     <string name="m_sunrise">Soluppgång</string>
@@ -110,23 +103,6 @@
     <string name="m_update_failed">Uppdateringen misslyckades: %1$s</string>
     <string name="m_unknown_error">okänt fel</string>
 
-    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
-    <string name="m_metric_wind">Vind</string>
-    <string name="m_metric_humidity">Luftfuktighet</string>
-    <string name="m_metric_uv">UV-index</string>
-    <string name="m_metric_feels">Känns som</string>
-    <!-- Air pressure -->
-    <string name="m_metric_pressure">Lufttryck</string>
-    <string name="m_metric_visibility">Sikt</string>
-    <string name="m_metric_precip">Nederbörd</string>
-    <string name="m_metric_cloud">Molnighet</string>
-    <string name="m_metric_sun">Sol</string>
-    <string name="m_metric_moon">Måne</string>
-    <string name="m_metric_air">Luftkvalitet</string>
-    <string name="m_metric_pollen">Pollen</string>
-    <string name="m_metric_sea">Havsförhållanden</string>
-    <string name="m_metric_fire">Brandrisk</string>
-
     <!-- ===== Hourly / daily forecast cards ===== -->
     <string name="m_next_48_hours">Närmaste 48 timmarna</string>
     <!-- Hourly graph switcher: short tab labels, keep very short -->
@@ -185,7 +161,6 @@
     <!-- %1$s = fire danger level, %2$s = time -->
     <string name="m_fire_peak_by">%1$s kring %2$s</string>
     <string name="m_fire_scale">Fosberg-index, 0–100</string>
-    <string name="m_tile_cooling">Avkylningskomfort</string>
     <string name="m_wet_bulb_temp">Våttemperatur</string>
     <!-- %1$s = comfort level, %2$s = time -->
     <string name="m_cooling_peak_around">%1$s runt %2$s</string>

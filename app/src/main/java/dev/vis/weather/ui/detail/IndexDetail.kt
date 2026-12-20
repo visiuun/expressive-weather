@@ -151,9 +151,11 @@ fun PressureSections(f: Forecast, fmt: Fmt) {
             trend.text,
             accent = if (trend.fast) Color(0xFFF44336) else MaterialTheme.colorScheme.primary,
         ) {
-            if (trend.headache != null) {
+            // A property from another module can't be smart-cast, so take a local copy.
+            val headache = trend.headache
+            if (headache != null) {
                 Gap()
-                Note(trend.headache, icon = Icons.Rounded.HealthAndSafety)
+                Note(headache, icon = Icons.Rounded.HealthAndSafety)
             }
         }
         if (low != null && high != null) {
@@ -208,6 +210,7 @@ fun PrecipSections(f: Forecast, fmt: Fmt) {
             Gap()
             Note(Insights.precipGuidance(f), icon = Icons.Rounded.Umbrella)
         }
+        val wettest = week.wettest
         InsightCard(
             stringResource(R.string.dt_this_week), Icons.Rounded.CalendarMonth, MaterialShapes.Clover4Leaf,
             if (week.total < 0.5) stringResource(R.string.dt_dry_week) else stringResource(R.string.dt_precip_in_7_days, fmt.precip(week.total)),
@@ -216,9 +219,9 @@ fun PrecipSections(f: Forecast, fmt: Fmt) {
                     week.wetDays == 0 -> stringResource(
                         if (fmt.s.precipUnit == dev.vis.weather.data.PrecipUnit.IN) R.string.dt_precip_no_wet_day_in else R.string.dt_precip_no_wet_day
                     )
-                    week.wettest != null -> pluralStringResource(
+                    wettest != null -> pluralStringResource(
                         R.plurals.dt_precip_wet_days, week.wetDays,
-                        week.wetDays, fmt.dayName(week.wettest.date, today).inSentence(), fmt.precip(week.wettest.precipSum),
+                        week.wetDays, fmt.dayName(wettest.date, today).inSentence(), fmt.precip(wettest.precipSum),
                     )
                     else -> ""
                 },

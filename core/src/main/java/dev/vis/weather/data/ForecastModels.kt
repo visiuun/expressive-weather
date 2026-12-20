@@ -1,7 +1,7 @@
 package dev.vis.weather.data
 
 import dev.vis.weather.L
-import dev.vis.weather.R
+import dev.vis.weather.core.R
 
 /**
  * A numerical weather model served by Open-Meteo.

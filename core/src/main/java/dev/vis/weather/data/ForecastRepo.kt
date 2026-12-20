@@ -1,7 +1,7 @@
 package dev.vis.weather.data
 
 import android.content.Context
-import dev.vis.weather.R
+import dev.vis.weather.core.R
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.coroutineScope

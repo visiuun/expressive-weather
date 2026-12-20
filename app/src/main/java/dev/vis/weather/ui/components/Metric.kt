@@ -1,7 +1,7 @@
 package dev.vis.weather.ui.components
 
 import androidx.annotation.StringRes
-import dev.vis.weather.R
+import dev.vis.weather.core.R
 import dev.vis.weather.L
 
 /** Every stat that has its own detail screen. */

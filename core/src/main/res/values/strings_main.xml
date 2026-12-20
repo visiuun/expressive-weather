@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Shared words (used across the whole app) ===== -->
+    <!-- Day label in forecast lists for the current day -->
+    <string name="m_today">Today</string>
+    <!-- Day label in forecast lists for the next day -->
+    <string name="m_tomorrow">Tomorrow</string>
+    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
+    <string name="m_duration_hm">%1$dh %2$dm</string>
+    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
+    <string name="m_metric_wind">Wind</string>
+    <string name="m_metric_humidity">Humidity</string>
+    <string name="m_metric_uv">UV index</string>
+    <string name="m_metric_feels">Feels like</string>
+    <!-- Air pressure -->
+    <string name="m_metric_pressure">Pressure</string>
+    <string name="m_metric_visibility">Visibility</string>
+    <string name="m_metric_precip">Precipitation</string>
+    <string name="m_metric_cloud">Cloud cover</string>
+    <string name="m_metric_sun">Sun</string>
+    <string name="m_metric_moon">Moon</string>
+    <string name="m_metric_air">Air quality</string>
+    <string name="m_metric_pollen">Pollen</string>
+    <string name="m_metric_sea">Sea conditions</string>
+    <string name="m_metric_fire">Fire weather</string>
+    <string name="m_tile_cooling">Cooling comfort</string>
+</resources>

@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- ===== Shared words (used across the whole app) ===== -->
-    <!-- Day label in forecast lists for the current day -->
-    <string name="m_today">Aujourd\'hui</string>
-    <!-- Day label in forecast lists for the next day -->
-    <string name="m_tomorrow">Demain</string>
-    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
-    <string name="m_duration_hm">%1$d h %2$d min</string>
     <!-- Label for the current hour in hourly forecasts -->
     <string name="m_now">Maint.</string>
     <string name="m_sunrise">Lever du soleil</string>
@@ -110,23 +103,6 @@
     <string name="m_update_failed">Échec de la mise à jour : %1$s</string>
     <string name="m_unknown_error">erreur inconnue</string>
 
-    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
-    <string name="m_metric_wind">Vent</string>
-    <string name="m_metric_humidity">Humidité</string>
-    <string name="m_metric_uv">Indice UV</string>
-    <string name="m_metric_feels">Ressenti</string>
-    <!-- Air pressure -->
-    <string name="m_metric_pressure">Pression</string>
-    <string name="m_metric_visibility">Visibilité</string>
-    <string name="m_metric_precip">Précipitations</string>
-    <string name="m_metric_cloud">Couverture nuageuse</string>
-    <string name="m_metric_sun">Soleil</string>
-    <string name="m_metric_moon">Lune</string>
-    <string name="m_metric_air">Qualité de l\'air</string>
-    <string name="m_metric_pollen">Pollen</string>
-    <string name="m_metric_sea">État de la mer</string>
-    <string name="m_metric_fire">Risque d\'incendie</string>
-
     <!-- ===== Hourly / daily forecast cards ===== -->
     <string name="m_next_48_hours">48 prochaines heures</string>
     <!-- Hourly graph switcher: short tab labels, keep very short -->
@@ -186,7 +162,6 @@
     <!-- %1$s = fire danger level, %2$s = time -->
     <string name="m_fire_peak_by">%1$s vers %2$s</string>
     <string name="m_fire_scale">Indice de Fosberg, 0–100</string>
-    <string name="m_tile_cooling">Confort thermique</string>
     <string name="m_wet_bulb_temp">Température du thermomètre mouillé</string>
     <!-- %1$s = comfort level, %2$s = time -->
     <string name="m_cooling_peak_around">%1$s vers %2$s</string>

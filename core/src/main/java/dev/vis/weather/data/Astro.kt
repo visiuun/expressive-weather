@@ -2,7 +2,7 @@ package dev.vis.weather.data
 
 import androidx.annotation.StringRes
 import dev.vis.weather.L
-import dev.vis.weather.R
+import dev.vis.weather.core.R
 import java.time.Instant
 import java.time.LocalDate
 import java.time.ZoneId

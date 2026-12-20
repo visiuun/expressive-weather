@@ -1,12 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- ===== Shared words (used across the whole app) ===== -->
-    <!-- Day label in forecast lists for the current day -->
-    <string name="m_today">今日</string>
-    <!-- Day label in forecast lists for the next day -->
-    <string name="m_tomorrow">明日</string>
-    <!-- Compact duration, e.g. "13h 42m". %1$d = hours, %2$d = minutes -->
-    <string name="m_duration_hm">%1$d時間%2$d分</string>
     <!-- Label for the current hour in hourly forecasts -->
     <string name="m_now">現在</string>
     <string name="m_sunrise">日の出</string>
@@ -110,23 +103,6 @@
     <string name="m_update_failed">アップデートに失敗しました: %1$s</string>
     <string name="m_unknown_error">不明なエラー</string>
 
-    <!-- ===== Metric names (detail screen titles and detail tile titles) ===== -->
-    <string name="m_metric_wind">風</string>
-    <string name="m_metric_humidity">湿度</string>
-    <string name="m_metric_uv">UV 指数</string>
-    <string name="m_metric_feels">体感温度</string>
-    <!-- Air pressure -->
-    <string name="m_metric_pressure">気圧</string>
-    <string name="m_metric_visibility">視程</string>
-    <string name="m_metric_precip">降水量</string>
-    <string name="m_metric_cloud">雲量</string>
-    <string name="m_metric_sun">太陽</string>
-    <string name="m_metric_moon">月</string>
-    <string name="m_metric_air">大気質</string>
-    <string name="m_metric_pollen">花粉</string>
-    <string name="m_metric_sea">海況</string>
-    <string name="m_metric_fire">火災気象</string>
-
     <!-- ===== Hourly / daily forecast cards ===== -->
     <string name="m_next_48_hours">48時間先まで</string>
     <!-- Hourly graph switcher: short tab labels, keep very short -->
@@ -184,7 +160,6 @@
     <!-- %1$s = fire danger level, %2$s = time -->
     <string name="m_fire_peak_by">%2$sまでに%1$s</string>
     <string name="m_fire_scale">Fosberg 指数（0〜100）</string>
-    <string name="m_tile_cooling">暑さの快適度</string>
     <string name="m_wet_bulb_temp">湿球温度</string>
     <!-- %1$s = comfort level, %2$s = time -->
     <string name="m_cooling_peak_around">%2$s頃に%1$s</string>

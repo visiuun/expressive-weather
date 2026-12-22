@@ -179,18 +179,18 @@ val LocalPalette = staticCompositionLocalOf {
 fun WidgetTheme(settings: Settings, content: @Composable () -> Unit) {
     // Widgets follow the wallpaper unless the app uses a custom colour.
     val dynamic = settings.colorSource != ColorSource.CUSTOM && Build.VERSION.SDK_INT >= 31
-    val oled = settings.oled
-    val palette = remember(dynamic, oled) {
+    val black = settings.widgetBlack
+    val palette = remember(dynamic, black) {
         if (dynamic) {
             // Resource colours resolve on the launcher, so they follow wallpaper and dark-mode changes live.
             WidgetPalette(
-                ColorProvider(if (oled) R.color.widget_bg_oled else R.color.widget_bg),
-                ColorProvider(if (oled) R.color.widget_tile_oled else R.color.widget_tile),
+                ColorProvider(if (black) R.color.widget_bg_oled else R.color.widget_bg),
+                ColorProvider(if (black) R.color.widget_tile_oled else R.color.widget_tile),
             )
         } else {
             WidgetPalette(
-                DayNight(day = LightScheme.surfaceBright, night = if (oled) Color.Black else DarkScheme.surfaceContainer),
-                DayNight(day = LightScheme.surfaceContainerHigh, night = if (oled) DarkScheme.surfaceContainerHigh else DarkScheme.surfaceContainerHighest),
+                DayNight(day = LightScheme.surfaceBright, night = if (black) Color.Black else DarkScheme.surfaceContainer),
+                DayNight(day = LightScheme.surfaceContainerHigh, night = if (black) DarkScheme.surfaceContainerHigh else DarkScheme.surfaceContainerHighest),
             )
         }
     }

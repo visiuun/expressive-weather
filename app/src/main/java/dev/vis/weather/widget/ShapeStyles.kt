@@ -3,6 +3,7 @@
 package dev.vis.weather.widget
 
 import android.content.Context
+import android.content.res.Configuration
 import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.LinearGradient
@@ -11,14 +12,10 @@ import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.RectF
 import android.graphics.Shader
-import android.os.Build
 import android.util.LruCache
 import androidx.annotation.StringRes
-import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.MaterialShapes
-import androidx.compose.material3.dynamicDarkColorScheme
-import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Outline
@@ -27,6 +24,7 @@ import androidx.compose.ui.graphics.asComposePath
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.LayoutDirection
+import androidx.core.content.ContextCompat
 import androidx.core.graphics.createBitmap
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
@@ -40,8 +38,6 @@ import dev.vis.weather.R
 import dev.vis.weather.data.Settings
 import dev.vis.weather.data.Sky
 import dev.vis.weather.data.WeatherInfo
-import dev.vis.weather.ui.theme.DarkScheme
-import dev.vis.weather.ui.theme.LightScheme
 
 /*
  * Shared pieces of the "Weather shape" widget: the shape catalogue, colour modes, per-widget
@@ -87,7 +83,7 @@ enum class WidgetShape(@StringRes private val res: Int, val stretch: Boolean = f
 
 /** Where a shape widget's colours come from. */
 enum class ShapeColor(@StringRes private val res: Int, val swatch: Long = 0, val onSwatch: Long = 0) {
-    /** Wallpaper colours on Android 12+, the app's palette below; black at night with the OLED option. */
+    /** Wallpaper colours on Android 12+, the app's palette below; black at night with the "Black widgets" option. */
     THEME(R.string.w_color_wallpaper),
     /** A gradient that follows the current sky, like the weather icons. */
     SKY(R.string.w_color_sky),
@@ -147,23 +143,32 @@ class ShapePalette(
     val gradient: Pair<Color, Color>? = null,
     /** Draw weather icons as a tinted silhouette instead of in colour. */
     val monoIcon: Boolean,
+    /** Set for [ShapeColor.THEME]: resources the launcher resolves, so the widget follows wallpaper changes live. */
+    val themeBg: Int? = null,
 ) {
     fun bg(dark: Boolean) = if (dark) bgNight else bgDay
     fun fg(dark: Boolean) = if (dark) fgNight else fgDay
 
     companion object {
-        fun schemes(context: Context): Pair<ColorScheme, ColorScheme> =
-            if (Build.VERSION.SDK_INT >= 31) dynamicLightColorScheme(context) to dynamicDarkColorScheme(context)
-            else LightScheme to DarkScheme
+        /** [context] with its resources forced to the light or dark theme. */
+        private fun themed(context: Context, dark: Boolean): Context {
+            val cfg = Configuration(context.resources.configuration)
+            val night = if (dark) Configuration.UI_MODE_NIGHT_YES else Configuration.UI_MODE_NIGHT_NO
+            cfg.uiMode = (cfg.uiMode and Configuration.UI_MODE_NIGHT_MASK.inv()) or night
+            return context.createConfigurationContext(cfg)
+        }
 
         fun resolve(context: Context, cfg: ShapeConfig, settings: Settings, code: Int, isDay: Boolean): ShapePalette =
             when (val c = cfg.color) {
                 ShapeColor.THEME -> {
-                    val (light, dark) = schemes(context)
+                    val bg = if (settings.widgetBlack) R.color.widget_shape_bg_oled else R.color.widget_shape_bg
+                    val day = themed(context, dark = false)
+                    val night = themed(context, dark = true)
+                    fun Context.color(id: Int) = Color(ContextCompat.getColor(this, id))
                     ShapePalette(
-                        light.primaryContainer, if (settings.oled) Color.Black else dark.primaryContainer,
-                        light.onPrimaryContainer, if (settings.oled) dark.primary else dark.onPrimaryContainer,
-                        monoIcon = settings.monoIcons,
+                        day.color(bg), night.color(bg),
+                        day.color(R.color.widget_shape_fg), night.color(R.color.widget_shape_fg),
+                        monoIcon = settings.monoIcons, themeBg = bg,
                     )
                 }
                 ShapeColor.SKY -> {

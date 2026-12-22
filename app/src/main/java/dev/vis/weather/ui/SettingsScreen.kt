@@ -233,8 +233,12 @@ fun WidgetsScreen(settings: Settings, update: ((Settings) -> Settings) -> Unit, 
             Group(stringResource(R.string.s_widgets_display), w) {
                 SwitchItem(
                     stringResource(R.string.s_widgets_update_time), stringResource(R.string.s_widgets_update_time_desc),
-                    Icons.Rounded.Update, MaterialShapes.Cookie9Sided, 0, 1, settings.widgetUpdateTime,
+                    Icons.Rounded.Update, MaterialShapes.Cookie9Sided, 0, 2, settings.widgetUpdateTime,
                 ) { v -> update { it.copy(widgetUpdateTime = v) } }
+                SwitchItem(
+                    stringResource(R.string.s_widgets_black), stringResource(R.string.s_widgets_black_desc),
+                    Icons.Rounded.DarkMode, MaterialShapes.Cookie4Sided, 1, 2, settings.widgetBlack,
+                ) { v -> update { it.copy(widgetBlack = v) } }
             }
         }
         item {

@@ -7,4 +7,8 @@
     <color name="widget_tile">#FFE6E8F0</color>
     <color name="widget_tile_oled">#FFE6E8F0</color>
     <color name="widget_on_accent">#FF001C3A</color>
+    <!-- Shape widget in wallpaper colours. -->
+    <color name="widget_shape_bg">#FFD4E3FF</color>
+    <color name="widget_shape_bg_oled">#FFD4E3FF</color>
+    <color name="widget_shape_fg">#FF001C3A</color>
 </resources>

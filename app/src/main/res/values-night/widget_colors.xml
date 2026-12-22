@@ -6,4 +6,7 @@
     <color name="widget_tile">#FF32353A</color>
     <color name="widget_tile_oled">#FF26292E</color>
     <color name="widget_on_accent">#FFD4E3FF</color>
+    <color name="widget_shape_bg">#FF0E4A85</color>
+    <color name="widget_shape_bg_oled">#FF000000</color>
+    <color name="widget_shape_fg">#FFD4E3FF</color>
 </resources>

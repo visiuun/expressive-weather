@@ -67,6 +67,8 @@
     <string name="s_widgets_display">Weergave</string>
     <string name="s_widgets_update_time">Updatetijd tonen</string>
     <string name="s_widgets_update_time_desc">Laat naast de plaatsnaam zien wanneer het weer voor het laatst is bijgewerkt.</string>
+    <string name="s_widgets_black">Zwarte widgets</string>
+    <string name="s_widgets_black_desc">Puur zwarte widgetachtergrond in donker thema in plaats van de themakleur.</string>
     <string name="s_widgets_hint">Houd een widget ingedrukt en sleep aan de randen om het formaat te wijzigen. Tik op de plaatsnaam in een widget om naar je volgende opgeslagen plaats te gaan.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Nu</string>

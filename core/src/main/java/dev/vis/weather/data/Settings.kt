@@ -136,6 +136,8 @@ data class Settings(
     val showDataSource: Boolean = false,
     /** Widgets: show when the data was last fetched next to the place name. */
     val widgetUpdateTime: Boolean = false,
+    /** Widgets: pure black in dark theme instead of the wallpaper colour. Separate from [oled], which is about the app. */
+    val widgetBlack: Boolean = false,
     // Misc
     val autoUpdate: Boolean = true,
 ) {

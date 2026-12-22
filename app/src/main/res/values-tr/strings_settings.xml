@@ -67,6 +67,8 @@
     <string name="s_widgets_display">Görünüm</string>
     <string name="s_widgets_update_time">Güncelleme saatini göster</string>
     <string name="s_widgets_update_time_desc">Yer adının yanında havanın en son ne zaman güncellendiğini gösterir.</string>
+    <string name="s_widgets_black">Siyah widget\'lar</string>
+    <string name="s_widgets_black_desc">Koyu temada tema rengi yerine saf siyah widget arka planı.</string>
     <string name="s_widgets_hint">Bir widget\'a dokunup basılı tutun, ardından boyutlandırmak için tutamaçlarını sürükleyin. Kayıtlı bir sonraki yerinize geçmek için widget üzerindeki yer adına dokunun.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Şimdi</string>

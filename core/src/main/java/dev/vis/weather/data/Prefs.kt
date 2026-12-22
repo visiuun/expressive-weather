@@ -71,6 +71,7 @@ class Prefs(context: Context) {
             localCorrection = sp.getBoolean("local_correction", d.localCorrection),
             showDataSource = sp.getBoolean("show_source", d.showDataSource),
             widgetUpdateTime = sp.getBoolean("widget_update_time", d.widgetUpdateTime),
+            widgetBlack = sp.getBoolean("widget_black", d.widgetBlack),
             autoUpdate = sp.getBoolean("auto_update", d.autoUpdate),
         )
     }
@@ -114,6 +115,7 @@ class Prefs(context: Context) {
             putBoolean("local_correction", s.localCorrection)
             putBoolean("show_source", s.showDataSource)
             putBoolean("widget_update_time", s.widgetUpdateTime)
+            putBoolean("widget_black", s.widgetBlack)
             putBoolean("auto_update", s.autoUpdate)
         }
     }

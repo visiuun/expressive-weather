@@ -67,6 +67,8 @@
     <string name="s_widgets_display">Wyświetlanie</string>
     <string name="s_widgets_update_time">Pokazuj godzinę aktualizacji</string>
     <string name="s_widgets_update_time_desc">Pokazuje obok nazwy miejsca, kiedy pogoda była ostatnio aktualizowana.</string>
+    <string name="s_widgets_black">Czarne widżety</string>
+    <string name="s_widgets_black_desc">Czysto czarne tło widżetów w ciemnym motywie zamiast koloru motywu.</string>
     <string name="s_widgets_hint">Przytrzymaj widżet i przeciągnij uchwyty, by zmienić jego rozmiar. Kliknij nazwę miejsca na widżecie, by przełączyć go na kolejne zapisane miejsce.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Teraz</string>

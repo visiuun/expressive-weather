@@ -67,6 +67,8 @@
     <string name="s_widgets_display">Отображение</string>
     <string name="s_widgets_update_time">Показывать время обновления</string>
     <string name="s_widgets_update_time_desc">Показывать рядом с названием места, когда погода обновлялась в последний раз.</string>
+    <string name="s_widgets_black">Чёрные виджеты</string>
+    <string name="s_widgets_black_desc">Чисто чёрный фон виджетов в тёмной теме вместо цвета темы.</string>
     <string name="s_widgets_hint">Нажмите на виджет и удерживайте его, затем потяните за маркеры, чтобы изменить размер. Нажмите на название места в виджете, чтобы переключиться на следующее сохранённое место.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Сейчас</string>

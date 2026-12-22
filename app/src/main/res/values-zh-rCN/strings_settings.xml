@@ -67,6 +67,8 @@
     <string name="s_widgets_display">显示</string>
     <string name="s_widgets_update_time">显示更新时间</string>
     <string name="s_widgets_update_time_desc">在地点名称旁显示天气的最后更新时间。</string>
+    <string name="s_widgets_black">黑色微件</string>
+    <string name="s_widgets_black_desc">深色主题下，微件使用纯黑背景，而不是主题颜色。</string>
     <string name="s_widgets_hint">长按微件，然后拖动控制点即可调整大小。点按微件上的地名可切换到下一个已保存的地点。</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">当前</string>

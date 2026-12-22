@@ -99,6 +99,16 @@ class ShapeLayout(size: DpSize, shape: WidgetShape, showPlace: Boolean, showHiLo
     val small: Float = (side.value * 0.07f).coerceIn(10f, 15f)
 }
 
+private fun ShapePalette.bgProvider(): ColorProvider =
+    themeBg?.let { ColorProvider(it) } ?: ColorProvider(day = bgDay, night = bgNight)
+
+private fun ShapePalette.fgProvider(): ColorProvider =
+    if (themeBg != null) ColorProvider(R.color.widget_shape_fg) else ColorProvider(day = fgDay, night = fgNight)
+
+private fun ShapePalette.softProvider(): ColorProvider =
+    if (themeBg != null) ColorProvider(R.color.widget_shape_fg_soft)
+    else ColorProvider(day = fgDay.copy(alpha = 0.78f), night = fgNight.copy(alpha = 0.78f))
+
 @Composable
 private fun ShapeBackground(cfg: ShapeConfig, pal: ShapePalette) {
     val size = LocalSize.current
@@ -110,7 +120,7 @@ private fun ShapeBackground(cfg: ShapeConfig, pal: ShapePalette) {
     } else if (cfg.opacity > 0f) {
         Image(
             ImageProvider(ShapeArt.mask(cfg.shape, w, h, cfg.opacity)), null, GlanceModifier.fillMaxSize(), ContentScale.FillBounds,
-            ColorFilter.tint(ColorProvider(day = pal.bgDay, night = pal.bgNight)),
+            ColorFilter.tint(pal.bgProvider()),
         )
     }
 }
@@ -120,8 +130,8 @@ private fun ShapeContent(d: WData, cfg: ShapeConfig) {
     val context = LocalContext.current
     val size = LocalSize.current
     val pal = remember(cfg, d.code, d.isDay, d.s) { ShapePalette.resolve(context, cfg, d.s, d.code, d.isDay) }
-    val fg = ColorProvider(day = pal.fgDay, night = pal.fgNight)
-    val soft = ColorProvider(day = pal.fgDay.copy(alpha = 0.78f), night = pal.fgNight.copy(alpha = 0.78f))
+    val fg = pal.fgProvider()
+    val soft = pal.softProvider()
     val l = ShapeLayout(size, cfg.shape, cfg.showPlace, cfg.showHiLo)
     Box(
         GlanceModifier.fillMaxSize().appWidgetBackground().clickable(openApp(d)),
@@ -174,7 +184,7 @@ private fun ShapeEmpty(cfg: ShapeConfig, text: String, action: Action, busy: Boo
     val context = LocalContext.current
     val settings = Prefs(context).settings.value
     val pal = remember(cfg) { ShapePalette.resolve(context, cfg, settings, 2, true) }
-    val fg = ColorProvider(day = pal.fgDay, night = pal.fgNight)
+    val fg = pal.fgProvider()
     Box(GlanceModifier.fillMaxSize().appWidgetBackground().clickable(action), contentAlignment = Alignment.Center) {
         ShapeBackground(cfg, pal)
         Column(horizontalAlignment = Alignment.CenterHorizontally, verticalAlignment = Alignment.CenterVertically) {

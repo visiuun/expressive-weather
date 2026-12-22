@@ -67,6 +67,8 @@
     <string name="s_widgets_display">Affichage</string>
     <string name="s_widgets_update_time">Afficher l\'heure de mise à jour</string>
     <string name="s_widgets_update_time_desc">Indique à côté du nom du lieu quand la météo a été mise à jour pour la dernière fois.</string>
+    <string name="s_widgets_black">Widgets noirs</string>
+    <string name="s_widgets_black_desc">Fond noir pur pour les widgets en thème sombre, au lieu de la couleur du thème.</string>
     <string name="s_widgets_hint">Appuyez de manière prolongée sur un widget, puis faites glisser ses poignées pour le redimensionner. Appuyez sur le nom du lieu d\'un widget pour passer au lieu enregistré suivant.</string>
     <!-- Widget name: current conditions -->
     <string name="s_widget_now">Maintenant</string>

@@ -22,7 +22,7 @@ No ads, no tracking, no API keys, no Google Play Services.
 
 ## Widgets
 
-Twelve home screen widgets with big, chunky numbers and rounded tiles nested inside each card. All of them resize, follow your wallpaper colours (Material You), dark mode and the OLED black option, and many are interactive right on the home screen.
+Twelve home screen widgets with big, chunky numbers and rounded tiles nested inside each card. All of them resize, follow your wallpaper colours (Material You) and dark mode, with optional pure black backgrounds, and many are interactive right on the home screen.
 
 <img src="docs/screenshots/widgets-1.png" alt="Clock and weather, Now, Air quality, Sun and moon, Rain, Details, Hourly and Weather shape widgets" width="100%" />
 <img src="docs/screenshots/widgets-2.png" alt="Forecast hub, 16-day forecast, Now, Forecast stack and Data tile widgets (wind, UV, sunset, moon, pressure)" width="100%" />

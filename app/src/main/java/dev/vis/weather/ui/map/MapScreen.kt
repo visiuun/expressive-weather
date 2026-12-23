@@ -23,21 +23,28 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.displayCutout
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.union
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -123,13 +130,17 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.min
+import androidx.compose.ui.unit.sp
 import androidx.graphics.shapes.RoundedPolygon
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
@@ -159,6 +170,9 @@ import kotlin.math.roundToInt
 private const val RADAR_ALPHA = 0.75f
 private const val FIELD_ALPHA = 0.55f
 private const val INITIAL_ZOOM = 7.0
+
+/** Widest the info and timeline cards get when they are stacked, so a tablet still shows the map around them. */
+private val MAX_CARD_WIDTH = 480.dp
 
 /**
  * Data that outlives the tab: switching away from the map and back keeps radar frames,
@@ -441,20 +455,43 @@ fun MapScreen(
                 .background(Brush.verticalGradient(listOf(cs.surface.copy(alpha = 0.7f), Color.Transparent))),
         )
 
-        TopPanel(layer, fmt, radar, radarIndex, f, hour, s.storms, s.loading > 0, s.error,
-            onRetry = { s.error = null; s.retry++ },
-            onStorm = { st ->
-                openStorm = st
-                camera.flyTo(scope, st.lat, st.lon, maxOf(camera.zoom, 5.0), motion.slowSpatialSpec())
-            },
-        )
+        // Landscape has little height to give away, so there the controls sit in the corners, beside the
+        // navigator, instead of being stacked across the map.
+        val window = LocalWindowInfo.current.containerSize
+        val windowWidth = with(density) { window.width.toDp() }
+        val wide = windowWidth >= 700.dp && window.width > window.height
+        val onLayer: (MapLayer) -> Unit = {
+            tick(HapticFeedbackType.SegmentTick)
+            layer = it
+        }
+
+        Row(
+            Modifier
+                .align(Alignment.TopCenter)
+                .fillMaxWidth()
+                .windowInsetsPadding(sideInsets())
+                .statusBarsPadding()
+                .padding(horizontal = 12.dp, vertical = 8.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            Box(Modifier.weight(1f), contentAlignment = if (wide) Alignment.TopStart else Alignment.TopCenter) {
+                TopPanel(layer, fmt, radar, radarIndex, f, hour, s.storms, s.loading > 0, s.error,
+                    onRetry = { s.error = null; s.retry++ },
+                    onStorm = { st ->
+                        openStorm = st
+                        camera.flyTo(scope, st.lat, st.lon, maxOf(camera.zoom, 5.0), motion.slowSpatialSpec())
+                    },
+                    modifier = if (wide) Modifier.widthIn(max = 360.dp) else Modifier,
+                )
+            }
+            if (wide) LayerBar(layer, onLayer, Modifier.widthIn(max = windowWidth * 0.64f))
+        }
 
         BottomPanel(
+            wide = wide,
+            windowWidth = windowWidth,
             layer = layer,
-            onLayer = {
-                tick(HapticFeedbackType.SegmentTick)
-                layer = it
-            },
+            onLayer = onLayer,
             radar = radar,
             radarIndex = radarIndex,
             playing = s.playing == true,
@@ -819,8 +856,13 @@ private fun hourLabel(fmt: Fmt, g: FieldGrid, h: Int): Pair<String, String> {
         L.s(R.string.map_day_time, day, fmt.hour(epoch))
 }
 
+/** Keeps the controls clear of a side camera cutout or side navigation bar in landscape. */
 @Composable
-private fun BoxScope.TopPanel(
+private fun sideInsets(): WindowInsets =
+    WindowInsets.displayCutout.union(WindowInsets.navigationBars).only(WindowInsetsSides.Horizontal)
+
+@Composable
+private fun TopPanel(
     layer: MapLayer,
     fmt: Fmt,
     radar: RadarData?,
@@ -832,15 +874,12 @@ private fun BoxScope.TopPanel(
     error: String?,
     onRetry: () -> Unit,
     onStorm: (Storm) -> Unit,
+    modifier: Modifier = Modifier,
 ) {
     val cs = MaterialTheme.colorScheme
     val motion = MaterialTheme.motionScheme
     Column(
-        Modifier
-            .align(Alignment.TopCenter)
-            .fillMaxWidth()
-            .statusBarsPadding()
-            .padding(horizontal = 12.dp, vertical = 8.dp),
+        modifier.fillMaxWidth(),
         verticalArrangement = Arrangement.spacedBy(8.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
@@ -853,7 +892,7 @@ private fun BoxScope.TopPanel(
                 shape = RoundedCornerShape(28.dp),
                 color = cs.surfaceContainerHigh.copy(alpha = 0.96f),
                 shadowElevation = 6.dp,
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier.widthIn(max = MAX_CARD_WIDTH).fillMaxWidth(),
             ) {
                 Column(
                     Modifier
@@ -988,6 +1027,8 @@ private fun Legend(layer: MapLayer, fmt: Fmt) {
 
 @Composable
 private fun BoxScope.BottomPanel(
+    wide: Boolean,
+    windowWidth: Dp,
     layer: MapLayer,
     onLayer: (MapLayer) -> Unit,
     radar: RadarData?,
@@ -1002,153 +1043,216 @@ private fun BoxScope.BottomPanel(
     onRecenter: () -> Unit,
     onSources: () -> Unit,
 ) {
-    val cs = MaterialTheme.colorScheme
-    val motion = MaterialTheme.motionScheme
+    val bottomInset = dev.vis.weather.ui.components.LocalBottomInset.current
+    if (wide) {
+        // Level with the floating pill navigator: the timeline on its left, the map buttons on its right.
+        val bottom = bottomInset - dev.vis.weather.ui.components.PillNavHeight - 14.dp
+        val navWidth = 232.dp + with(LocalDensity.current) { 40.sp.toDp() }
+        Column(
+            Modifier
+                .align(Alignment.BottomStart)
+                .windowInsetsPadding(sideInsets())
+                .padding(start = 12.dp, bottom = bottom)
+                .width(min((windowWidth - navWidth) / 2 - 20.dp, 440.dp)),
+        ) {
+            Timeline(layer, radar, radarIndex, playing, onPlayToggle, onRadarIndex, grid, hour, onHour, fmt)
+        }
+        Column(
+            Modifier
+                .align(Alignment.BottomEnd)
+                .windowInsetsPadding(sideInsets())
+                .padding(end = 12.dp, bottom = bottom),
+            horizontalAlignment = Alignment.End,
+            verticalArrangement = Arrangement.spacedBy(10.dp),
+        ) {
+            RecenterButton(onRecenter)
+            SourcesChip(onSources)
+        }
+        return
+    }
     Column(
         Modifier
             .align(Alignment.BottomCenter)
             .fillMaxWidth()
+            .windowInsetsPadding(sideInsets())
             .padding(horizontal = 12.dp)
             // The map itself runs under the floating pill navigator; only the controls sit above it.
-            .padding(bottom = 12.dp + dev.vis.weather.ui.components.LocalBottomInset.current),
+            .padding(bottom = 12.dp + bottomInset),
         verticalArrangement = Arrangement.spacedBy(10.dp),
+        horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
-            Surface(
-                onClick = onSources,
-                shape = CircleShape,
-                color = cs.surfaceContainerHigh.copy(alpha = 0.9f),
-                contentColor = cs.onSurfaceVariant,
-            ) {
-                Row(Modifier.padding(horizontal = 10.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
-                    Text(if (TileLoader.cartoBlocked.value) "© OpenStreetMap contributors" else "© OpenStreetMap © CARTO", style = MaterialTheme.typography.labelSmall)
-                    Spacer(Modifier.width(4.dp))
-                    Icon(Icons.Rounded.Info, stringResource(R.string.map_cd_sources),Modifier.size(14.dp))
-                }
-            }
+            SourcesChip(onSources)
             Spacer(Modifier.weight(1f))
-            FloatingActionButton(
-                onClick = onRecenter,
-                shape = MaterialShapes.Cookie9Sided.toShape(),
-                containerColor = cs.primaryContainer,
-                contentColor = cs.onPrimaryContainer,
-            ) { Icon(Icons.Rounded.MyLocation, stringResource(R.string.map_cd_recenter)) }
+            RecenterButton(onRecenter)
         }
+        Timeline(layer, radar, radarIndex, playing, onPlayToggle, onRadarIndex, grid, hour, onHour, fmt)
+        LayerBar(layer, onLayer)
+    }
+}
 
-        val frames = radar?.frames.orEmpty()
-        AnimatedVisibility(
-            layer == MapLayer.RADAR && frames.size > 1,
-            enter = fadeIn(motion.defaultEffectsSpec()) + expandVertically(motion.defaultSpatialSpec()),
-            exit = fadeOut(motion.fastEffectsSpec()) + shrinkVertically(motion.fastSpatialSpec()),
-        ) {
-            TimelineCard {
-                FilledIconButton(
-                    onClick = onPlayToggle,
-                    shapes = IconButtonDefaults.shapes(),
-                    modifier = Modifier.size(48.dp),
-                ) {
-                    Icon(if (playing) Icons.Rounded.Pause else Icons.Rounded.PlayArrow, stringResource(if (playing) R.string.map_cd_pause else R.string.map_cd_play))
-                }
-                Spacer(Modifier.width(10.dp))
-                Column(Modifier.weight(1f)) {
-                    val r = radar
-                    val idx = radarIndex.coerceIn(0, (frames.size - 1).coerceAtLeast(0))
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(if (r != null) radarLabel(r, idx) else "", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
-                        Spacer(Modifier.weight(1f))
-                        frames.getOrNull(idx)?.let {
-                            Text(
-                                if (it.forecast) stringResource(R.string.map_radar_forecast_time, fmt.time(it.time)) else fmt.time(it.time),
-                                style = MaterialTheme.typography.labelMedium, color = cs.onSurfaceVariant,
-                            )
-                        }
-                    }
-                    @Suppress("DEPRECATION")
-                    Slider(
-                        value = idx.toFloat(),
-                        onValueChange = { onRadarIndex(it.roundToInt()) },
-                        valueRange = 0f..(frames.size - 1).coerceAtLeast(1).toFloat(),
-                        steps = (frames.size - 2).coerceAtLeast(0),
-                    )
-                    if (frames.isNotEmpty() && r != null) {
-                        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                            Text(radarLabel(r, 0), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
-                            Text(radarLabel(r, frames.lastIndex), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
-                        }
-                    }
-                }
-            }
+@Composable
+private fun SourcesChip(onClick: () -> Unit) {
+    val cs = MaterialTheme.colorScheme
+    Surface(
+        onClick = onClick,
+        shape = CircleShape,
+        color = cs.surfaceContainerHigh.copy(alpha = 0.9f),
+        contentColor = cs.onSurfaceVariant,
+    ) {
+        Row(Modifier.padding(horizontal = 10.dp, vertical = 5.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(if (TileLoader.cartoBlocked.value) "© OpenStreetMap contributors" else "© OpenStreetMap © CARTO", style = MaterialTheme.typography.labelSmall)
+            Spacer(Modifier.width(4.dp))
+            Icon(Icons.Rounded.Info, stringResource(R.string.map_cd_sources), Modifier.size(14.dp))
         }
+    }
+}
 
-        AnimatedVisibility(
-            layer.isModel && grid != null,
-            enter = fadeIn(motion.defaultEffectsSpec()) + expandVertically(motion.defaultSpatialSpec()),
-            exit = fadeOut(motion.fastEffectsSpec()) + shrinkVertically(motion.fastSpatialSpec()),
-        ) {
-            val g = grid ?: return@AnimatedVisibility
-            val maxH = (g.hours - 1).coerceAtLeast(1)
-            TimelineCard {
-                FilledTonalIconButton(
-                    onClick = { onHour(0) },
-                    enabled = hour != 0,
-                    shapes = IconButtonDefaults.shapes(),
-                    modifier = Modifier.size(48.dp),
-                ) { Icon(Icons.Rounded.Restore, stringResource(R.string.map_cd_back_to_now)) }
-                Spacer(Modifier.width(10.dp))
-                Column(Modifier.weight(1f)) {
-                    val (a, b) = hourLabel(fmt, g, hour)
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text(a, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
-                        Spacer(Modifier.weight(1f))
-                        Text(b, style = MaterialTheme.typography.labelMedium, color = cs.onSurfaceVariant)
-                    }
-                    @Suppress("DEPRECATION")
-                    Slider(
-                        value = hour.coerceIn(0, maxH).toFloat(),
-                        onValueChange = { onHour(it.roundToInt()) },
-                        valueRange = 0f..maxH.toFloat(),
-                    )
-                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
-                        Text(stringResource(R.string.map_now), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
-                        Text(stringResource(R.string.map_rel_hours, "+", maxH / 2), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
-                        Text(stringResource(R.string.map_rel_hours, "+", maxH), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
-                    }
-                }
-            }
-        }
+@Composable
+private fun RecenterButton(onClick: () -> Unit) {
+    val cs = MaterialTheme.colorScheme
+    FloatingActionButton(
+        onClick = onClick,
+        shape = MaterialShapes.Cookie9Sided.toShape(),
+        containerColor = cs.primaryContainer,
+        contentColor = cs.onPrimaryContainer,
+    ) { Icon(Icons.Rounded.MyLocation, stringResource(R.string.map_cd_recenter)) }
+}
 
-        HorizontalFloatingToolbar(
-            expanded = true,
-            modifier = Modifier.align(Alignment.CenterHorizontally),
-            colors = FloatingToolbarDefaults.standardFloatingToolbarColors(),
-        ) {
-            Row(
-                Modifier.horizontalScroll(rememberScrollState()),
-                horizontalArrangement = Arrangement.spacedBy(2.dp),
-                verticalAlignment = Alignment.CenterVertically,
+/** The radar playback or forecast hour card; layers without a timeline show nothing. */
+@Composable
+private fun ColumnScope.Timeline(
+    layer: MapLayer,
+    radar: RadarData?,
+    radarIndex: Int,
+    playing: Boolean,
+    onPlayToggle: () -> Unit,
+    onRadarIndex: (Int) -> Unit,
+    grid: FieldGrid?,
+    hour: Int,
+    onHour: (Int) -> Unit,
+    fmt: Fmt,
+) {
+    val cs = MaterialTheme.colorScheme
+    val motion = MaterialTheme.motionScheme
+    val frames = radar?.frames.orEmpty()
+    AnimatedVisibility(
+        layer == MapLayer.RADAR && frames.size > 1,
+        enter = fadeIn(motion.defaultEffectsSpec()) + expandVertically(motion.defaultSpatialSpec()),
+        exit = fadeOut(motion.fastEffectsSpec()) + shrinkVertically(motion.fastSpatialSpec()),
+    ) {
+        TimelineCard {
+            FilledIconButton(
+                onClick = onPlayToggle,
+                shapes = IconButtonDefaults.shapes(),
+                modifier = Modifier.size(48.dp),
             ) {
-                MapLayer.entries.forEach { l ->
-                    val checked = l == layer
-                    ToggleButton(
-                        checked = checked,
-                        onCheckedChange = { onLayer(l) },
-                        contentPadding = PaddingValues(horizontal = 12.dp),
-                        colors = ToggleButtonDefaults.colors(
-                            containerColor = Color.Transparent,
-                            contentColor = cs.onSurfaceVariant,
-                        ),
-                        modifier = Modifier
-                            .height(48.dp)
-                            .semantics { contentDescription = l.title },
+                Icon(if (playing) Icons.Rounded.Pause else Icons.Rounded.PlayArrow, stringResource(if (playing) R.string.map_cd_pause else R.string.map_cd_play))
+            }
+            Spacer(Modifier.width(10.dp))
+            Column(Modifier.weight(1f)) {
+                val r = radar
+                val idx = radarIndex.coerceIn(0, (frames.size - 1).coerceAtLeast(0))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(if (r != null) radarLabel(r, idx) else "", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+                    Spacer(Modifier.weight(1f))
+                    frames.getOrNull(idx)?.let {
+                        Text(
+                            if (it.forecast) stringResource(R.string.map_radar_forecast_time, fmt.time(it.time)) else fmt.time(it.time),
+                            style = MaterialTheme.typography.labelMedium, color = cs.onSurfaceVariant,
+                        )
+                    }
+                }
+                @Suppress("DEPRECATION")
+                Slider(
+                    value = idx.toFloat(),
+                    onValueChange = { onRadarIndex(it.roundToInt()) },
+                    valueRange = 0f..(frames.size - 1).coerceAtLeast(1).toFloat(),
+                    steps = (frames.size - 2).coerceAtLeast(0),
+                )
+                if (frames.isNotEmpty() && r != null) {
+                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                        Text(radarLabel(r, 0), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
+                        Text(radarLabel(r, frames.lastIndex), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
+                    }
+                }
+            }
+        }
+    }
+
+    AnimatedVisibility(
+        layer.isModel && grid != null,
+        enter = fadeIn(motion.defaultEffectsSpec()) + expandVertically(motion.defaultSpatialSpec()),
+        exit = fadeOut(motion.fastEffectsSpec()) + shrinkVertically(motion.fastSpatialSpec()),
+    ) {
+        val g = grid ?: return@AnimatedVisibility
+        val maxH = (g.hours - 1).coerceAtLeast(1)
+        TimelineCard {
+            FilledTonalIconButton(
+                onClick = { onHour(0) },
+                enabled = hour != 0,
+                shapes = IconButtonDefaults.shapes(),
+                modifier = Modifier.size(48.dp),
+            ) { Icon(Icons.Rounded.Restore, stringResource(R.string.map_cd_back_to_now)) }
+            Spacer(Modifier.width(10.dp))
+            Column(Modifier.weight(1f)) {
+                val (a, b) = hourLabel(fmt, g, hour)
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(a, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+                    Spacer(Modifier.weight(1f))
+                    Text(b, style = MaterialTheme.typography.labelMedium, color = cs.onSurfaceVariant)
+                }
+                @Suppress("DEPRECATION")
+                Slider(
+                    value = hour.coerceIn(0, maxH).toFloat(),
+                    onValueChange = { onHour(it.roundToInt()) },
+                    valueRange = 0f..maxH.toFloat(),
+                )
+                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                    Text(stringResource(R.string.map_now), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
+                    Text(stringResource(R.string.map_rel_hours, "+", maxH / 2), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
+                    Text(stringResource(R.string.map_rel_hours, "+", maxH), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun LayerBar(layer: MapLayer, onLayer: (MapLayer) -> Unit, modifier: Modifier = Modifier) {
+    val cs = MaterialTheme.colorScheme
+    val motion = MaterialTheme.motionScheme
+    HorizontalFloatingToolbar(
+        expanded = true,
+        modifier = modifier,
+        colors = FloatingToolbarDefaults.standardFloatingToolbarColors(),
+    ) {
+        Row(
+            Modifier.horizontalScroll(rememberScrollState()),
+            horizontalArrangement = Arrangement.spacedBy(2.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            MapLayer.entries.forEach { l ->
+                val checked = l == layer
+                ToggleButton(
+                    checked = checked,
+                    onCheckedChange = { onLayer(l) },
+                    contentPadding = PaddingValues(horizontal = 12.dp),
+                    colors = ToggleButtonDefaults.colors(
+                        containerColor = Color.Transparent,
+                        contentColor = cs.onSurfaceVariant,
+                    ),
+                    modifier = Modifier
+                        .height(48.dp)
+                        .semantics { contentDescription = l.title },
+                ) {
+                    Icon(l.icon(), null, Modifier.size(22.dp))
+                    AnimatedVisibility(
+                        checked,
+                        enter = expandHorizontally(motion.fastSpatialSpec()) + fadeIn(motion.fastEffectsSpec()),
+                        exit = shrinkHorizontally(motion.fastSpatialSpec()) + fadeOut(motion.fastEffectsSpec()),
                     ) {
-                        Icon(l.icon(), null, Modifier.size(22.dp))
-                        AnimatedVisibility(
-                            checked,
-                            enter = expandHorizontally(motion.fastSpatialSpec()) + fadeIn(motion.fastEffectsSpec()),
-                            exit = shrinkHorizontally(motion.fastSpatialSpec()) + fadeOut(motion.fastEffectsSpec()),
-                        ) {
-                            Text(l.short, Modifier.padding(start = 8.dp), maxLines = 1, style = MaterialTheme.typography.labelLarge)
-                        }
+                        Text(l.short, Modifier.padding(start = 8.dp), maxLines = 1, style = MaterialTheme.typography.labelLarge)
                     }
                 }
             }
@@ -1162,7 +1266,7 @@ private fun TimelineCard(content: @Composable androidx.compose.foundation.layout
         shape = RoundedCornerShape(28.dp),
         color = MaterialTheme.colorScheme.surfaceContainerHigh.copy(alpha = 0.96f),
         shadowElevation = 6.dp,
-        modifier = Modifier.fillMaxWidth(),
+        modifier = Modifier.widthIn(max = MAX_CARD_WIDTH).fillMaxWidth(),
     ) {
         Row(
             Modifier.padding(start = 10.dp, end = 16.dp, top = 8.dp, bottom = 6.dp),

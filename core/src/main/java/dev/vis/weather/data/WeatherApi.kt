@@ -1,11 +1,14 @@
 package dev.vis.weather.data
 
 import android.content.Context
+import android.location.Address
 import android.location.Geocoder
 import dev.vis.weather.L
 import dev.vis.weather.core.R
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.runInterruptible
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeoutOrNull
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.IOException
@@ -20,7 +23,7 @@ import java.util.Locale
  * Free & open data sources only:
  *  - Open-Meteo forecast / air quality / marine / geocoding (open source, no API key, CC BY 4.0 data)
  *  - NOAA aviationweather.gov METAR for local correction (see [Observations])
- *  - OpenStreetMap Nominatim for reverse geocoding (ODbL data)
+ *  - OpenStreetMap Nominatim for reverse geocoding (ODbL data), with the phone's own geocoder outside towns
  */
 object WeatherApi {
     private val USER_AGENT get() = UserAgent.value
@@ -116,42 +119,59 @@ object WeatherApi {
         }
     }
 
-    /** Reverse geocode: OSM Nominatim first, platform Geocoder as fallback. */
-    suspend fun reverse(context: Context, lat: Double, lon: Double): Place = withContext(Dispatchers.IO) {
-        try {
-            val lang = Locale.getDefault().toLanguageTag()
-            val json = JSONObject(
-                get(
-                    "https://nominatim.openstreetmap.org/reverse?lat=${lat.c()}&lon=${lon.c()}" +
-                        "&format=jsonv2&zoom=12&addressdetails=1&accept-language=$lang"
-                )
-            )
-            val a = json.optJSONObject("address")
-            if (a != null) {
-                val name = listOf("city", "town", "village", "municipality", "suburb", "hamlet", "county", "state")
-                    .firstNotNullOfOrNull { a.optStringOrNull(it) }
-                if (name != null) {
-                    val region = listOfNotNull(a.optStringOrNull("state"), a.optStringOrNull("country"))
-                        .filter { it != name }.joinToString(", ")
-                    return@withContext Place(name, region, lat, lon)
-                }
-            }
-        } catch (_: Exception) {
+    /** Goes up when places get their names in another way, so the saved one is looked up again. */
+    const val NAMING = 2
+
+    /**
+     * The name of the place at a position, or null if it can't be found. OSM Nominatim knows towns and cities;
+     * out in the country, where it often has no villages or only a distant one, the phone's own geocoder goes first.
+     */
+    suspend fun reverseOrNull(context: Context, lat: Double, lon: Double): Place? {
+        val osm = withContext(Dispatchers.IO) {
+            runCatching {
+                val lang = Locale.getDefault().toLanguageTag()
+                val a = JSONObject(
+                    get(
+                        // zoom 14 is down to villages; at 12 the answer is the district around them.
+                        "https://nominatim.openstreetmap.org/reverse?lat=${lat.c()}&lon=${lon.c()}" +
+                            "&format=jsonv2&zoom=14&addressdetails=1&accept-language=$lang"
+                    )
+                ).optJSONObject("address")
+                a?.keys()?.asSequence()?.mapNotNull { k -> a.optStringOrNull(k)?.let { k to it } }?.toMap()
+            }.getOrNull()
+        }.orEmpty()
+        fun place(name: String, vararg around: String?) =
+            Place(name, around.filterNotNull().filter { it != name }.distinct().joinToString(", "), lat, lon)
+
+        townName(osm)?.let { return place(it, osm["state"], osm["country"]) }
+        val phone = phoneAddresses(context, lat, lon)
+        (phone.firstNotNullOfOrNull { it.locality?.ifBlank { null } } ?: phone.firstNotNullOfOrNull { it.subLocality?.ifBlank { null } })?.let {
+            return place(it, osm["state"] ?: phone[0].adminArea, osm["country"] ?: phone[0].countryName)
         }
-        try {
-            if (Geocoder.isPresent()) {
-                @Suppress("DEPRECATION")
-                val addr = Geocoder(context, Locale.getDefault()).getFromLocation(lat, lon, 1)?.firstOrNull()
-                if (addr != null) {
-                    val name = addr.locality ?: addr.subAdminArea ?: addr.adminArea
-                    if (name != null) {
-                        return@withContext Place(name, listOfNotNull(addr.adminArea, addr.countryName).filter { it != name }.joinToString(", "), lat, lon)
-                    }
-                }
-            }
-        } catch (_: Exception) {
-        }
+        ruralName(osm)?.let { return place(it, osm["state"], osm["country"]) }
+        val first = phone.firstOrNull() ?: return null
+        return (first.subAdminArea ?: first.adminArea)?.let { place(it, first.adminArea, first.countryName) }
+    }
+
+    /** A position without a name. */
+    fun unnamed(lat: Double, lon: Double) =
         Place(L.s(R.string.d_loc_current_location), String.format(Locale.US, "%.3f, %.3f", lat, lon), lat, lon)
+
+    /** The town or city in an OSM address. */
+    internal fun townName(address: Map<String, String>): String? = listOf("city", "town").firstNotNullOfOrNull { address[it] }
+
+    /** The closest thing to a town in an OSM address without one: a village before the district it's in. */
+    internal fun ruralName(address: Map<String, String>): String? =
+        listOf("village", "municipality", "suburb", "hamlet", "county", "state").firstNotNullOfOrNull { address[it] }
+
+    private suspend fun phoneAddresses(context: Context, lat: Double, lon: Double): List<Address> {
+        if (!Geocoder.isPresent()) return emptyList()
+        return withTimeoutOrNull(4_000) {
+            runInterruptible(Dispatchers.IO) {
+                @Suppress("DEPRECATION")
+                runCatching { Geocoder(context, Locale.getDefault()).getFromLocation(lat, lon, 3) }.getOrNull()
+            }
+        }.orEmpty()
     }
 
     // ---- parsing

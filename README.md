@@ -160,7 +160,7 @@ Nothing else is sent anywhere: the check is a single anonymous request to the pu
 - Your contacts stay private: Family & friends uses the system contact picker, so the app never gets access to your contacts. Only the name and photo of the people you pick are kept, on your phone.
 - Network requests go only to:
   - [Open-Meteo](https://open-meteo.com) for forecasts, air quality, marine data and place search (free and open source, no API key)
-  - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) to turn coordinates into a place name and region
+  - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) to turn coordinates into a place name and region. Outside towns, the phone's own geocoder (Google's on most phones) is asked for the village
   - [aviationweather.gov](https://aviationweather.gov) (NOAA) for the nearest station observation, when local correction is on (only a rough area is sent)
   - The national warning services: [NWS](https://www.weather.gov), [Environment Canada](https://weather.gc.ca), [Bright Sky](https://brightsky.dev) for Deutscher Wetterdienst, [MeteoAlarm](https://meteoalarm.org)
   - [RainViewer](https://www.rainviewer.com) for radar, [OpenStreetMap](https://www.openstreetmap.org) map tiles, and the [NOAA National Hurricane Center](https://www.nhc.noaa.gov) on the map

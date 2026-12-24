@@ -23,7 +23,7 @@ jobs:
         run: ./gradlew assembleDebug --stacktrace
 
       - name: Run watch app tests
-        run: ./gradlew :wear:testDebugUnitTest --stacktrace
+        run: ./gradlew :core:testDebugUnitTest :wear:testDebugUnitTest --stacktrace
 
       - uses: actions/upload-artifact@v4
         with:

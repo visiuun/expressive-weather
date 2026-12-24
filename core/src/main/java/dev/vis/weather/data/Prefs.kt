@@ -140,6 +140,11 @@ class Prefs(context: Context) {
         get() = sp.getString("current_place", null)?.let { runCatching { JSONObject(it).toPlace() }.getOrNull() }
         set(value) = sp.edit { putString("current_place", value?.toJson()?.toString()) }
 
+    /** The [WeatherApi.NAMING] that [currentPlace] got its name from; 0 without a name. */
+    var placeNaming: Int
+        get() = sp.getInt("place_naming", 0)
+        set(value) = sp.edit { putInt("place_naming", value) }
+
     /** "current" for device location, a place key for a saved place, or null if never chosen. */
     var selection: String?
         get() = sp.getString("selection", null)

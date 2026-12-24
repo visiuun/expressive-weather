@@ -35,13 +35,25 @@ object LocationProvider {
 
     /**
      * The [Place] for the device's position, or null without a fix. Reuses [previous] (no
-     * reverse geocoding) when we haven't moved more than ~1 km.
+     * reverse geocoding) when we haven't moved more than ~500 m: villages can be that close.
      */
     suspend fun currentPlace(context: Context, previous: Place?): Place? {
         val loc = getLocation(context) ?: return null
-        if (previous != null && abs(previous.lat - loc.latitude) < 0.01 && abs(previous.lon - loc.longitude) < 0.01) return previous
-        return WeatherApi.reverse(context, loc.latitude, loc.longitude)
+        val prefs = Prefs(context)
+        val near = previous != null && abs(previous.lat - loc.latitude) < 0.005 && abs(previous.lon - loc.longitude) < 0.005
+        // Names found by an older version, or not found at all, are looked up again on the same spot.
+        if (near && prefs.placeNaming == WeatherApi.NAMING) return previous
+        val named = WeatherApi.reverseOrNull(context, loc.latitude, loc.longitude)
+        if (named != null) prefs.placeNaming = WeatherApi.NAMING
+        else {
+            if (near) return previous
+            prefs.placeNaming = 0
+        }
+        return named ?: WeatherApi.unnamed(loc.latitude, loc.longitude)
     }
+
+    /** Precise enough to tell one village from the next. With only approximate location allowed, nothing better will come. */
+    private fun precise(context: Context, loc: Location) = !hasFine(context) || !loc.hasAccuracy() || loc.accuracy <= 500f
 
     private fun hasFine(context: Context): Boolean =
         ContextCompat.checkSelfPermission(context, Manifest.permission.ACCESS_FINE_LOCATION) == PackageManager.PERMISSION_GRANTED
@@ -63,20 +75,23 @@ object LocationProvider {
             if (hasFine(context)) add(LocationManager.GPS_PROVIDER)
         }.filter { runCatching { lm.isProviderEnabled(it) }.getOrDefault(false) }
 
-        val lastKnown = (providers + LocationManager.PASSIVE_PROVIDER).mapNotNull {
+        val known = (providers + LocationManager.PASSIVE_PROVIDER).mapNotNull {
             runCatching { lm.getLastKnownLocation(it) }.getOrNull()
-        }.maxByOrNull { it.time }
-
-        // A recent fix is good enough for weather.
-        if (lastKnown != null && System.currentTimeMillis() - lastKnown.time < 30 * 60_000) return lastKnown
-
-        for (provider in providers) {
-            val fresh = withTimeoutOrNull(if (provider == LocationManager.GPS_PROVIDER) 15_000L else 6_000L) {
-                currentLocation(lm, provider)
-            }
-            if (fresh != null) return fresh
         }
-        return lastKnown
+        val now = System.currentTimeMillis()
+        val recent = known.filter { precise(context, it) }.maxByOrNull { it.time }
+
+        // A recent, precise fix is good enough for weather.
+        if (recent != null && now - recent.time < 10 * 60_000) return recent
+
+        var rough: Location? = null
+        for (provider in providers) {
+            val wait = if (provider != LocationManager.GPS_PROVIDER) 6_000L else if (rough != null) 8_000L else 15_000L
+            val fresh = withTimeoutOrNull(wait) { currentLocation(lm, provider) } ?: continue
+            if (precise(context, fresh)) return fresh
+            if (rough == null || fresh.accuracy < rough.accuracy) rough = fresh
+        }
+        return recent?.takeIf { now - it.time < 30 * 60_000 } ?: rough ?: known.maxByOrNull { it.time }
     }
 
     @SuppressLint("MissingPermission")

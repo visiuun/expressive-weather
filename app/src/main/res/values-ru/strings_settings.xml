@@ -49,6 +49,8 @@
     <!-- %1$s = version number -->
     <string name="s_update_install">Установить версию %1$s</string>
     <string name="s_update_check">Проверить обновления</string>
+    <string name="s_changelog">Что нового</string>
+    <string name="s_changelog_sub">Изменения в каждой версии</string>
     <string name="s_group_about">О приложении</string>
     <string name="s_about_open_data">Открытые данные, без слежки</string>
     <string name="s_about_open_data_body">Без аккаунтов, рекламы, аналитики и сервисов Google Play. Прогнозы — Open-Meteo.com (CC BY 4.0) на основе данных национальных метеослужб; предупреждения — NWS, ECCC, DWD и MeteoAlarm; радар — RainViewer; карты © участники OpenStreetMap © CARTO. Все источники перечислены в разделе «Данные и точность».</string>

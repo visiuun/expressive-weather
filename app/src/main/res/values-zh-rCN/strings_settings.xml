@@ -49,6 +49,8 @@
     <!-- %1$s = version number -->
     <string name="s_update_install">安装版本 %1$s</string>
     <string name="s_update_check">检查更新</string>
+    <string name="s_changelog">新变化</string>
+    <string name="s_changelog_sub">每个版本的更新内容</string>
     <string name="s_group_about">关于</string>
     <string name="s_about_open_data">开放数据，无跟踪</string>
     <string name="s_about_open_data_body">无需账号，没有广告、分析工具或 Google Play 服务。预报由 Open-Meteo.com（CC BY 4.0）提供，数据来自各国气象服务；预警来自 NWS、ECCC、DWD 和 MeteoAlarm；雷达来自 RainViewer；地图 © OpenStreetMap 贡献者 © CARTO。所有来源请参见“数据与准确性”。</string>

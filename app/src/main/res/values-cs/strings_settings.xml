@@ -49,6 +49,8 @@
     <!-- %1$s = version number -->
     <string name="s_update_install">Nainstalovat verzi %1$s</string>
     <string name="s_update_check">Zkontrolovat aktualizace</string>
+    <string name="s_changelog">Co je nového</string>
+    <string name="s_changelog_sub">Změny v každé verzi</string>
     <string name="s_group_about">O aplikaci</string>
     <string name="s_about_open_data">Otevřená data, žádné sledování</string>
     <string name="s_about_open_data_body">Žádné účty, reklamy, analytika ani Služby Google Play. Předpovědi od Open-Meteo.com (CC BY 4.0) z národních meteorologických služeb; výstrahy od NWS, ECCC, DWD a MeteoAlarm; radar od RainViewer; mapy © přispěvatelé OpenStreetMap © CARTO. Všechny zdroje najdete v sekci Data a přesnost.</string>

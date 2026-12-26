@@ -49,6 +49,8 @@
     <!-- %1$s = version number -->
     <string name="s_update_install">バージョン %1$s をインストール</string>
     <string name="s_update_check">アップデートを確認</string>
+    <string name="s_changelog">新機能と変更点</string>
+    <string name="s_changelog_sub">各バージョンの変更内容</string>
     <string name="s_group_about">アプリについて</string>
     <string name="s_about_open_data">オープンデータ、トラッキングなし</string>
     <string name="s_about_open_data_body">アカウント、広告、分析、Google Play 開発者サービスは一切使用しません。予報は各国の気象機関のデータを基に Open-Meteo.com（CC BY 4.0）が提供しています。警報は NWS、ECCC、DWD、MeteoAlarm、レーダーは RainViewer、地図は © OpenStreetMap contributors © CARTO によるものです。すべてのデータソースは「データと精度」でご確認いただけます。</string>

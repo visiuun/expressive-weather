@@ -69,6 +69,32 @@ android {
     }
 }
 
+/** Puts the root CHANGELOG.md in the app, and stops a build whose version has no entry in it. */
+abstract class BundleChangelog : DefaultTask() {
+    @get:InputFile @get:PathSensitive(PathSensitivity.NONE) abstract val changelog: RegularFileProperty
+    @get:Input abstract val version: Property<String>
+    @get:OutputDirectory abstract val outputDir: DirectoryProperty
+
+    @TaskAction
+    fun run() {
+        val text = changelog.get().asFile.readText()
+        if (text.lines().none { it.startsWith("## ${version.get()} (") }) {
+            throw GradleException("CHANGELOG.md has no \"## ${version.get()} (YYYY-MM-DD)\" entry. Describe what's new in this version first.")
+        }
+        outputDir.file("CHANGELOG.md").get().asFile.writeText(text)
+    }
+}
+
+androidComponents {
+    onVariants { variant ->
+        val task = tasks.register<BundleChangelog>("bundle${variant.name.replaceFirstChar(Char::uppercase)}Changelog") {
+            changelog.set(rootProject.layout.projectDirectory.file("CHANGELOG.md"))
+            version.set(providers.gradleProperty("appVersionName"))
+        }
+        variant.sources.assets?.addGeneratedSourceDirectory(task, BundleChangelog::outputDir)
+    }
+}
+
 dependencies {
     coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.5")
     implementation(project(":core"))

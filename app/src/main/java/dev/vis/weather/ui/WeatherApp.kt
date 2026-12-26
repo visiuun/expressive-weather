@@ -77,7 +77,7 @@ import dev.vis.weather.ui.theme.WeatherTheme
 enum class Screen(val tab: Boolean = false) {
     MAIN(true), MAP(true), ALERTS(true),
     LOCATIONS, SETTINGS, DAY, METRIC, ALERT_DETAIL, WARNINGS, FRIENDS,
-    APPEARANCE, LAYOUT, UNITS, APP_ICON, WIDGETS, DATA, STATS, GAME,
+    APPEARANCE, LAYOUT, UNITS, APP_ICON, WIDGETS, DATA, STATS, CHANGELOG, GAME,
 }
 
 private val stackSaver = listSaver<List<Screen>, String>(
@@ -303,6 +303,7 @@ fun WeatherApp(vm: WeatherViewModel) {
                                         SettingsPage.WIDGETS -> push(Screen.WIDGETS)
                                         SettingsPage.DATA -> push(Screen.DATA)
                                         SettingsPage.STATS -> push(Screen.STATS)
+                                        SettingsPage.CHANGELOG -> push(Screen.CHANGELOG)
                                     }
                                 },
                             )
@@ -312,6 +313,7 @@ fun WeatherApp(vm: WeatherViewModel) {
                             Screen.APP_ICON -> AppIconScreen(settings, vm::updateSettings, onBack = ::pop)
                             Screen.WIDGETS -> WidgetsScreen(settings, vm::updateSettings, onBack = ::pop)
                             Screen.STATS -> StatsScreen(settings, onBack = ::pop)
+                            Screen.CHANGELOG -> ChangelogScreen(onBack = ::pop)
                             Screen.GAME -> dev.vis.weather.ui.game.DropDashScreen(onExit = ::pop)
                             Screen.DATA -> DataScreen(settings, vm::updateSettings, onBack = { pop(); vm.refresh() })
                         }

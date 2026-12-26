@@ -52,6 +52,7 @@ import androidx.compose.material.icons.rounded.Wallpaper
 import androidx.compose.material.icons.rounded.WbCloudy
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Code
+import androidx.compose.material.icons.rounded.NewReleases
 import androidx.compose.material.icons.rounded.SystemUpdate
 import androidx.compose.material.icons.rounded.Update
 import androidx.compose.material.icons.rounded.Widgets
@@ -104,7 +105,7 @@ import dev.vis.weather.widget.NowWidgetReceiver
 import dev.vis.weather.widget.RainWidgetReceiver
 import dev.vis.weather.widget.SunMoonWidgetReceiver
 
-enum class SettingsPage { APPEARANCE, LAYOUT, UNITS, ALERTS, FRIENDS, APP_ICON, WIDGETS, DATA, STATS }
+enum class SettingsPage { APPEARANCE, LAYOUT, UNITS, ALERTS, FRIENDS, APP_ICON, WIDGETS, DATA, STATS, CHANGELOG }
 
 @Composable
 fun SettingsScreen(
@@ -174,7 +175,7 @@ fun SettingsScreen(
             Group(stringResource(R.string.s_group_updates), w) {
                 SwitchItem(
                     stringResource(R.string.s_auto_update), stringResource(R.string.s_auto_update_sub),
-                    Icons.Rounded.Update, MaterialShapes.Cookie9Sided, 0, 2, settings.autoUpdate,
+                    Icons.Rounded.Update, MaterialShapes.Cookie9Sided, 0, 3, settings.autoUpdate,
                 ) { v -> update { it.copy(autoUpdate = v) } }
                 val r = updates.release
                 val progress = updates.progress
@@ -186,8 +187,11 @@ fun SettingsScreen(
                 }
                 ActionItem(
                     if (r != null) stringResource(R.string.s_update_install, r.version) else stringResource(R.string.s_update_check), status,
-                    Icons.Rounded.SystemUpdate, MaterialShapes.Flower, 1, 2,
+                    Icons.Rounded.SystemUpdate, MaterialShapes.Flower, 1, 3,
                 ) { if (r != null) onInstallUpdate() else onCheckUpdates() }
+                dev.vis.weather.ui.components.SettingsAction(
+                    stringResource(R.string.s_changelog), stringResource(R.string.s_changelog_sub), Icons.Rounded.NewReleases, MaterialShapes.Sunny, 2, 3, chevron = true,
+                ) { onOpen(SettingsPage.CHANGELOG) }
             }
         }
         item {

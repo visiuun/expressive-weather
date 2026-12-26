@@ -49,6 +49,8 @@
     <!-- %1$s = version number -->
     <string name="s_update_install">Versie %1$s installeren</string>
     <string name="s_update_check">Controleren op updates</string>
+    <string name="s_changelog">Wat is er nieuw</string>
+    <string name="s_changelog_sub">Wijzigingen in elke versie</string>
     <string name="s_group_about">Over</string>
     <string name="s_about_open_data">Open data, geen tracking</string>
     <string name="s_about_open_data_body">Geen accounts, advertenties, analytics of Google Play-services. Verwachtingen van Open-Meteo.com (CC BY 4.0) op basis van nationale weerdiensten; waarschuwingen van NWS, ECCC, DWD en MeteoAlarm; radar van RainViewer; kaarten © OpenStreetMap-bijdragers © CARTO. Zie Gegevens &amp; nauwkeurigheid voor alle bronnen.</string>

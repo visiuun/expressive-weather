@@ -49,6 +49,8 @@
     <!-- %1$s = version number -->
     <string name="s_update_install">Zainstaluj wersję %1$s</string>
     <string name="s_update_check">Sprawdź aktualizacje</string>
+    <string name="s_changelog">Co nowego</string>
+    <string name="s_changelog_sub">Zmiany w każdej wersji</string>
     <string name="s_group_about">Informacje</string>
     <string name="s_about_open_data">Otwarte dane, bez śledzenia</string>
     <string name="s_about_open_data_body">Bez kont, reklam, analityki i Usług Google Play. Prognozy od Open-Meteo.com (CC BY 4.0) z krajowych służb meteorologicznych; ostrzeżenia z NWS, ECCC, DWD i MeteoAlarm; radar od RainViewer; mapy © współtwórcy OpenStreetMap © CARTO. Wszystkie źródła znajdziesz w sekcji Dane i dokładność.</string>

@@ -49,6 +49,8 @@
     <!-- %1$s = version number -->
     <string name="s_update_install">Εγκατάσταση έκδοσης %1$s</string>
     <string name="s_update_check">Έλεγχος για ενημερώσεις</string>
+    <string name="s_changelog">Τι νέο υπάρχει</string>
+    <string name="s_changelog_sub">Αλλαγές σε κάθε έκδοση</string>
     <string name="s_group_about">Σχετικά</string>
     <string name="s_about_open_data">Ανοιχτά δεδομένα, χωρίς παρακολούθηση</string>
     <string name="s_about_open_data_body">Χωρίς λογαριασμούς, διαφημίσεις, αναλυτικά στοιχεία ή Υπηρεσίες Google Play. Προγνώσεις από Open-Meteo.com (CC BY 4.0) με δεδομένα εθνικών μετεωρολογικών υπηρεσιών· προειδοποιήσεις από NWS, ECCC, DWD και MeteoAlarm· ραντάρ από RainViewer· χάρτες © συντελεστές του OpenStreetMap © CARTO. Δείτε όλες τις πηγές στην ενότητα Δεδομένα &amp; ακρίβεια.</string>

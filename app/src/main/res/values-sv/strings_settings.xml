@@ -49,6 +49,8 @@
     <!-- %1$s = version number -->
     <string name="s_update_install">Installera version %1$s</string>
     <string name="s_update_check">Sök efter uppdateringar</string>
+    <string name="s_changelog">Nyheter</string>
+    <string name="s_changelog_sub">Ändringar i varje version</string>
     <string name="s_group_about">Om</string>
     <string name="s_about_open_data">Öppna data, ingen spårning</string>
     <string name="s_about_open_data_body">Inga konton, annonser, analysverktyg eller Google Play-tjänster. Prognoser från Open-Meteo.com (CC BY 4.0) baserade på nationella vädertjänster; varningar från NWS, ECCC, DWD och MeteoAlarm; radar från RainViewer; kartor © OpenStreetMap-bidragsgivare © CARTO. Se Data och precision för alla källor.</string>

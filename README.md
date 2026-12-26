@@ -150,6 +150,8 @@ Touch and hold a widget, then drag its handles to resize it. Layouts adapt from 
 
 The app checks this repository's **Releases** when it starts (at most every 6 hours) and offers new versions in a dialog. Tap **Update** and Android will ask you to confirm the install. You can turn this off or check manually in *Settings → Updates*. The first time, Android asks you to allow Expressive Weather to install apps.
 
+*Settings → Updates → What's new* lists the changes in every version. The same list is in [CHANGELOG.md](CHANGELOG.md).
+
 Nothing else is sent anywhere: the check is a single anonymous request to the public GitHub API.
 
 ## Privacy

@@ -49,6 +49,8 @@
     <!-- %1$s = version number -->
     <string name="s_update_install">%1$s sürümünü yükle</string>
     <string name="s_update_check">Güncellemeleri kontrol et</string>
+    <string name="s_changelog">Yenilikler</string>
+    <string name="s_changelog_sub">Her sürümdeki değişiklikler</string>
     <string name="s_group_about">Hakkında</string>
     <string name="s_about_open_data">Açık veri, izleme yok</string>
     <string name="s_about_open_data_body">Hesap, reklam, analiz veya Google Play Hizmetleri yok. Tahminler ulusal meteoroloji servislerinden Open-Meteo.com (CC BY 4.0) aracılığıyla; uyarılar NWS, ECCC, DWD ve MeteoAlarm\'dan; radar RainViewer\'dan; haritalar © OpenStreetMap katkıda bulunanlar © CARTO. Tüm kaynaklar için Veri ve doğruluk bölümüne bakın.</string>

@@ -33,7 +33,7 @@
             </intent-filter>
         </activity>
 
-        <!-- Wear OS draws a Tile's icon above it, untinted and on black, so both use the app icon. -->
+        <!-- Wear OS draws a Tile's icon at the top of it. From the app icon it takes the monochrome layer, in the watch's colours. -->
         <service
             android:name=".tile.WeatherTileService"
             android:exported="true"

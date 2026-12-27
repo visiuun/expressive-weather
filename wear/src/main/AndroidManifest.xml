@@ -38,7 +38,7 @@
             android:exported="true"
             android:label="@string/wr_tile_label"
             android:description="@string/wr_tile_description"
-            android:icon="@drawable/ic_launcher_mono_partly"
+            android:icon="@drawable/ic_glyph_partly"
             android:permission="com.google.android.wearable.permission.BIND_TILE_PROVIDER">
             <intent-filter>
                 <action android:name="androidx.wear.tiles.action.BIND_TILE_PROVIDER" />

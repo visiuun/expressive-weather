@@ -5,6 +5,10 @@ import dev.vis.weather.data.Forecast
 import dev.vis.weather.data.Place
 import dev.vis.weather.data.Settings
 import dev.vis.weather.wear.ui.WeatherApp
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.SemanticsProperties
+import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.performSemanticsAction
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -37,10 +41,8 @@ class AppScreenshotTest(private val watch: Watch) {
         WeatherApp(state, onRefresh = {}, onAllowLocation = {}, onImperial = {}, nowSec = NOW)
     }
 
-    // header, hero, condition, range, "Hourly" + rows of hours, "Daily" + 7 days, "Right now" + 5 stats, units, updated.
-    // 12 hours make 3 rows of 4 on the large watch and 4 rows of 3 otherwise.
-    private val hourRows get() = if (watch == Watch.LARGE) 3 else 4
-    private val dailyIndex get() = 5 + hourRows
+    // header, hero, condition, range, "Hourly" + one card, "Daily" + 7 days, "Right now" + 5 stats, units, updated.
+    private val dailyIndex get() = 6
     private val nowIndex get() = dailyIndex + 8
     private val lastIndex get() = nowIndex + 7
 
@@ -62,6 +64,16 @@ class AppScreenshotTest(private val watch: Watch) {
         show(ready(GHENT, fakeForecast()))
         rule.scrollToEnd(5)
         rule.captureRound(watch, "app_sunny_hourly")
+    }
+
+    /** Swiped to the last hour: it must be fully visible inside the card. */
+    @Test
+    fun sunnyHourlyScrolled() {
+        show(ready(GHENT, fakeForecast()))
+        rule.scrollToEnd(5)
+        rule.onNode(SemanticsMatcher.keyIsDefined(SemanticsProperties.HorizontalScrollAxisRange))
+            .performSemanticsAction(SemanticsActions.ScrollBy) { it(10_000f, 0f) }
+        rule.captureRound(watch, "app_sunny_hourly_scrolled")
     }
 
     @Test

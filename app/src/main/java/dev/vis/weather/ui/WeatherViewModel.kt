@@ -12,6 +12,7 @@ import dev.vis.weather.data.Prefs
 import dev.vis.weather.data.Settings
 import dev.vis.weather.data.Updater
 import dev.vis.weather.data.WeatherApi
+import dev.vis.weather.data.WeatherLink
 import dev.vis.weather.widget.WidgetUpdater
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -30,15 +31,18 @@ data class UiState(
     /** "current", a place key, or null when the user hasn't picked anything yet. */
     val selection: String? = null,
     val currentPlace: Place? = null,
+    /** A place opened from a link. It's shown instead of [selection], until another place is chosen or the app restarts. */
+    val linked: Place? = null,
     val forecast: Forecast? = null,
     val forecastKey: String? = null,
     val loading: Boolean = false,
     val error: String? = null,
     val needsPermission: Boolean = false,
 ) {
-    val usingCurrent get() = selection == CURRENT
+    val usingCurrent get() = linked == null && selection == CURRENT
+    val hasPlace get() = linked != null || selection != null
     val activePlace: Place?
-        get() = if (usingCurrent) currentPlace else places.firstOrNull { it.key == selection }
+        get() = linked ?: if (usingCurrent) currentPlace else places.firstOrNull { it.key == selection }
 
     companion object {
         const val CURRENT = "current"
@@ -46,7 +50,7 @@ data class UiState(
 }
 
 /** Where a widget tap should land once the app is open. */
-/** Where a widget / notification tap should land. [open]: "alerts", "warnings", "friends", "wardrobe", "metric:X", "day:N". */
+/** Where a widget / notification tap should land. [open]: "alerts", "warnings", "friends", "wardrobe", "main", "metric:X", "day:N". */
 data class WidgetNav(val metric: dev.vis.weather.ui.components.Metric?, val day: Int, val open: String? = null)
 
 data class UpdateUi(
@@ -154,7 +158,7 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
     /** Opened from a widget: switch to its location, then jump to the tapped detail. */
     fun openFromWidget(placeKey: String?, metric: String?, day: Int) {
         val s = _state.value
-        if (placeKey != null && placeKey != s.selection) {
+        if (placeKey != null && (placeKey != s.selection || s.linked != null)) {
             if (placeKey == UiState.CURRENT) useCurrentLocation()
             else s.places.firstOrNull { it.key == placeKey }?.let { selectPlace(it) }
         }
@@ -164,10 +168,43 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
 
     fun consumeNav() { _nav.value = null }
 
+    /**
+     * Opened from a link in another app. Its place is only shown: the saved places and the chosen one stay as they are,
+     * so widgets and alerts don't move because of a link.
+     */
+    fun openLink(link: WeatherLink) {
+        val place = link.place
+        if (place != null) showLinked(place) else leaveLinked()
+        _nav.value = WidgetNav(null, link.day ?: -1, "main".takeIf { link.day == null })
+    }
+
+    /** Back to the place chosen in the app. */
+    private fun leaveLinked() {
+        if (_state.value.linked == null) return
+        _state.update { it.copy(linked = null, forecast = null, error = null) }
+        showCached()
+        refresh()
+    }
+
+    private fun showLinked(place: Place) {
+        val s = _state.value
+        if (s.linked?.key == place.key) return
+        val known = s.places.firstOrNull { it.key == place.key }
+        val shown = known ?: if (place.name.isEmpty()) place.copy(name = WeatherLink.coordinates(place)) else place
+        _state.update { it.copy(linked = shown, forecast = null, error = null) }
+        showCached()
+        refresh()
+        if (known != null || place.name.isNotEmpty()) return
+        viewModelScope.launch {
+            val named = WeatherApi.reverseOrNull(getApplication(), place.lat, place.lon) ?: return@launch
+            _state.update { if (it.linked == shown) it.copy(linked = named) else it }
+        }
+    }
+
     /** Opened from a notification. */
     fun openFromNotification(open: String?, placeKey: String?) {
         val s = _state.value
-        if (placeKey != null && placeKey != s.selection) {
+        if (placeKey != null && (placeKey != s.selection || s.linked != null)) {
             if (placeKey == UiState.CURRENT) useCurrentLocation()
             else s.places.firstOrNull { it.key == placeKey }?.let { selectPlace(it) }
         }
@@ -181,6 +218,11 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
     private fun afterRefresh(place: Place, forecast: Forecast) {
         val app = getApplication<Application>()
         dev.vis.weather.data.ForecastRepo.remember(place, forecast)
+        if (_state.value.linked != null) {
+            // Only passing by: no statistics, ongoing notification or launcher icon for this place.
+            viewModelScope.launch { runCatching { dev.vis.weather.alerts.WarningStore.refresh(app, place) } }
+            return
+        }
         runCatching { dev.vis.weather.data.Stats.record(app, place, forecast) }
         viewModelScope.launch {
             runCatching { dev.vis.weather.alerts.WarningStore.refresh(app, place) }
@@ -198,15 +240,16 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
         dev.vis.weather.alerts.WarningStore.get(getApplication(), place.key)
         viewModelScope.launch {
             val f = withContext(Dispatchers.Default) { dev.vis.weather.data.ForecastRepo.parseCache(getApplication(), place) }
-            if (f != null && _state.value.forecast == null) {
-                _state.update { it.copy(forecast = f, forecastKey = place.key) }
+            if (f != null) {
+                // Another place may have been opened while this one was read.
+                _state.update { if (it.forecast == null && it.activePlace?.key == place.key) it.copy(forecast = f, forecastKey = place.key) else it }
             }
         }
     }
 
     fun refreshIfStale() {
         val f = _state.value.forecast
-        if (_state.value.selection != null && !_state.value.loading &&
+        if (_state.value.hasPlace && !_state.value.loading &&
             (f == null || System.currentTimeMillis() - f.fetchedAt > 15 * 60_000)
         ) refresh()
     }
@@ -269,7 +312,7 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
 
     fun useCurrentLocation() {
         prefs.selection = UiState.CURRENT
-        _state.update { it.copy(selection = UiState.CURRENT, forecast = null, error = null) }
+        _state.update { it.copy(selection = UiState.CURRENT, linked = null, forecast = null, error = null) }
         showCached()
         refresh()
     }
@@ -289,7 +332,7 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
         val newPlaces = if (places.none { it.key == place.key }) places + place else places
         prefs.places = newPlaces
         prefs.selection = place.key
-        _state.update { it.copy(places = newPlaces, selection = place.key, forecast = null, error = null) }
+        _state.update { it.copy(places = newPlaces, selection = place.key, linked = null, forecast = null, error = null) }
         showCached()
         refresh()
     }
@@ -300,7 +343,8 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
         if (_state.value.selection == place.key) {
             val next = newPlaces.firstOrNull()?.key ?: (if (_state.value.currentPlace != null) UiState.CURRENT else null)
             prefs.selection = next
-            _state.update { it.copy(places = newPlaces, selection = next, forecast = null) }
+            _state.update { it.copy(places = newPlaces, selection = next, forecast = if (it.linked != null) it.forecast else null) }
+            if (_state.value.linked != null) return
             showCached()
             if (next != null) refresh()
         } else {

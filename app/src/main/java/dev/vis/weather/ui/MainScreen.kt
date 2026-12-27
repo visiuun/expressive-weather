@@ -144,7 +144,7 @@ fun MainScreen(
     Column(Modifier.fillMaxSize()) {
         TopBar(state, onOpenLocations, onOpenSettings)
         when {
-            state.selection == null -> Welcome(onRequestLocation, onOpenLocations)
+            !state.hasPlace -> Welcome(onRequestLocation, onOpenLocations)
             state.usingCurrent && state.needsPermission && f == null ->
                 PermissionNeeded(onRequestLocation, onOpenAppSettings, onOpenLocations)
             f == null && state.loading -> Loading()

@@ -361,6 +361,8 @@
     <string name="s_loc_current">Τρέχουσα τοποθεσία</string>
     <string name="s_loc_current_sub">Χρήση GPS / τοποθεσίας δικτύου</string>
     <string name="s_loc_saved">Αποθηκευμένες τοποθεσίες</string>
+    <string name="s_loc_linked">Άνοιξε από σύνδεσμο</string>
+    <string name="s_loc_save">Αποθήκευση: %1$s</string>
     <string name="s_loc_empty">Κάντε αναζήτηση παραπάνω για να προσθέσετε τοποθεσίες.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Κατάργηση %1$s</string>

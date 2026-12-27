@@ -365,6 +365,8 @@
     <string name="s_loc_current">Поточне місцезнаходження</string>
     <string name="s_loc_current_sub">За GPS або мережею</string>
     <string name="s_loc_saved">Збережені місця</string>
+    <string name="s_loc_linked">Відкрито за посиланням</string>
+    <string name="s_loc_save">Зберегти: %1$s</string>
     <string name="s_loc_empty">Скористайтеся пошуком угорі, щоб додати місця.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Видалити %1$s</string>

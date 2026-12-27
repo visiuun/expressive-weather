@@ -365,6 +365,8 @@
     <string name="s_loc_current">Aktuální poloha</string>
     <string name="s_loc_current_sub">Použít polohu z GPS / sítě</string>
     <string name="s_loc_saved">Uložená místa</string>
+    <string name="s_loc_linked">Otevřeno z odkazu</string>
+    <string name="s_loc_save">Uložit %1$s</string>
     <string name="s_loc_empty">Místa přidáte vyhledáním nahoře.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Odstranit %1$s</string>

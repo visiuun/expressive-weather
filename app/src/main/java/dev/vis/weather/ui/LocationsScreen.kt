@@ -29,9 +29,11 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.rounded.BookmarkAdd
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.DeleteOutline
+import androidx.compose.material.icons.rounded.Link
 import androidx.compose.material.icons.rounded.LocationOn
 import androidx.compose.material.icons.rounded.MyLocation
 import androidx.compose.material.icons.rounded.Place
@@ -81,6 +83,7 @@ fun LocationsScreen(
     onUseCurrent: () -> Unit,
     onSelect: (Place) -> Unit,
     onRemove: (Place) -> Unit,
+    onSaveLinked: (Place) -> Unit,
 ) {
     val focus = LocalFocusManager.current
     Column(
@@ -153,6 +156,24 @@ fun LocationsScreen(
                     )
                 }
             } else {
+                state.linked?.takeIf { l -> state.places.none { it.key == l.key } }?.let { p ->
+                    item(key = "linked-label") { SectionLabel(stringResource(R.string.s_loc_linked), w) }
+                    item(key = "linked") {
+                        PlaceRow(
+                            title = p.name,
+                            subtitle = p.region,
+                            icon = Icons.Rounded.Link,
+                            shape = MaterialShapes.Pill,
+                            index = 0, count = 1,
+                            selected = true,
+                            modifier = w.padding(bottom = 18.dp),
+                            onClick = onBack,
+                            trailing = {
+                                IconButton(onClick = { onSaveLinked(p) }) { Icon(Icons.Rounded.BookmarkAdd, stringResource(R.string.s_loc_save, p.name)) }
+                            },
+                        )
+                    }
+                }
                 item { SectionLabel(stringResource(R.string.s_loc_your_location), w) }
                 item {
                     PlaceRow(
@@ -179,7 +200,7 @@ fun LocationsScreen(
                         shape = MaterialShapes.Clover4Leaf,
                         index = i,
                         count = state.places.size,
-                        selected = state.selection == p.key,
+                        selected = !state.usingCurrent && state.activePlace?.key == p.key,
                         modifier = w.animateItem(),
                         onClick = { onSelect(p) },
                         trailing = {

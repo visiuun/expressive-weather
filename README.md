@@ -181,6 +181,22 @@ Once a widget is placed:
 
 Touch and hold a widget, then drag its handles to resize it. Layouts adapt from a slim pill up to a full-screen dashboard. Widgets refresh by themselves about every 30 minutes when you're online, and immediately whenever the app loads new data.
 
+### Open it from another app
+
+Links like this open the app on a place and a day:
+
+```
+expressiveweather://open?lat=51.05&lon=3.72&name=Ghent&day=2
+```
+
+| Part | Meaning |
+|---|---|
+| `lat`, `lon` | the position, in decimal degrees. Without them, the app shows the place you chose |
+| `name` | what to call the place, URL-encoded. Without it, the app looks the name up |
+| `day` | days from today: `0` is today, `1` tomorrow. Without it, the main screen opens |
+
+The place is only shown: your saved places, widgets and alerts stay as they are. To keep it, tap its name at the top and then the bookmark.
+
 ### Updates
 
 The app checks this repository's **Releases** when it starts (at most every 6 hours) and offers new versions in a dialog. Tap **Update** and Android will ask you to confirm the install. You can turn this off or check manually in *Settings → Updates*. The first time, Android asks you to allow Expressive Weather to install apps.

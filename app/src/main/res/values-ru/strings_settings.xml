@@ -365,6 +365,8 @@
     <string name="s_loc_current">Текущее местоположение</string>
     <string name="s_loc_current_sub">По GPS или сети</string>
     <string name="s_loc_saved">Сохранённые места</string>
+    <string name="s_loc_linked">Открыто по ссылке</string>
+    <string name="s_loc_save">Сохранить: %1$s</string>
     <string name="s_loc_empty">Найдите места выше, чтобы добавить их.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Удалить %1$s</string>

@@ -359,6 +359,8 @@
     <string name="s_loc_current">当前位置</string>
     <string name="s_loc_current_sub">使用 GPS / 网络定位</string>
     <string name="s_loc_saved">已保存的地点</string>
+    <string name="s_loc_linked">从链接打开</string>
+    <string name="s_loc_save">保存%1$s</string>
     <string name="s_loc_empty">在上方搜索以添加地点。</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">移除%1$s</string>

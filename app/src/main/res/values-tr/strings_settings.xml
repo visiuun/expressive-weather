@@ -361,6 +361,8 @@
     <string name="s_loc_current">Mevcut konum</string>
     <string name="s_loc_current_sub">GPS / ağ konumunu kullan</string>
     <string name="s_loc_saved">Kayıtlı yerler</string>
+    <string name="s_loc_linked">Bağlantıdan açıldı</string>
+    <string name="s_loc_save">Kaydet: %1$s</string>
     <string name="s_loc_empty">Yer eklemek için yukarıdan arayın.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">%1$s konumunu kaldır</string>

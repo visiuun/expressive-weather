@@ -361,6 +361,8 @@
     <string name="s_loc_current">Nuvarande plats</string>
     <string name="s_loc_current_sub">Använd GPS- eller nätverksplats</string>
     <string name="s_loc_saved">Sparade platser</string>
+    <string name="s_loc_linked">Öppnad från en länk</string>
+    <string name="s_loc_save">Spara %1$s</string>
     <string name="s_loc_empty">Sök ovan för att lägga till platser.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Ta bort %1$s</string>

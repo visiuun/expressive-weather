@@ -35,6 +35,22 @@
             android:exported="true"
             android:launchMode="singleTop"
             android:windowSoftInputMode="adjustResize" />
+        <!--
+            Links from other apps, see "Open it from another app" in the README. An alias, because Android 13+ blocks
+            intents from other apps that don't match an activity's filters: with this filter on MainActivity itself,
+            apps that already start it directly couldn't any more.
+        -->
+        <activity-alias
+            android:name=".OpenLink"
+            android:exported="true"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="expressiveweather" android:host="open" />
+            </intent-filter>
+        </activity-alias>
         <activity-alias
             android:name=".LauncherOled"
             android:enabled="true"

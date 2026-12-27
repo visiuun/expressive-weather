@@ -361,6 +361,8 @@
     <string name="s_loc_current">Huidige locatie</string>
     <string name="s_loc_current_sub">Gps- of netwerklocatie gebruiken</string>
     <string name="s_loc_saved">Opgeslagen plaatsen</string>
+    <string name="s_loc_linked">Geopend via een link</string>
+    <string name="s_loc_save">%1$s bewaren</string>
     <string name="s_loc_empty">Zoek hierboven om plaatsen toe te voegen.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">%1$s verwijderen</string>

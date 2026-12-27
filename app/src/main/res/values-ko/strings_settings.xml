@@ -359,6 +359,8 @@
     <string name="s_loc_current">현재 위치</string>
     <string name="s_loc_current_sub">GPS/네트워크 위치 사용</string>
     <string name="s_loc_saved">저장된 장소</string>
+    <string name="s_loc_linked">링크에서 연 장소</string>
+    <string name="s_loc_save">%1$s 저장</string>
     <string name="s_loc_empty">위에서 검색하여 장소를 추가하세요.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">%1$s 삭제</string>

@@ -365,6 +365,8 @@
     <string name="s_loc_current">Bieżąca lokalizacja</string>
     <string name="s_loc_current_sub">Użyj lokalizacji GPS / sieci</string>
     <string name="s_loc_saved">Zapisane miejsca</string>
+    <string name="s_loc_linked">Otwarte z linku</string>
+    <string name="s_loc_save">Zapisz: %1$s</string>
     <string name="s_loc_empty">Wyszukaj powyżej, by dodać miejsca.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Usuń: %1$s</string>

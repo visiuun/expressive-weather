@@ -140,7 +140,7 @@ fun WeatherApp(vm: WeatherViewModel) {
                 "game" -> { stack = listOf(Screen.MAIN, Screen.GAME); vm.consumeNav(); return@LaunchedEffect }
                 "warnings" -> { stack = listOf(Screen.MAIN, Screen.WARNINGS); vm.consumeNav(); return@LaunchedEffect }
                 "friends" -> { stack = listOf(Screen.MAIN, Screen.FRIENDS); vm.consumeNav(); return@LaunchedEffect }
-                "wardrobe" -> { tab(Screen.MAIN); vm.consumeNav(); return@LaunchedEffect }
+                "wardrobe", "main" -> { tab(Screen.MAIN); vm.consumeNav(); return@LaunchedEffect }
             }
             if (state.forecast == null) return@LaunchedEffect
             when {
@@ -158,7 +158,7 @@ fun WeatherApp(vm: WeatherViewModel) {
         val openAlert: (AlertType) -> Unit = { alertType = it; push(Screen.ALERT_DETAIL) }
 
         Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
-            val showNav = screen.tab && state.selection != null
+            val showNav = screen.tab && state.hasPlace
             val navBottom = androidx.compose.foundation.layout.WindowInsets.navigationBars
                 .asPaddingValues().calculateBottomPadding()
             val bottomInset = if (showNav) dev.vis.weather.ui.components.PillNavHeight + 28.dp + navBottom else navBottom
@@ -211,7 +211,7 @@ fun WeatherApp(vm: WeatherViewModel) {
                                     val markers = remember(state.forecast, state.places, friends, place) {
                                         buildList {
                                             val f = state.forecast
-                                            add(MapMarker(state.selection ?: place.key, place.name, place.lat, place.lon, f?.current?.temp, f?.current?.code, f?.current?.isDay ?: true, MarkerKind.SELF))
+                                            add(MapMarker(state.selection?.takeIf { state.linked == null } ?: place.key, place.name, place.lat, place.lon, f?.current?.temp, f?.current?.code, f?.current?.isDay ?: true, MarkerKind.SELF))
                                             state.places.filter { it.key != place.key }.forEach { p ->
                                                 val c = ForecastRepo.cached(context, p)
                                                 add(MapMarker(p.key, p.name, p.lat, p.lon, c?.current?.temp, c?.current?.code, c?.current?.isDay ?: true, MarkerKind.SAVED))
@@ -272,6 +272,7 @@ fun WeatherApp(vm: WeatherViewModel) {
                                 onUseCurrent = { requestLocation(); vm.clearSearch(); pop() },
                                 onSelect = { vm.selectPlace(it); vm.clearSearch(); pop() },
                                 onRemove = vm::removePlace,
+                                onSaveLinked = vm::selectPlace,
                             )
                             Screen.DAY -> {
                                 val f = state.forecast

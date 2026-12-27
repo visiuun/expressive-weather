@@ -40,6 +40,7 @@ class MainActivity : ComponentActivity() {
 
     private fun handleWidgetIntent(intent: Intent?) {
         if (intent == null) return
+        dev.vis.weather.data.WeatherLink.parse(intent.dataString)?.let { vm.openLink(it); return }
         if (intent.hasExtra(dev.vis.weather.alerts.Notifier.EXTRA_OPEN) || intent.hasExtra(dev.vis.weather.alerts.Notifier.EXTRA_PLACE)) {
             vm.openFromNotification(
                 intent.getStringExtra(dev.vis.weather.alerts.Notifier.EXTRA_OPEN),

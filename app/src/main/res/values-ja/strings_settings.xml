@@ -359,6 +359,8 @@
     <string name="s_loc_current">現在地</string>
     <string name="s_loc_current_sub">GPS / ネットワークの位置情報を使用</string>
     <string name="s_loc_saved">保存した場所</string>
+    <string name="s_loc_linked">リンクから開いた場所</string>
+    <string name="s_loc_save">%1$sを保存</string>
     <string name="s_loc_empty">上の検索欄から場所を追加してください。</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">%1$s を削除</string>

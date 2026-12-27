@@ -1,5 +1,6 @@
 package dev.vis.weather.wear
 
+import android.content.ComponentName
 import android.content.Context
 import android.content.pm.PackageManager
 import android.graphics.Bitmap
@@ -7,6 +8,8 @@ import android.graphics.Canvas
 import android.graphics.Color
 import androidx.core.graphics.ColorUtils
 import androidx.test.core.app.ApplicationProvider
+import dev.vis.weather.wear.tile.HourlyTileService
+import dev.vis.weather.wear.tile.WeatherTileService
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -34,6 +37,16 @@ class PickerIconTest {
             icon.draw(Canvas(bitmap).apply { drawColor(DARK) })
             val best = (0 until SIZE * SIZE).maxOf { ColorUtils.calculateContrast(bitmap.getPixel(it % SIZE, it / SIZE), DARK) }
             assertTrue("${service.name}: contrast $best", best >= 4.5)
+        }
+    }
+
+    /** Wear OS draws this icon at the top of the Tile, where people expect the app's own. */
+    @Test
+    fun tilesShowTheAppIcon() {
+        val context: Context = ApplicationProvider.getApplicationContext()
+        for (tile in listOf(WeatherTileService::class.java, HourlyTileService::class.java)) {
+            val service = context.packageManager.getServiceInfo(ComponentName(context, tile), 0)
+            assertEquals(tile.simpleName, R.mipmap.ic_launcher, service.icon)
         }
     }
 

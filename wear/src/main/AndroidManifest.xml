@@ -33,12 +33,13 @@
             </intent-filter>
         </activity>
 
+        <!-- Wear OS draws a Tile's icon above it, untinted and on black, so both use the app icon. -->
         <service
             android:name=".tile.WeatherTileService"
             android:exported="true"
             android:label="@string/wr_tile_label"
             android:description="@string/wr_tile_description"
-            android:icon="@drawable/ic_glyph_partly"
+            android:icon="@mipmap/ic_launcher"
             android:permission="com.google.android.wearable.permission.BIND_TILE_PROVIDER">
             <intent-filter>
                 <action android:name="androidx.wear.tiles.action.BIND_TILE_PROVIDER" />
@@ -53,7 +54,7 @@
             android:exported="true"
             android:label="@string/wr_tile_hourly_label"
             android:description="@string/wr_tile_hourly_description"
-            android:icon="@drawable/ic_glyph_partly"
+            android:icon="@mipmap/ic_launcher"
             android:permission="com.google.android.wearable.permission.BIND_TILE_PROVIDER">
             <intent-filter>
                 <action android:name="androidx.wear.tiles.action.BIND_TILE_PROVIDER" />

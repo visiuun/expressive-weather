@@ -71,6 +71,7 @@ import dev.vis.weather.data.WeatherInfo
 import dev.vis.weather.ui.Fmt
 import dev.vis.weather.wear.Conditions
 import dev.vis.weather.wear.R
+import dev.vis.weather.wear.RAIN_MATTERS
 import dev.vis.weather.wear.WatchSettings
 import dev.vis.weather.wear.WeatherUiState
 import dev.vis.weather.wear.weatherArt
@@ -313,9 +314,6 @@ private fun TransformingLazyColumnItemScope.SectionHeader(text: String, spec: Tr
         Text(text, textAlign = TextAlign.Center, maxLines = 2, overflow = TextOverflow.Ellipsis)
     }
 }
-
-/** The chance of rain, in percent, from which it's worth showing. */
-private const val RAIN_MATTERS = 20
 
 private val HourRowPadding = 10.dp
 

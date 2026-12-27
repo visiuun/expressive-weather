@@ -15,5 +15,5 @@
     <string name="wr_open">Openen</string>
     <string name="wr_now">Nu</string>
     <string name="wr_tile_hourly_label">Komende uren</string>
-    <string name="wr_tile_hourly_description">De temperatuur voor de komende uren.</string>
+    <string name="wr_tile_hourly_description">De temperatuur en kans op regen voor de komende uren.</string>
 </resources>

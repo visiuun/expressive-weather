@@ -29,6 +29,9 @@ enum class Watch(val qualifiers: String, val fontScale: Float) {
 
     /** The small watch with the largest system font size, the case most likely to clip. */
     SMALL_LARGEST_FONT(RobolectricDeviceQualifiers.WearOSSmallRound, 1.24f),
+
+    /** The large watch with the largest system font size: more columns than the small one, so less room for each. */
+    LARGE_LARGEST_FONT(RobolectricDeviceQualifiers.WearOSLargeRound, 1.24f),
     ;
 
     fun apply() {

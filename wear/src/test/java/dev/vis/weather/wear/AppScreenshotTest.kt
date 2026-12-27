@@ -138,6 +138,6 @@ class AppScreenshotTest(private val watch: Watch) {
     companion object {
         @JvmStatic
         @ParameterizedRobolectricTestRunner.Parameters(name = "{0}")
-        fun watches() = Watch.entries.map { arrayOf<Any>(it) }
+        fun watches() = (Watch.entries - Watch.LARGE_LARGEST_FONT).map { arrayOf<Any>(it) }
     }
 }

@@ -15,5 +15,5 @@
     <string name="wr_open">Apri</string>
     <string name="wr_now">In questo momento</string>
     <string name="wr_tile_hourly_label">Prossime ore</string>
-    <string name="wr_tile_hourly_description">La temperatura delle prossime ore.</string>
+    <string name="wr_tile_hourly_description">La temperatura e la probabilità di pioggia delle prossime ore.</string>
 </resources>

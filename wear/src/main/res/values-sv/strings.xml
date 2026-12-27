@@ -15,5 +15,5 @@
     <string name="wr_open">Öppna</string>
     <string name="wr_now">Just nu</string>
     <string name="wr_tile_hourly_label">Kommande timmar</string>
-    <string name="wr_tile_hourly_description">Temperaturen de närmaste timmarna.</string>
+    <string name="wr_tile_hourly_description">Temperatur och risk för regn de närmaste timmarna.</string>
 </resources>

@@ -15,5 +15,5 @@
     <string name="wr_open">Відкрити</string>
     <string name="wr_now">Зараз</string>
     <string name="wr_tile_hourly_label">Найближчі години</string>
-    <string name="wr_tile_hourly_description">Температура на найближчі години.</string>
+    <string name="wr_tile_hourly_description">Температура та ймовірність дощу на найближчі години.</string>
 </resources>

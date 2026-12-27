@@ -31,5 +31,5 @@
     <string name="wr_now">Right now</string>
     <!-- Name of the second Tile, which shows the next hours -->
     <string name="wr_tile_hourly_label">Next hours</string>
-    <string name="wr_tile_hourly_description">The temperature for the next few hours.</string>
+    <string name="wr_tile_hourly_description">The temperature and chance of rain for the next few hours.</string>
 </resources>

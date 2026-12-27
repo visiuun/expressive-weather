@@ -15,5 +15,5 @@
     <string name="wr_open">Abrir</string>
     <string name="wr_now">Ahora mismo</string>
     <string name="wr_tile_hourly_label">Próximas horas</string>
-    <string name="wr_tile_hourly_description">La temperatura de las próximas horas.</string>
+    <string name="wr_tile_hourly_description">La temperatura y la probabilidad de lluvia de las próximas horas.</string>
 </resources>

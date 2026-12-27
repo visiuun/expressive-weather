@@ -6,7 +6,10 @@ import android.graphics.Canvas
 import android.os.Looper
 import android.provider.Settings
 import android.view.View
+import android.view.ViewGroup
 import android.widget.FrameLayout
+import android.widget.ImageView
+import android.widget.TextView
 import androidx.test.core.app.ApplicationProvider
 import androidx.wear.protolayout.DeviceParametersBuilders
 import androidx.wear.protolayout.LayoutElementBuilders
@@ -16,9 +19,11 @@ import androidx.wear.tiles.renderer.TileRenderer
 import com.github.takahirom.roborazzi.captureRoboImage
 import dev.vis.weather.wear.tile.TileData
 import dev.vis.weather.wear.tile.TileHour
+import dev.vis.weather.wear.tile.TileRain
 import dev.vis.weather.wear.tile.hourlyTileLayout
 import dev.vis.weather.wear.tile.tileLayout
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -73,9 +78,38 @@ class TileScreenshotTest(private val watch: Watch) {
 
         val bitmap = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
         Canvas(bitmap).apply { drawColor(android.graphics.Color.BLACK) }.also { parent.draw(it) }
-        assertInsideRoundScreen(bitmap, "${watch.name}/$name")
+        // Saved first, so a failing check still leaves the image to look at.
         bitmap.captureRoboImage(screenshotPath(watch, name))
+        assertInsideRoundScreen(bitmap, "${watch.name}/$name")
+        assertNothingCutOff(parent, name)
         return bitmap
+    }
+
+    /**
+     * The Tile renderer cuts off what doesn't fit in its slot, well inside the round screen. So every
+     * text must have room for its full height, every icon must keep its shape, and only the place and
+     * the condition may end in "…".
+     */
+    private fun assertNothingCutOff(view: View, name: String) {
+        val where = "${watch.name}/$name"
+        when (view) {
+            is ViewGroup -> for (i in 0 until view.childCount) {
+                val child = view.getChildAt(i)
+                assertTrue(
+                    "$where: ${child.javaClass.simpleName} is ${child.bottom} px down in ${view.height} px",
+                    child.top >= 0 && child.bottom <= view.height && child.left >= 0 && child.right <= view.width,
+                )
+                assertNothingCutOff(child, name)
+            }
+            is TextView -> {
+                val layout = view.layout
+                assertTrue("$where: '${view.text}' needs ${layout.height} px, has ${view.height}", layout.height <= view.height)
+                if (view.text.length <= SHORT_TEXT) {
+                    assertEquals("$where: '${view.text}' ends in …", 0, layout.getEllipsisCount(layout.lineCount - 1))
+                }
+            }
+            is ImageView -> assertEquals("$where: an icon is squashed", view.width, view.height)
+        }
     }
 
     private fun check(
@@ -87,25 +121,25 @@ class TileScreenshotTest(private val watch: Watch) {
     }
 
     @Test
-    fun sunny() = check("tile_sunny", TileData("Ghent", "12°", "Sunny", "↑14° ↓3°", R.drawable.ic_glyph_sunny))
+    fun sunny() = check("tile_sunny", TileData("Ghent", "12°", "Sunny", "↑14°", "↓3°", R.drawable.ic_glyph_sunny, "9°", TileRain("40%", true), "22 km/h", "22"))
 
     @Test
     fun longTextsImperial() = check(
         "tile_long_texts",
-        TileData(LONG_PLACE.name, "-17°", "Thunderstorm with hail", "↑-6° ↓-24°", R.drawable.ic_glyph_stormy),
+        TileData(LONG_PLACE.name, "-17°", "Thunderstorm with hail", "↑-6°", "↓-24°", R.drawable.ic_glyph_stormy, "-29°", TileRain("100%", true), "118 km/h", "118"),
     )
 
     private val hours = listOf(
-        TileHour("14:00", "12°", R.drawable.ic_glyph_partly),
-        TileHour("15:00", "11°", R.drawable.ic_glyph_rainy),
-        TileHour("16:00", "9°", R.drawable.ic_glyph_rainy),
-        TileHour("17:00", "8°", R.drawable.ic_glyph_partly_night),
+        TileHour("14:00", "12°", R.drawable.ic_glyph_partly, TileRain("5%", false)),
+        TileHour("15:00", "11°", R.drawable.ic_glyph_rainy, TileRain("60%", true)),
+        TileHour("16:00", "9°", R.drawable.ic_glyph_rainy, TileRain("80%", true)),
+        TileHour("17:00", "8°", R.drawable.ic_glyph_partly_night, TileRain("20%", true)),
     )
 
     @Test
     fun hourly() = check(
         "tile_hourly",
-        TileData("Ghent", "12°", "Sunny", "↑14° ↓3°", R.drawable.ic_glyph_rainy, hours),
+        TileData("Ghent", "12°", "Sunny", "↑14°", "↓3°", R.drawable.ic_glyph_rainy, "9°", TileRain("80%", true), "22 km/h", "22", hours),
         ::hourlyTileLayout,
     )
 
@@ -113,26 +147,30 @@ class TileScreenshotTest(private val watch: Watch) {
     fun hourlyWidest() = check(
         "tile_hourly_12h_long",
         TileData(
-            LONG_PLACE.name, "-17°", "Snow", "", R.drawable.ic_glyph_snowy,
-            listOf("10 PM", "11 PM", "12 AM", "1 AM").map { TileHour(it, "-17°", R.drawable.ic_glyph_snowy) },
+            LONG_PLACE.name, "-17°", "Snow", "↑-6°", "↓-24°", R.drawable.ic_glyph_snowy, "-29°", TileRain("100%", true), "118 km/h", "118",
+            listOf("10 PM", "11 PM", "12 AM", "1 AM").map { TileHour(it, "-17°", R.drawable.ic_glyph_snowy, TileRain("100%", true)) },
         ),
         ::hourlyTileLayout,
     )
 
-    /** With a theme on the watch, the Tile takes its colours: the button is drawn in the system's primary colour. */
+    /** With a theme on the watch, the Tile takes its colours: a likely chance of rain is drawn in the system's primary colour. */
     @Test
     fun watchTheme() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         Settings.Global.putInt(context.contentResolver, "dynamic_color_theme_enabled", 1)
-        val bitmap = render("tile_watch_theme", TileData("Ghent", "12°", "Sunny", "↑14° ↓3°", R.drawable.ic_glyph_sunny))
-        val button = bitmap.getPixel(bitmap.width / 2, (bitmap.height * 0.94f).toInt())
-        assertEquals(Integer.toHexString(context.getColor(android.R.color.system_primary_fixed)), Integer.toHexString(button))
+        val bitmap = render("tile_watch_theme", TileData("Ghent", "12°", "Sunny", "↑14°", "↓3°", R.drawable.ic_glyph_sunny, "9°", TileRain("40%", true), "22 km/h", "22"))
+        val primary = context.getColor(android.R.color.system_primary_fixed)
+        val drawn = (0 until bitmap.height).any { y -> (0 until bitmap.width).any { x -> bitmap.getPixel(x, y) == primary } }
+        assertTrue("nothing is drawn in the system's primary colour ${Integer.toHexString(primary)}", drawn)
     }
 
     @Test
     fun setup() = check("tile_setup", null)
 
     companion object {
+        /** The longest value on a Tile, "118 km/h". Longer texts are a place or a condition. */
+        private const val SHORT_TEXT = 8
+
         @JvmStatic
         @ParameterizedRobolectricTestRunner.Parameters(name = "{0}")
         fun watches() = Watch.entries.map { arrayOf<Any>(it) }

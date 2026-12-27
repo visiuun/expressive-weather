@@ -15,5 +15,5 @@
     <string name="wr_open">Άνοιγμα</string>
     <string name="wr_now">Αυτή τη στιγμή</string>
     <string name="wr_tile_hourly_label">Επόμενες ώρες</string>
-    <string name="wr_tile_hourly_description">Η θερμοκρασία για τις επόμενες ώρες.</string>
+    <string name="wr_tile_hourly_description">Η θερμοκρασία και η πιθανότητα βροχής για τις επόμενες ώρες.</string>
 </resources>

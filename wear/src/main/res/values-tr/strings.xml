@@ -15,5 +15,5 @@
     <string name="wr_open">Aç</string>
     <string name="wr_now">Şu anda</string>
     <string name="wr_tile_hourly_label">Sonraki saatler</string>
-    <string name="wr_tile_hourly_description">Sonraki birkaç saatin sıcaklığı.</string>
+    <string name="wr_tile_hourly_description">Sonraki birkaç saatin sıcaklığı ve yağmur olasılığı.</string>
 </resources>

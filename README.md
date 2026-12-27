@@ -128,7 +128,7 @@ Expressive Weather also runs on **Wear OS** watches (Wear OS 3 and newer). It wo
 </p>
 
 - **App:** current conditions, the next 12 hours, the next 7 days, wind, rain, humidity and UV.
-- **Two Tiles:** *Weather* and *Next hours*.
+- **Two Tiles:** *Weather* (now, with what it feels like, the chance of rain and the wind) and *Next hours* (temperature and chance of rain per hour).
 - **Complications** for your watch face: temperature and chance of rain.
 
 See [Install on a watch](#install-on-a-watch).

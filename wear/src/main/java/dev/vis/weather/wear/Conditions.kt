@@ -45,6 +45,9 @@ data class Conditions(
     }
 }
 
+/** The chance of rain, in percent, from which it's worth showing. */
+const val RAIN_MATTERS = 20
+
 /** The hours from the current one on, at most [count]. */
 fun nextHours(f: Forecast, nowSec: Long, count: Int): List<Hour> =
     f.hourlyAll.filter { it.time > nowSec - 3600 }.take(count)

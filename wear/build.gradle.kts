@@ -19,9 +19,9 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        // Same id as the phone app (agreed in #7), so the two are one app on Play and the watch
-        // build installs as the watch counterpart of the phone app.
-        applicationId = "dev.vis.weather"
+        // Not the phone app's id: with the same id and signing key, the watch APK would install
+        // over the phone app when someone opens it on a phone (#21).
+        applicationId = "dev.vis.weather.wear"
         // Wear OS 3
         minSdk = 30
         targetSdk = 36

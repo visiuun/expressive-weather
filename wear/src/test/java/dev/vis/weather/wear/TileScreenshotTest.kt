@@ -4,6 +4,7 @@ import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.os.Looper
+import android.provider.Settings
 import android.view.View
 import android.widget.FrameLayout
 import androidx.test.core.app.ApplicationProvider
@@ -17,7 +18,7 @@ import dev.vis.weather.wear.tile.TileData
 import dev.vis.weather.wear.tile.TileHour
 import dev.vis.weather.wear.tile.hourlyTileLayout
 import dev.vis.weather.wear.tile.tileLayout
-import dev.vis.weather.wear.ui.Look
+import org.junit.Assert.assertEquals
 import org.junit.Before
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -40,7 +41,7 @@ class TileScreenshotTest(private val watch: Watch) {
         name: String,
         data: TileData?,
         layout: (Context, DeviceParametersBuilders.DeviceParameters, ProtoLayoutScope, TileData?) -> LayoutElementBuilders.LayoutElement = ::tileLayout,
-    ) {
+    ): Bitmap {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val metrics = context.resources.displayMetrics
         val config = context.resources.configuration
@@ -74,15 +75,24 @@ class TileScreenshotTest(private val watch: Watch) {
         Canvas(bitmap).apply { drawColor(android.graphics.Color.BLACK) }.also { parent.draw(it) }
         assertInsideRoundScreen(bitmap, "${watch.name}/$name")
         bitmap.captureRoboImage(screenshotPath(watch, name))
+        return bitmap
+    }
+
+    private fun check(
+        name: String,
+        data: TileData?,
+        layout: (Context, DeviceParametersBuilders.DeviceParameters, ProtoLayoutScope, TileData?) -> LayoutElementBuilders.LayoutElement = ::tileLayout,
+    ) {
+        render(name, data, layout)
     }
 
     @Test
-    fun sunny() = render("tile_sunny", TileData("Ghent", "12°", "Sunny", "↑14° ↓3°", Look.CLEAR_DAY, R.drawable.ic_glyph_sunny))
+    fun sunny() = check("tile_sunny", TileData("Ghent", "12°", "Sunny", "↑14° ↓3°", R.drawable.ic_glyph_sunny))
 
     @Test
-    fun longTextsImperial() = render(
+    fun longTextsImperial() = check(
         "tile_long_texts",
-        TileData(LONG_PLACE.name, "-17°", "Thunderstorm with hail", "↑-6° ↓-24°", Look.THUNDER_NIGHT, R.drawable.ic_glyph_stormy),
+        TileData(LONG_PLACE.name, "-17°", "Thunderstorm with hail", "↑-6° ↓-24°", R.drawable.ic_glyph_stormy),
     )
 
     private val hours = listOf(
@@ -93,24 +103,34 @@ class TileScreenshotTest(private val watch: Watch) {
     )
 
     @Test
-    fun hourly() = render(
+    fun hourly() = check(
         "tile_hourly",
-        TileData("Ghent", "12°", "Sunny", "↑14° ↓3°", Look.RAIN_DAY, R.drawable.ic_glyph_rainy, hours),
+        TileData("Ghent", "12°", "Sunny", "↑14° ↓3°", R.drawable.ic_glyph_rainy, hours),
         ::hourlyTileLayout,
     )
 
     @Test
-    fun hourlyWidest() = render(
+    fun hourlyWidest() = check(
         "tile_hourly_12h_long",
         TileData(
-            LONG_PLACE.name, "-17°", "Snow", "", Look.SNOW_DAY, R.drawable.ic_glyph_snowy,
+            LONG_PLACE.name, "-17°", "Snow", "", R.drawable.ic_glyph_snowy,
             listOf("10 PM", "11 PM", "12 AM", "1 AM").map { TileHour(it, "-17°", R.drawable.ic_glyph_snowy) },
         ),
         ::hourlyTileLayout,
     )
 
+    /** With a theme on the watch, the Tile takes its colours: the button is drawn in the system's primary colour. */
     @Test
-    fun setup() = render("tile_setup", null)
+    fun watchTheme() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        Settings.Global.putInt(context.contentResolver, "dynamic_color_theme_enabled", 1)
+        val bitmap = render("tile_watch_theme", TileData("Ghent", "12°", "Sunny", "↑14° ↓3°", R.drawable.ic_glyph_sunny))
+        val button = bitmap.getPixel(bitmap.width / 2, (bitmap.height * 0.94f).toInt())
+        assertEquals(Integer.toHexString(context.getColor(android.R.color.system_primary_fixed)), Integer.toHexString(button))
+    }
+
+    @Test
+    fun setup() = check("tile_setup", null)
 
     companion object {
         @JvmStatic

@@ -17,7 +17,6 @@ import androidx.wear.protolayout.layout.column
 import androidx.wear.protolayout.layout.imageResource
 import androidx.wear.protolayout.layout.row
 import androidx.wear.protolayout.layout.spacer
-import androidx.wear.protolayout.material3.ColorScheme
 import androidx.wear.protolayout.material3.MaterialScope
 import androidx.wear.protolayout.material3.Typography
 import androidx.wear.protolayout.material3.icon
@@ -26,7 +25,6 @@ import androidx.wear.protolayout.material3.primaryLayout
 import androidx.wear.protolayout.material3.text
 import androidx.wear.protolayout.material3.textEdgeButton
 import androidx.wear.protolayout.modifiers.clickable
-import androidx.wear.protolayout.types.argb
 import androidx.wear.protolayout.types.layoutString
 import androidx.wear.tiles.RequestBuilders
 import androidx.wear.tiles.TileBuilders
@@ -37,8 +35,6 @@ import dev.vis.weather.wear.Saved
 import dev.vis.weather.wear.nextHours
 import dev.vis.weather.wear.MainActivity
 import dev.vis.weather.wear.R
-import dev.vis.weather.wear.ui.Look
-import dev.vis.weather.wear.ui.Palette
 import dev.vis.weather.wear.weatherArt
 
 /**
@@ -84,7 +80,6 @@ class TileData(
     val temp: String,
     val condition: String,
     val highLow: String,
-    val look: Look,
     val icon: Int,
     val hours: List<TileHour> = emptyList(),
 )
@@ -99,26 +94,12 @@ suspend fun loadTileData(context: Context, nowSec: Long = System.currentTimeMill
         temp = fmt.temp(now.temp),
         condition = WeatherInfo.describe(now.code, now.isDay),
         highLow = context.getString(R.string.wr_high_low, fmt.temp(now.high), fmt.temp(now.low)),
-        look = Look.of(now.sky, now.isDay),
         icon = weatherArt(now.sky, now.isDay).mono,
         hours = nextHours(saved.forecast, nowSec, 4).map { h ->
             TileHour(fmt.hour(h.time), fmt.temp(h.temp), weatherArt(WeatherInfo.sky(h.code), h.isDay).mono)
         },
     )
 }
-
-private fun Palette.toTileColors() = ColorScheme(
-    primary = primary.argb, primaryDim = primaryDim.argb, primaryContainer = primaryContainer.argb,
-    onPrimary = onPrimary.argb, onPrimaryContainer = onPrimaryContainer.argb,
-    secondary = secondary.argb, secondaryDim = secondaryDim.argb, secondaryContainer = secondaryContainer.argb,
-    onSecondary = onSecondary.argb, onSecondaryContainer = onSecondaryContainer.argb,
-    tertiary = tertiary.argb, tertiaryDim = tertiaryDim.argb, tertiaryContainer = tertiaryContainer.argb,
-    onTertiary = onTertiary.argb, onTertiaryContainer = onTertiaryContainer.argb,
-    surfaceContainerLow = surfaceContainerLow.argb, surfaceContainer = surfaceContainer.argb,
-    surfaceContainerHigh = surfaceContainerHigh.argb,
-    onSurface = onSurface.argb, onSurfaceVariant = onSurfaceVariant.argb,
-    outline = outline.argb, outlineVariant = outlineVariant.argb,
-)
 
 fun tileLayout(context: Context, device: DeviceParameters, scope: ProtoLayoutScope, data: TileData?): LayoutElement =
     tileFrame(context, device, scope, data) { weatherContent(it) }
@@ -155,8 +136,8 @@ private fun tileFrame(
         ActionBuilders.launchAction(ComponentName(context, MainActivity::class.java)),
         id = "open",
     )
-    val colors = (data?.look ?: Look.PARTLY_DAY).palette.toTileColors()
-    return materialScopeWithResources(context, scope, device, allowDynamicTheme = false, defaultColorScheme = colors) {
+    // The watch's own colours, like the Tiles around it; the standard ones on a watch without them (before Wear OS 6).
+    return materialScopeWithResources(context, scope, device, allowDynamicTheme = true) {
         primaryLayout(
             titleSlot = data?.let { d -> { text(d.place.layoutString, maxLines = 1) } },
             mainSlot = { if (data == null) setupContent(context) else content(data) },

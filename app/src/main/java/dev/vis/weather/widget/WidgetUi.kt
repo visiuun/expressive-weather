@@ -25,6 +25,7 @@ import androidx.glance.GlanceTheme
 import androidx.glance.Image
 import androidx.glance.ImageProvider
 import androidx.glance.LocalContext
+import androidx.glance.LocalSize
 import androidx.glance.action.Action
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.AndroidRemoteViews
@@ -296,8 +297,9 @@ fun TimeNum(d: WData, epoch: Long, size: Dp, color: ColorProvider = GlanceTheme.
 }
 
 @Composable
-fun WIcon(code: Int, isDay: Boolean, size: Dp, mono: Boolean, modifier: GlanceModifier = GlanceModifier) {
-    val bmp = WidgetArt.weather(code, isDay, dp2px(size).coerceAtMost(256), mono)
+fun WIcon(code: Int, isDay: Boolean, size: Dp, s: Settings, modifier: GlanceModifier = GlanceModifier) {
+    val mono = s.monoIcons
+    val bmp = WidgetArt.weather(LocalContext.current, s.iconPack, code, isDay, dp2px(size).coerceAtMost(256), mono)
     Image(
         ImageProvider(bmp), WeatherInfo.describe(code, isDay), modifier.size(size),
         colorFilter = if (mono) ColorFilter.tint(GlanceTheme.colors.onSurface) else null,
@@ -441,7 +443,7 @@ fun HourTile(d: WData, h: Hour, modifier: GlanceModifier, iconSize: Dp = 26.dp, 
             val label = if (h === d.hours.firstOrNull()) wStr(R.string.w_now) else d.fmt.hour(h.time)
             Txt(label, 11.sp, GlanceTheme.colors.onSurfaceVariant, align = TextAlign.Center)
             Spacer(GlanceModifier.height(4.dp))
-            WIcon(h.code, h.isDay, iconSize, d.s.monoIcons)
+            WIcon(h.code, h.isDay, iconSize, d.s)
             Spacer(GlanceModifier.height(4.dp))
             Num(d.fmt.temp(h.temp), numSize, maxWidth = maxNum)
             if (rain) {
@@ -478,7 +480,7 @@ fun DayTile(d: WData, index: Int, modifier: GlanceModifier, iconSize: Dp = 24.dp
                 Txt(d.fmt.temp(day.min), 12.sp, GlanceTheme.colors.onSurfaceVariant, FontWeight.Medium)
             }
             Spacer(GlanceModifier.height(4.dp))
-            WIcon(day.code, true, iconSize, d.s.monoIcons)
+            WIcon(day.code, true, iconSize, d.s)
         }
     }
 }
@@ -493,9 +495,10 @@ fun DayRow(d: WData, index: Int, lo: Double, hi: Double, barWidth: Dp, height: D
             radius = height / 2, padding = 0.dp, align = Alignment.CenterStart,
         ) {
             Row(GlanceModifier.fillMaxSize().padding(horizontal = 14.dp), verticalAlignment = Alignment.CenterVertically) {
-                Txt(d.fmt.dayName(day.date, d.today), 13.sp, weight = FontWeight.Medium, modifier = GlanceModifier.width(78.dp))
-                WIcon(day.code, true, 26.dp, d.s.monoIcons)
-                Box(GlanceModifier.width(58.dp), contentAlignment = Alignment.Center) {
+                val narrow = LocalSize.current.width < 280.dp
+                Txt(d.fmt.dayName(day.date, d.today), 13.sp, weight = FontWeight.Medium, modifier = GlanceModifier.width(if (narrow) 70.dp else 78.dp))
+                WIcon(day.code, true, 26.dp, d.s)
+                if (!narrow) Box(GlanceModifier.width(58.dp), contentAlignment = Alignment.Center) {
                     if (day.precipProbMax >= 10) RainPill(d.fmt.pct(day.precipProbMax))
                 }
                 Spacer(GlanceModifier.defaultWeight())

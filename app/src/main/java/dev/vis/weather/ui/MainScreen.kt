@@ -68,6 +68,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.material3.pulltorefresh.PullToRefreshDefaults
 import androidx.compose.material3.pulltorefresh.rememberPullToRefreshState
@@ -120,6 +121,7 @@ fun MainScreen(
     onOpenAlert: (dev.vis.weather.alerts.AlertType) -> Unit = {},
     onOpenMap: () -> Unit = {},
     onCustomize: () -> Unit = {},
+    onOpenGame: () -> Unit = {},
 ) {
     val f = state.forecast
     val listState = rememberLazyListState()
@@ -144,12 +146,12 @@ fun MainScreen(
     Column(Modifier.fillMaxSize()) {
         TopBar(state, onOpenLocations, onOpenSettings)
         when {
-            state.selection == null -> Welcome(onRequestLocation, onOpenLocations)
+            !state.hasPlace -> Welcome(onRequestLocation, onOpenLocations)
             state.usingCurrent && state.needsPermission && f == null ->
                 PermissionNeeded(onRequestLocation, onOpenAppSettings, onOpenLocations)
             f == null && state.loading -> Loading()
-            f == null -> ErrorState(state.error ?: stringResource(R.string.m_no_data_yet), onRefresh, onOpenLocations)
-            else -> Content(f, state, settings, listState, onRefresh, onOpenDay, warnings, onOpenWarnings, onOpenFriends, onOpenAlert, onOpenMap, onCustomize)
+            f == null -> ErrorState(state.error ?: stringResource(R.string.m_no_data_yet), onRefresh, onOpenLocations, onPlay = onOpenGame.takeIf { state.offline })
+            else -> Content(f, state, settings, listState, onRefresh, onOpenDay, warnings, onOpenWarnings, onOpenFriends, onOpenAlert, onOpenMap, onCustomize, onOpenGame)
         }
     }
     }
@@ -225,6 +227,7 @@ private fun Content(
     onOpenAlert: (dev.vis.weather.alerts.AlertType) -> Unit,
     onOpenMap: () -> Unit,
     onCustomize: () -> Unit,
+    onOpenGame: () -> Unit,
 ) {
     val fmt = remember(settings, f.zone) { Fmt(settings, f.zone) }
     val pullState = rememberPullToRefreshState()
@@ -267,14 +270,23 @@ private fun Content(
             if (state.error != null) {
                 item(key = "err") {
                     Surface(w, shape = RoundedCornerShape(20.dp), color = MaterialTheme.colorScheme.errorContainer) {
-                        Row(Modifier.padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
-                            Icon(Icons.Rounded.ErrorOutline, null, tint = MaterialTheme.colorScheme.onErrorContainer)
-                            Spacer(Modifier.width(10.dp))
-                            Text(
-                                stringResource(R.string.m_error_showing_cached, state.error.orEmpty(), fmt.time(f.fetchedAt / 1000)),
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = MaterialTheme.colorScheme.onErrorContainer,
-                            )
+                        Column(Modifier.padding(14.dp)) {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Icon(Icons.Rounded.ErrorOutline, null, tint = MaterialTheme.colorScheme.onErrorContainer)
+                                Spacer(Modifier.width(10.dp))
+                                Text(
+                                    stringResource(R.string.m_error_showing_cached, state.error.orEmpty(), fmt.time(f.fetchedAt / 1000)),
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = MaterialTheme.colorScheme.onErrorContainer,
+                                )
+                            }
+                            if (state.offline) {
+                                TextButton(
+                                    onClick = onOpenGame,
+                                    colors = androidx.compose.material3.ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.onErrorContainer),
+                                    modifier = Modifier.align(Alignment.End),
+                                ) { Text(stringResource(R.string.s_game_offline)) }
+                            }
                         }
                     }
                 }
@@ -651,7 +663,7 @@ private fun PermissionNeeded(onRequest: () -> Unit, onOpenAppSettings: () -> Uni
 }
 
 @Composable
-private fun ErrorState(message: String, onRetry: () -> Unit, onSearch: () -> Unit) = CenteredColumn {
+private fun ErrorState(message: String, onRetry: () -> Unit, onSearch: () -> Unit, onPlay: (() -> Unit)?) = CenteredColumn {
     BigShapeIcon { Icon(Icons.Rounded.ErrorOutline, null, Modifier.size(72.dp), tint = MaterialTheme.colorScheme.onPrimaryContainer) }
     Spacer(Modifier.height(28.dp))
     Text(stringResource(R.string.m_error_title), style = MaterialTheme.typography.headlineMediumEmphasized, textAlign = TextAlign.Center)
@@ -661,5 +673,9 @@ private fun ErrorState(message: String, onRetry: () -> Unit, onSearch: () -> Uni
     Button(onClick = onRetry, modifier = Modifier.fillMaxWidth().height(56.dp)) { Text(stringResource(R.string.m_try_again)) }
     Spacer(Modifier.height(8.dp))
     FilledTonalButton(onClick = onSearch, modifier = Modifier.fillMaxWidth().height(56.dp)) { Text(stringResource(R.string.m_choose_another_place)) }
+    if (onPlay != null) {
+        Spacer(Modifier.height(8.dp))
+        TextButton(onClick = onPlay, modifier = Modifier.fillMaxWidth().height(56.dp)) { Text(stringResource(R.string.s_game_offline)) }
+    }
 }
 

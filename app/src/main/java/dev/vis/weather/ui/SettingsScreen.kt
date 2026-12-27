@@ -42,6 +42,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.Air
 import androidx.compose.material.icons.rounded.BugReport
+import androidx.compose.material.icons.rounded.Save
+import androidx.compose.material.icons.rounded.SettingsBackupRestore
 import androidx.compose.material.icons.rounded.Groups
 import androidx.compose.material.icons.rounded.Insights
 import androidx.compose.material.icons.rounded.Notifications
@@ -85,6 +87,7 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.dp
 import androidx.graphics.shapes.RoundedPolygon
 import dev.vis.weather.data.AppIcon
+import dev.vis.weather.data.Backup
 import dev.vis.weather.data.CardStyle
 import dev.vis.weather.data.PrecipUnit
 import dev.vis.weather.data.PressureUnit
@@ -105,7 +108,7 @@ import dev.vis.weather.widget.NowWidgetReceiver
 import dev.vis.weather.widget.RainWidgetReceiver
 import dev.vis.weather.widget.SunMoonWidgetReceiver
 
-enum class SettingsPage { APPEARANCE, LAYOUT, UNITS, ALERTS, FRIENDS, APP_ICON, WIDGETS, DATA, STATS, CHANGELOG }
+enum class SettingsPage { APPEARANCE, LAYOUT, UNITS, ALERTS, FRIENDS, APP_ICON, WIDGETS, DATA, STATS, CHANGELOG, GAME }
 
 @Composable
 fun SettingsScreen(
@@ -115,9 +118,15 @@ fun SettingsScreen(
     update: ((Settings) -> Settings) -> Unit,
     onCheckUpdates: () -> Unit,
     onInstallUpdate: () -> Unit,
+    onSaveBackup: (Uri) -> Unit,
+    onOpenBackup: (Uri) -> Unit,
     onOpen: (SettingsPage) -> Unit,
 ) {
     val context = LocalContext.current
+    val saveBackup = rememberLauncherForActivityResult(ActivityResultContracts.CreateDocument(Backup.MIME)) { it?.let(onSaveBackup) }
+    val openBackup = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { it?.let(onOpenBackup) }
+    // Tapping the version seven times opens the game, like Android's own developer options.
+    var versionTaps by remember { mutableStateOf(0) }
     dev.vis.weather.ui.components.SubScreen(stringResource(R.string.s_settings_title), onBack) { w ->
         item {
             dev.vis.weather.ui.components.SettingsGroup(stringResource(R.string.s_group_look), w) {
@@ -195,13 +204,31 @@ fun SettingsScreen(
             }
         }
         item {
+            Group(stringResource(R.string.s_group_backup), w) {
+                ActionItem(
+                    stringResource(R.string.s_backup_save), stringResource(R.string.s_backup_save_sub),
+                    Icons.Rounded.Save, MaterialShapes.Cookie4Sided, 0, 2,
+                ) { launchPicker(context) { saveBackup.launch(Backup.fileName()) } }
+                // Some file managers don't know JSON, so any file can be picked; the contents are checked instead.
+                ActionItem(
+                    stringResource(R.string.s_backup_restore), stringResource(R.string.s_backup_restore_sub),
+                    Icons.Rounded.SettingsBackupRestore, MaterialShapes.Cookie7Sided, 1, 2,
+                ) { launchPicker(context) { openBackup.launch(arrayOf("*/*")) } }
+            }
+        }
+        item {
             Group(stringResource(R.string.s_group_about), w) {
                 InfoItem(
                     stringResource(R.string.s_about_open_data),
                     stringResource(R.string.s_about_open_data_body),
                     0, 4,
                 )
-                InfoItem("Expressive Weather", stringResource(R.string.s_about_version, Updater.currentVersion), 1, 4)
+                InfoItem("Expressive Weather", stringResource(R.string.s_about_version, Updater.currentVersion), 1, 4) {
+                    if (++versionTaps >= 7) {
+                        versionTaps = 0
+                        onOpen(SettingsPage.GAME)
+                    }
+                }
                 ActionItem(stringResource(R.string.s_source_code), Updater.REPO_URL.removePrefix("https://"), Icons.Rounded.Code, MaterialShapes.Cookie6Sided, 2, 4) {
                     context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(Updater.REPO_URL)).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
                 }
@@ -211,6 +238,25 @@ fun SettingsScreen(
             }
         }
     }
+}
+
+/** Opens a system file picker; a few stripped-down phones have none. */
+internal fun launchPicker(context: Context, launch: () -> Unit) {
+    runCatching(launch).onFailure {
+        android.widget.Toast.makeText(context, R.string.s_no_file_picker, android.widget.Toast.LENGTH_LONG).show()
+    }
+}
+
+/** Restoring replaces what's there, so it says what comes in and asks first. */
+@Composable
+fun RestoreDialog(contents: Backup.Contents, onConfirm: () -> Unit, onDismiss: () -> Unit) {
+    androidx.compose.material3.AlertDialog(
+        onDismissRequest = onDismiss,
+        confirmButton = { androidx.compose.material3.TextButton(onClick = onConfirm) { Text(stringResource(R.string.s_backup_confirm)) } },
+        dismissButton = { androidx.compose.material3.TextButton(onClick = onDismiss) { Text(stringResource(R.string.s_cancel)) } },
+        title = { Text(stringResource(R.string.s_backup_restore)) },
+        text = { Text(stringResource(R.string.s_backup_confirm_body, contents.placeCount, contents.friendCount)) },
+    )
 }
 
 @Composable
@@ -441,8 +487,8 @@ private fun ActionItem(title: String, subtitle: String?, icon: ImageVector, shap
 }
 
 @Composable
-private fun InfoItem(title: String, body: String, index: Int, count: Int) {
-    ItemSurface(index, count) {
+private fun InfoItem(title: String, body: String, index: Int, count: Int, onClick: (() -> Unit)? = null) {
+    ItemSurface(index, count, onClick) {
         Row(Modifier.padding(16.dp)) {
             ShapeBadge(Icons.Rounded.Info, MaterialShapes.Circle, size = 40.dp)
             Spacer(Modifier.width(14.dp))

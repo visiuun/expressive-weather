@@ -100,6 +100,7 @@ import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
@@ -125,6 +126,8 @@ import androidx.compose.ui.graphics.nativeCanvas
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
@@ -170,6 +173,9 @@ import kotlin.math.roundToInt
 private const val RADAR_ALPHA = 0.75f
 private const val FIELD_ALPHA = 0.55f
 private const val INITIAL_ZOOM = 7.0
+
+/** How long the controls stay after the last touch, in ms. */
+private const val CONTROLS_TIMEOUT = 3000L
 
 /** Widest the info and timeline cards get when they are stacked, so a tablet still shows the map around them. */
 private val MAX_CARD_WIDTH = 480.dp
@@ -270,6 +276,20 @@ fun MapScreen(
             lastCenter = center.key
             camera.flyTo(scope, center.lat, center.lon, maxOf(camera.zoom, 6.0), motion.slowSpatialSpec())
         }
+    }
+
+    // ---- folding the controls away
+
+    // They stay put for people who explore the screen by touch: a control that vanishes can't be found that way.
+    val touchExploration = remember { context.getSystemService(android.view.accessibility.AccessibilityManager::class.java)?.isTouchExplorationEnabled == true }
+    val autoHide = settings.mapAutoHide && !touchExploration
+    var controls by rememberSaveable { mutableStateOf(true) }
+    var touches by remember { mutableIntStateOf(0) }
+    val expanded = controls || !autoHide || s.error != null
+    LaunchedEffect(autoHide, controls, touches, layer, showSources, openStorm, s.loading > 0, resumed) {
+        if (!autoHide || !controls || showSources || openStorm != null || s.loading > 0 || !resumed) return@LaunchedEffect
+        delay(CONTROLS_TIMEOUT)
+        controls = false
     }
 
     // ---- data loading
@@ -383,12 +403,22 @@ fun MapScreen(
     val isoScratch = remember { android.graphics.Path() }
     val isoMatrix = remember { android.graphics.Matrix() }
     val radarIndex = s.radarIndex
+    val currentAutoHide by rememberUpdatedState(autoHide)
 
     Box(
         modifier
             .fillMaxSize()
             .clipToBounds()
-            .background(background),
+            .background(background)
+            .pointerInput(Unit) {
+                // Any touch, on the map or on a control, starts the countdown over.
+                awaitPointerEventScope {
+                    while (true) {
+                        awaitPointerEvent(PointerEventPass.Initial)
+                        touches++
+                    }
+                }
+            },
     ) {
         Canvas(
             Modifier
@@ -397,7 +427,11 @@ fun MapScreen(
                     camera.width = it.width
                     camera.height = it.height
                 }
-                .mapGestures(camera, scope) { motion.defaultSpatialSpec() },
+                .mapGestures(
+                    camera, scope,
+                    onMove = { if (currentAutoHide) controls = false },
+                    onTap = { if (currentAutoHide) controls = !controls },
+                ) { motion.defaultSpatialSpec() },
         ) {
             TileLoader.version.intValue // repaint when tiles arrive
             drawTiles(camera, baseSource, 1f, priority = 0, colorFilter = baseFilter)
@@ -475,20 +509,38 @@ fun MapScreen(
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Box(Modifier.weight(1f), contentAlignment = if (wide) Alignment.TopStart else Alignment.TopCenter) {
-                TopPanel(layer, fmt, radar, radarIndex, f, hour, s.storms, s.loading > 0, s.error,
+                Fold(expanded) { TopPanel(layer, fmt, radar, radarIndex, f, hour, s.storms, s.loading > 0, s.error,
                     onRetry = { s.error = null; s.retry++ },
                     onStorm = { st ->
                         openStorm = st
                         camera.flyTo(scope, st.lat, st.lon, maxOf(camera.zoom, 5.0), motion.slowSpatialSpec())
                     },
                     modifier = if (wide) Modifier.widthIn(max = 360.dp) else Modifier,
-                )
+                ) }
             }
-            if (wide) LayerBar(layer, onLayer, Modifier.widthIn(max = windowWidth * 0.64f))
+            if (wide) Fold(expanded) { LayerBar(layer, onLayer, Modifier.widthIn(max = windowWidth * 0.64f)) }
+        }
+
+        AnimatedVisibility(
+            !expanded,
+            Modifier.align(Alignment.TopEnd).windowInsetsPadding(sideInsets()).statusBarsPadding().padding(horizontal = 12.dp, vertical = 8.dp),
+            enter = fadeIn(motion.defaultEffectsSpec()),
+            exit = fadeOut(motion.fastEffectsSpec()),
+        ) {
+            Surface(
+                onClick = { controls = true },
+                shape = CircleShape,
+                color = cs.surfaceContainerHigh.copy(alpha = 0.96f),
+                shadowElevation = 3.dp,
+                modifier = Modifier.size(48.dp),
+            ) {
+                Box(contentAlignment = Alignment.Center) { Icon(layer.icon(), stringResource(R.string.s_map_show_controls)) }
+            }
         }
 
         BottomPanel(
             wide = wide,
+            expanded = expanded,
             windowWidth = windowWidth,
             layer = layer,
             onLayer = onLayer,
@@ -1028,6 +1080,7 @@ private fun Legend(layer: MapLayer, fmt: Fmt) {
 @Composable
 private fun BoxScope.BottomPanel(
     wide: Boolean,
+    expanded: Boolean,
     windowWidth: Dp,
     layer: MapLayer,
     onLayer: (MapLayer) -> Unit,
@@ -1048,14 +1101,16 @@ private fun BoxScope.BottomPanel(
         // Level with the floating pill navigator: the timeline on its left, the map buttons on its right.
         val bottom = bottomInset - dev.vis.weather.ui.components.PillNavHeight - 14.dp
         val navWidth = 232.dp + with(LocalDensity.current) { 40.sp.toDp() }
+        // The navigator is centred on the whole screen, so a camera cutout on the left takes from the timeline.
+        val cutout = with(LocalDensity.current) { sideInsets().getLeft(this, androidx.compose.ui.unit.LayoutDirection.Ltr).toDp() }
         Column(
             Modifier
                 .align(Alignment.BottomStart)
                 .windowInsetsPadding(sideInsets())
                 .padding(start = 12.dp, bottom = bottom)
-                .width(min((windowWidth - navWidth) / 2 - 20.dp, 440.dp)),
+                .width(min((windowWidth - navWidth) / 2 - 20.dp - cutout, 440.dp)),
         ) {
-            Timeline(layer, radar, radarIndex, playing, onPlayToggle, onRadarIndex, grid, hour, onHour, fmt)
+            Timeline(layer, radar, radarIndex, playing, onPlayToggle, onRadarIndex, grid, hour, onHour, fmt, expanded)
         }
         Column(
             Modifier
@@ -1065,7 +1120,7 @@ private fun BoxScope.BottomPanel(
             horizontalAlignment = Alignment.End,
             verticalArrangement = Arrangement.spacedBy(10.dp),
         ) {
-            RecenterButton(onRecenter)
+            Fold(expanded) { RecenterButton(onRecenter) }
             SourcesChip(onSources)
         }
         return
@@ -1084,11 +1139,22 @@ private fun BoxScope.BottomPanel(
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
             SourcesChip(onSources)
             Spacer(Modifier.weight(1f))
-            RecenterButton(onRecenter)
+            Fold(expanded) { RecenterButton(onRecenter) }
         }
-        Timeline(layer, radar, radarIndex, playing, onPlayToggle, onRadarIndex, grid, hour, onHour, fmt)
-        LayerBar(layer, onLayer)
+        Timeline(layer, radar, radarIndex, playing, onPlayToggle, onRadarIndex, grid, hour, onHour, fmt, expanded)
+        Fold(expanded) { LayerBar(layer, onLayer) }
     }
+}
+
+/** A control that goes away with the others when the map is left alone. */
+@Composable
+private fun Fold(visible: Boolean, content: @Composable () -> Unit) {
+    val motion = MaterialTheme.motionScheme
+    AnimatedVisibility(
+        visible,
+        enter = fadeIn(motion.defaultEffectsSpec()) + expandVertically(motion.defaultSpatialSpec()),
+        exit = fadeOut(motion.fastEffectsSpec()) + shrinkVertically(motion.fastSpatialSpec()),
+    ) { content() }
 }
 
 @Composable
@@ -1132,6 +1198,8 @@ private fun ColumnScope.Timeline(
     hour: Int,
     onHour: (Int) -> Unit,
     fmt: Fmt,
+    /** False while the map's controls are folded away: the scale under the slider goes too. */
+    expanded: Boolean,
 ) {
     val cs = MaterialTheme.colorScheme
     val motion = MaterialTheme.motionScheme
@@ -1170,7 +1238,7 @@ private fun ColumnScope.Timeline(
                     valueRange = 0f..(frames.size - 1).coerceAtLeast(1).toFloat(),
                     steps = (frames.size - 2).coerceAtLeast(0),
                 )
-                if (frames.isNotEmpty() && r != null) {
+                if (expanded && frames.isNotEmpty() && r != null) {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                         Text(radarLabel(r, 0), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
                         Text(radarLabel(r, frames.lastIndex), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
@@ -1208,7 +1276,7 @@ private fun ColumnScope.Timeline(
                     onValueChange = { onHour(it.roundToInt()) },
                     valueRange = 0f..maxH.toFloat(),
                 )
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                if (expanded) Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                     Text(stringResource(R.string.map_now), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
                     Text(stringResource(R.string.map_rel_hours, "+", maxH / 2), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)
                     Text(stringResource(R.string.map_rel_hours, "+", maxH), style = MaterialTheme.typography.labelSmall, color = cs.onSurfaceVariant)

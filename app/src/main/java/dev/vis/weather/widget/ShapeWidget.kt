@@ -172,7 +172,7 @@ private fun ShapeContent(d: WData, cfg: ShapeConfig) {
 
 @Composable
 private fun ShapeIcon(d: WData, pal: ShapePalette, fg: ColorProvider, s: Dp) {
-    val bmp = WidgetArt.weather(d.code, d.isDay, dp2px(s).coerceAtMost(256), pal.monoIcon)
+    val bmp = WidgetArt.weather(LocalContext.current, d.s.iconPack, d.code, d.isDay, dp2px(s).coerceAtMost(256), pal.monoIcon)
     Image(
         ImageProvider(bmp), WeatherInfo.describe(d.code, d.isDay), GlanceModifier.size(s),
         colorFilter = if (pal.monoIcon) ColorFilter.tint(fg) else null,

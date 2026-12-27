@@ -8,25 +8,32 @@ import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.MaterialShapes
 import androidx.compose.material3.toPath
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.graphics.FilterQuality
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathOperation
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.drawscope.translate
+import androidx.compose.ui.platform.LocalContext
 import dev.vis.weather.data.Sky
+import dev.vis.weather.data.WeatherIconPacks
 import dev.vis.weather.data.WeatherInfo
 import dev.vis.weather.ui.theme.LocalAppColors
 
@@ -35,6 +42,9 @@ private val MoonColor = Color(0xFFE8E4D8)
 private val RainColor = Color(0xFF4A9EFF)
 private val BoltColor = Color(0xFFFFD23F)
 private val Moon = MoonColor
+
+/** Icons from packs are drawn once at this size and scaled to where they are used. */
+private const val PACK_ICON_PX = 256
 
 /**
  * Hand-drawn weather glyphs. The sun uses the M3 Expressive "Sunny" shape,
@@ -46,6 +56,16 @@ fun WeatherIcon(code: Int, isDay: Boolean, modifier: Modifier = Modifier, animat
     val dark = app.isDark
     val mono = app.monoIcons
     val ink = if (dark) Color.White else Color.Black
+    if (app.iconPack != WeatherIconPacks.BUILT_IN) {
+        val context = LocalContext.current
+        val art = remember(app.iconPack, mono, code, isDay) {
+            WeatherIconPacks.bitmap(context, app.iconPack, code, isDay, PACK_ICON_PX, mono)?.asImageBitmap()
+        }
+        if (art != null) {
+            Image(art, null, modifier, colorFilter = if (mono) ColorFilter.tint(ink) else null, filterQuality = FilterQuality.High)
+            return
+        }
+    }
     val Sun = if (mono) ink else SunColor
     val Moon = if (mono) ink else MoonColor
     val Rain = if (mono) ink.copy(alpha = 0.85f) else RainColor

@@ -1,16 +1,21 @@
 package dev.vis.weather.wear.ui
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material.icons.Icons
@@ -56,7 +61,6 @@ import androidx.wear.compose.material3.lazy.TransformationSpec
 import androidx.wear.compose.material3.lazy.rememberTransformationSpec
 import androidx.wear.compose.material3.lazy.transformedHeight
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.ui.platform.LocalConfiguration
 import dev.vis.weather.data.Day
 import dev.vis.weather.data.Hour
 import dev.vis.weather.wear.nextDays
@@ -132,10 +136,7 @@ private fun WeatherList(
     val fmt = Fmt(state.settings, f.zone)
     val now = Conditions.of(f, nowSec)
     val spec = rememberTransformationSpec()
-    val config = LocalConfiguration.current
-    // Four hours a row where there's room, three on small watches and at large font sizes.
-    val perRow = if (config.screenWidthDp >= 225 && config.fontScale <= 1.1f) 4 else 3
-    val hourRows = nextHours(f, nowSec, 12).chunked(perRow)
+    val hours = nextHours(f, nowSec, 12)
     val today = fmt.localDate(nowSec)
     val days = nextDays(f, nowSec, 7)
     val stats = listOf(
@@ -193,10 +194,8 @@ private fun WeatherList(
                 )
             }
             item { SectionHeader(stringResource(CoreR.string.d_card_hourly), spec) }
-            hourRows.forEach { row ->
-                item {
-                    HourCard(row, perRow, fmt, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec))
-                }
+            item {
+                HourCard(hours, fmt, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec))
             }
             item { SectionHeader(stringResource(CoreR.string.d_card_daily), spec) }
             days.forEach { d ->
@@ -272,6 +271,12 @@ private fun Hero(now: Conditions, fmt: Fmt, modifier: Modifier = Modifier) {
     }
 }
 
+/**
+ * The minimum height of a Material card. A card puts shorter content at its top, so rows fill this
+ * height (minus the card's padding) and centre their own content.
+ */
+private val CardMinHeight = 64.dp
+
 private class Stat(val icon: ImageVector, val label: String, val value: String)
 
 @Composable
@@ -280,8 +285,9 @@ private fun StatCard(stat: Stat, modifier: Modifier, transformation: SurfaceTran
         modifier = modifier,
         transformation = transformation,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
     ) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.heightIn(min = CardMinHeight - 12.dp), verticalAlignment = Alignment.CenterVertically) {
             Icon(stat.icon, contentDescription = null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(20.dp))
             Spacer(Modifier.width(10.dp))
             Column {
@@ -308,40 +314,59 @@ private fun TransformingLazyColumnItemScope.SectionHeader(text: String, spec: Tr
     }
 }
 
-/** Shown under an hour or a day when rain is likely enough to matter. */
-private fun rainText(fmt: Fmt, chance: Double): String = if (chance.isNaN() || chance < 20) "" else fmt.pct(chance)
+/** The chance of rain, in percent, from which it's worth showing. */
+private const val RAIN_MATTERS = 20
 
-/** A row of hours: time, weather glyph, temperature and the chance of rain. */
+private val HourRowPadding = 10.dp
+
+/** Shown under a day when rain is likely enough to matter. */
+private fun rainText(fmt: Fmt, chance: Double): String = if (chance.isNaN() || chance < RAIN_MATTERS) "" else fmt.pct(chance)
+
+/**
+ * The next hours in one row that scrolls sideways: time, weather glyph, temperature and the chance
+ * of rain. The columns are sized so the last visible one is cut off, which shows there is more.
+ */
 @Composable
-private fun HourCard(hours: List<Hour>, perRow: Int, fmt: Fmt, modifier: Modifier, transformation: SurfaceTransformation) {
+private fun HourCard(hours: List<Hour>, fmt: Fmt, modifier: Modifier, transformation: SurfaceTransformation) {
     Card(
         modifier = modifier,
         transformation = transformation,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
-        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp),
+        // The side padding is inside the scrolling row, so hours slide up to the edge of the card.
+        contentPadding = PaddingValues(vertical = 8.dp),
     ) {
-        Row(Modifier.fillMaxWidth()) {
-            hours.forEach { h ->
-                Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
-                    Text(
-                        fmt.hour(h.time),
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                    )
-                    WeatherGlyph(h.code, h.isDay, Modifier.padding(vertical = 3.dp).size(22.dp))
-                    Text(fmt.temp(h.temp), style = MaterialTheme.typography.titleSmall, maxLines = 1)
-                    Text(
-                        rainText(fmt, h.precipProb),
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.primary,
-                        maxLines = 1,
-                    )
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
+            val visible = if (maxWidth >= 200.dp) 4.5f else 3.6f
+            val columnWidth = (maxWidth - HourRowPadding) / visible
+            // With rain on the way every hour gets a percentage, so no column has an empty last line.
+            val showRain = hours.any { it.precipProb >= RAIN_MATTERS }
+            Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = HourRowPadding)) {
+                hours.forEach { h ->
+                    Column(
+                        Modifier.widthIn(min = columnWidth).padding(horizontal = 4.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                    ) {
+                        Text(
+                            fmt.hour(h.time),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1,
+                        )
+                        WeatherGlyph(h.code, h.isDay, Modifier.padding(vertical = 3.dp).size(22.dp))
+                        Text(fmt.temp(h.temp), style = MaterialTheme.typography.titleSmall, maxLines = 1)
+                        if (showRain) {
+                            val likely = h.precipProb >= RAIN_MATTERS
+                            Text(
+                                if (h.precipProb.isNaN()) "–" else fmt.pct(h.precipProb),
+                                style = MaterialTheme.typography.labelSmall,
+                                color = if (likely) MaterialTheme.colorScheme.primary
+                                else MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f),
+                                maxLines = 1,
+                            )
+                        }
+                    }
                 }
             }
-            // Keep the last row's columns as wide as the others.
-            repeat(perRow - hours.size) { Spacer(Modifier.weight(1f)) }
         }
     }
 }
@@ -357,7 +382,7 @@ private fun DayCard(day: Day, fmt: Fmt, today: LocalDate, modifier: Modifier, tr
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
         contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
     ) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.heightIn(min = CardMinHeight - 12.dp), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text(
                     fmt.dayName(day.date, today),

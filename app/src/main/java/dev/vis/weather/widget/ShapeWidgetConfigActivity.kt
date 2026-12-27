@@ -338,7 +338,7 @@ private fun ShapePreview(cfg: ShapeConfig, settings: Settings, d: WData, dark: B
     val l = ShapeLayout(size, cfg.shape, cfg.showPlace, cfg.showHiLo)
     val density = LocalDensity.current
     val iconPx = with(density) { l.icon.roundToPx() }.coerceIn(24, 256)
-    val icon = remember(d.code, d.isDay, iconPx, pal.monoIcon) { WidgetArt.weather(d.code, d.isDay, iconPx, pal.monoIcon).asImageBitmap() }
+    val icon = remember(d.code, d.isDay, iconPx, pal.monoIcon, d.s.iconPack) { WidgetArt.weather(context, d.s.iconPack, d.code, d.isDay, iconPx, pal.monoIcon).asImageBitmap() }
 
     Box(Modifier.size(size.width, size.height), contentAlignment = Alignment.Center) {
         Box(

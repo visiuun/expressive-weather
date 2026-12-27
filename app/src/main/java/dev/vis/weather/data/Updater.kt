@@ -50,7 +50,7 @@ object Updater {
             val version = json.optString("tag_name").removePrefix("v").removePrefix("V")
             val assets = json.optJSONArray("assets") ?: return@withContext null
             val apk = (0 until assets.length()).map { assets.getJSONObject(it) }
-                .firstOrNull { it.optString("name").endsWith(".apk", ignoreCase = true) } ?: return@withContext null
+                .firstOrNull { isPhoneApk(it.optString("name")) } ?: return@withContext null
             if (!isNewer(version, currentVersion)) return@withContext null
             Release(
                 version = version,
@@ -63,6 +63,9 @@ object Updater {
             conn.disconnect()
         }
     }
+
+    /** The watch app has the same id and key as this one, so installing it here would replace this app. */
+    fun isPhoneApk(name: String): Boolean = name.endsWith(".apk", ignoreCase = true) && !name.contains("wear", ignoreCase = true)
 
     /** Release notes are Markdown; show them as plain text with bullets. */
     private fun plainText(md: String): String = md.lines()

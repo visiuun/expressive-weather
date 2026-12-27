@@ -23,7 +23,7 @@ enum class ColorSource {
 }
 
 /** Tonal palette flavour used when generating a scheme from a seed (weather or custom). */
-enum class PaletteStyle { BALANCED, VIBRANT, EXPRESSIVE }
+enum class PaletteStyle { BALANCED, VIBRANT, EXPRESSIVE, FIDELITY, NEUTRAL, MONOCHROME }
 
 /** Display typeface shape. Backed by the variable Google Sans Flex (wdth / wght / ROND axes). */
 enum class FontStyle { DEFAULT, CHUNKY, TALL }
@@ -106,6 +106,8 @@ data class Settings(
     val heroBackground: Boolean = true,
     val cardStyle: CardStyle = CardStyle.FILLED,
     val monoIcons: Boolean = false,
+    /** Where the weather icons come from: "" for the built-in ones, else an installed icon pack or icon font. */
+    val iconPack: String = "",
     val appIcon: AppIcon = AppIcon.OLED,
     // Weather effects
     val animations: Boolean = true,
@@ -121,6 +123,8 @@ data class Settings(
     val hiddenCards: Set<HomeCard> = emptySet(),
     val tileOrder: List<DetailTile> = DetailTile.entries,
     val hiddenTiles: Set<DetailTile> = emptySet(),
+    /** Weather map: the controls fold away while you look around. */
+    val mapAutoHide: Boolean = true,
     // Units
     val tempUnit: TempUnit = TempUnit.C,
     val windUnit: WindUnit = WindUnit.KMH,

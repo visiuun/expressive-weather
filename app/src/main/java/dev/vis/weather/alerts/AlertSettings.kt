@@ -228,6 +228,25 @@ class AlertPrefs private constructor(context: Context) {
         get() = sp.getBoolean("exact_banner_dismissed", false)
         set(v) = sp.edit { putBoolean("exact_banner_dismissed", v) }
 
+    // ---- backup
+
+    fun export(): JSONObject = JSONObject()
+        .put("configs", JSONObject().apply { _configs.value.forEach { (t, c) -> put(t.name, c.toJson()) } })
+        .put("quiet", quietHours).put("quiet_start", quietStart).put("quiet_end", quietEnd)
+
+    /** Alerts missing from [o] go back to their defaults. */
+    fun import(o: JSONObject) {
+        val saved = o.optJSONObject("configs") ?: JSONObject()
+        AlertType.entries.forEach { t ->
+            val d = AlertConfig.default(t)
+            val c = saved.optJSONObject(t.name)?.let { AlertConfig.fromJson(it, d) } ?: d
+            update(t) { c.copy(time = c.time.coerceIn(0, 1439), endTime = c.endTime.coerceIn(0, 1439)) }
+        }
+        quietHours = o.optBoolean("quiet", false)
+        quietStart = o.optInt("quiet_start", 22 * 60).coerceIn(0, 1439)
+        quietEnd = o.optInt("quiet_end", 7 * 60).coerceIn(0, 1439)
+    }
+
     // ---- delivery state (dedupe + cooldowns)
 
     fun wasSent(key: String): Boolean = sp.getLong("sent_$key", 0L) > 0

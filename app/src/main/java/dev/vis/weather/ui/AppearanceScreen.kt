@@ -54,6 +54,9 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.toShape
+import androidx.compose.material.icons.rounded.Map
+import androidx.compose.ui.draw.alpha
+import dev.vis.weather.ui.components.ShapeBadge
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.getValue
@@ -106,12 +109,23 @@ import dev.vis.weather.ui.theme.skyPalette
 import dev.vis.weather.ui.theme.targetScheme
 import dev.vis.weather.ui.theme.toOled
 
-/** Preset seed colours (no purple). The first is the house red. */
+/** Preset seed colours in rows of six, warm to cool. The first is the house red. */
 private val Presets = listOf(
-    0xFFFF3300, 0xFFFF7A1A, 0xFFFFB000, 0xFFE0C200,
-    0xFF7CB342, 0xFF2EA05A, 0xFF00968A, 0xFF00ACC1,
-    0xFF3D8BEA, 0xFF2F55D4, 0xFFE84A7F, 0xFF5F6B78,
+    // Bright
+    0xFFFF3300, 0xFFFF7A1A, 0xFFFFB000, 0xFFE0C200, 0xFF7CB342, 0xFF2EA05A,
+    0xFF00968A, 0xFF00ACC1, 0xFF3D8BEA, 0xFF2F55D4, 0xFFE84A7F, 0xFF5F6B78,
+    0xFFE53935, 0xFFFF5C8A, 0xFFD81B60, 0xFFC2185B, 0xFF9C27B0, 0xFF7E57C2,
+    0xFF5E35B1, 0xFF3F51B5, 0xFF1E88E5, 0xFF039BE5, 0xFF26C6DA, 0xFF26A69A,
+    // Soft
+    0xFFFF8A80, 0xFFFFAB91, 0xFFFFCC80, 0xFFFFE082, 0xFFE6EE9C, 0xFFA5D6A7,
+    0xFF80CBC4, 0xFF80DEEA, 0xFF90CAF9, 0xFF9FA8DA, 0xFFCE93D8, 0xFFF48FB1,
+    // Deep
+    0xFF8E1B1B, 0xFF9C4A1A, 0xFF8D6E00, 0xFF556B2F, 0xFF1B5E20, 0xFF00574B,
+    0xFF0D47A1, 0xFF1A237E, 0xFF4A148C, 0xFF6D4C41, 0xFF795548, 0xFF37474F,
 )
+
+/** Rows of [Presets] shown before "Show all colours". */
+private const val PRESET_ROWS = 2
 
 private val PresetShapes: List<RoundedPolygon> = listOf(
     MaterialShapes.Cookie9Sided, MaterialShapes.Flower, MaterialShapes.Sunny, MaterialShapes.Gem,
@@ -126,6 +140,7 @@ fun AppearanceScreen(settings: Settings, update: ((Settings) -> Settings) -> Uni
     val haptics = rememberWeatherHaptics(settings)
     var previewKind by rememberSaveable { mutableStateOf(app.mood?.kind ?: SkyKind.Default) }
     var customOpen by remember { mutableStateOf(false) }
+    var iconsOpen by rememberSaveable { mutableStateOf(false) }
     val secretVersion = SecretThemes.version.intValue
     val unlocked = remember(secretVersion) { SecretThemes.unlocked(context) }
     val activeSecret = SecretThemes.byId(settings.secretTheme)
@@ -185,12 +200,7 @@ fun AppearanceScreen(settings: Settings, update: ((Settings) -> Settings) -> Uni
                         Box(Modifier.size(28.dp).clip(CircleShape).background(Color(settings.customSeed)))
                     },
                 ) { customOpen = true }
-                SettingsChoice(
-                    stringResource(R.string.s_ap_palette), Icons.Rounded.Gradient, MaterialShapes.SoftBurst, 4, n,
-                    PaletteStyle.entries, settings.paletteStyle,
-                    { when (it) { PaletteStyle.BALANCED -> L.s(R.string.s_ap_palette_balanced); PaletteStyle.VIBRANT -> L.s(R.string.s_ap_palette_vibrant); PaletteStyle.EXPRESSIVE -> L.s(R.string.s_ap_palette_expressive) } },
-                    subtitle = stringResource(R.string.s_ap_palette_sub),
-                ) { v -> haptics.onTick(); update { it.copy(paletteStyle = v) } }
+                PalettePicker(settings, previewKind, 4, n) { v -> haptics.onTick(); update { it.copy(paletteStyle = v) } }
             }
         }
 
@@ -238,18 +248,21 @@ fun AppearanceScreen(settings: Settings, update: ((Settings) -> Settings) -> Uni
             SettingsGroup(stringResource(R.string.s_layout), w) {
                 SettingsSwitch(
                     stringResource(R.string.s_ap_hero), stringResource(R.string.s_ap_hero_sub),
-                    Icons.Rounded.Wallpaper, MaterialShapes.Cookie6Sided, 0, 3, settings.heroBackground,
+                    Icons.Rounded.Wallpaper, MaterialShapes.Cookie6Sided, 0, 4, settings.heroBackground,
                 ) { v -> haptics.onToggle(v); update { it.copy(heroBackground = v) } }
                 SettingsChoice(
-                    stringResource(R.string.s_ap_card_style), Icons.Rounded.Dashboard, MaterialShapes.Square, 1, 3,
+                    stringResource(R.string.s_ap_card_style), Icons.Rounded.Dashboard, MaterialShapes.Square, 1, 4,
                     CardStyle.entries, settings.cardStyle,
                     { when (it) { CardStyle.FILLED -> L.s(R.string.s_ap_card_filled); CardStyle.OUTLINED -> L.s(R.string.s_ap_card_outlined); CardStyle.NONE -> L.s(R.string.s_ap_card_none) } },
                 ) { v -> haptics.onTick(); update { it.copy(cardStyle = v) } }
-                SettingsChoice(
-                    stringResource(R.string.s_ap_icons), Icons.Rounded.WbCloudy, MaterialShapes.Cookie7Sided, 2, 3,
-                    listOf(false, true), settings.monoIcons,
-                    { if (it) L.s(R.string.s_ap_icons_mono) else L.s(R.string.s_ap_icons_colour) },
-                ) { v -> haptics.onTick(); update { it.copy(monoIcons = v) } }
+                SettingsAction(
+                    stringResource(R.string.s_ap_icons), iconStyleName(context, settings),
+                    Icons.Rounded.WbCloudy, MaterialShapes.Cookie7Sided, 2, 4, chevron = true,
+                ) { iconsOpen = true }
+                SettingsSwitch(
+                    stringResource(R.string.s_map_auto_hide), stringResource(R.string.s_map_auto_hide_sub),
+                    Icons.Rounded.Map, MaterialShapes.Cookie9Sided, 3, 4, settings.mapAutoHide,
+                ) { v -> haptics.onToggle(v); update { it.copy(mapAutoHide = v) } }
             }
         }
 
@@ -271,6 +284,8 @@ fun AppearanceScreen(settings: Settings, update: ((Settings) -> Settings) -> Uni
             }
         }
     }
+
+    if (iconsOpen) IconSheet(settings, update) { iconsOpen = false }
 
     if (customOpen) {
         CustomColorDialog(
@@ -413,14 +428,82 @@ private fun Dot(c: Color) {
     Box(Modifier.size(14.dp).clip(CircleShape).background(c).border(1.dp, Color.White.copy(alpha = 0.35f), CircleShape))
 }
 
-/** Twelve preset seeds, each in its own M3 Expressive shape. */
+private fun PaletteStyle.label(): String = L.s(
+    when (this) {
+        PaletteStyle.BALANCED -> R.string.s_ap_palette_balanced
+        PaletteStyle.VIBRANT -> R.string.s_ap_palette_vibrant
+        PaletteStyle.EXPRESSIVE -> R.string.s_ap_palette_expressive
+        PaletteStyle.FIDELITY -> R.string.s_ap_palette_fidelity
+        PaletteStyle.NEUTRAL -> R.string.s_ap_palette_neutral
+        PaletteStyle.MONOCHROME -> R.string.s_ap_palette_monochrome
+    },
+)
+
+/** Every palette style as a tile with the primary, secondary, tertiary and surface colours it would give right now. */
+@Composable
+private fun PalettePicker(settings: Settings, kind: SkyKind, index: Int, count: Int, onPick: (PaletteStyle) -> Unit) {
+    val context = LocalContext.current
+    val dark = LocalAppColors.current.isDark
+    val cs = MaterialTheme.colorScheme
+    // Wallpaper colours and secret themes come ready-made; the style doesn't change them.
+    val fixed = settings.secretTheme != null || (settings.colorSource == ColorSource.MATERIAL_YOU && Build.VERSION.SDK_INT >= 31)
+    SettingsItemSurface(index, count) {
+        Column(Modifier.padding(16.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                ShapeBadge(Icons.Rounded.Gradient, MaterialShapes.SoftBurst, size = 40.dp)
+                Spacer(Modifier.width(14.dp))
+                Column {
+                    Text(stringResource(R.string.s_ap_palette), style = MaterialTheme.typography.titleMedium)
+                    Text(stringResource(R.string.s_ap_palette_sub), style = MaterialTheme.typography.bodySmall, color = cs.onSurfaceVariant)
+                }
+            }
+            Spacer(Modifier.height(12.dp))
+            PaletteStyle.entries.chunked(3).forEachIndexed { row, styles ->
+                if (row > 0) Spacer(Modifier.height(8.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    styles.forEach { style ->
+                        val selected = style == settings.paletteStyle
+                        val scheme = remember(style, kind, settings.colorSource, settings.customSeed, settings.oled, dark) {
+                            val source = if (settings.colorSource == ColorSource.CUSTOM) ColorSource.CUSTOM else ColorSource.WEATHER
+                            targetScheme(context, settings.copy(paletteStyle = style, secretTheme = null, colorSource = source), kind, dark)
+                        }
+                        Surface(
+                            selected = selected,
+                            onClick = { onPick(style) },
+                            enabled = !fixed,
+                            shape = RoundedCornerShape(18.dp),
+                            color = if (selected) cs.secondaryContainer else cs.surfaceContainerHighest,
+                            contentColor = if (selected) cs.onSecondaryContainer else cs.onSurface,
+                            border = if (selected) BorderStroke(2.dp, cs.primary) else null,
+                            modifier = Modifier.weight(1f).alpha(if (fixed) 0.5f else 1f),
+                        ) {
+                            Column(Modifier.padding(horizontal = 8.dp, vertical = 12.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                                Row(horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+                                    listOf(scheme.primary, scheme.secondary, scheme.tertiary, scheme.surfaceContainerHigh).forEach { Dot(it) }
+                                }
+                                Spacer(Modifier.height(8.dp))
+                                Text(style.label(), style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** The preset seeds, each in its own M3 Expressive shape. */
 @Composable
 private fun PresetRow(settings: Settings, index: Int, count: Int, onPick: (Int) -> Unit) {
     SettingsItemSurface(index, count) {
         Column(Modifier.padding(16.dp)) {
             Text(stringResource(R.string.s_ap_presets), style = MaterialTheme.typography.titleMedium)
             Spacer(Modifier.height(12.dp))
-            Presets.chunked(6).forEachIndexed { row, colours ->
+            val current = settings.customSeed and 0xFFFFFF
+            var all by rememberSaveable {
+                mutableStateOf(settings.colorSource == ColorSource.CUSTOM && Presets.drop(PRESET_ROWS * 6).any { (it.toInt() and 0xFFFFFF) == current })
+            }
+            Presets.chunked(6).take(if (all) Int.MAX_VALUE else PRESET_ROWS).forEachIndexed { row, colours ->
                 if (row > 0) Spacer(Modifier.height(10.dp))
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                     colours.forEachIndexed { i, argb ->
@@ -432,7 +515,7 @@ private fun PresetRow(settings: Settings, index: Int, count: Int, onPick: (Int) 
                             Modifier
                                 .size(44.dp)
                                 .scale(s)
-                                .clip(PresetShapes[row * 6 + i].toShape())
+                                .clip(PresetShapes[(row * 6 + i) % PresetShapes.size].toShape())
                                 .background(c)
                                 .clickable { onPick(argb.toInt()) },
                             contentAlignment = Alignment.Center,
@@ -441,6 +524,9 @@ private fun PresetRow(settings: Settings, index: Int, count: Int, onPick: (Int) 
                         }
                     }
                 }
+            }
+            TextButton(onClick = { all = !all }, modifier = Modifier.align(Alignment.End)) {
+                Text(stringResource(if (all) R.string.s_ap_presets_less else R.string.s_ap_presets_all))
             }
         }
     }

@@ -227,6 +227,13 @@ object SecretThemes {
         return theme
     }
 
+    /** Unlocks the themes with these [ids] as well (restoring a backup). */
+    fun restore(context: Context, ids: List<String>) {
+        val prefs = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+        prefs.edit().putStringSet(KEY, prefs.getStringSet(KEY, emptySet()).orEmpty() + ids.filter { byId(it) != null }).apply()
+        version.intValue++
+    }
+
     fun unlocked(context: Context): List<SecretTheme> {
         val set = context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getStringSet(KEY, emptySet()).orEmpty()
         return all.filter { it.id in set }

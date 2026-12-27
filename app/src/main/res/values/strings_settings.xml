@@ -361,6 +361,8 @@
     <string name="s_loc_current">Current location</string>
     <string name="s_loc_current_sub">Use GPS / network location</string>
     <string name="s_loc_saved">Saved places</string>
+    <string name="s_loc_linked">Opened from a link</string>
+    <string name="s_loc_save">Save %1$s</string>
     <string name="s_loc_empty">Search above to add places.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Remove %1$s</string>
@@ -389,4 +391,42 @@
     <string name="s_game_intro">Drag to steer your raindrop.\nSoak up droplets, dodge sun flares and lightning.</string>
     <string name="s_game_play_again">Play again</string>
     <string name="s_game_start">Start</string>
+
+    <!-- Backup -->
+    <string name="s_group_backup">Backup</string>
+    <string name="s_backup_save">Save a backup</string>
+    <string name="s_backup_save_sub">Settings, places, alerts, and family &amp; friends, in one file you keep</string>
+    <string name="s_backup_restore">Restore a backup</string>
+    <string name="s_backup_restore_sub">Open a file you saved earlier</string>
+    <string name="s_backup_confirm">Restore</string>
+    <!-- %1$d: number of places, %2$d: number of people in Family & friends -->
+    <string name="s_backup_confirm_body">This replaces your settings, places, alerts, and family &amp; friends.\n\nPlaces in the backup: %1$d\nFamily &amp; friends: %2$d</string>
+    <string name="s_backup_saved">Backup saved</string>
+    <string name="s_backup_save_failed">Couldn\'t save the backup</string>
+    <string name="s_backup_restored">Backup restored</string>
+    <string name="s_backup_invalid">This file isn\'t a backup from Expressive Weather</string>
+    <string name="s_no_file_picker">No app on this device can open files</string>
+
+    <!-- Palette styles and presets -->
+    <string name="s_ap_palette_fidelity">True colour</string>
+    <string name="s_ap_palette_neutral">Muted</string>
+    <string name="s_ap_palette_monochrome">Greyscale</string>
+    <string name="s_ap_presets_all">Show all colours</string>
+    <string name="s_ap_presets_less">Show fewer</string>
+
+    <!-- Weather icon packs -->
+    <string name="s_icons_font">Icon font</string>
+    <string name="s_icons_find">Find icon packs</string>
+    <string name="s_icons_find_sub">Packs for Breezy Weather, Geometric Weather and Chronus work here</string>
+    <string name="s_icons_font_import">Use an icon font</string>
+    <string name="s_icons_font_import_sub">A .ttf or .otf file with the characters of Weather Icons by Erik Flowers</string>
+    <string name="s_icons_font_invalid">This font doesn\'t have the Weather Icons characters</string>
+
+    <!-- Map controls -->
+    <string name="s_map_auto_hide">Auto-hide map controls</string>
+    <string name="s_map_auto_hide_sub">They fold away after a few seconds or when you move the map. Tap the map to bring them back</string>
+    <string name="s_map_show_controls">Show controls</string>
+
+    <!-- Offered when there is no internet -->
+    <string name="s_game_offline">Play a game while you wait</string>
 </resources>

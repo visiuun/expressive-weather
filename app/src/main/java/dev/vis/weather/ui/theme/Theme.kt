@@ -100,6 +100,8 @@ fun ColorScheme.toOled(): ColorScheme {
 data class AppColors(
     val isDark: Boolean,
     val monoIcons: Boolean = false,
+    /** [Settings.iconPack] */
+    val iconPack: String = "",
     val cardStyle: CardStyle = CardStyle.FILLED,
     /** Dark theme with true-black surfaces. */
     val oled: Boolean = false,
@@ -197,6 +199,7 @@ fun WeatherTheme(settings: Settings, mood: WeatherMood? = null, content: @Compos
     val app = AppColors(
         isDark = dark,
         monoIcons = settings.monoIcons,
+        iconPack = settings.iconPack,
         cardStyle = settings.cardStyle,
         oled = dark && settings.oled,
         mood = mood,

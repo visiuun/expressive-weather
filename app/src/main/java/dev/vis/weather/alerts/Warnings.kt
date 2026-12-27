@@ -1,6 +1,7 @@
 package dev.vis.weather.alerts
 
 import android.content.Context
+import android.util.Xml
 import androidx.annotation.StringRes
 import androidx.core.content.edit
 import dev.vis.weather.BuildConfig
@@ -10,10 +11,15 @@ import dev.vis.weather.data.Place
 import dev.vis.weather.data.Updater
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.sync.Semaphore
+import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
+import org.xmlpull.v1.XmlPullParser
+import java.io.ByteArrayOutputStream
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
@@ -108,6 +114,10 @@ data class Warning(
 object WarningsApi {
     private val USER_AGENT = "ExpressiveWeather/${BuildConfig.VERSION_NAME} (+${Updater.REPO_URL})"
 
+    /** The answer is bigger than the app is willing to load. */
+    private class TooLarge(url: String) : IOException("Too large: $url")
+
+    /** Downloads [url], giving up with [TooLarge] once it turns out to be more than [MAX_BYTES]. */
     private fun get(url: String, accept: String = "application/json"): String {
         val conn = URL(url).openConnection() as HttpURLConnection
         try {
@@ -117,11 +127,24 @@ object WarningsApi {
             conn.setRequestProperty("Accept", accept)
             val code = conn.responseCode
             if (code !in 200..299) throw IOException("HTTP $code for $url")
-            return conn.inputStream.bufferedReader().use { it.readText() }
+            if (conn.contentLengthLong > MAX_BYTES) throw TooLarge(url)
+            return conn.inputStream.use { input ->
+                val out = ByteArrayOutputStream()
+                val buf = ByteArray(16 * 1024)
+                while (true) {
+                    val n = input.read(buf)
+                    if (n < 0) break
+                    if (out.size() + n > MAX_BYTES) throw TooLarge(url)
+                    out.write(buf, 0, n)
+                }
+                out.toString("UTF-8")
+            }
         } finally {
             conn.disconnect()
         }
     }
+
+    private const val MAX_BYTES = 4 * 1024 * 1024
 
     private fun f(v: Double) = String.format(Locale.US, "%.4f", v)
 
@@ -271,14 +294,17 @@ object WarningsApi {
 
     // ---- Europe (MeteoAlarm)
 
-    private fun meteoAlarm(slug: String, place: Place, regionNames: List<String>): List<Warning> {
-        val json = JSONObject(get("https://feeds.meteoalarm.org/api/v1/warnings/feeds-$slug"))
-        val arr = json.optJSONArray("warnings") ?: return emptyList()
+    private suspend fun meteoAlarm(slug: String, place: Place, regionNames: List<String>): List<Warning> {
+        val alerts = try {
+            val arr = JSONObject(get("https://feeds.meteoalarm.org/api/v1/warnings/feeds-$slug")).optJSONArray("warnings")
+            (0 until (arr?.length() ?: 0)).mapNotNull { arr!!.getJSONObject(it).optJSONObject("alert") }
+        } catch (_: TooLarge) {
+            meteoAlarmCurrent(slug)
+        }
         val wantLang = Locale.getDefault().language
         val names = regionNames.map { normalize(it) }.filter { it.length >= 3 }.toSet()
         val out = mutableListOf<Warning>()
-        for (i in 0 until arr.length()) {
-            val alert = arr.getJSONObject(i).optJSONObject("alert") ?: continue
+        for (alert in alerts) {
             if (alert.optString("msgType") == "Cancel" || alert.optString("status") != "Actual") continue
             val infos = alert.optJSONArray("info") ?: continue
             val all = (0 until infos.length()).map { infos.getJSONObject(it) }
@@ -311,8 +337,9 @@ object WarningsApi {
                     }
                 }
             }
-            if (severity == Severity.MINOR && info.optString("event").contains("green", ignoreCase = true)) continue
             val eventText = info.optString("event")
+            // Green means "nothing going on". The Netherlands sends those with a bare code as the event.
+            if (severity == Severity.MINOR && (NOTHING_WORDS.any { eventText.contains(it, ignoreCase = true) })) continue
             val englishEvent = all.firstOrNull { it.optString("language").startsWith("en") }?.optString("event") ?: eventText
             out += Warning(
                 id = "ma:" + alert.optString("identifier"),
@@ -330,6 +357,68 @@ object WarningsApi {
             )
         }
         return out
+    }
+
+    private val NOTHING_WORDS = listOf("green", "nivel verde", "awareness_level=1")
+
+    /** Most warnings fetched one by one for a country; the most severe come first. */
+    private const val MAX_SINGLE = 60
+
+    /**
+     * The warnings of a country whose full feed is too large. Some countries leave weeks of expired notices in it
+     * (the Netherlands: 40 MB in December 2026), while the Atom feed is short and lists only what is current. It has no
+     * polygons or translations, so each warning in it is then fetched on its own.
+     */
+    private suspend fun meteoAlarmCurrent(slug: String): List<JSONObject> = coroutineScope {
+        val now = System.currentTimeMillis() / 1000
+        val gate = Semaphore(4)
+        val feed = xml(get("https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-$slug", "*/*"))
+        feed.children("entry")
+            .filter { e -> time(e.text("expires")).let { it == 0L || it > now } && !e.text("title").startsWith("Green") }
+            .sortedByDescending { cap(it.text("severity")).ordinal }
+            .mapNotNull { e -> e.children("link").firstOrNull { it.attrs["type"] == "application/cap+xml" }?.attrs?.get("href") }
+            .filter { it.startsWith("https://feeds.meteoalarm.org/") }
+            .distinct()
+            .take(MAX_SINGLE)
+            .map { url -> async(Dispatchers.IO) { gate.withPermit { capJson(xml(get(url, "*/*"))) } } }
+            .awaitAll()
+    }
+
+    /** A CAP message in the shape MeteoAlarm's JSON feed gives it. */
+    private fun capJson(node: Node): JSONObject = JSONObject().apply {
+        for ((name, same) in node.children.groupBy { it.name }) {
+            val values = same.map { if (it.children.isEmpty()) it.text else capJson(it) }
+            put(name, if (name in CAP_LISTS) JSONArray(values) else values.first())
+        }
+    }
+
+    private val CAP_LISTS = setOf("info", "area", "parameter", "polygon", "geocode", "category", "responseType")
+
+    private class Node(val name: String, val attrs: Map<String, String>) {
+        val children = mutableListOf<Node>()
+        var text = ""
+
+        fun children(name: String) = children.filter { it.name == name }
+        fun text(name: String) = children.firstOrNull { it.name == name }?.text.orEmpty()
+    }
+
+    private fun xml(text: String): Node {
+        val p = Xml.newPullParser()
+        p.setInput(text.trimStart('\uFEFF').reader())
+        val root = Node("", emptyMap())
+        val open = ArrayDeque(listOf(root))
+        while (true) {
+            when (p.next()) {
+                XmlPullParser.START_TAG -> {
+                    val n = Node(p.name, (0 until p.attributeCount).associate { p.getAttributeName(it) to p.getAttributeValue(it) })
+                    open.last().children += n
+                    open.addLast(n)
+                }
+                XmlPullParser.TEXT -> open.last().text += p.text
+                XmlPullParser.END_TAG -> open.removeLast().let { it.text = it.text.trim() }
+                XmlPullParser.END_DOCUMENT -> return root.children.first()
+            }
+        }
     }
 
     private fun awarenessType(info: JSONObject): String {

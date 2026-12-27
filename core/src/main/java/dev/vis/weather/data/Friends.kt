@@ -77,6 +77,12 @@ object Friends {
         save(context, all(context).filter { it.id != friend.id })
     }
 
+    /** Replaces the whole list (restoring a backup); photos are PNG or JPEG bytes. */
+    fun replaceAll(context: Context, friends: List<Pair<Friend, ByteArray?>>) {
+        all(context).forEach { old -> old.photo?.let { runCatching { File(it).delete() } } }
+        save(context, friends.map { (f, photo) -> f.copy(photo = photo?.let { savePhoto(context, it) }) })
+    }
+
     fun newId() = UUID.randomUUID().toString()
 
     /** Reads name + thumbnail from a contact the user just picked (the picker grants temporary access). */
@@ -93,10 +99,17 @@ object Friends {
     }.getOrNull()
 
     private fun copyPhoto(context: Context, uri: Uri): String? = runCatching {
-        val bmp = context.contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it) } ?: return null
+        writePhoto(context, context.contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it) } ?: return null)
+    }.getOrNull()
+
+    private fun savePhoto(context: Context, bytes: ByteArray): String? = runCatching {
+        writePhoto(context, BitmapFactory.decodeByteArray(bytes, 0, bytes.size) ?: return null)
+    }.getOrNull()
+
+    private fun writePhoto(context: Context, bmp: Bitmap): String {
         val dir = File(context.filesDir, "friends").apply { mkdirs() }
         val f = File(dir, "${UUID.randomUUID()}.png")
         f.outputStream().use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
-        f.absolutePath
-    }.getOrNull()
+        return f.absolutePath
+    }
 }

@@ -78,13 +78,15 @@ Twelve home screen widgets with big, chunky numbers and rounded tiles nested ins
 - **A detail screen for every stat**: wind (a compass that turns with your phone), humidity (water that sloshes when you tilt the phone) with **cooling comfort** (wet bulb), UV with the hours you need protection, pressure trend with a headache note, visibility, precipitation (today's total, rain/snow/ice), cloud cover, **fire weather index**, sun (first and last light, solar noon, daylight change, solstices), moon (rise, set, next full moon, **stargazing tonight**), air quality (US and European AQI against WHO limits) and pollen
 - **Sea conditions** on the coast: waves, swell, wave period, sea temperature with wetsuit advice, currents and tides, with guidance for swimming, surfing and sailing
 - **Rain radar on the main screen**: a live, looping radar preview around your place; tap it for the full map
-- **Weather map**: animated rain radar plus temperature, wind, cloud, pressure and precipitation layers with a 48-hour time slider, and active hurricanes and tropical storms
+- **Weather map**: animated rain radar plus temperature, wind, cloud, pressure and precipitation layers with a 48-hour time slider, and active hurricanes and tropical storms. The controls fold away while you look around
 - **Official weather warnings** (yellow, amber, red) for the US, Canada, Germany and 36 more European countries, on the main screen and as notifications
 - **What to wear**: clothing and carry-item advice for your day, based on your commute and how easily you feel the cold
 - **Family & friends**: see the weather where your people live, compare temperature, rain and UV, and get their warnings. Pick them from your contacts without giving the app contacts access
 - **15-minute rain nowcast**, **air quality** and **pollen** for six plant types
 - **Several locations**, and **works offline**: the last forecast for each place is cached
-- **Make it yours**: weather, wallpaper (Material You) or any custom colour in three palette styles; system, light, dark and **OLED black**; fonts in Default, Chunky or Tall with sharp or rounded edges, plus **Lexend** and **OpenDyslexic** for readability; **customize the home screen**: drag sections and detail tiles into your own order and hide what you don't need
+- **Make it yours**: weather, wallpaper (Material You), any of 48 preset colours or your own, in six palette styles; system, light, dark and **OLED black**; fonts in Default, Chunky or Tall with sharp or rounded edges, plus **Lexend** and **OpenDyslexic** for readability; **customize the home screen**: drag sections and detail tiles into your own order and hide what you don't need
+- **Weather icon packs**: use packs made for Breezy Weather, Geometric Weather or Chronus, or the Weather Icons font, in the app and on widgets
+- **Backup and restore**: settings, places, alerts, and family & friends in one file you keep
 - **A minimal app icon** (the Material 3 Expressive sun shape in white on black), or one that **changes with the weather**, or any of 12 icons; plus app shortcuts for the map, alerts and friends
 - **Speaks your language**: English, German, French, Spanish, Italian, Dutch, Polish, Brazilian Portuguese, Swedish, Czech, Greek, Russian, Ukrainian, Turkish, Japanese, Korean and Simplified Chinese, following your phone's language (or a per-app language on Android 13+)
 - **Units**: °C/°F, km/h, m/s, mph, knots, Beaufort, mm/in, hPa, inHg, mmHg, km/mi, 12/24-hour clock
@@ -180,6 +182,22 @@ Once a widget is placed:
 | the clock / date (Clock & weather) | open your alarms / calendar |
 
 Touch and hold a widget, then drag its handles to resize it. Layouts adapt from a slim pill up to a full-screen dashboard. Widgets refresh by themselves about every 30 minutes when you're online, and immediately whenever the app loads new data.
+
+### Open it from another app
+
+Links like this open the app on a place and a day:
+
+```
+expressiveweather://open?lat=51.05&lon=3.72&name=Ghent&day=2
+```
+
+| Part | Meaning |
+|---|---|
+| `lat`, `lon` | the position, in decimal degrees. Without them, the app shows the place you chose |
+| `name` | what to call the place, URL-encoded. Without it, the app looks the name up |
+| `day` | days from today: `0` is today, `1` tomorrow. Without it, the main screen opens |
+
+The place is only shown: your saved places, widgets and alerts stay as they are. To keep it, tap its name at the top and then the bookmark.
 
 ### Updates
 

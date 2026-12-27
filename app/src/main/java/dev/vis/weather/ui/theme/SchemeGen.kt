@@ -7,6 +7,9 @@ import com.materialkolor.hct.Hct
 import com.materialkolor.palettes.TonalPalette
 import com.materialkolor.scheme.DynamicScheme
 import com.materialkolor.scheme.SchemeExpressive
+import com.materialkolor.scheme.SchemeFidelity
+import com.materialkolor.scheme.SchemeMonochrome
+import com.materialkolor.scheme.SchemeNeutral
 import com.materialkolor.scheme.SchemeTonalSpot
 import com.materialkolor.scheme.SchemeVibrant
 import dev.vis.weather.data.PaletteStyle
@@ -49,6 +52,8 @@ object SchemeGen {
             PaletteStyle.BALANCED -> max(32.0, min(c, 56.0))
             PaletteStyle.VIBRANT -> max(74.0, min(c, 96.0))
             PaletteStyle.EXPRESSIVE -> max(48.0, min(c, 64.0))
+            PaletteStyle.FIDELITY -> c
+            PaletteStyle.NEUTRAL, PaletteStyle.MONOCHROME -> return Spec(seed, style)
         }
         // Near-greys stay grey.
         return Spec(seed, style, primaryChroma = if (c < 12) c + 6 else chroma)
@@ -63,7 +68,12 @@ object SchemeGen {
             PaletteStyle.BALANCED -> SchemeTonalSpot(hct, dark, 0.0, v)
             PaletteStyle.VIBRANT -> SchemeVibrant(hct, dark, 0.0, v)
             PaletteStyle.EXPRESSIVE -> SchemeExpressive(hct, dark, 0.0, v)
+            PaletteStyle.FIDELITY -> SchemeFidelity(hct, dark, 0.0)
+            PaletteStyle.NEUTRAL -> SchemeNeutral(hct, dark, 0.0, v)
+            PaletteStyle.MONOCHROME -> SchemeMonochrome(hct, dark, 0.0)
         }
+        // The quiet styles are about the lack of colour, so nothing puts it back in.
+        if (spec.style == PaletteStyle.NEUTRAL || spec.style == PaletteStyle.MONOCHROME) return base.toColorScheme()
         val primary = spec.primaryChroma?.let { TonalPalette.fromHueAndChroma(base.primaryPalette.hue, it) } ?: base.primaryPalette
         var tertiary = base.tertiaryPalette
         var secondary = base.secondaryPalette

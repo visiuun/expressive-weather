@@ -50,17 +50,19 @@ class Prefs(context: Context) {
             heroBackground = sp.getBoolean("sky_backdrop", d.heroBackground),
             cardStyle = enumOf("card_style", d.cardStyle),
             monoIcons = sp.getBoolean("mono_icons", d.monoIcons),
+            iconPack = sp.getString("icon_pack", d.iconPack) ?: d.iconPack,
             appIcon = enumOf("app_icon", d.appIcon),
             animations = sp.getBoolean("animations", d.animations),
             pauseOnBatterySaver = sp.getBoolean("pause_battery_saver", d.pauseOnBatterySaver),
             haptics = sp.getBoolean("haptics", d.haptics),
             hourlyStyle = enumOf("hourly_style", d.hourlyStyle),
             showWetBulb = sp.getBoolean("show_wet_bulb", d.showWetBulb),
-            dailyDays = sp.getInt("daily_days", d.dailyDays),
+            dailyDays = sp.getInt("daily_days", d.dailyDays).coerceIn(1, 16),
             cardOrder = savedOrder("card_order", HomeCard.entries) ?: d.cardOrder,
             hiddenCards = savedSet("hidden_cards", HomeCard.entries) ?: d.hiddenCards,
             tileOrder = savedOrder("tile_order", DetailTile.entries) ?: d.tileOrder,
             hiddenTiles = savedSet("hidden_tiles", DetailTile.entries) ?: d.hiddenTiles,
+            mapAutoHide = sp.getBoolean("map_auto_hide", d.mapAutoHide),
             tempUnit = enumOf("temp", d.tempUnit),
             windUnit = enumOf("wind", d.windUnit),
             precipUnit = enumOf("precip", d.precipUnit),
@@ -94,6 +96,7 @@ class Prefs(context: Context) {
             remove("hero_bg")
             putString("card_style", s.cardStyle.name)
             putBoolean("mono_icons", s.monoIcons)
+            putString("icon_pack", s.iconPack)
             putString("app_icon", s.appIcon.name)
             putBoolean("animations", s.animations)
             putBoolean("pause_battery_saver", s.pauseOnBatterySaver)
@@ -105,6 +108,7 @@ class Prefs(context: Context) {
             putString("hidden_cards", s.hiddenCards.joinToString(",") { it.name })
             putString("tile_order", s.tileOrder.joinToString(",") { it.name })
             putString("hidden_tiles", s.hiddenTiles.joinToString(",") { it.name })
+            putBoolean("map_auto_hide", s.mapAutoHide)
             putString("temp", s.tempUnit.name)
             putString("wind", s.windUnit.name)
             putString("precip", s.precipUnit.name)
@@ -120,19 +124,46 @@ class Prefs(context: Context) {
         }
     }
 
+    // ---- backup
+
+    fun exportSettings(): JSONObject {
+        updateSettings { it } // writes every setting, also those still at their default
+        val all = sp.all
+        return JSONObject().apply { SETTING_KEYS.forEach { k -> all[k]?.let { put(k, it) } } }
+    }
+
+    fun exportPlaces(): JSONArray = JSONArray().apply { places.forEach { put(it.toJson()) } }
+
+    /**
+     * Takes over the known settings in [o]. Unknown keys and values of the wrong type are skipped,
+     * so a damaged or hand-edited file can't leave settings behind that the app fails to read.
+     */
+    fun importSettings(o: JSONObject) {
+        val s = Settings()
+        updateSettings { s }
+        val defaults = sp.all
+        sp.edit {
+            SETTING_KEYS.forEach { k ->
+                val v = o.opt(k) ?: return@forEach
+                when (defaults[k]) {
+                    is Boolean -> if (v is Boolean) putBoolean(k, v)
+                    is Int -> if (v is Number) putInt(k, v.toInt())
+                    else -> if (v is String) putString(k, v)
+                }
+            }
+        }
+        _settings.value = loadSettings()
+    }
+
     var lastUpdateCheck: Long
         get() = sp.getLong("last_update_check", 0L)
         set(value) = sp.edit { putLong("last_update_check", value) }
 
     // ---- places
 
-    private fun Place.toJson() = JSONObject().put("name", name).put("region", region).put("lat", lat).put("lon", lon)
-    private fun JSONObject.toPlace() = Place(getString("name"), optString("region"), getDouble("lat"), getDouble("lon"))
-
     var places: List<Place>
         get() = runCatching {
-            val arr = JSONArray(sp.getString("places", "[]"))
-            (0 until arr.length()).map { arr.getJSONObject(it).toPlace() }
+            JSONArray(sp.getString("places", "[]")).toPlaces()
         }.getOrDefault(emptyList())
         set(value) = sp.edit { putString("places", JSONArray().apply { value.forEach { put(it.toJson()) } }.toString()) }
 
@@ -168,3 +199,23 @@ class Prefs(context: Context) {
         return Triple(f, cache.getString("a_$key", null), cache.getLong("t_$key", 0L))
     }
 }
+
+/** Everything [Prefs.updateSettings] stores; the parts of the preferences that go into a backup. */
+private val SETTING_KEYS = listOf(
+    "theme", "oled", "color_source", "custom_seed", "palette_style", "secret_theme",
+    "font_style_v2", "font_edges", "reading_font", "sky_backdrop", "card_style", "mono_icons",
+    "icon_pack", "app_icon", "animations", "pause_battery_saver", "haptics", "hourly_style",
+    "show_wet_bulb", "daily_days", "card_order", "hidden_cards", "tile_order", "hidden_tiles",
+    "map_auto_hide", "temp", "wind", "precip", "pressure", "distance",
+    "24h", "forecast_model", "local_correction", "show_source", "widget_update_time", "widget_black",
+    "auto_update",
+)
+
+fun Place.toJson(): JSONObject = JSONObject().put("name", name).put("region", region).put("lat", lat).put("lon", lon)
+
+/** Throws when the coordinates are missing or not on Earth. */
+fun JSONObject.toPlace(): Place = Place(getString("name"), optString("region"), getDouble("lat"), getDouble("lon")).also {
+    require(it.lat in -90.0..90.0 && it.lon in -180.0..180.0)
+}
+
+fun JSONArray.toPlaces(): List<Place> = (0 until length()).map { getJSONObject(it).toPlace() }

@@ -25,6 +25,7 @@ import androidx.compose.ui.input.pointer.util.VelocityTracker
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.abs
 import kotlin.math.floor
@@ -141,6 +142,10 @@ class MapCamera(x: Double, y: Double, zoom: Double) {
 fun Modifier.mapGestures(
     camera: MapCamera,
     scope: CoroutineScope,
+    /** A pan or pinch began. */
+    onMove: () -> Unit = {},
+    /** A single tap that didn't turn into a double tap. */
+    onTap: () -> Unit = {},
     zoomSpec: () -> AnimationSpec<Float>,
 ): Modifier = pointerInput(camera) {
     val slop = viewConfiguration.touchSlop
@@ -148,10 +153,12 @@ fun Modifier.mapGestures(
     val doubleTapSlop = 48.dp.toPx()
     var lastTapTime = 0L
     var lastTapPos = Offset.Zero
+    var tapJob: Job? = null
     val decay = exponentialDecay<Offset>(frictionMultiplier = 1.6f)
     awaitEachGesture {
         val down = awaitFirstDown(requireUnconsumed = false)
         camera.animJob?.cancel()
+        tapJob?.cancel()
         val tracker = VelocityTracker()
         var virtual = Offset.Zero
         tracker.addPosition(down.uptimeMillis, virtual)
@@ -176,7 +183,10 @@ fun Modifier.mapGestures(
                 zoomAcc *= zoomChange
                 panAcc += pan
                 val zoomMotion = abs(1 - zoomAcc) * event.calculateCentroidSize(useCurrent = false)
-                if (zoomMotion > slop || panAcc.getDistance() > slop) pastSlop = true
+                if (zoomMotion > slop || panAcc.getDistance() > slop) {
+                    pastSlop = true
+                    onMove()
+                }
             }
             if (pastSlop) {
                 val centroid = event.calculateCentroid(useCurrent = false)
@@ -217,6 +227,10 @@ fun Modifier.mapGestures(
             } else {
                 lastTapTime = lastUptime
                 lastTapPos = pos
+                tapJob = scope.launch {
+                    delay(doubleTapTimeout)
+                    onTap()
+                }
             }
         } else if (maxPointers == 2) {
             // Two-finger tap zooms out, like most map apps.

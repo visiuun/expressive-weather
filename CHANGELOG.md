@@ -2,6 +2,22 @@
 
 What's new in every version of Expressive Weather, newest first. The app shows this same list in **Settings → Updates → What's new**.
 
+## 1.11.0 (2026-12-27)
+
+### New
+- **Backup and restore:** *Settings → Backup* saves your settings, places, alerts, and family & friends to a file you keep, and brings them back on a new phone or after a reinstall. No account and no extra permissions.
+- **Weather icon packs:** *Settings → Appearance → Weather icons* can use icon packs made for Breezy Weather, Geometric Weather or Chronus, in the app and on widgets. You can also use an icon font (Weather Icons by Erik Flowers).
+- **More colours:** 48 preset colours instead of 12, and three more palette styles: True colour, Muted and Greyscale. Each style shows the colours it gives before you pick it.
+- **More map, fewer buttons:** the map's controls fold away after a few seconds or when you move the map. Tap the map to bring them back. The timeline always stays. You can turn this off in *Settings → Appearance*.
+- **A game for when you're offline:** without internet, the app now offers Drop Dash, the hidden mini-game. You can also open it by tapping the version in *Settings* seven times.
+
+### Fixed
+- **Crashes and heavy data use with a place in the Netherlands:** the Dutch weather warnings had grown to a 40 MB download, which could make the app run out of memory a few seconds after opening. It now downloads only the warnings that are current. Dutch "no warnings" notices no longer show up as warnings either.
+- **The Forecast hub widget can be made smaller:** some home screens didn't let you make it less than four rows high. Small sizes now get their own layout.
+- **No more old weather without location access:** if you took location access away, or allowed it only once, the app kept showing the last forecast it had. It now updates the last known place.
+- In landscape, the map's timeline no longer slides under the navigation bar on phones with a camera cutout.
+- The app's updater ignores the watch app, so it can never be installed over the phone app.
+
 ## 1.10.0 (2026-12-26)
 
 ### New

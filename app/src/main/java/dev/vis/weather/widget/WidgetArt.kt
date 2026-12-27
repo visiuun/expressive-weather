@@ -2,6 +2,7 @@
 
 package dev.vis.weather.widget
 
+import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Matrix
@@ -16,6 +17,7 @@ import androidx.core.graphics.createBitmap
 import androidx.core.graphics.withRotation
 import androidx.core.graphics.withTranslation
 import dev.vis.weather.data.Sky
+import dev.vis.weather.data.WeatherIconPacks
 import dev.vis.weather.data.WeatherInfo
 import kotlin.math.PI
 import kotlin.math.abs
@@ -51,7 +53,11 @@ object WidgetArt {
 
     private val sunPath: Path by lazy { MaterialShapes.Sunny.toPath(Path()) }
 
-    /** Weather glyph. With [mono] it's a white mask (tint it with onSurface). */
+    /** Weather glyph from the user's icon pack, or the built-in one. With [mono] it's a white mask (tint it with onSurface). */
+    fun weather(context: Context, pack: String, code: Int, isDay: Boolean, px: Int, mono: Boolean): Bitmap =
+        WeatherIconPacks.bitmap(context, pack, code, isDay, px.coerceIn(24, 256), mono) ?: weather(code, isDay, px, mono)
+
+    /** Built-in weather glyph. With [mono] it's a white mask (tint it with onSurface). */
     fun weather(code: Int, isDay: Boolean, px: Int, mono: Boolean = false): Bitmap =
         cached("w$code$isDay$px$mono") { drawWeather(code, isDay, px.coerceIn(24, 256), mono) }
 

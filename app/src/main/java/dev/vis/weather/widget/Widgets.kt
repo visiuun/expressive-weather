@@ -103,7 +103,7 @@ class NowWidget : WeatherWidget() {
                     Num(d.fmt.temp(d.temp), numSize, maxWidth = size.width - icon - 40.dp)
                     if (wide) {
                         Spacer(GlanceModifier.width(12.dp))
-                        WIcon(d.code, d.isDay, icon, d.s.monoIcons)
+                        WIcon(d.code, d.isDay, icon, d.s)
                         Spacer(GlanceModifier.width(12.dp))
                         Column(GlanceModifier.defaultWeight()) {
                             Txt(d.desc, 15.sp, weight = FontWeight.Bold, maxLines = 2)
@@ -111,7 +111,7 @@ class NowWidget : WeatherWidget() {
                         }
                     } else {
                         Fill()
-                        WIcon(d.code, d.isDay, icon, d.s.monoIcons)
+                        WIcon(d.code, d.isDay, icon, d.s)
                     }
                 }
                 if (!wide) {
@@ -128,7 +128,7 @@ class NowWidget : WeatherWidget() {
     @Composable
     private fun Slim(d: WData, w: Dp, h: Dp) {
         Row(GlanceModifier.fillMaxSize().clickable(openApp(d)), verticalAlignment = Alignment.CenterVertically) {
-            WIcon(d.code, d.isDay, min(h - 16.dp, 44.dp), d.s.monoIcons)
+            WIcon(d.code, d.isDay, min(h - 16.dp, 44.dp), d.s)
             Spacer(GlanceModifier.width(8.dp))
             Num(d.fmt.temp(d.temp), min(h * 0.6f, 40.dp))
             if (w >= 170.dp) {
@@ -151,7 +151,7 @@ fun NowTile(d: WData, modifier: GlanceModifier, width: Dp) {
                 val icon = min(width * 0.32f, 48.dp)
                 Num(d.fmt.temp(d.temp), min(width * 0.36f, 56.dp), maxWidth = width - icon - 28.dp)
                 Fill()
-                WIcon(d.code, d.isDay, icon, d.s.monoIcons)
+                WIcon(d.code, d.isDay, icon, d.s)
             }
             Fill()
             Txt(wStr(R.string.w_feels, d.fmt.temp(d.feels)), 12.sp, GlanceTheme.colors.onSurfaceVariant)
@@ -180,7 +180,7 @@ class HourlyWidget : WeatherWidget(PreviewSizes.WIDE) {
                         PlaceLabel(d)
                         if (size.width >= 330.dp) {
                             Spacer(GlanceModifier.width(8.dp))
-                            WIcon(d.code, d.isDay, 20.dp, d.s.monoIcons)
+                            WIcon(d.code, d.isDay, 20.dp, d.s)
                             Spacer(GlanceModifier.width(4.dp))
                             Num(d.fmt.temp(d.temp), 16.dp)
                         }
@@ -218,7 +218,7 @@ class DailyWidget : WeatherWidget(PreviewSizes.WIDE_3) {
         Column(GlanceModifier.fillMaxSize()) {
             Row(GlanceModifier.fillMaxWidth().padding(start = 4.dp, bottom = 8.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(GlanceModifier.defaultWeight()) { PlaceLabel(d) }
-                WIcon(d.code, d.isDay, 24.dp, d.s.monoIcons)
+                WIcon(d.code, d.isDay, 24.dp, d.s)
                 Spacer(GlanceModifier.width(6.dp))
                 Num(d.fmt.temp(d.temp), 20.dp)
             }
@@ -242,19 +242,33 @@ class ForecastWidget : WeatherWidget(PreviewSizes.LARGE) {
         val size = LocalSize.current
         val tab = d.tab.coerceIn(0, tabs.lastIndex)
         Column(GlanceModifier.fillMaxSize()) {
-            PlaceLabel(d, modifier = GlanceModifier.padding(start = 4.dp))
-            Spacer(GlanceModifier.height(6.dp))
-            Row(GlanceModifier.fillMaxWidth().clickable(openApp(d)), verticalAlignment = Alignment.CenterVertically) {
-                Num(d.fmt.temp(d.temp), 60.dp, maxWidth = size.width * 0.4f)
-                Spacer(GlanceModifier.width(10.dp))
-                WIcon(d.code, d.isDay, 52.dp, d.s.monoIcons)
-                Spacer(GlanceModifier.width(10.dp))
-                Column(GlanceModifier.defaultWeight()) {
-                    Txt(d.desc, 15.sp, weight = FontWeight.Bold, maxLines = 2)
-                    Txt(wStr(R.string.w_feels_hilo, d.fmt.temp(d.feels), d.hiLo), 12.sp, GlanceTheme.colors.onSurfaceVariant)
+            // Shorter cards give the space to the list: first a one-line header, then none.
+            when {
+                size.height >= 250.dp -> {
+                    PlaceLabel(d, modifier = GlanceModifier.padding(start = 4.dp))
+                    Spacer(GlanceModifier.height(6.dp))
+                    Row(GlanceModifier.fillMaxWidth().clickable(openApp(d)), verticalAlignment = Alignment.CenterVertically) {
+                        Num(d.fmt.temp(d.temp), 60.dp, maxWidth = size.width * 0.4f)
+                        Spacer(GlanceModifier.width(10.dp))
+                        WIcon(d.code, d.isDay, 52.dp, d.s)
+                        Spacer(GlanceModifier.width(10.dp))
+                        Column(GlanceModifier.defaultWeight()) {
+                            Txt(d.desc, 15.sp, weight = FontWeight.Bold, maxLines = 2)
+                            Txt(wStr(R.string.w_feels_hilo, d.fmt.temp(d.feels), d.hiLo), 12.sp, GlanceTheme.colors.onSurfaceVariant)
+                        }
+                    }
+                    Spacer(GlanceModifier.height(10.dp))
+                }
+                size.height >= 160.dp -> {
+                    Row(GlanceModifier.fillMaxWidth().padding(start = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                        Box(GlanceModifier.defaultWeight()) { PlaceLabel(d) }
+                        WIcon(d.code, d.isDay, 26.dp, d.s)
+                        Spacer(GlanceModifier.width(6.dp))
+                        Num(d.fmt.temp(d.temp), 24.dp)
+                    }
+                    Spacer(GlanceModifier.height(8.dp))
                 }
             }
-            Spacer(GlanceModifier.height(10.dp))
             Tabs(tabs.map { wStr(it) }, tab, { i -> actionRunCallback<SetTabAction>(actionParametersOf(TabParam to i)) }, GlanceModifier.fillMaxWidth())
             Spacer(GlanceModifier.height(8.dp))
             val m = GlanceModifier.fillMaxWidth().defaultWeight()
@@ -295,9 +309,11 @@ class ForecastWidget : WeatherWidget(PreviewSizes.LARGE) {
             Tile(GlanceModifier.fillMaxWidth().height(42.dp).clickable(openApp(d)), radius = 21.dp, padding = 0.dp, align = Alignment.CenterStart) {
                 Row(GlanceModifier.fillMaxSize().padding(horizontal = 14.dp), verticalAlignment = Alignment.CenterVertically) {
                     Txt(if (i == 0) wStr(R.string.w_now) else d.fmt.hour(h.time), 13.sp, weight = FontWeight.Medium, modifier = GlanceModifier.width(58.dp))
-                    WIcon(h.code, h.isDay, 24.dp, d.s.monoIcons)
+                    WIcon(h.code, h.isDay, 24.dp, d.s)
                     Spacer(GlanceModifier.width(10.dp))
-                    Txt(WeatherInfo.describe(h.code, h.isDay), 12.sp, GlanceTheme.colors.onSurfaceVariant, modifier = GlanceModifier.defaultWeight())
+                    if (LocalSize.current.width >= 300.dp) {
+                        Txt(WeatherInfo.describe(h.code, h.isDay), 12.sp, GlanceTheme.colors.onSurfaceVariant, modifier = GlanceModifier.defaultWeight())
+                    } else Fill()
                     if (h.precipProb >= 10) {
                         RainPill(d.fmt.pct(h.precipProb))
                         Spacer(GlanceModifier.width(8.dp))
@@ -363,7 +379,7 @@ class ClockWidget : WeatherWidget(PreviewSizes.WIDE) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Num(d.fmt.temp(d.temp), 30.dp)
                             Spacer(GlanceModifier.width(6.dp))
-                            WIcon(d.code, d.isDay, 30.dp, d.s.monoIcons)
+                            WIcon(d.code, d.isDay, 30.dp, d.s)
                         }
                         Spacer(GlanceModifier.height(4.dp))
                         PlaceLabel(d, 12.sp, localTime = false)
@@ -739,7 +755,7 @@ class StackWidget : WeatherWidget(PreviewSizes.WIDE_3) {
         Column(GlanceModifier.fillMaxSize()) {
             Row(GlanceModifier.fillMaxWidth().height(topH), verticalAlignment = Alignment.CenterVertically) {
                 ShapeBox(WidgetShape.COOKIE_9, topH, GlanceModifier.clickable(openApp(d))) {
-                    WIcon(d.code, d.isDay, topH * 0.56f, d.s.monoIcons)
+                    WIcon(d.code, d.isDay, topH * 0.56f, d.s)
                 }
                 Spacer(GlanceModifier.width(gap))
                 ShapeBox(WidgetShape.CIRCLE, topH, GlanceModifier.clickable(openApp(d))) {

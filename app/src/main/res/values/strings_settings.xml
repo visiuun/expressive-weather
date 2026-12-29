@@ -307,7 +307,7 @@
     <string name="s_src_marine_use">Waves, swell, sea temperature, currents and tides</string>
     <string name="s_src_awc_use">Live airport observations (METAR) for local correction</string>
     <string name="s_src_public_domain">Public domain</string>
-    <string name="s_src_nominatim_use">Names for your current location</string>
+    <string name="s_src_nominatim_use">Place names, and the search for small villages</string>
     <string name="s_src_nominatim_licence">ODbL, © OpenStreetMap contributors</string>
     <string name="s_src_rainviewer_use">Rain radar images</string>
     <string name="s_src_rainviewer_licence">Free API, attribution</string>
@@ -352,7 +352,7 @@
     <string name="s_stats_sky_thunder">Thunder</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Search cities and places</string>
+    <string name="s_loc_search_hint">Place or coordinates</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Clear</string>
     <!-- %1$s = what the user typed -->
@@ -366,6 +366,17 @@
     <string name="s_loc_empty">Search above to add places.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Remove %1$s</string>
+    <!-- Row below the search results: searches again in OpenStreetMap -->
+    <string name="s_loc_more">Search OpenStreetMap</string>
+    <string name="s_loc_more_sub">Finds many more small villages</string>
+    <!-- Row that opens a map with a pin -->
+    <string name="s_loc_map">Choose on the map</string>
+    <string name="s_loc_map_sub">For any spot, even one without a name</string>
+    <string name="s_loc_map_hint">Move the map until the pin is on the place</string>
+    <string name="s_loc_map_use">Use this place</string>
+    <!-- Accessibility label, %1$s = place name -->
+    <string name="s_loc_rename">Rename %1$s</string>
+    <string name="s_loc_rename_title">Rename place</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Update available</string>

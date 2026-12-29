@@ -307,7 +307,7 @@
     <string name="s_src_marine_use">Vågor, dyning, vattentemperatur, strömmar och tidvatten</string>
     <string name="s_src_awc_use">Aktuella flygplatsobservationer (METAR) för lokal korrigering</string>
     <string name="s_src_public_domain">Allmän egendom</string>
-    <string name="s_src_nominatim_use">Namn på din nuvarande plats</string>
+    <string name="s_src_nominatim_use">Platsnamn och sökning efter små byar</string>
     <string name="s_src_nominatim_licence">ODbL, © OpenStreetMap-bidragsgivare</string>
     <string name="s_src_rainviewer_use">Regnradarbilder</string>
     <string name="s_src_rainviewer_licence">Gratis API, källhänvisning</string>
@@ -352,7 +352,7 @@
     <string name="s_stats_sky_thunder">Åska</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Sök städer och platser</string>
+    <string name="s_loc_search_hint">Plats eller koordinater</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Rensa</string>
     <!-- %1$s = what the user typed -->
@@ -366,6 +366,14 @@
     <string name="s_loc_empty">Sök ovan för att lägga till platser.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Ta bort %1$s</string>
+    <string name="s_loc_more">Sök i OpenStreetMap</string>
+    <string name="s_loc_more_sub">Hittar många fler små byar</string>
+    <string name="s_loc_map">Välj på kartan</string>
+    <string name="s_loc_map_sub">För vilken plats som helst, även utan namn</string>
+    <string name="s_loc_map_hint">Flytta kartan tills nålen är på platsen</string>
+    <string name="s_loc_map_use">Använd den här platsen</string>
+    <string name="s_loc_rename">Byt namn på %1$s</string>
+    <string name="s_loc_rename_title">Byt namn på plats</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Uppdatering tillgänglig</string>

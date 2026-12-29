@@ -307,7 +307,7 @@
     <string name="s_src_marine_use">Dalgalar, soluğan, deniz sıcaklığı, akıntılar ve gelgit</string>
     <string name="s_src_awc_use">Yerel düzeltme için canlı havalimanı gözlemleri (METAR)</string>
     <string name="s_src_public_domain">Kamu malı</string>
-    <string name="s_src_nominatim_use">Mevcut konumunuzun adları</string>
+    <string name="s_src_nominatim_use">Yer adları ve küçük köylerin aranması</string>
     <string name="s_src_nominatim_licence">ODbL, © OpenStreetMap katkıda bulunanlar</string>
     <string name="s_src_rainviewer_use">Yağmur radarı görüntüleri</string>
     <string name="s_src_rainviewer_licence">Ücretsiz API, atıf gerekli</string>
@@ -352,7 +352,7 @@
     <string name="s_stats_sky_thunder">Gök gürültüsü</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Şehir ve yer ara</string>
+    <string name="s_loc_search_hint">Yer veya koordinat</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Temizle</string>
     <!-- %1$s = what the user typed -->
@@ -366,6 +366,14 @@
     <string name="s_loc_empty">Yer eklemek için yukarıdan arayın.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">%1$s konumunu kaldır</string>
+    <string name="s_loc_more">OpenStreetMap’te ara</string>
+    <string name="s_loc_more_sub">Çok daha fazla küçük köy bulur</string>
+    <string name="s_loc_map">Haritadan seç</string>
+    <string name="s_loc_map_sub">Adı olmayan yerler dahil her nokta için</string>
+    <string name="s_loc_map_hint">İğne istediğiniz yere gelene kadar haritayı kaydırın</string>
+    <string name="s_loc_map_use">Bu yeri kullan</string>
+    <string name="s_loc_rename">Yeniden adlandır: %1$s</string>
+    <string name="s_loc_rename_title">Yeri yeniden adlandır</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Güncelleme mevcut</string>

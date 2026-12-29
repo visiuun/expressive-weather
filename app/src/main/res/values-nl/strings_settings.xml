@@ -307,7 +307,7 @@
     <string name="s_src_marine_use">Golven, swell, zeewatertemperatuur, stromingen en getijden</string>
     <string name="s_src_awc_use">Live luchthavenwaarnemingen (METAR) voor lokale correctie</string>
     <string name="s_src_public_domain">Publiek domein</string>
-    <string name="s_src_nominatim_use">Namen voor je huidige locatie</string>
+    <string name="s_src_nominatim_use">Plaatsnamen en het zoeken naar kleine dorpen</string>
     <string name="s_src_nominatim_licence">ODbL, © OpenStreetMap-bijdragers</string>
     <string name="s_src_rainviewer_use">Buienradarbeelden</string>
     <string name="s_src_rainviewer_licence">Gratis API, naamsvermelding</string>
@@ -352,7 +352,7 @@
     <string name="s_stats_sky_thunder">Onweer</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Zoek steden en plaatsen</string>
+    <string name="s_loc_search_hint">Plaats of coördinaten</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Wissen</string>
     <!-- %1$s = what the user typed -->
@@ -366,6 +366,14 @@
     <string name="s_loc_empty">Zoek hierboven om plaatsen toe te voegen.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">%1$s verwijderen</string>
+    <string name="s_loc_more">Zoeken in OpenStreetMap</string>
+    <string name="s_loc_more_sub">Vindt veel meer kleine dorpen</string>
+    <string name="s_loc_map">Kiezen op de kaart</string>
+    <string name="s_loc_map_sub">Voor elke plek, ook zonder naam</string>
+    <string name="s_loc_map_hint">Verschuif de kaart tot de speld op de plaats staat</string>
+    <string name="s_loc_map_use">Deze plaats gebruiken</string>
+    <string name="s_loc_rename">Naam van %1$s wijzigen</string>
+    <string name="s_loc_rename_title">Naam van plaats wijzigen</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Update beschikbaar</string>

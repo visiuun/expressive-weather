@@ -29,15 +29,32 @@ import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.rounded.AddLocationAlt
 import androidx.compose.material.icons.rounded.BookmarkAdd
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.DeleteOutline
+import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.Link
 import androidx.compose.material.icons.rounded.LocationOn
 import androidx.compose.material.icons.rounded.MyLocation
 import androidx.compose.material.icons.rounded.Place
 import androidx.compose.material.icons.rounded.Search
+import androidx.compose.material.icons.rounded.TravelExplore
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.input.KeyboardCapitalization
+import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -80,12 +97,20 @@ fun LocationsScreen(
     search: SearchState,
     onBack: () -> Unit,
     onQuery: (String) -> Unit,
+    /** Search OpenStreetMap; true for only when nothing was found yet. */
+    onSearchOsm: (Boolean) -> Unit,
+    onPickOnMap: () -> Unit,
     onUseCurrent: () -> Unit,
     onSelect: (Place) -> Unit,
     onRemove: (Place) -> Unit,
+    onRename: (Place, String) -> Unit,
     onSaveLinked: (Place) -> Unit,
 ) {
     val focus = LocalFocusManager.current
+    var renaming by rememberSaveable { mutableStateOf<String?>(null) }
+    state.places.firstOrNull { it.key == renaming }?.let { p ->
+        RenameDialog(p, onRename = { onRename(p, it) }, onDismiss = { renaming = null })
+    }
     Column(
         Modifier
             .fillMaxSize()
@@ -101,7 +126,7 @@ fun LocationsScreen(
                 value = search.query,
                 onValueChange = onQuery,
                 modifier = Modifier.weight(1f).padding(end = 8.dp),
-                placeholder = { Text(stringResource(R.string.s_loc_search_hint)) },
+                placeholder = { Text(stringResource(R.string.s_loc_search_hint), maxLines = 1, overflow = TextOverflow.Ellipsis) },
                 leadingIcon = { Icon(Icons.Rounded.Search, null) },
                 trailingIcon = {
                     if (search.query.isNotEmpty()) {
@@ -111,7 +136,7 @@ fun LocationsScreen(
                 singleLine = true,
                 shape = CircleShape,
                 keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
-                keyboardActions = KeyboardActions(onSearch = { focus.clearFocus() }),
+                keyboardActions = KeyboardActions(onSearch = { focus.clearFocus(); onSearchOsm(true) }),
                 colors = TextFieldDefaults.colors(
                     focusedIndicatorColor = Color.Transparent,
                     unfocusedIndicatorColor = Color.Transparent,
@@ -137,23 +162,41 @@ fun LocationsScreen(
                     item {
                         Box(w.padding(32.dp), contentAlignment = Alignment.Center) { LoadingIndicator() }
                     }
-                } else if (search.error != null) {
-                    item { Hint(search.error, w) }
-                } else if (search.results.isEmpty()) {
+                } else if (search.error != null || search.osmError != null) {
+                    item { Hint((search.error ?: search.osmError).orEmpty(), w) }
+                } else if (search.answered && search.results.isEmpty() && search.osm.isNullOrEmpty() && !search.osmSearching) {
                     item { Hint(stringResource(R.string.s_loc_no_results, search.query), w) }
                 }
                 itemsIndexed(search.results, key = { i, p -> "r$i${p.key}" }) { i, p ->
-                    PlaceRow(
-                        title = p.name,
-                        subtitle = listOf(p.region, String.format(Locale.US, "%.2f, %.2f", p.lat, p.lon)).filter { it.isNotBlank() }.joinToString(" · "),
-                        icon = Icons.Rounded.Place,
-                        shape = MaterialShapes.Pill,
-                        index = i,
-                        count = search.results.size,
-                        selected = false,
-                        modifier = w,
-                        onClick = { focus.clearFocus(); onSelect(p) },
-                    )
+                    ResultRow(p, i, search.results.size, w, if (search.position) 4 else 2) { focus.clearFocus(); onSelect(p) }
+                }
+                val osm = search.osm.orEmpty()
+                if (osm.isNotEmpty()) {
+                    item(key = "osm-label") { SectionLabel("© OpenStreetMap contributors", w.padding(top = if (search.results.isEmpty()) 0.dp else 18.dp)) }
+                    itemsIndexed(osm, key = { i, p -> "o$i${p.key}" }) { i, p ->
+                        ResultRow(p, i, osm.size, w, 2) { focus.clearFocus(); onSelect(p) }
+                    }
+                }
+                if (search.osmSearching) {
+                    item(key = "osm-loading") { Box(w.padding(32.dp), contentAlignment = Alignment.Center) { LoadingIndicator() } }
+                } else if (search.answered || search.error != null) {
+                    // What else to try when the place isn't in the list.
+                    val askOsm = search.osm == null && !search.position && search.error == null
+                    if (askOsm) item(key = "osm-search") {
+                        PlaceRow(
+                            title = stringResource(R.string.s_loc_more),
+                            subtitle = stringResource(R.string.s_loc_more_sub),
+                            icon = Icons.Rounded.TravelExplore,
+                            shape = MaterialShapes.Cookie7Sided,
+                            index = 0, count = 2,
+                            selected = false,
+                            modifier = w.padding(top = 18.dp),
+                            onClick = { focus.clearFocus(); onSearchOsm(false) },
+                        )
+                    }
+                    if (!search.position) item(key = "map") {
+                        MapRow(if (askOsm) 1 else 0, if (askOsm) 2 else 1, if (askOsm) w else w.padding(top = 18.dp)) { focus.clearFocus(); onPickOnMap() }
+                    }
                 }
             } else {
                 state.linked?.takeIf { l -> state.places.none { it.key == l.key } }?.let { p ->
@@ -189,6 +232,7 @@ fun LocationsScreen(
                     )
                 }
                 item { SectionLabel(stringResource(R.string.s_loc_saved), w.padding(top = 18.dp)) }
+                item(key = "map") { MapRow(0, state.places.size + 1, w, onPickOnMap) }
                 if (state.places.isEmpty()) {
                     item { Hint(stringResource(R.string.s_loc_empty), w) }
                 }
@@ -198,12 +242,13 @@ fun LocationsScreen(
                         subtitle = p.region,
                         icon = Icons.Rounded.LocationOn,
                         shape = MaterialShapes.Clover4Leaf,
-                        index = i,
-                        count = state.places.size,
+                        index = i + 1,
+                        count = state.places.size + 1,
                         selected = !state.usingCurrent && state.activePlace?.key == p.key,
                         modifier = w.animateItem(),
                         onClick = { onSelect(p) },
                         trailing = {
+                            IconButton(onClick = { renaming = p.key }) { Icon(Icons.Rounded.Edit, stringResource(R.string.s_loc_rename, p.name)) }
                             IconButton(onClick = { onRemove(p) }) { Icon(Icons.Rounded.DeleteOutline, stringResource(R.string.s_loc_remove, p.name)) }
                         },
                     )
@@ -211,6 +256,67 @@ fun LocationsScreen(
             }
         }
     }
+}
+
+@Composable
+private fun ResultRow(p: Place, index: Int, count: Int, modifier: Modifier, decimals: Int, onClick: () -> Unit) {
+    val position = String.format(Locale.US, "%.${decimals}f, %.${decimals}f", p.lat, p.lon)
+    PlaceRow(
+        title = p.name,
+        subtitle = listOf(p.region, position).filter { it.isNotBlank() }.joinToString(" · "),
+        icon = Icons.Rounded.Place,
+        shape = MaterialShapes.Pill,
+        index = index,
+        count = count,
+        selected = false,
+        modifier = modifier,
+        onClick = onClick,
+    )
+}
+
+@Composable
+private fun MapRow(index: Int, count: Int, modifier: Modifier, onClick: () -> Unit) {
+    PlaceRow(
+        title = stringResource(R.string.s_loc_map),
+        subtitle = stringResource(R.string.s_loc_map_sub),
+        icon = Icons.Rounded.AddLocationAlt,
+        shape = MaterialShapes.Cookie4Sided,
+        index = index,
+        count = count,
+        selected = false,
+        modifier = modifier,
+        onClick = onClick,
+    )
+}
+
+@Composable
+private fun RenameDialog(place: Place, onRename: (String) -> Unit, onDismiss: () -> Unit) {
+    var name by rememberSaveable(place.key, stateSaver = TextFieldValue.Saver) {
+        mutableStateOf(TextFieldValue(place.name, TextRange(0, place.name.length)))
+    }
+    val focus = remember { FocusRequester() }
+    LaunchedEffect(Unit) { focus.requestFocus() }
+    val save = {
+        if (name.text.isNotBlank()) {
+            onRename(name.text)
+            onDismiss()
+        }
+    }
+    AlertDialog(
+        onDismissRequest = onDismiss,
+        title = { Text(stringResource(R.string.s_loc_rename_title)) },
+        text = {
+            OutlinedTextField(
+                name, { name = it },
+                modifier = Modifier.fillMaxWidth().focusRequester(focus),
+                singleLine = true,
+                keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words, imeAction = ImeAction.Done),
+                keyboardActions = KeyboardActions(onDone = { save() }),
+            )
+        },
+        confirmButton = { TextButton(onClick = save, enabled = name.text.isNotBlank()) { Text(stringResource(R.string.w_cfg_save)) } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.s_cancel)) } },
+    )
 }
 
 @Composable

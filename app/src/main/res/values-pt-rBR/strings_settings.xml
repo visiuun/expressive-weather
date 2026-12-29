@@ -308,7 +308,7 @@
     <string name="s_src_marine_use">Ondas, swell, temperatura do mar, correntes e marés</string>
     <string name="s_src_awc_use">Observações de aeroportos ao vivo (METAR) para a correção local</string>
     <string name="s_src_public_domain">Domínio público</string>
-    <string name="s_src_nominatim_use">Nomes para a sua localização atual</string>
+    <string name="s_src_nominatim_use">Nomes de lugares e busca de vilarejos</string>
     <string name="s_src_nominatim_licence">ODbL, © colaboradores do OpenStreetMap</string>
     <string name="s_src_rainviewer_use">Imagens do radar de chuva</string>
     <string name="s_src_rainviewer_licence">API gratuita, atribuição</string>
@@ -354,7 +354,7 @@
     <string name="s_stats_sky_thunder">Trovoada</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Pesquisar cidades e locais</string>
+    <string name="s_loc_search_hint">Lugar ou coordenadas</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Limpar</string>
     <!-- %1$s = what the user typed -->
@@ -368,6 +368,14 @@
     <string name="s_loc_empty">Pesquise acima para adicionar locais.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Remover %1$s</string>
+    <string name="s_loc_more">Buscar no OpenStreetMap</string>
+    <string name="s_loc_more_sub">Encontra muito mais vilarejos</string>
+    <string name="s_loc_map">Escolher no mapa</string>
+    <string name="s_loc_map_sub">Para qualquer ponto, mesmo sem nome</string>
+    <string name="s_loc_map_hint">Mova o mapa até o marcador ficar sobre o lugar</string>
+    <string name="s_loc_map_use">Usar este lugar</string>
+    <string name="s_loc_rename">Renomear %1$s</string>
+    <string name="s_loc_rename_title">Renomear lugar</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Atualização disponível</string>

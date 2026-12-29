@@ -306,7 +306,7 @@
     <string name="s_src_marine_use">파도, 너울, 해수 온도, 해류, 조석</string>
     <string name="s_src_awc_use">현지 보정을 위한 실시간 공항 관측(METAR)</string>
     <string name="s_src_public_domain">퍼블릭 도메인</string>
-    <string name="s_src_nominatim_use">현재 위치의 이름</string>
+    <string name="s_src_nominatim_use">장소 이름 및 작은 마을 검색</string>
     <string name="s_src_nominatim_licence">ODbL, © OpenStreetMap 기여자</string>
     <string name="s_src_rainviewer_use">강수 레이더 이미지</string>
     <string name="s_src_rainviewer_licence">무료 API, 출처 표시</string>
@@ -350,7 +350,7 @@
     <string name="s_stats_sky_thunder">뇌우</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">도시 및 장소 검색</string>
+    <string name="s_loc_search_hint">장소 또는 좌표</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">지우기</string>
     <!-- %1$s = what the user typed -->
@@ -364,6 +364,14 @@
     <string name="s_loc_empty">위에서 검색하여 장소를 추가하세요.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">%1$s 삭제</string>
+    <string name="s_loc_more">OpenStreetMap에서 검색</string>
+    <string name="s_loc_more_sub">작은 마을을 훨씬 더 많이 찾습니다</string>
+    <string name="s_loc_map">지도에서 선택</string>
+    <string name="s_loc_map_sub">이름이 없는 곳도 선택할 수 있습니다</string>
+    <string name="s_loc_map_hint">핀이 원하는 장소에 올 때까지 지도를 움직이세요</string>
+    <string name="s_loc_map_use">이 장소 사용</string>
+    <string name="s_loc_rename">%1$s 이름 바꾸기</string>
+    <string name="s_loc_rename_title">장소 이름 바꾸기</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">업데이트 가능</string>

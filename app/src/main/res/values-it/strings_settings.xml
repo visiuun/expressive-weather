@@ -308,7 +308,7 @@
     <string name="s_src_marine_use">Onde, onda lunga, temperatura del mare, correnti e maree</string>
     <string name="s_src_awc_use">Osservazioni aeroportuali in tempo reale (METAR) per la correzione locale</string>
     <string name="s_src_public_domain">Pubblico dominio</string>
-    <string name="s_src_nominatim_use">Nomi per la tua posizione attuale</string>
+    <string name="s_src_nominatim_use">Nomi dei luoghi e ricerca di piccoli paesi</string>
     <string name="s_src_nominatim_licence">ODbL, © collaboratori di OpenStreetMap</string>
     <string name="s_src_rainviewer_use">Immagini del radar pioggia</string>
     <string name="s_src_rainviewer_licence">API gratuita, attribuzione</string>
@@ -354,7 +354,7 @@
     <string name="s_stats_sky_thunder">Temporale</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Cerca città e luoghi</string>
+    <string name="s_loc_search_hint">Luogo o coordinate</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Cancella</string>
     <!-- %1$s = what the user typed -->
@@ -368,6 +368,14 @@
     <string name="s_loc_empty">Cerca qui sopra per aggiungere luoghi.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Rimuovi %1$s</string>
+    <string name="s_loc_more">Cerca in OpenStreetMap</string>
+    <string name="s_loc_more_sub">Trova molti più piccoli paesi</string>
+    <string name="s_loc_map">Scegli sulla mappa</string>
+    <string name="s_loc_map_sub">Per qualsiasi punto, anche senza nome</string>
+    <string name="s_loc_map_hint">Sposta la mappa finché il segnaposto non è sul luogo</string>
+    <string name="s_loc_map_use">Usa questo luogo</string>
+    <string name="s_loc_rename">Rinomina %1$s</string>
+    <string name="s_loc_rename_title">Rinomina luogo</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Aggiornamento disponibile</string>

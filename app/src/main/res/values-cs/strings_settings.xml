@@ -309,7 +309,7 @@
     <string name="s_src_marine_use">Vlny, vlnobití, teplota moře, proudy a příliv</string>
     <string name="s_src_awc_use">Živá letištní pozorování (METAR) pro místní korekci</string>
     <string name="s_src_public_domain">Volné dílo</string>
-    <string name="s_src_nominatim_use">Názvy vaší aktuální polohy</string>
+    <string name="s_src_nominatim_use">Názvy míst a hledání malých vesnic</string>
     <string name="s_src_nominatim_licence">ODbL, © přispěvatelé OpenStreetMap</string>
     <string name="s_src_rainviewer_use">Snímky srážkového radaru</string>
     <string name="s_src_rainviewer_licence">Bezplatné API, s uvedením zdroje</string>
@@ -356,7 +356,7 @@
     <string name="s_stats_sky_thunder">Bouřka</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Hledat města a místa</string>
+    <string name="s_loc_search_hint">Místo nebo souřadnice</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Vymazat</string>
     <!-- %1$s = what the user typed -->
@@ -370,6 +370,14 @@
     <string name="s_loc_empty">Místa přidáte vyhledáním nahoře.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Odstranit %1$s</string>
+    <string name="s_loc_more">Hledat v OpenStreetMap</string>
+    <string name="s_loc_more_sub">Najde mnohem víc malých vesnic</string>
+    <string name="s_loc_map">Vybrat na mapě</string>
+    <string name="s_loc_map_sub">Pro jakékoli místo, i bez názvu</string>
+    <string name="s_loc_map_hint">Posouvejte mapu, dokud špendlík nebude na správném místě</string>
+    <string name="s_loc_map_use">Použít toto místo</string>
+    <string name="s_loc_rename">Přejmenovat %1$s</string>
+    <string name="s_loc_rename_title">Přejmenovat místo</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Je k dispozici aktualizace</string>

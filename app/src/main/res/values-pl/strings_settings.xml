@@ -309,7 +309,7 @@
     <string name="s_src_marine_use">Fale, fala martwa, temperatura morza, prądy i pływy</string>
     <string name="s_src_awc_use">Bieżące obserwacje lotniskowe (METAR) do lokalnej korekty</string>
     <string name="s_src_public_domain">Domena publiczna</string>
-    <string name="s_src_nominatim_use">Nazwy twojej bieżącej lokalizacji</string>
+    <string name="s_src_nominatim_use">Nazwy miejsc i wyszukiwanie małych wsi</string>
     <string name="s_src_nominatim_licence">ODbL, © współtwórcy OpenStreetMap</string>
     <string name="s_src_rainviewer_use">Obrazy radaru opadów</string>
     <string name="s_src_rainviewer_licence">Darmowe API, z podaniem źródła</string>
@@ -356,7 +356,7 @@
     <string name="s_stats_sky_thunder">Burza</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Szukaj miast i miejsc</string>
+    <string name="s_loc_search_hint">Miejsce lub współrzędne</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Wyczyść</string>
     <!-- %1$s = what the user typed -->
@@ -370,6 +370,14 @@
     <string name="s_loc_empty">Wyszukaj powyżej, by dodać miejsca.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Usuń: %1$s</string>
+    <string name="s_loc_more">Szukaj w OpenStreetMap</string>
+    <string name="s_loc_more_sub">Znajduje znacznie więcej małych wsi</string>
+    <string name="s_loc_map">Wybierz na mapie</string>
+    <string name="s_loc_map_sub">Dla dowolnego miejsca, nawet bez nazwy</string>
+    <string name="s_loc_map_hint">Przesuwaj mapę, aż pinezka znajdzie się we właściwym miejscu</string>
+    <string name="s_loc_map_use">Użyj tego miejsca</string>
+    <string name="s_loc_rename">Zmień nazwę: %1$s</string>
+    <string name="s_loc_rename_title">Zmień nazwę miejsca</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Dostępna aktualizacja</string>

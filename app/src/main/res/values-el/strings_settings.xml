@@ -307,7 +307,7 @@
     <string name="s_src_marine_use">Κύματα, αποθαλασσία, θερμοκρασία θάλασσας, ρεύματα και παλίρροιες</string>
     <string name="s_src_awc_use">Ζωντανές παρατηρήσεις αεροδρομίων (METAR) για την τοπική διόρθωση</string>
     <string name="s_src_public_domain">Δημόσιος τομέας</string>
-    <string name="s_src_nominatim_use">Ονόματα για την τρέχουσα τοποθεσία σας</string>
+    <string name="s_src_nominatim_use">Ονόματα τόπων και αναζήτηση μικρών χωριών</string>
     <string name="s_src_nominatim_licence">ODbL, © συντελεστές του OpenStreetMap</string>
     <string name="s_src_rainviewer_use">Εικόνες ραντάρ βροχής</string>
     <string name="s_src_rainviewer_licence">Δωρεάν API, με αναφορά</string>
@@ -352,7 +352,7 @@
     <string name="s_stats_sky_thunder">Καταιγίδα</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Αναζήτηση πόλεων και τοποθεσιών</string>
+    <string name="s_loc_search_hint">Τόπος ή συντεταγμένες</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Διαγραφή</string>
     <!-- %1$s = what the user typed -->
@@ -366,6 +366,14 @@
     <string name="s_loc_empty">Κάντε αναζήτηση παραπάνω για να προσθέσετε τοποθεσίες.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Κατάργηση %1$s</string>
+    <string name="s_loc_more">Αναζήτηση στο OpenStreetMap</string>
+    <string name="s_loc_more_sub">Βρίσκει πολλά περισσότερα μικρά χωριά</string>
+    <string name="s_loc_map">Επιλογή στον χάρτη</string>
+    <string name="s_loc_map_sub">Για οποιοδήποτε σημείο, ακόμη και χωρίς όνομα</string>
+    <string name="s_loc_map_hint">Μετακινήστε τον χάρτη μέχρι η πινέζα να βρεθεί στο μέρος</string>
+    <string name="s_loc_map_use">Χρήση αυτού του τόπου</string>
+    <string name="s_loc_rename">Μετονομασία: %1$s</string>
+    <string name="s_loc_rename_title">Μετονομασία τόπου</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Διαθέσιμη ενημέρωση</string>

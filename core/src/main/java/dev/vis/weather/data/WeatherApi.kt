@@ -23,7 +23,8 @@ import java.util.Locale
  * Free & open data sources only:
  *  - Open-Meteo forecast / air quality / marine / geocoding (open source, no API key, CC BY 4.0 data)
  *  - NOAA aviationweather.gov METAR for local correction (see [Observations])
- *  - OpenStreetMap Nominatim for reverse geocoding (ODbL data), with the phone's own geocoder outside towns
+ *  - OpenStreetMap Nominatim for reverse geocoding (ODbL data), with the phone's own geocoder outside towns, and to
+ *    search for small villages
  */
 object WeatherApi {
     private val USER_AGENT get() = UserAgent.value
@@ -119,14 +120,44 @@ object WeatherApi {
         }
     }
 
+    /**
+     * Searches OpenStreetMap, which knows far more villages and hamlets than [search]. Its usage policy doesn't allow
+     * searching while someone types, so only call this when they ask for it. Show "© OpenStreetMap contributors" with it.
+     */
+    suspend fun searchOsm(query: String): List<Place> = withContext(Dispatchers.IO) {
+        val q = URLEncoder.encode(query.trim(), "UTF-8")
+        val lang = Locale.getDefault().toLanguageTag()
+        parseOsm(
+            get(
+                "https://nominatim.openstreetmap.org/search?q=$q&format=jsonv2&featureType=settlement" +
+                    "&addressdetails=1&limit=12&accept-language=$lang"
+            )
+        )
+    }
+
+    internal fun parseOsm(json: String): List<Place> {
+        val results = JSONArray(json)
+        return (0 until results.length()).mapNotNull { i ->
+            val r = results.getJSONObject(i)
+            val a = r.optJSONObject("address")
+            val name = r.optStringOrNull("name") ?: return@mapNotNull null
+            // The district too: there can be many villages with the same name in one state.
+            val district = listOf("county", "state_district", "municipality").firstNotNullOfOrNull { a?.optStringOrNull(it) }
+            val region = listOfNotNull(district, a?.optStringOrNull("state"), a?.optStringOrNull("country"))
+            Place(name, region.filter { it != name }.distinct().joinToString(", "), r.getDouble("lat"), r.getDouble("lon"))
+        }.distinctBy { it.key }
+    }
+
     /** Goes up when places get their names in another way, so the saved one is looked up again. */
     const val NAMING = 2
 
     /**
      * The name of the place at a position, or null if it can't be found. OSM Nominatim knows towns and cities;
      * out in the country, where it often has no villages or only a distant one, the phone's own geocoder goes first.
+     *
+     * [exact] is for a position someone picked: a village that belongs to a town then keeps its own name.
      */
-    suspend fun reverseOrNull(context: Context, lat: Double, lon: Double): Place? {
+    suspend fun reverseOrNull(context: Context, lat: Double, lon: Double, exact: Boolean = false): Place? {
         val osm = withContext(Dispatchers.IO) {
             runCatching {
                 val lang = Locale.getDefault().toLanguageTag()
@@ -143,6 +174,7 @@ object WeatherApi {
         fun place(name: String, vararg around: String?) =
             Place(name, around.filterNotNull().filter { it != name }.distinct().joinToString(", "), lat, lon)
 
+        if (exact) osm["village"]?.let { return place(it, osm["state"], osm["country"]) }
         townName(osm)?.let { return place(it, osm["state"], osm["country"]) }
         val phone = phoneAddresses(context, lat, lon)
         (phone.firstNotNullOfOrNull { it.locality?.ifBlank { null } } ?: phone.firstNotNullOfOrNull { it.subLocality?.ifBlank { null } })?.let {

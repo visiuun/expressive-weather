@@ -308,7 +308,7 @@
     <string name="s_src_marine_use">Olas, mar de fondo, temperatura del mar, corrientes y mareas</string>
     <string name="s_src_awc_use">Observaciones de aeropuertos en directo (METAR) para la corrección local</string>
     <string name="s_src_public_domain">Dominio público</string>
-    <string name="s_src_nominatim_use">Nombres de tu ubicación actual</string>
+    <string name="s_src_nominatim_use">Nombres de lugares y búsqueda de pueblos pequeños</string>
     <string name="s_src_nominatim_licence">ODbL, © colaboradores de OpenStreetMap</string>
     <string name="s_src_rainviewer_use">Imágenes del radar de lluvia</string>
     <string name="s_src_rainviewer_licence">API gratuita, con atribución</string>
@@ -354,7 +354,7 @@
     <string name="s_stats_sky_thunder">Tormenta</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Buscar ciudades y lugares</string>
+    <string name="s_loc_search_hint">Lugar o coordenadas</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Borrar</string>
     <!-- %1$s = what the user typed -->
@@ -368,6 +368,14 @@
     <string name="s_loc_empty">Busca arriba para añadir lugares.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Quitar %1$s</string>
+    <string name="s_loc_more">Buscar en OpenStreetMap</string>
+    <string name="s_loc_more_sub">Encuentra muchos más pueblos pequeños</string>
+    <string name="s_loc_map">Elegir en el mapa</string>
+    <string name="s_loc_map_sub">Para cualquier punto, aunque no tenga nombre</string>
+    <string name="s_loc_map_hint">Mueve el mapa hasta que el marcador esté en el lugar</string>
+    <string name="s_loc_map_use">Usar este lugar</string>
+    <string name="s_loc_rename">Cambiar el nombre de %1$s</string>
+    <string name="s_loc_rename_title">Cambiar nombre del lugar</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Actualización disponible</string>

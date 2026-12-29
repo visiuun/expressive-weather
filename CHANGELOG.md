@@ -2,6 +2,14 @@
 
 What's new in every version of Expressive Weather, newest first. The app shows this same list in **Settings → Updates → What's new**.
 
+## 1.13.0 (2026-12-29)
+
+### New
+- **Find any village:** when the place search doesn't know a small village, *Search OpenStreetMap* below the results usually does. The search key on your keyboard does the same when nothing was found.
+- **Search by coordinates:** type or paste a position, like `23.1234, 87.5678` or `23°07'24"N 87°34'04"E`.
+- **Choose on the map:** move the map under the pin to add any spot, even one without a name.
+- **Rename saved places:** tap the pencil next to a saved place. The name also shows on widgets and in notifications.
+
 ## 1.12.0 (2026-12-27)
 
 ### New

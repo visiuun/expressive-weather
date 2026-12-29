@@ -309,7 +309,7 @@
     <string name="s_src_marine_use">Хвилі, зиб, температура моря, течії та припливи</string>
     <string name="s_src_awc_use">Поточні спостереження аеропортів (METAR) для локальної корекції</string>
     <string name="s_src_public_domain">Суспільне надбання</string>
-    <string name="s_src_nominatim_use">Назви вашого поточного місцезнаходження</string>
+    <string name="s_src_nominatim_use">Назви місць і пошук невеликих сіл</string>
     <string name="s_src_nominatim_licence">ODbL, © учасники OpenStreetMap</string>
     <string name="s_src_rainviewer_use">Зображення радара опадів</string>
     <string name="s_src_rainviewer_licence">Безплатний API, із зазначенням авторства</string>
@@ -356,7 +356,7 @@
     <string name="s_stats_sky_thunder">Гроза</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Пошук міст і місць</string>
+    <string name="s_loc_search_hint">Місце або координати</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Очистити</string>
     <!-- %1$s = what the user typed -->
@@ -370,6 +370,14 @@
     <string name="s_loc_empty">Скористайтеся пошуком угорі, щоб додати місця.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Видалити %1$s</string>
+    <string name="s_loc_more">Шукати в OpenStreetMap</string>
+    <string name="s_loc_more_sub">Знаходить набагато більше невеликих сіл</string>
+    <string name="s_loc_map">Вибрати на карті</string>
+    <string name="s_loc_map_sub">Для будь-якої точки, навіть без назви</string>
+    <string name="s_loc_map_hint">Рухайте карту, доки позначка не опиниться на потрібному місці</string>
+    <string name="s_loc_map_use">Використати це місце</string>
+    <string name="s_loc_rename">Перейменувати: %1$s</string>
+    <string name="s_loc_rename_title">Перейменувати місце</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Доступне оновлення</string>

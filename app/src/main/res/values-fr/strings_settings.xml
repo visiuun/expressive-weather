@@ -308,7 +308,7 @@
     <string name="s_src_marine_use">Vagues, houle, température de la mer, courants et marées</string>
     <string name="s_src_awc_use">Observations d\'aéroport en direct (METAR) pour la correction locale</string>
     <string name="s_src_public_domain">Domaine public</string>
-    <string name="s_src_nominatim_use">Noms de votre position actuelle</string>
+    <string name="s_src_nominatim_use">Noms de lieux et recherche de petits villages</string>
     <string name="s_src_nominatim_licence">ODbL, © contributeurs OpenStreetMap</string>
     <string name="s_src_rainviewer_use">Images du radar des précipitations</string>
     <string name="s_src_rainviewer_licence">API gratuite, attribution</string>
@@ -354,7 +354,7 @@
     <string name="s_stats_sky_thunder">Orage</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Rechercher une ville ou un lieu</string>
+    <string name="s_loc_search_hint">Lieu ou coordonnées</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Effacer</string>
     <!-- %1$s = what the user typed -->
@@ -368,6 +368,14 @@
     <string name="s_loc_empty">Faites une recherche ci-dessus pour ajouter des lieux.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">Supprimer %1$s</string>
+    <string name="s_loc_more">Rechercher dans OpenStreetMap</string>
+    <string name="s_loc_more_sub">Trouve beaucoup plus de petits villages</string>
+    <string name="s_loc_map">Choisir sur la carte</string>
+    <string name="s_loc_map_sub">Pour n’importe quel endroit, même sans nom</string>
+    <string name="s_loc_map_hint">Déplacez la carte jusqu’à ce que l’épingle soit sur le lieu</string>
+    <string name="s_loc_map_use">Utiliser ce lieu</string>
+    <string name="s_loc_rename">Renommer %1$s</string>
+    <string name="s_loc_rename_title">Renommer le lieu</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Mise à jour disponible</string>

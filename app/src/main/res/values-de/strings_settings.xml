@@ -307,7 +307,7 @@
     <string name="s_src_marine_use">Wellen, Dünung, Wassertemperatur, Strömungen und Gezeiten</string>
     <string name="s_src_awc_use">Live-Beobachtungen von Flughäfen (METAR) für die lokale Korrektur</string>
     <string name="s_src_public_domain">Gemeinfrei</string>
-    <string name="s_src_nominatim_use">Namen für deinen aktuellen Standort</string>
+    <string name="s_src_nominatim_use">Ortsnamen und die Suche nach kleinen Dörfern</string>
     <string name="s_src_nominatim_licence">ODbL, © OpenStreetMap-Mitwirkende</string>
     <string name="s_src_rainviewer_use">Niederschlagsradar-Bilder</string>
     <string name="s_src_rainviewer_licence">Kostenlose API, Namensnennung</string>
@@ -352,7 +352,7 @@
     <string name="s_stats_sky_thunder">Gewitter</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">Städte und Orte suchen</string>
+    <string name="s_loc_search_hint">Ort oder Koordinaten</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">Löschen</string>
     <!-- %1$s = what the user typed -->
@@ -366,6 +366,14 @@
     <string name="s_loc_empty">Suche oben, um Orte hinzuzufügen.</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">%1$s entfernen</string>
+    <string name="s_loc_more">In OpenStreetMap suchen</string>
+    <string name="s_loc_more_sub">Findet viel mehr kleine Dörfer</string>
+    <string name="s_loc_map">Auf der Karte wählen</string>
+    <string name="s_loc_map_sub">Für jede Stelle, auch ohne Namen</string>
+    <string name="s_loc_map_hint">Verschiebe die Karte, bis die Nadel auf dem Ort steht</string>
+    <string name="s_loc_map_use">Diesen Ort verwenden</string>
+    <string name="s_loc_rename">%1$s umbenennen</string>
+    <string name="s_loc_rename_title">Ort umbenennen</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">Update verfügbar</string>

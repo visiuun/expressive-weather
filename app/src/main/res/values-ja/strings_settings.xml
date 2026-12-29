@@ -306,7 +306,7 @@
     <string name="s_src_marine_use">波、うねり、海水温、海流、潮汐</string>
     <string name="s_src_awc_use">ローカル補正用の空港のリアルタイム観測データ（METAR）</string>
     <string name="s_src_public_domain">パブリック ドメイン</string>
-    <string name="s_src_nominatim_use">現在地の地名</string>
+    <string name="s_src_nominatim_use">地名と小さな村の検索</string>
     <string name="s_src_nominatim_licence">ODbL、© OpenStreetMap contributors</string>
     <string name="s_src_rainviewer_use">雨雲レーダー画像</string>
     <string name="s_src_rainviewer_licence">無料 API、帰属表示が必要</string>
@@ -350,7 +350,7 @@
     <string name="s_stats_sky_thunder">雷</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">都市や場所を検索</string>
+    <string name="s_loc_search_hint">場所または座標</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">クリア</string>
     <!-- %1$s = what the user typed -->
@@ -364,6 +364,14 @@
     <string name="s_loc_empty">上の検索欄から場所を追加してください。</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">%1$s を削除</string>
+    <string name="s_loc_more">OpenStreetMap で検索</string>
+    <string name="s_loc_more_sub">小さな村をもっと多く見つけられます</string>
+    <string name="s_loc_map">地図で選ぶ</string>
+    <string name="s_loc_map_sub">名前のない場所でも選べます</string>
+    <string name="s_loc_map_hint">ピンが目的の場所に合うまで地図を動かしてください</string>
+    <string name="s_loc_map_use">この場所を使う</string>
+    <string name="s_loc_rename">%1$s の名前を変更</string>
+    <string name="s_loc_rename_title">場所の名前を変更</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">アップデートがあります</string>

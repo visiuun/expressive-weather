@@ -83,6 +83,7 @@ Twelve home screen widgets with big, chunky numbers and rounded tiles nested ins
 - **What to wear**: clothing and carry-item advice for your day, based on your commute and how easily you feel the cold
 - **Family & friends**: see the weather where your people live, compare temperature, rain and UV, and get their warnings. Pick them from your contacts without giving the app contacts access
 - **15-minute rain nowcast**, **air quality** and **pollen** for six plant types
+- **Any place, however small**: search by name, with OpenStreetMap for the villages other lists miss, type or paste coordinates, or pick a spot on the map. Give saved places your own names
 - **Several locations**, and **works offline**: the last forecast for each place is cached
 - **Make it yours**: weather, wallpaper (Material You), any of 48 preset colours or your own, in six palette styles; system, light, dark and **OLED black**; fonts in Default, Chunky or Tall with sharp or rounded edges, plus **Lexend** and **OpenDyslexic** for readability; **customize the home screen**: drag sections and detail tiles into your own order and hide what you don't need
 - **Weather icon packs**: use packs made for Breezy Weather, Geometric Weather or Chronus, or the Weather Icons font, in the app and on widgets
@@ -123,12 +124,16 @@ Expressive Weather also runs on **Wear OS** watches (Wear OS 3 and newer). It wo
 <p>
 <img src="wear/src/test/screenshots/large/app_sunny_top.png" alt="Watch app: current conditions" width="24%" />
 <img src="wear/src/test/screenshots/large/app_sunny_hourly.png" alt="Watch app: next hours" width="24%" />
+</p>
+<p>
 <img src="wear/src/test/screenshots/large/tile_sunny.png" alt="Weather Tile" width="24%" />
 <img src="wear/src/test/screenshots/large/tile_hourly.png" alt="Next hours Tile" width="24%" />
+<img src="wear/src/test/screenshots/large/tile_daily.png" alt="Next days Tile" width="24%" />
+<img src="wear/src/test/screenshots/large/tile_now_hours.png" alt="Now and next hours Tile" width="24%" />
 </p>
 
 - **App:** current conditions, the next 12 hours, the next 7 days, wind, rain, humidity and UV.
-- **Two Tiles:** *Weather* (now, with what it feels like, the chance of rain and the wind) and *Next hours* (temperature and chance of rain per hour).
+- **Four Tiles:** *Weather* (now, with what it feels like, the chance of rain and the wind), *Next hours* (temperature and chance of rain per hour), *Next days* (highest and lowest temperature per day), and *Now and next hours* together.
 - **Complications** for your watch face: temperature and chance of rain.
 
 See [Install on a watch](#install-on-a-watch).
@@ -161,7 +166,7 @@ The watch app doesn't check for updates. To update it, install the newer APK the
 
 ### First start
 
-- Tap **Use my location** and allow location access, or **Search for a place** to pick a city by name.
+- Tap **Use my location** and allow location access, or **Search for a place** to pick one by name, by coordinates or on the map.
 - Tap the place name at the top to add more places, switch between them or remove them.
 - Pull down to refresh. Tap any tile or chart to open its detail screen.
 - The gear icon opens **Settings** (theme, OLED black, units, app icon, widgets and updates).
@@ -215,7 +220,7 @@ Nothing else is sent anywhere: the check is a single anonymous request to the pu
 - Your contacts stay private: Family & friends uses the system contact picker, so the app never gets access to your contacts. Only the name and photo of the people you pick are kept, on your phone.
 - Network requests go only to:
   - [Open-Meteo](https://open-meteo.com) for forecasts, air quality, marine data and place search (free and open source, no API key)
-  - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) to turn coordinates into a place name and region. Outside towns, the phone's own geocoder (Google's on most phones) is asked for the village
+  - [OpenStreetMap Nominatim](https://nominatim.openstreetmap.org) to turn coordinates into a place name and region, and to search for places when you tap *Search OpenStreetMap*, or when the normal search finds nothing and you press the keyboard's search key. Outside towns, the phone's own geocoder (Google's on most phones) is asked for the village
   - [aviationweather.gov](https://aviationweather.gov) (NOAA) for the nearest station observation, when local correction is on (only a rough area is sent)
   - The national warning services: [NWS](https://www.weather.gov), [Environment Canada](https://weather.gc.ca), [Bright Sky](https://brightsky.dev) for Deutscher Wetterdienst, [MeteoAlarm](https://meteoalarm.org)
   - [RainViewer](https://www.rainviewer.com) for radar, [OpenStreetMap](https://www.openstreetmap.org) map tiles, and the [NOAA National Hurricane Center](https://www.nhc.noaa.gov) on the map

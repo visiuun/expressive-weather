@@ -306,7 +306,7 @@
     <string name="s_src_marine_use">海浪、涌浪、海水温度、海流和潮汐</string>
     <string name="s_src_awc_use">用于本地校正的机场实时观测（METAR）</string>
     <string name="s_src_public_domain">公有领域</string>
-    <string name="s_src_nominatim_use">当前位置的地名</string>
+    <string name="s_src_nominatim_use">地名以及小村庄搜索</string>
     <string name="s_src_nominatim_licence">ODbL，© OpenStreetMap 贡献者</string>
     <string name="s_src_rainviewer_use">降雨雷达图</string>
     <string name="s_src_rainviewer_licence">免费 API，需署名</string>
@@ -350,7 +350,7 @@
     <string name="s_stats_sky_thunder">雷暴</string>
 
     <!-- Places screen (search and saved places) -->
-    <string name="s_loc_search_hint">搜索城市和地点</string>
+    <string name="s_loc_search_hint">地点或坐标</string>
     <!-- Accessibility label: clear the search field -->
     <string name="s_loc_clear">清除</string>
     <!-- %1$s = what the user typed -->
@@ -364,6 +364,14 @@
     <string name="s_loc_empty">在上方搜索以添加地点。</string>
     <!-- Accessibility label, %1$s = place name -->
     <string name="s_loc_remove">移除%1$s</string>
+    <string name="s_loc_more">在 OpenStreetMap 中搜索</string>
+    <string name="s_loc_more_sub">可找到更多小村庄</string>
+    <string name="s_loc_map">在地图上选择</string>
+    <string name="s_loc_map_sub">任何位置都可以，即使没有名称</string>
+    <string name="s_loc_map_hint">移动地图，直到图钉位于目标地点</string>
+    <string name="s_loc_map_use">使用此地点</string>
+    <string name="s_loc_rename">重命名%1$s</string>
+    <string name="s_loc_rename_title">重命名地点</string>
 
     <!-- App update dialog -->
     <string name="s_upd_title">有可用更新</string>

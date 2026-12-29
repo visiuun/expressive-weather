@@ -5,6 +5,7 @@ import dev.vis.weather.L
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
+import dev.vis.weather.data.Coordinates
 import dev.vis.weather.data.Forecast
 import dev.vis.weather.data.LocationProvider
 import dev.vis.weather.data.Place
@@ -64,7 +65,20 @@ data class UpdateUi(
     val dismissed: Boolean = false,
 )
 
-data class SearchState(val query: String = "", val results: List<Place> = emptyList(), val searching: Boolean = false, val error: String? = null)
+data class SearchState(
+    val query: String = "",
+    val results: List<Place> = emptyList(),
+    val searching: Boolean = false,
+    /** [results] belong to [query], and not to what was typed before it. */
+    val answered: Boolean = false,
+    val error: String? = null,
+    /** [query] is a position, and [results] only has that spot. */
+    val position: Boolean = false,
+    /** What OpenStreetMap found, or null when it wasn't asked. */
+    val osm: List<Place>? = null,
+    val osmSearching: Boolean = false,
+    val osmError: String? = null,
+)
 
 class WeatherViewModel(app: Application) : AndroidViewModel(app) {
     private val prefs = Prefs(app)
@@ -86,6 +100,7 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
 
     private var refreshJob: Job? = null
     private var searchJob: Job? = null
+    private var osmJob: Job? = null
 
     init {
         showCached()
@@ -380,6 +395,9 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
+    /** Opens a search result. */
+    fun selectResult(place: Place) = if (place.name == WeatherLink.coordinates(place)) selectUnnamed(place) else selectPlace(place)
+
     fun selectPlace(place: Place) {
         val places = _state.value.places
         val newPlaces = if (places.none { it.key == place.key }) places + place else places
@@ -388,6 +406,35 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
         _state.update { it.copy(places = newPlaces, selection = place.key, linked = null, forecast = null, error = null) }
         showCached()
         refresh()
+    }
+
+    /** Saves and shows a spot picked on the map or by its coordinates. It's looked up after that, so it opens right away. */
+    fun selectPosition(lat: Double, lon: Double) = selectUnnamed(unnamed(lat, lon))
+
+    private fun unnamed(lat: Double, lon: Double) = Place("", "", lat, lon).let { it.copy(name = WeatherLink.coordinates(it)) }
+
+    private fun selectUnnamed(place: Place) {
+        selectPlace(place)
+        viewModelScope.launch {
+            val named = WeatherApi.reverseOrNull(getApplication(), place.lat, place.lon, exact = true) ?: return@launch
+            replacePlace(place, named)
+        }
+    }
+
+    /** Gives a saved place the name the user wants to see. */
+    fun renamePlace(place: Place, name: String) {
+        val clean = name.filterNot(Char::isISOControl).trim().take(80)
+        if (clean.isNotEmpty() && clean != place.name) replacePlace(place, place.copy(name = clean))
+    }
+
+    /** Does nothing when [old] was removed or renamed in the meantime. */
+    private fun replacePlace(old: Place, new: Place) {
+        val places = _state.value.places
+        if (old !in places) return
+        val changed = places.map { if (it == old) new else it }
+        prefs.places = changed
+        _state.update { it.copy(places = changed) }
+        updateWidgets()
     }
 
     fun removePlace(place: Place) {
@@ -428,25 +475,63 @@ class WeatherViewModel(app: Application) : AndroidViewModel(app) {
             android.widget.Toast.makeText(getApplication(), L.s(R.string.m_secret_theme_unlocked, theme.name), android.widget.Toast.LENGTH_LONG).show()
             return
         }
-        _search.update { it.copy(query = q, error = null) }
         searchJob?.cancel()
+        osmJob?.cancel()
         if (q.isBlank()) {
-            _search.update { it.copy(results = emptyList(), searching = false) }
+            _search.value = SearchState(query = q)
             return
         }
+        Coordinates.parse(q)?.let { (lat, lon) ->
+            val spot = unnamed(lat, lon)
+            _search.value = SearchState(query = q, results = listOf(spot), answered = true, position = true)
+            searchJob = viewModelScope.launch {
+                delay(1000) // the last digits may still be on their way
+                val named = WeatherApi.reverseOrNull(getApplication(), lat, lon, exact = true) ?: return@launch
+                _search.update { it.copy(results = listOf(named)) }
+            }
+            return
+        }
+        _search.update { SearchState(query = q, results = if (it.position) emptyList() else it.results) }
         searchJob = viewModelScope.launch {
             delay(350)
             _search.update { it.copy(searching = true) }
             try {
                 val r = WeatherApi.search(q)
-                _search.update { it.copy(results = r, searching = false) }
+                _search.update { it.copy(results = r, searching = false, answered = true) }
             } catch (e: kotlinx.coroutines.CancellationException) {
                 throw e
             } catch (e: Exception) {
-                _search.update { it.copy(searching = false, error = L.s(R.string.m_search_failed)) }
+                _search.update { it.copy(results = emptyList(), searching = false, error = L.s(R.string.m_search_failed)) }
             }
         }
     }
+
+    /**
+     * Asks OpenStreetMap for the place that was typed. With [onlyIfNothing], for the keyboard's search button, only when
+     * the normal search finds nothing.
+     */
+    fun searchOsm(onlyIfNothing: Boolean = false) {
+        val s = _search.value
+        if (s.query.isBlank() || s.position || s.osm != null || osmJob?.isActive == true) return
+        val normal = searchJob
+        osmJob = viewModelScope.launch {
+            normal?.join()
+            val listed = _search.value.results
+            if (onlyIfNothing && listed.isNotEmpty()) return@launch
+            _search.update { it.copy(osmSearching = true, osmError = null) }
+            try {
+                val found = WeatherApi.searchOsm(s.query).filter { p -> listed.none { it.name == p.name && it.near(p) } }
+                _search.update { it.copy(osm = found, osmSearching = false) }
+            } catch (e: kotlinx.coroutines.CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                _search.update { it.copy(osmSearching = false, osmError = L.s(R.string.m_search_failed)) }
+            }
+        }
+    }
+
+    /** Within about 5 km: the two place lists put the same village on slightly different spots. */
+    private fun Place.near(o: Place) = kotlin.math.abs(lat - o.lat) < 0.05 && kotlin.math.abs(lon - o.lon) < 0.05
 
     fun clearSearch() = onQueryChange("")
 }

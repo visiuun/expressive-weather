@@ -71,12 +71,13 @@ import dev.vis.weather.ui.components.Metric
 import dev.vis.weather.ui.friends.FriendsScreen
 import dev.vis.weather.ui.map.MapMarker
 import dev.vis.weather.ui.map.MapScreen
+import dev.vis.weather.ui.map.PickPlaceScreen
 import dev.vis.weather.ui.map.MarkerKind
 import dev.vis.weather.ui.theme.WeatherTheme
 
 enum class Screen(val tab: Boolean = false) {
     MAIN(true), MAP(true), ALERTS(true),
-    LOCATIONS, SETTINGS, DAY, METRIC, ALERT_DETAIL, WARNINGS, FRIENDS,
+    LOCATIONS, PICK_PLACE, SETTINGS, DAY, METRIC, ALERT_DETAIL, WARNINGS, FRIENDS,
     APPEARANCE, LAYOUT, UNITS, APP_ICON, WIDGETS, DATA, STATS, CHANGELOG, GAME,
 }
 
@@ -273,9 +274,17 @@ fun WeatherApp(vm: WeatherViewModel) {
                                 onBack = { vm.clearSearch(); pop() },
                                 onQuery = vm::onQueryChange,
                                 onUseCurrent = { requestLocation(); vm.clearSearch(); pop() },
-                                onSelect = { vm.selectPlace(it); vm.clearSearch(); pop() },
+                                onSearchOsm = vm::searchOsm,
+                                onPickOnMap = { push(Screen.PICK_PLACE) },
+                                onSelect = { vm.selectResult(it); vm.clearSearch(); pop() },
                                 onRemove = vm::removePlace,
+                                onRename = vm::renamePlace,
                                 onSaveLinked = vm::selectPlace,
+                            )
+                            Screen.PICK_PLACE -> PickPlaceScreen(
+                                start = state.activePlace ?: state.currentPlace ?: state.places.firstOrNull(),
+                                onBack = ::pop,
+                                onPick = { lat, lon -> vm.selectPosition(lat, lon); vm.clearSearch(); tab(Screen.MAIN) },
                             )
                             Screen.DAY -> {
                                 val f = state.forecast

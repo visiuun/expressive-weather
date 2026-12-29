@@ -16,4 +16,8 @@
     <string name="wr_now">当前</string>
     <string name="wr_tile_hourly_label">未来几小时</string>
     <string name="wr_tile_hourly_description">未来几小时的气温和降雨概率。</string>
+    <string name="wr_tile_daily_label">未来几天</string>
+    <string name="wr_tile_daily_description">未来几天的天气和气温。</string>
+    <string name="wr_tile_now_hours_label">当前和未来几小时</string>
+    <string name="wr_tile_now_hours_description">当前天气，下方是未来几小时。</string>
 </resources>

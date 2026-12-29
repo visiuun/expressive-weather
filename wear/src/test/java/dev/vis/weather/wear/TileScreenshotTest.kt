@@ -18,9 +18,12 @@ import androidx.wear.protolayout.expression.VersionBuilders
 import androidx.wear.tiles.renderer.TileRenderer
 import com.github.takahirom.roborazzi.captureRoboImage
 import dev.vis.weather.wear.tile.TileData
+import dev.vis.weather.wear.tile.TileDay
 import dev.vis.weather.wear.tile.TileHour
 import dev.vis.weather.wear.tile.TileRain
+import dev.vis.weather.wear.tile.dailyTileLayout
 import dev.vis.weather.wear.tile.hourlyTileLayout
+import dev.vis.weather.wear.tile.nowHoursTileLayout
 import dev.vis.weather.wear.tile.tileLayout
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -143,15 +146,36 @@ class TileScreenshotTest(private val watch: Watch) {
         ::hourlyTileLayout,
     )
 
-    @Test
-    fun hourlyWidest() = check(
-        "tile_hourly_12h_long",
-        TileData(
-            LONG_PLACE.name, "-17°", "Snow", "↑-6°", "↓-24°", R.drawable.ic_glyph_snowy, "-29°", TileRain("100%", true), "118 km/h", "118",
-            listOf("10 PM", "11 PM", "12 AM", "1 AM").map { TileHour(it, "-17°", R.drawable.ic_glyph_snowy, TileRain("100%", true)) },
-        ),
-        ::hourlyTileLayout,
+    private val days = listOf(
+        TileDay("Mon", R.drawable.ic_glyph_cloudy, "13°", "3°"),
+        TileDay("Tue", R.drawable.ic_glyph_rainy, "16°", "4°"),
+        TileDay("Wed", R.drawable.ic_glyph_sunny, "18°", "5°"),
+        TileDay("Thu", R.drawable.ic_glyph_partly, "17°", "5°"),
     )
+
+    private val typical = TileData("Ghent", "12°", "Sunny", "↑14°", "↓3°", R.drawable.ic_glyph_sunny, "9°", TileRain("80%", true), "22 km/h", "22", hours, days)
+
+    private val widest = TileData(
+        LONG_PLACE.name, "-17°", "Snow", "↑-6°", "↓-24°", R.drawable.ic_glyph_snowy, "-29°", TileRain("100%", true), "118 km/h", "118",
+        listOf("10 PM", "11 PM", "12 AM", "1 AM").map { TileHour(it, "-17°", R.drawable.ic_glyph_snowy, TileRain("100%", true)) },
+        // Portuguese has the longest short names of days.
+        listOf("seg.", "ter.", "qua.", "qui.").map { TileDay(it, R.drawable.ic_glyph_snowy, "-17°", "-24°") },
+    )
+
+    @Test
+    fun hourlyWidest() = check("tile_hourly_12h_long", widest, ::hourlyTileLayout)
+
+    @Test
+    fun daily() = check("tile_daily", typical, ::dailyTileLayout)
+
+    @Test
+    fun dailyWidest() = check("tile_daily_long", widest, ::dailyTileLayout)
+
+    @Test
+    fun nowHours() = check("tile_now_hours", typical, ::nowHoursTileLayout)
+
+    @Test
+    fun nowHoursWidest() = check("tile_now_hours_12h_long", widest, ::nowHoursTileLayout)
 
     /** With a theme on the watch, the Tile takes its colours: a likely chance of rain is drawn in the system's primary colour. */
     @Test

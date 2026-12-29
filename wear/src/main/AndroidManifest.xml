@@ -64,6 +64,36 @@
                 android:resource="@drawable/tile_preview_hourly" />
         </service>
 
+        <service
+            android:name=".tile.DailyTileService"
+            android:exported="true"
+            android:label="@string/wr_tile_daily_label"
+            android:description="@string/wr_tile_daily_description"
+            android:icon="@mipmap/ic_launcher"
+            android:permission="com.google.android.wearable.permission.BIND_TILE_PROVIDER">
+            <intent-filter>
+                <action android:name="androidx.wear.tiles.action.BIND_TILE_PROVIDER" />
+            </intent-filter>
+            <meta-data
+                android:name="androidx.wear.tiles.PREVIEW"
+                android:resource="@drawable/tile_preview_daily" />
+        </service>
+
+        <service
+            android:name=".tile.NowHoursTileService"
+            android:exported="true"
+            android:label="@string/wr_tile_now_hours_label"
+            android:description="@string/wr_tile_now_hours_description"
+            android:icon="@mipmap/ic_launcher"
+            android:permission="com.google.android.wearable.permission.BIND_TILE_PROVIDER">
+            <intent-filter>
+                <action android:name="androidx.wear.tiles.action.BIND_TILE_PROVIDER" />
+            </intent-filter>
+            <meta-data
+                android:name="androidx.wear.tiles.PREVIEW"
+                android:resource="@drawable/tile_preview_now_hours" />
+        </service>
+
         <!-- Complications read the saved forecast; the refresh job keeps it fresh and asks them to redraw. -->
         <service
             android:name=".complication.WeatherComplicationService"

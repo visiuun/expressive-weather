@@ -16,4 +16,8 @@
     <string name="wr_now">지금</string>
     <string name="wr_tile_hourly_label">다음 몇 시간</string>
     <string name="wr_tile_hourly_description">앞으로 몇 시간의 기온과 강수 확률.</string>
+    <string name="wr_tile_daily_label">다음 며칠</string>
+    <string name="wr_tile_daily_description">앞으로 며칠간의 날씨와 기온입니다.</string>
+    <string name="wr_tile_now_hours_label">현재와 다음 몇 시간</string>
+    <string name="wr_tile_now_hours_description">현재 날씨와 그 아래 앞으로 몇 시간의 날씨입니다.</string>
 </resources>

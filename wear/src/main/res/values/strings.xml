@@ -32,4 +32,10 @@
     <!-- Name of the second Tile, which shows the next hours -->
     <string name="wr_tile_hourly_label">Next hours</string>
     <string name="wr_tile_hourly_description">The temperature and chance of rain for the next few hours.</string>
+    <!-- Name of the Tile with the next days -->
+    <string name="wr_tile_daily_label">Next days</string>
+    <string name="wr_tile_daily_description">The weather and temperatures for the next few days.</string>
+    <!-- Name of the Tile with both the current weather and the next hours -->
+    <string name="wr_tile_now_hours_label">Now and next hours</string>
+    <string name="wr_tile_now_hours_description">The current weather, with the next few hours below it.</string>
 </resources>

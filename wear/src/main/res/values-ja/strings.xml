@@ -16,4 +16,8 @@
     <string name="wr_now">現在</string>
     <string name="wr_tile_hourly_label">この先の数時間</string>
     <string name="wr_tile_hourly_description">この先数時間の気温と降水確率。</string>
+    <string name="wr_tile_daily_label">この先の数日</string>
+    <string name="wr_tile_daily_description">この先数日の天気と気温。</string>
+    <string name="wr_tile_now_hours_label">現在とこの先の数時間</string>
+    <string name="wr_tile_now_hours_description">現在の天気と、その下にこの先数時間の天気。</string>
 </resources>

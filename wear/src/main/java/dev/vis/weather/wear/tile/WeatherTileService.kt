@@ -38,10 +38,13 @@ import dev.vis.weather.data.WeatherInfo
 import dev.vis.weather.ui.Fmt
 import dev.vis.weather.wear.RAIN_MATTERS
 import dev.vis.weather.wear.Saved
+import dev.vis.weather.wear.nextDays
 import dev.vis.weather.wear.nextHours
 import dev.vis.weather.wear.MainActivity
 import dev.vis.weather.wear.R
 import dev.vis.weather.wear.weatherArt
+import java.time.format.TextStyle
+import java.util.Locale
 
 /**
  * The weather Tile: place, temperature with the weather icon, the condition, today's range, and
@@ -51,29 +54,41 @@ import dev.vis.weather.wear.weatherArt
  * slots and their margins for the watch's screen size and shape, so nothing reaches the
  * clipped corners of a round display. The screenshot tests check this on small and large watches.
  */
-class WeatherTileService : TileService() {
+class WeatherTileService : WeatherTile(::tileLayout)
+
+/** The next hours. */
+class HourlyTileService : WeatherTile(::hourlyTileLayout)
+
+/** The next days. */
+class DailyTileService : WeatherTile(::dailyTileLayout)
+
+/** The current weather and the next hours together. */
+class NowHoursTileService : WeatherTile(::nowHoursTileLayout)
+
+/** Draws the saved weather with [layout]. */
+abstract class WeatherTile(
+    private val layout: (Context, DeviceParameters, ProtoLayoutScope, TileData?) -> LayoutElement,
+) : TileService() {
 
     override fun onTileRequest(requestParams: RequestBuilders.TileRequest): ListenableFuture<TileBuilders.Tile> =
         SuspendToFutureAdapter.launchFuture {
-            val data = loadTileData(this@WeatherTileService)
-            val layout = tileLayout(this@WeatherTileService, requestParams.deviceConfiguration, requestParams.scope, data)
+            val data = loadTileData(this@WeatherTile)
+            val root = layout(this@WeatherTile, requestParams.deviceConfiguration, requestParams.scope, data)
             TileBuilders.Tile.Builder()
                 .setResourcesVersion(RESOURCES_VERSION)
                 .setFreshnessIntervalMillis(FRESHNESS_MS)
-                .setTileTimeline(TimelineBuilders.Timeline.fromLayoutElement(layout))
+                .setTileTimeline(TimelineBuilders.Timeline.fromLayoutElement(root))
                 .build()
         }
 
     companion object {
-        internal const val RESOURCES_VERSION = "1"
-        internal const val FRESHNESS_MS = 30 * 60_000L
+        private const val RESOURCES_VERSION = "1"
+        private const val FRESHNESS_MS = 30 * 60_000L
 
-        /** Redraw both weather Tiles. */
+        /** Redraw all weather Tiles. */
         fun requestUpdate(context: Context) {
-            runCatching {
-                getUpdater(context).requestUpdate(WeatherTileService::class.java)
-                getUpdater(context).requestUpdate(HourlyTileService::class.java)
-            }
+            listOf(WeatherTileService::class.java, HourlyTileService::class.java, DailyTileService::class.java, NowHoursTileService::class.java)
+                .forEach { runCatching { getUpdater(context).requestUpdate(it) } }
         }
     }
 }
@@ -87,6 +102,9 @@ class TileRain(val text: String, val likely: Boolean) {
 
 /** One hour on the forecast Tile. */
 class TileHour(val time: String, val temp: String, val icon: Int, val rain: TileRain)
+
+/** One day on the forecast Tile. */
+class TileDay(val name: String, val icon: Int, val high: String, val low: String)
 
 /** Everything the Tiles show, already formatted. Null means the app hasn't found a place yet. */
 class TileData(
@@ -102,6 +120,8 @@ class TileData(
     /** [wind] without its unit. */
     val windNumber: String,
     val hours: List<TileHour> = emptyList(),
+    /** From tomorrow on. */
+    val days: List<TileDay> = emptyList(),
 )
 
 /** Reads only the saved forecast: a Tile that waits for the network shows up black. */
@@ -123,6 +143,13 @@ suspend fun loadTileData(context: Context, nowSec: Long = System.currentTimeMill
         hours = nextHours(saved.forecast, nowSec, 4).map { h ->
             TileHour(fmt.hour(h.time), fmt.temp(h.temp), weatherArt(WeatherInfo.sky(h.code), h.isDay).mono, TileRain.of(fmt, h.precipProb))
         },
+        // Today is on the other Tiles.
+        days = nextDays(saved.forecast, nowSec, 5).drop(1).map { d ->
+            TileDay(
+                d.date.dayOfWeek.getDisplayName(TextStyle.SHORT, Locale.getDefault()), weatherArt(WeatherInfo.sky(d.code), true).mono,
+                fmt.temp(d.max), fmt.temp(d.min),
+            )
+        },
     )
 }
 
@@ -134,14 +161,13 @@ private val DeviceParameters.largeFont get() = fontScale > 1.1f
 /** A small watch with a large font: only the essentials fit on a line. */
 private val DeviceParameters.cramped get() = screenWidthDp < 225 && largeFont
 
-/**
- * The next hours in columns, each with its chance of rain. Three on small watches and with a large
- * font, otherwise four, so each column keeps enough width for "12 PM" and "100%".
- */
+/** Three on small watches and with a large font, otherwise four, so each column keeps enough width for "12 PM" and "100%". */
+private val DeviceParameters.columns get() = if (screenWidthDp >= 225 && !largeFont) 4 else 3
+
+/** The next hours in columns, each with its chance of rain. */
 fun hourlyTileLayout(context: Context, device: DeviceParameters, scope: ProtoLayoutScope, data: TileData?): LayoutElement =
     tileFrame(context, device, scope, data, HOURLY_MARGINS) { d ->
-        val count = if (device.screenWidthDp >= 225 && !device.largeFont) 4 else 3
-        val columns = d.hours.take(count).map { h ->
+        val columns = d.hours.take(device.columns).map { h ->
             column(
                 text(h.time.layoutString, typography = Typography.LABEL_SMALL, color = colorScheme.onSurfaceVariant, maxLines = 1),
                 spacer(height = dp(4f)),
@@ -155,6 +181,48 @@ fun hourlyTileLayout(context: Context, device: DeviceParameters, scope: ProtoLay
             )
         }
         row(*columns.toTypedArray(), width = expand(), verticalAlignment = LayoutElementBuilders.VERTICAL_ALIGN_CENTER)
+    }
+
+/** The next days in columns, each with its highest and lowest temperature. */
+fun dailyTileLayout(context: Context, device: DeviceParameters, scope: ProtoLayoutScope, data: TileData?): LayoutElement =
+    tileFrame(context, device, scope, data, HOURLY_MARGINS) { d ->
+        val columns = d.days.take(device.columns).map { day ->
+            column(
+                text(day.name.layoutString, typography = Typography.LABEL_SMALL, color = colorScheme.onSurfaceVariant, maxLines = 1),
+                spacer(height = dp(4f)),
+                icon(imageResource(androidImageResource(day.icon)), width = dp(26f), height = dp(26f), tintColor = colorScheme.tertiary),
+                spacer(height = dp(4f)),
+                text(day.high.layoutString, typography = Typography.TITLE_MEDIUM, color = colorScheme.onSurface, maxLines = 1),
+                text(day.low.layoutString, typography = Typography.LABEL_MEDIUM, color = colorScheme.onSurfaceVariant, maxLines = 1),
+                horizontalAlignment = LayoutElementBuilders.HORIZONTAL_ALIGN_CENTER,
+                width = weight(1f),
+            )
+        }
+        row(*columns.toTypedArray(), width = expand(), verticalAlignment = LayoutElementBuilders.VERTICAL_ALIGN_CENTER)
+    }
+
+/** The current weather above the next hours. With little room, the hours go without their icons. */
+fun nowHoursTileLayout(context: Context, device: DeviceParameters, scope: ProtoLayoutScope, data: TileData?): LayoutElement =
+    tileFrame(context, device, scope, data, HOURLY_MARGINS) { d ->
+        val columns = d.hours.take(device.columns).map { h ->
+            column(
+                *listOfNotNull(
+                    text(h.time.layoutString, typography = Typography.LABEL_SMALL, color = colorScheme.onSurfaceVariant, maxLines = 1),
+                    if (device.cramped) null
+                    else icon(imageResource(androidImageResource(h.icon)), width = dp(18f), height = dp(18f), tintColor = colorScheme.tertiary),
+                    text(h.temp.layoutString, typography = Typography.LABEL_MEDIUM, color = colorScheme.onSurface, maxLines = 1),
+                ).toTypedArray(),
+                horizontalAlignment = LayoutElementBuilders.HORIZONTAL_ALIGN_CENTER,
+                width = weight(1f),
+            )
+        }
+        column(
+            currentRow(d),
+            spacer(height = dp(4f)),
+            row(*columns.toTypedArray(), width = expand(), verticalAlignment = LayoutElementBuilders.VERTICAL_ALIGN_CENTER),
+            width = expand(),
+            horizontalAlignment = LayoutElementBuilders.HORIZONTAL_ALIGN_CENTER,
+        )
     }
 
 /** A drop and the percentage, in the accent colour when rain is likely enough to matter. */
@@ -205,20 +273,24 @@ private fun tileFrame(
     }
 }
 
+/** The weather icon, the temperature and today's range. */
+private fun MaterialScope.currentRow(d: TileData): LayoutElement =
+    row(
+        icon(imageResource(androidImageResource(d.icon)), width = dp(32f), height = dp(32f), tintColor = colorScheme.tertiary),
+        spacer(width = dp(6f)),
+        text(d.temp.layoutString, typography = Typography.NUMERAL_MEDIUM, color = colorScheme.onSurface),
+        spacer(width = dp(6f)),
+        column(
+            text(d.high.layoutString, typography = Typography.LABEL_SMALL, color = colorScheme.onSurface, maxLines = 1),
+            text(d.low.layoutString, typography = Typography.LABEL_SMALL, color = colorScheme.onSurfaceVariant, maxLines = 1),
+            horizontalAlignment = LayoutElementBuilders.HORIZONTAL_ALIGN_START,
+        ),
+        verticalAlignment = LayoutElementBuilders.VERTICAL_ALIGN_CENTER,
+    )
+
 private fun MaterialScope.weatherContent(context: Context, device: DeviceParameters, d: TileData): LayoutElement =
     column(
-        row(
-            icon(imageResource(androidImageResource(d.icon)), width = dp(32f), height = dp(32f), tintColor = colorScheme.tertiary),
-            spacer(width = dp(6f)),
-            text(d.temp.layoutString, typography = Typography.NUMERAL_MEDIUM, color = colorScheme.onSurface),
-            spacer(width = dp(6f)),
-            column(
-                text(d.high.layoutString, typography = Typography.LABEL_SMALL, color = colorScheme.onSurface, maxLines = 1),
-                text(d.low.layoutString, typography = Typography.LABEL_SMALL, color = colorScheme.onSurfaceVariant, maxLines = 1),
-                horizontalAlignment = LayoutElementBuilders.HORIZONTAL_ALIGN_START,
-            ),
-            verticalAlignment = LayoutElementBuilders.VERTICAL_ALIGN_CENTER,
-        ),
+        currentRow(d),
         text(d.condition.layoutString, typography = Typography.TITLE_SMALL, color = colorScheme.onSurface, maxLines = 1),
         spacer(height = dp(6f)),
         row(
@@ -253,17 +325,3 @@ private fun MaterialScope.setupContent(context: Context): LayoutElement =
         color = colorScheme.onSurface,
         maxLines = 3,
     )
-
-/** The second Tile: the next hours. */
-class HourlyTileService : TileService() {
-    override fun onTileRequest(requestParams: RequestBuilders.TileRequest): ListenableFuture<TileBuilders.Tile> =
-        SuspendToFutureAdapter.launchFuture {
-            val data = loadTileData(this@HourlyTileService)
-            val layout = hourlyTileLayout(this@HourlyTileService, requestParams.deviceConfiguration, requestParams.scope, data)
-            TileBuilders.Tile.Builder()
-                .setResourcesVersion(WeatherTileService.RESOURCES_VERSION)
-                .setFreshnessIntervalMillis(WeatherTileService.FRESHNESS_MS)
-                .setTileTimeline(TimelineBuilders.Timeline.fromLayoutElement(layout))
-                .build()
-        }
-}

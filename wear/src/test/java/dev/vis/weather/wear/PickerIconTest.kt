@@ -8,7 +8,9 @@ import android.graphics.Canvas
 import android.graphics.Color
 import androidx.core.graphics.ColorUtils
 import androidx.test.core.app.ApplicationProvider
+import dev.vis.weather.wear.tile.DailyTileService
 import dev.vis.weather.wear.tile.HourlyTileService
+import dev.vis.weather.wear.tile.NowHoursTileService
 import dev.vis.weather.wear.tile.WeatherTileService
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -29,7 +31,7 @@ class PickerIconTest {
         val pm = context.packageManager
         val listed = pm.getPackageInfo(context.packageName, PackageManager.GET_SERVICES).services.orEmpty()
             .filter { it.name.startsWith("dev.vis.weather.") && it.permission.orEmpty().startsWith("com.google.android.wearable.permission.BIND_") }
-        assertEquals("Tiles and complications", 4, listed.size)
+        assertEquals("Tiles and complications", 6, listed.size)
         for (service in listed) {
             val icon = service.loadIcon(pm)
             val bitmap = Bitmap.createBitmap(SIZE, SIZE, Bitmap.Config.ARGB_8888)
@@ -44,7 +46,7 @@ class PickerIconTest {
     @Test
     fun tilesShowTheAppIcon() {
         val context: Context = ApplicationProvider.getApplicationContext()
-        for (tile in listOf(WeatherTileService::class.java, HourlyTileService::class.java)) {
+        for (tile in listOf(WeatherTileService::class.java, HourlyTileService::class.java, DailyTileService::class.java, NowHoursTileService::class.java)) {
             val service = context.packageManager.getServiceInfo(ComponentName(context, tile), 0)
             assertEquals(tile.simpleName, R.mipmap.ic_launcher, service.icon)
         }

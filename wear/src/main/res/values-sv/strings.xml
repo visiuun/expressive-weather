@@ -16,4 +16,8 @@
     <string name="wr_now">Just nu</string>
     <string name="wr_tile_hourly_label">Kommande timmar</string>
     <string name="wr_tile_hourly_description">Temperatur och risk för regn de närmaste timmarna.</string>
+    <string name="wr_tile_daily_label">Kommande dagar</string>
+    <string name="wr_tile_daily_description">Vädret och temperaturerna för de närmaste dagarna.</string>
+    <string name="wr_tile_now_hours_label">Nu och kommande timmar</string>
+    <string name="wr_tile_now_hours_description">Vädret just nu, med de närmaste timmarna under.</string>
 </resources>

@@ -13,7 +13,7 @@ import androidx.work.WorkerParameters
 import dev.vis.weather.data.ForecastRepo
 import dev.vis.weather.data.Prefs
 import dev.vis.weather.wear.complication.Complications
-import dev.vis.weather.wear.tile.WeatherTileService
+import dev.vis.weather.wear.tile.WeatherTile
 import java.util.concurrent.TimeUnit
 
 /**
@@ -41,7 +41,7 @@ object Refresh {
 
     /** Ask every Tile and complication to redraw from the saved forecast. */
     fun redraw(context: Context) {
-        WeatherTileService.requestUpdate(context)
+        WeatherTile.requestUpdate(context)
         Complications.requestUpdate(context)
     }
 }

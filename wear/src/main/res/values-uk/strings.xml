@@ -16,4 +16,8 @@
     <string name="wr_now">Зараз</string>
     <string name="wr_tile_hourly_label">Найближчі години</string>
     <string name="wr_tile_hourly_description">Температура та ймовірність дощу на найближчі години.</string>
+    <string name="wr_tile_daily_label">Найближчі дні</string>
+    <string name="wr_tile_daily_description">Погода й температура на найближчі дні.</string>
+    <string name="wr_tile_now_hours_label">Зараз і найближчі години</string>
+    <string name="wr_tile_now_hours_description">Поточна погода, а під нею — найближчі години.</string>
 </resources>

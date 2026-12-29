@@ -16,4 +16,8 @@
     <string name="wr_now">Αυτή τη στιγμή</string>
     <string name="wr_tile_hourly_label">Επόμενες ώρες</string>
     <string name="wr_tile_hourly_description">Η θερμοκρασία και η πιθανότητα βροχής για τις επόμενες ώρες.</string>
+    <string name="wr_tile_daily_label">Επόμενες ημέρες</string>
+    <string name="wr_tile_daily_description">Ο καιρός και οι θερμοκρασίες για τις επόμενες ημέρες.</string>
+    <string name="wr_tile_now_hours_label">Τώρα και επόμενες ώρες</string>
+    <string name="wr_tile_now_hours_description">Ο τρέχων καιρός και από κάτω οι επόμενες ώρες.</string>
 </resources>

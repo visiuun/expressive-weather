@@ -22,10 +22,13 @@
     <string name="s_app_icon_sub">Σταθερό ή αλλάζει με τον καιρό</string>
     <string name="s_widgets">Γραφικά στοιχεία</string>
     <string name="s_widgets_sub">Προσθέστε γραφικά στοιχεία στην αρχική οθόνη</string>
-    <!-- Row that opens the system per-app language page -->
+    <!-- Row that opens the language page -->
     <string name="s_language">Γλώσσα</string>
     <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
     <string name="s_language_sub">%1$s · Ακολουθεί τη γλώσσα του τηλεφώνου σας</string>
+    <string name="s_language_system">Ίδια με το τηλέφωνό σας</string>
+    <string name="s_language_request">Ζητήστε μια γλώσσα</string>
+    <string name="s_language_request_sub">Λείπει η δική σας; Ζητήστε την στο GitHub</string>
     <!-- Settings group header: weather-related settings -->
     <string name="s_group_weather">Καιρός</string>
     <string name="s_alerts">Προειδοποιήσεις &amp; ειδοποιήσεις</string>

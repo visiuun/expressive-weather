@@ -2,6 +2,13 @@
 
 What's new in every version of Expressive Weather, newest first. The app shows this same list in **Settings → Updates → What's new**.
 
+## 1.14.0 (2026-12-30)
+
+### New
+- **Pick a language in the app:** *Settings → Language* lists every language by its own name, or follows your phone. It now works on every Android version, and widgets and notifications change with it.
+- **Request a language:** if yours is missing, ask for it from the same page. You don't have to translate anything.
+- **Cloud Nine:** the start screen shows all nine kinds of weather in order, so you know what you're building towards.
+
 ## 1.13.0 (2026-12-30)
 
 ### New

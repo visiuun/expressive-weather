@@ -82,11 +82,11 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.material.icons.rounded.Language
 import dev.vis.weather.R
-import java.util.Locale
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.unit.dp
 import androidx.graphics.shapes.RoundedPolygon
 import dev.vis.weather.data.AppIcon
+import dev.vis.weather.data.AppLanguage
 import dev.vis.weather.data.Backup
 import dev.vis.weather.data.CardStyle
 import dev.vis.weather.data.PrecipUnit
@@ -108,7 +108,7 @@ import dev.vis.weather.widget.NowWidgetReceiver
 import dev.vis.weather.widget.RainWidgetReceiver
 import dev.vis.weather.widget.SunMoonWidgetReceiver
 
-enum class SettingsPage { APPEARANCE, LAYOUT, UNITS, ALERTS, FRIENDS, APP_ICON, WIDGETS, DATA, STATS, CHANGELOG, GAME }
+enum class SettingsPage { APPEARANCE, LAYOUT, UNITS, ALERTS, FRIENDS, APP_ICON, WIDGETS, LANGUAGE, DATA, STATS, CHANGELOG, GAME }
 
 @Composable
 fun SettingsScreen(
@@ -143,21 +143,12 @@ fun SettingsScreen(
                 dev.vis.weather.ui.components.SettingsAction(
                     stringResource(R.string.s_widgets), stringResource(R.string.s_widgets_sub), Icons.Rounded.Widgets, MaterialShapes.Cookie4Sided, 3, n, chevron = true,
                 ) { onOpen(SettingsPage.WIDGETS) }
-                val locale = androidx.compose.ui.platform.LocalConfiguration.current.locales[0]
-                val languageName = locale.getDisplayName(locale).replaceFirstChar { if (it.isLowerCase()) it.titlecase(locale) else it.toString() }
+                val chosen = AppLanguage.chosen(context)
+                val languageName = AppLanguage.name(chosen ?: androidx.compose.ui.platform.LocalConfiguration.current.locales[0])
                 dev.vis.weather.ui.components.SettingsAction(
-                    stringResource(R.string.s_language), stringResource(R.string.s_language_sub, languageName),
+                    stringResource(R.string.s_language), if (chosen != null) languageName else stringResource(R.string.s_language_sub, languageName),
                     Icons.Rounded.Language, MaterialShapes.Clover4Leaf, 4, n, chevron = true,
-                ) {
-                    val intent = if (Build.VERSION.SDK_INT >= 33) {
-                        Intent(android.provider.Settings.ACTION_APP_LOCALE_SETTINGS, Uri.fromParts("package", context.packageName, null))
-                    } else {
-                        Intent(android.provider.Settings.ACTION_LOCALE_SETTINGS)
-                    }
-                    runCatching { context.startActivity(intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }.onFailure {
-                        runCatching { context.startActivity(Intent(android.provider.Settings.ACTION_LOCALE_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
-                    }
-                }
+                ) { onOpen(SettingsPage.LANGUAGE) }
             }
         }
         item {

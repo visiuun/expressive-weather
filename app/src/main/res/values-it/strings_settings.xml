@@ -22,10 +22,13 @@
     <string name="s_app_icon_sub">Statica o variabile con il meteo</string>
     <string name="s_widgets">Widget</string>
     <string name="s_widgets_sub">Aggiungi widget alla schermata Home</string>
-    <!-- Row that opens the system per-app language page -->
+    <!-- Row that opens the language page -->
     <string name="s_language">Lingua</string>
     <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
     <string name="s_language_sub">%1$s · Segue la lingua del telefono</string>
+    <string name="s_language_system">Come il telefono</string>
+    <string name="s_language_request">Richiedi una lingua</string>
+    <string name="s_language_request_sub">Manca la tua? Chiedila su GitHub</string>
     <!-- Settings group header: weather-related settings -->
     <string name="s_group_weather">Meteo</string>
     <string name="s_alerts">Allerte e notifiche</string>

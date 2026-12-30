@@ -22,10 +22,13 @@
     <string name="s_app_icon_sub">고정 또는 날씨에 따라 변경</string>
     <string name="s_widgets">위젯</string>
     <string name="s_widgets_sub">홈 화면에 위젯 추가</string>
-    <!-- Row that opens the system per-app language page -->
+    <!-- Row that opens the language page -->
     <string name="s_language">언어</string>
     <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
     <string name="s_language_sub">%1$s · 휴대전화 언어를 따름</string>
+    <string name="s_language_system">휴대전화와 동일</string>
+    <string name="s_language_request">언어 요청</string>
+    <string name="s_language_request_sub">원하는 언어가 없나요? GitHub에서 요청하세요</string>
     <!-- Settings group header: weather-related settings -->
     <string name="s_group_weather">날씨</string>
     <string name="s_alerts">특보 및 알림</string>

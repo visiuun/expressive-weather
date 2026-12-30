@@ -13,6 +13,12 @@ val signing = Properties().apply {
 fun signingValue(key: String, env: String): String? = signing.getProperty(key) ?: System.getenv(env)
 val releaseStore = signingValue("storeFile", "SIGNING_STORE_FILE")
 
+/** The translations, from the values-xx folders, for the language page in Settings: "pt-rBR" is the tag "pt-BR". */
+val languages = file("src/main/res").listFiles().orEmpty()
+    .filter { it.name.startsWith("values") && File(it, "strings.xml").exists() }
+    .map { it.name.removePrefix("values").removePrefix("-").removePrefix("b+").replace("+", "-").replace("-r", "-").ifEmpty { "en" } }
+    .sorted()
+
 android {
     namespace = "dev.vis.weather"
     compileSdk = 37
@@ -23,6 +29,7 @@ android {
         targetSdk = 36
         versionCode = providers.gradleProperty("appVersionCode").get().toInt()
         versionName = providers.gradleProperty("appVersionName").get()
+        buildConfigField("String", "LANGUAGES", "\"${languages.joinToString(",")}\"")
     }
 
     signingConfigs {

@@ -3,6 +3,7 @@
 package dev.vis.weather.widget
 
 import android.appwidget.AppWidgetManager
+import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -113,6 +114,11 @@ import kotlin.math.roundToInt
 
 /** Per-widget setup for [ShapeWidget]. Opened when the widget is added (Android < 12) or reconfigured. */
 class ShapeWidgetConfigActivity : ComponentActivity() {
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(newBase)
+        dev.vis.weather.data.AppLanguage.override(newBase)?.let(::applyOverrideConfiguration)
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)

@@ -89,7 +89,7 @@ Twelve home screen widgets with big, chunky numbers and rounded tiles nested ins
 - **Weather icon packs**: use packs made for Breezy Weather, Geometric Weather or Chronus, or the Weather Icons font, in the app and on widgets
 - **Backup and restore**: settings, places, alerts, and family & friends in one file you keep
 - **A minimal app icon** (the Material 3 Expressive sun shape in white on black), or one that **changes with the weather**, or any of 12 icons; plus app shortcuts for the map, alerts and friends
-- **Speaks your language**: English, German, French, Spanish, Italian, Dutch, Polish, Brazilian Portuguese, Swedish, Czech, Greek, Russian, Ukrainian, Turkish, Japanese, Korean and Simplified Chinese, following your phone's language (or a per-app language on Android 13+)
+- **Speaks your language**: English, German, French, Spanish, Italian, Dutch, Polish, Brazilian Portuguese, Swedish, Czech, Greek, Russian, Ukrainian, Turkish, Japanese, Korean and Simplified Chinese, following your phone's language or the one you pick in *Settings → Language*. Yours isn't there? [Request it](https://github.com/visiuun/expressive-weather/issues/new?template=language_request.yml)
 - **Units**: °C/°F, km/h, m/s, mph, knots, Beaufort, mm/in, hPa, inHg, mmHg, km/mi, 12/24-hour clock
 - **Your activity**: check-in streaks, the hottest and coldest weather you've seen and the conditions you've collected, kept only on your phone
 - **Automatic updates** straight from this repository's releases

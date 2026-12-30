@@ -22,10 +22,13 @@
     <string name="s_app_icon_sub">固定或随天气变化</string>
     <string name="s_widgets">微件</string>
     <string name="s_widgets_sub">将微件添加到主屏幕</string>
-    <!-- Row that opens the system per-app language page -->
+    <!-- Row that opens the language page -->
     <string name="s_language">语言</string>
     <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
     <string name="s_language_sub">%1$s · 跟随手机语言</string>
+    <string name="s_language_system">与手机相同</string>
+    <string name="s_language_request">请求添加语言</string>
+    <string name="s_language_request_sub">没有你的语言？在 GitHub 上告诉我们</string>
     <!-- Settings group header: weather-related settings -->
     <string name="s_group_weather">天气</string>
     <string name="s_alerts">预警和通知</string>

@@ -22,10 +22,13 @@
     <string name="s_app_icon_sub">固定、または天気に合わせて変化</string>
     <string name="s_widgets">ウィジェット</string>
     <string name="s_widgets_sub">ホーム画面にウィジェットを追加</string>
-    <!-- Row that opens the system per-app language page -->
+    <!-- Row that opens the language page -->
     <string name="s_language">言語</string>
     <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
     <string name="s_language_sub">%1$s · スマートフォンの言語に従う</string>
+    <string name="s_language_system">スマートフォンと同じ</string>
+    <string name="s_language_request">言語をリクエスト</string>
+    <string name="s_language_request_sub">使いたい言語がない場合は、GitHubでお知らせください</string>
     <!-- Settings group header: weather-related settings -->
     <string name="s_group_weather">天気</string>
     <string name="s_alerts">警報と通知</string>

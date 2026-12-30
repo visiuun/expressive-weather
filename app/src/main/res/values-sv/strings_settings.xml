@@ -22,10 +22,13 @@
     <string name="s_app_icon_sub">Statisk eller ändras med vädret</string>
     <string name="s_widgets">Widgetar</string>
     <string name="s_widgets_sub">Lägg till widgetar på startskärmen</string>
-    <!-- Row that opens the system per-app language page -->
+    <!-- Row that opens the language page -->
     <string name="s_language">Språk</string>
     <!-- %1$s = name of the current app language, e.g. "English (United Kingdom)" -->
     <string name="s_language_sub">%1$s · Följer telefonens språk</string>
+    <string name="s_language_system">Samma som telefonen</string>
+    <string name="s_language_request">Önska ett språk</string>
+    <string name="s_language_request_sub">Saknas ditt? Önska det på GitHub</string>
     <!-- Settings group header: weather-related settings -->
     <string name="s_group_weather">Väder</string>
     <string name="s_alerts">Varningar och aviseringar</string>

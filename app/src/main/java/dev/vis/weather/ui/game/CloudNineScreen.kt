@@ -4,6 +4,7 @@ package dev.vis.weather.ui.game
 
 import android.content.Context
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
@@ -13,14 +14,18 @@ import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.AcUnit
@@ -224,9 +229,9 @@ fun CloudNineScreen(haptics: Boolean, onExit: () -> Unit) {
                     }
                 }
                 if (!started || over) {
-                    Surface(shape = RoundedCornerShape(28.dp), color = cs.surfaceContainerLowest, shadowElevation = 6.dp, modifier = Modifier.padding(20.dp)) {
+                    Surface(shape = RoundedCornerShape(28.dp), color = cs.surfaceContainerLowest, shadowElevation = 6.dp, modifier = Modifier.padding(horizontal = 20.dp, vertical = 4.dp)) {
                         Column(
-                            Modifier.padding(24.dp),
+                            Modifier.verticalScroll(rememberScrollState()).padding(horizontal = 24.dp, vertical = 20.dp),
                             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(12.dp),
                         ) {
                             Text(
@@ -241,9 +246,27 @@ fun CloudNineScreen(haptics: Boolean, onExit: () -> Unit) {
                                 },
                                 style = MaterialTheme.typography.bodyLarge, color = cs.onSurfaceVariant, textAlign = TextAlign.Center,
                             )
+                            if (!over) Levels()
                             Button(onClick = ::start) { Text(stringResource(if (over) R.string.s_game_play_again else R.string.s_game_start)) }
                         }
                     }
+                }
+            }
+        }
+    }
+}
+
+/** All nine levels in order, from a drop to the cloud. */
+@Composable
+private fun Levels() {
+    Row(Modifier.widthIn(max = 280.dp).fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        looks.forEachIndexed { i, look ->
+            Box(Modifier.weight(1f).aspectRatio(1f), contentAlignment = Alignment.Center) {
+                Surface(
+                    shape = CircleShape, color = look.color, border = BorderStroke(1.dp, look.ink.copy(alpha = 0.25f)),
+                    modifier = Modifier.fillMaxSize(0.56f + 0.05f * i),
+                ) {
+                    Box(contentAlignment = Alignment.Center) { Icon(look.icon, null, Modifier.fillMaxSize(0.65f), tint = look.ink) }
                 }
             }
         }

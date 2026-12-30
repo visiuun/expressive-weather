@@ -2,7 +2,7 @@
 
 What's new in every version of Expressive Weather, newest first. The app shows this same list in **Settings → Updates → What's new**.
 
-## 1.13.0 (2026-12-29)
+## 1.13.0 (2026-12-30)
 
 ### New
 - **Find any village:** when the place search doesn't know a small village, *Search OpenStreetMap* below the results usually does. The search key on your keyboard does the same when nothing was found.

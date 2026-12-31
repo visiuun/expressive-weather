@@ -2,7 +2,7 @@
 
 What's new in every version of Expressive Weather, newest first. The app shows this same list in **Settings → Updates → What's new**.
 
-## 1.14.0 (2026-12-30)
+## 1.14.0 (2026-12-31)
 
 ### New
 - **Pick a language in the app:** *Settings → Language* lists every language by its own name, or follows your phone. It now works on every Android version, and widgets and notifications change with it.

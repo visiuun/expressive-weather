@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">अपनी जगह का मौसम देखने के लिए लोकेशन की अनुमति दें।</string>
+    <string name="wr_allow">अनुमति दें</string>
+    <string name="wr_no_location">आपकी लोकेशन नहीं मिली। देखें कि लोकेशन चालू है या नहीं।</string>
+    <string name="wr_retry">फिर कोशिश करें</string>
+    <string name="wr_refresh">रीफ़्रेश करें</string>
+    <string name="wr_updated">अपडेट: %1$s</string>
+    <string name="wr_offline">अपडेट नहीं हुआ</string>
+    <string name="wr_imperial">इंपीरियल इकाइयां</string>
+    <string name="wr_rain_chance">बारिश की संभावना</string>
+    <string name="wr_tile_label">मौसम</string>
+    <string name="wr_tile_description">आपकी जगह का मौजूदा मौसम।</string>
+    <string name="wr_tile_setup">मौसम देखने के लिए ऐप खोलें।</string>
+    <string name="wr_open">खोलें</string>
+    <string name="wr_now">अभी</string>
+    <string name="wr_tile_hourly_label">अगले घंटे</string>
+    <string name="wr_tile_hourly_description">अगले कुछ घंटों का तापमान और बारिश की संभावना।</string>
+    <string name="wr_tile_daily_label">अगले दिन</string>
+    <string name="wr_tile_daily_description">अगले कुछ दिनों का मौसम और तापमान।</string>
+    <string name="wr_tile_now_hours_label">अभी और अगले घंटे</string>
+    <string name="wr_tile_now_hours_description">मौजूदा मौसम और उसके नीचे अगले कुछ घंटे।</string>
+</resources>

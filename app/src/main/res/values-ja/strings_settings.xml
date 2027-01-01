@@ -429,4 +429,25 @@
     <string name="s_map_auto_hide_sub">数秒後、または地図を動かすと隠れます。地図をタップすると戻ります</string>
     <string name="s_map_show_controls">操作ボタンを表示</string>
     <string name="s_game_offline">待っている間にゲームで遊ぶ</string>
+    <string name="s_ap_reading_own">自分の</string>
+    <string name="s_ap_font_import">自分のフォントを使う</string>
+    <string name="s_ap_font_import_sub">.ttfまたは.otfファイルを選択します。ウィジェットの大きな数字にも使われます</string>
+    <string name="s_ap_font_invalid">このファイルはフォントとして使用できません</string>
+    <string name="s_autobackup">自動バックアップ</string>
+    <string name="s_autobackup_sub">選んだフォルダにコピーを保存します</string>
+    <string name="s_autobackup_note">手動のバックアップと同じ内容（設定、場所、アラート、家族と友だち）を保存します。すべて選んだフォルダに残り、アップロードされることはありません。</string>
+    <string name="s_autobackup_folder">フォルダ</string>
+    <string name="s_autobackup_folder_none">バックアップの保存先を選択</string>
+    <string name="s_autobackup_every">頻度</string>
+    <string name="s_autobackup_off">オフ</string>
+    <string name="s_autobackup_daily">毎日</string>
+    <string name="s_autobackup_weekly">毎週</string>
+    <string name="s_autobackup_change">変更時</string>
+    <string name="s_autobackup_change_sub">変更後にアプリを離れると保存されます</string>
+    <string name="s_autobackup_keep">残すバックアップの数</string>
+    <string name="s_autobackup_keep_sub">古い自動バックアップは削除されます。ほかのファイルはそのままです</string>
+    <string name="s_autobackup_now">今すぐバックアップ</string>
+    <string name="s_autobackup_last">前回のバックアップ: %1$s</string>
+    <string name="s_autobackup_never">バックアップはまだありません</string>
+    <string name="s_autobackup_failed">前回のバックアップに失敗しました。フォルダを選び直してください</string>
 </resources>

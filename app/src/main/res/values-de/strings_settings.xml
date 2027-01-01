@@ -431,4 +431,25 @@
     <string name="s_map_auto_hide_sub">Sie verschwindet nach ein paar Sekunden oder wenn du die Karte bewegst. Tippe auf die Karte, um sie zurückzuholen</string>
     <string name="s_map_show_controls">Steuerung anzeigen</string>
     <string name="s_game_offline">Spiel spielen, während du wartest</string>
+    <string name="s_ap_reading_own">Eigene</string>
+    <string name="s_ap_font_import">Eigene Schrift verwenden</string>
+    <string name="s_ap_font_import_sub">Wähle eine .ttf- oder .otf-Datei. Auch die großen Zahlen der Widgets nutzen sie</string>
+    <string name="s_ap_font_invalid">Diese Datei kann nicht als Schrift verwendet werden</string>
+    <string name="s_autobackup">Automatische Sicherung</string>
+    <string name="s_autobackup_sub">Speichert eine Kopie in einem Ordner deiner Wahl</string>
+    <string name="s_autobackup_note">Speichert dasselbe wie eine eigene Sicherung: Einstellungen, Orte, Warnungen sowie Familie &amp; Freunde. Alles bleibt im gewählten Ordner, nichts wird hochgeladen.</string>
+    <string name="s_autobackup_folder">Ordner</string>
+    <string name="s_autobackup_folder_none">Wähle, wohin die Sicherungen kommen</string>
+    <string name="s_autobackup_every">Wie oft</string>
+    <string name="s_autobackup_off">Aus</string>
+    <string name="s_autobackup_daily">Täglich</string>
+    <string name="s_autobackup_weekly">Wöchentlich</string>
+    <string name="s_autobackup_change">Bei Änderung</string>
+    <string name="s_autobackup_change_sub">Wird gesichert, wenn du nach einer Änderung die App verlässt</string>
+    <string name="s_autobackup_keep">Aufbewahrte Sicherungen</string>
+    <string name="s_autobackup_keep_sub">Ältere automatische Sicherungen werden gelöscht. Deine anderen Dateien bleiben unberührt</string>
+    <string name="s_autobackup_now">Jetzt sichern</string>
+    <string name="s_autobackup_last">Letzte Sicherung: %1$s</string>
+    <string name="s_autobackup_never">Noch keine Sicherung</string>
+    <string name="s_autobackup_failed">Die letzte Sicherung ist fehlgeschlagen. Wähle den Ordner erneut</string>
 </resources>

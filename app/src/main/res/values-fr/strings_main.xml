@@ -117,10 +117,7 @@
         <item quantity="other">Prévisions sur %1$d jours</item>
     </plurals>
     <!-- Rain nowcast card title. %1$s = time -->
-    <string name="m_nowcast_stop">Les précipitations devraient cesser vers %1$s</string>
-    <string name="m_nowcast_continue">Les précipitations vont se poursuivre pendant au moins 3 heures</string>
     <!-- %1$s = time -->
-    <string name="m_nowcast_start">Précipitations attendues à partir de %1$s environ</string>
 
     <!-- ===== Detail tiles (grid on the main screen) ===== -->
     <!-- Letter marking real north on the wind compass -->

@@ -30,7 +30,6 @@
     <string name="radar_title">Radar de lluvia</string>
     <string name="radar_open_map">Mapa</string>
     <string name="radar_forecast">Previsión</string>
-    <string name="radar_unavailable">Radar no disponible en este momento</string>
     <string name="radar_credit">Radar © RainViewer · Mapa © colaboradores de OpenStreetMap, © CARTO</string>
     <string name="graph_wind_legend">Viento (%1$s)</string>
     <string name="graph_gust_legend">Rachas</string>

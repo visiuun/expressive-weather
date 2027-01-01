@@ -47,6 +47,7 @@ class Prefs(context: Context) {
             fontStyle = enumOf("font_style_v2", d.fontStyle), // v2: Chunky became the default in 1.5
             fontEdges = enumOf("font_edges", d.fontEdges),
             readingFont = enumOf("reading_font", d.readingFont),
+            customFont = sp.getString("custom_font", d.customFont) ?: d.customFont,
             heroBackground = sp.getBoolean("sky_backdrop", d.heroBackground),
             cardStyle = enumOf("card_style", d.cardStyle),
             monoIcons = sp.getBoolean("mono_icons", d.monoIcons),
@@ -92,6 +93,7 @@ class Prefs(context: Context) {
             putString("font_style_v2", s.fontStyle.name)
             putString("font_edges", s.fontEdges.name)
             putString("reading_font", s.readingFont.name)
+            putString("custom_font", s.customFont)
             putBoolean("sky_backdrop", s.heroBackground)
             remove("hero_bg")
             putString("card_style", s.cardStyle.name)
@@ -203,7 +205,7 @@ class Prefs(context: Context) {
 /** Everything [Prefs.updateSettings] stores; the parts of the preferences that go into a backup. */
 private val SETTING_KEYS = listOf(
     "theme", "oled", "color_source", "custom_seed", "palette_style", "secret_theme",
-    "font_style_v2", "font_edges", "reading_font", "sky_backdrop", "card_style", "mono_icons",
+    "font_style_v2", "font_edges", "reading_font", "custom_font", "sky_backdrop", "card_style", "mono_icons",
     "icon_pack", "app_icon", "animations", "pause_battery_saver", "haptics", "hourly_style",
     "show_wet_bulb", "daily_days", "card_order", "hidden_cards", "tile_order", "hidden_tiles",
     "map_auto_hide", "temp", "wind", "precip", "pressure", "distance",

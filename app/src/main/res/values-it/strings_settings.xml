@@ -433,4 +433,25 @@
     <string name="s_map_auto_hide_sub">Si chiudono dopo qualche secondo o quando sposti la mappa. Tocca la mappa per farli tornare</string>
     <string name="s_map_show_controls">Mostra i comandi</string>
     <string name="s_game_offline">Gioca mentre aspetti</string>
+    <string name="s_ap_reading_own">Tuo</string>
+    <string name="s_ap_font_import">Usa un tuo carattere</string>
+    <string name="s_ap_font_import_sub">Scegli un file .ttf o .otf. Lo usano anche i numeri grandi dei widget</string>
+    <string name="s_ap_font_invalid">Questo file non può essere usato come carattere</string>
+    <string name="s_autobackup">Backup automatico</string>
+    <string name="s_autobackup_sub">Salva una copia in una cartella a tua scelta</string>
+    <string name="s_autobackup_note">Salva le stesse cose di un backup manuale: impostazioni, luoghi, avvisi, familiari e amici. Tutto resta nella cartella scelta, niente viene caricato.</string>
+    <string name="s_autobackup_folder">Cartella</string>
+    <string name="s_autobackup_folder_none">Scegli dove salvare i backup</string>
+    <string name="s_autobackup_every">Frequenza</string>
+    <string name="s_autobackup_off">No</string>
+    <string name="s_autobackup_daily">Ogni giorno</string>
+    <string name="s_autobackup_weekly">Settimana</string>
+    <string name="s_autobackup_change">Se cambia</string>
+    <string name="s_autobackup_change_sub">Salvato quando esci dall’app dopo una modifica</string>
+    <string name="s_autobackup_keep">Backup da conservare</string>
+    <string name="s_autobackup_keep_sub">I backup automatici più vecchi vengono eliminati. Gli altri file non vengono toccati</string>
+    <string name="s_autobackup_now">Esegui backup ora</string>
+    <string name="s_autobackup_last">Ultimo backup: %1$s</string>
+    <string name="s_autobackup_never">Ancora nessun backup</string>
+    <string name="s_autobackup_failed">L’ultimo backup non è riuscito. Scegli di nuovo la cartella</string>
 </resources>

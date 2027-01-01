@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="al_group_safety">चेतावनियां और बारिश</string>
+    <string name="al_group_daily">दैनिक जानकारी</string>
+    <string name="al_group_health">सेहत और आराम</string>
+    <string name="al_group_more">ज़्यादा</string>
+
+    <string name="al_type_warnings_title">मौसम की चेतावनियां</string>
+    <string name="al_type_warnings_subtitle">आधिकारिक येलो, ऑरेंज और रेड चेतावनियां</string>
+    <string name="al_type_warnings_desc">जैसे ही राष्ट्रीय मौसम सेवा आपकी जगह के लिए चेतावनी जारी करे या उसका स्तर बढ़ाए, सूचना पाएं। इसमें अमेरिका (NWS), कनाडा (ECCC), जर्मनी (DWD) और 36 अन्य यूरोपीय देश (MeteoAlarm) शामिल हैं।</string>
+
+    <string name="al_type_nowcast_title">जल्द होने वाली बारिश और बर्फ़बारी</string>
+    <string name="al_type_nowcast_subtitle">बारिश या बर्फ़बारी से कुछ मिनट पहले</string>
+    <string name="al_type_nowcast_desc">बारिश या बर्फ़बारी से ठीक पहले सूचना, साथ में लाइव काउंटडाउन जो शुरू होने तक अपडेट होता रहता है और बताता है कि यह कब रुकेगी। इसमें 15 मिनट वाले तात्कालिक पूर्वानुमान का इस्तेमाल होता है, जो यूरोप और उत्तरी अमेरिका में रडार पर आधारित हाई-रिज़ॉल्यूशन डेटा है।</string>
+
+    <string name="al_type_rain_title">बारिश का अलर्ट</string>
+    <string name="al_type_rain_subtitle">अगले कुछ घंटों में बारिश का पूर्वानुमान</string>
+    <string name="al_type_rain_desc">छाता साथ रखें: आने वाले घंटों में बारिश की संभावना होने पर सूचना पाएं। दिन में एक बार तय समय पर या अपने चुने हुए घंटों में पूरे दिन जांच करें।</string>
+
+    <string name="al_type_storm_title">हवा और तूफ़ान का अलर्ट</string>
+    <string name="al_type_storm_subtitle">तेज़ झोंके या आंधी-तूफ़ान आने वाले हैं</string>
+    <string name="al_type_storm_desc">अगले 12 घंटों में आपकी सीमा से तेज़ झोंकों या आंधी-तूफ़ान का पूर्वानुमान होने पर सूचना पाएं, भले ही कोई आधिकारिक चेतावनी जारी न हुई हो।</string>
+
+    <string name="al_type_today_title">सुबह की जानकारी</string>
+    <string name="al_type_today_subtitle">दिन भर का मौसम एक नज़र में</string>
+    <string name="al_type_today_desc">हर सुबह छोटा सा सारांश: मौसम, अधिकतम और न्यूनतम तापमान, बारिश का समय, हवा और कोई भी खास बात, बीते कल से तुलना के साथ।</string>
+
+    <string name="al_type_tomorrow_title">कल का मौसम</string>
+    <string name="al_type_tomorrow_subtitle">आने वाले कल का सारांश, हर शाम</string>
+    <string name="al_type_tomorrow_desc">हर शाम आने वाले कल का आसान सारांश, ताकि आप पहले से तैयारी कर सकें: आज से तुलना, बारिश, हवा और बर्फ़बारी।</string>
+
+    <string name="al_type_wardrobe_title">क्या पहनें</string>
+    <string name="al_type_wardrobe_subtitle">कपड़ों और साथ रखने की चीज़ों की सलाह</string>
+    <string name="al_type_wardrobe_desc">क्या पहनें और क्या साथ रखें, इसकी रोज़ाना सलाह। यह आपके सफ़र, आपको लगने वाली ठंड और घर व काम की जगह के मौसम के हिसाब से होती है।</string>
+
+    <string name="al_type_frost_title">पाले का अलर्ट</string>
+    <string name="al_type_frost_subtitle">रात में तापमान शून्य या उससे नीचे</string>
+    <string name="al_type_frost_desc">जब रात का तापमान आपकी तय सीमा तक गिरने का पूर्वानुमान हो, तो एक शाम पहले सूचना पाएं, ताकि आप पौधों, पाइप और पालतू जानवरों को बचा सकें और कार से बर्फ़ हटाने का समय रख सकें।</string>
+
+    <string name="al_type_uv_title">UV अलर्ट</string>
+    <string name="al_type_uv_subtitle">UV इंडेक्स आपकी सीमा से ऊपर</string>
+    <string name="al_type_uv_desc">जिस दिन UV इंडेक्स आपकी सीमा से ऊपर जाएगा, उस सुबह त्वचा को बचाने का रिमाइंडर, साथ में वे घंटे जब बचाव ज़रूरी है।</string>
+
+    <string name="al_type_heat_title">खतरनाक वेट-बल्ब</string>
+    <string name="al_type_heat_subtitle">जब गर्मी और नमी खतरनाक हो जाएं</string>
+    <string name="al_type_heat_desc">वेट-बल्ब तापमान गर्मी और नमी को मिलाकर बताता है कि पसीना आपको कितनी अच्छी तरह ठंडा कर सकता है। इसके खतरनाक स्तर पर पहुंचने का पूर्वानुमान होते ही चेतावनी पाएं, ताकि आप मेहनत कम करें, छांव या ठंडी जगह ढूंढें और पानी पीते रहें।</string>
+
+    <string name="al_type_air_title">वायु गुणवत्ता अलर्ट</string>
+    <string name="al_type_air_subtitle">वायु गुणवत्ता आपकी सीमा पर या उससे खराब</string>
+    <string name="al_type_air_desc">अलर्ट के समय यूरोपीय वायु गुणवत्ता सूचकांक का पूर्वानुमान जांचता है। अगर यह आपकी सीमा तक या उससे खराब होगा, तो आपको बाहर मेहनत कम करने की सूचना मिलेगी।</string>
+
+    <string name="al_type_pollen_title">पराग अलर्ट</string>
+    <string name="al_type_pollen_subtitle">आपकी एलर्जी वाला पराग बढ़ने पर</string>
+    <string name="al_type_pollen_desc">हर सुबह आपके चुने हुए एलर्जन के लिए पराग का पूर्वानुमान जांचता है और स्तर आपकी संवेदनशीलता से ऊपर होने पर बताता है। पराग का पूर्वानुमान यूरोप के लिए उपलब्ध है।</string>
+
+    <string name="al_type_tablet_title">एलर्जी की गोली का रिमाइंडर</string>
+    <string name="al_type_tablet_subtitle">गोली लेने का दैनिक रिमाइंडर</string>
+    <string name="al_type_tablet_desc">आपके चुने हुए समय पर रोज़ाना एक आसान रिमाइंडर। चाहें तो सिर्फ़ उन दिनों, जब पराग आपकी अलर्ट सीमा तक पहुंचे।</string>
+
+    <string name="al_type_pressure_title">वायुदाब गिरने का अलर्ट</string>
+    <string name="al_type_pressure_subtitle">वायुदाब में तेज़ गिरावट</string>
+    <string name="al_type_pressure_desc">वायुदाब अक्सर तूफ़ानी मौसम से पहले तेज़ी से गिरता है और इससे कुछ लोगों को सिरदर्द या माइग्रेन हो सकता है। 3 घंटे में वायुदाब तेज़ी से गिरने का पूर्वानुमान होने पर सूचना पाएं।</string>
+
+    <string name="al_type_friends_title">परिवार और दोस्त</string>
+    <string name="al_type_friends_subtitle">आपके अपनों की जगहों की चेतावनियां</string>
+    <string name="al_type_friends_desc">आपकी “परिवार और दोस्त” सूची में शामिल किसी व्यक्ति की जगह के लिए आधिकारिक चेतावनी जारी होने पर सूचना पाएं।</string>
+
+    <string name="al_type_ongoing_title">स्टेटस बार में मौसम</string>
+    <string name="al_type_ongoing_subtitle">मौजूदा तापमान हमेशा सामने</string>
+    <string name="al_type_ongoing_desc">स्टेटस बार में मौजूदा तापमान और आज के पूर्वानुमान वाली साइलेंट सूचना दिखाता है, जो बैकग्राउंड में रीफ़्रेश होती है।</string>
+
+    <string name="al_channel_warnings_title">मौसम की चेतावनियां</string>
+    <string name="al_channel_warnings_desc">खराब मौसम की आधिकारिक चेतावनियां</string>
+    <string name="al_channel_nowcast_title">जल्द होने वाली बारिश और बर्फ़बारी</string>
+    <string name="al_channel_nowcast_desc">एक घंटे के अंदर शुरू होने वाली बारिश या बर्फ़बारी</string>
+    <string name="al_channel_alerts_title">मौसम के अलर्ट</string>
+    <string name="al_channel_alerts_desc">बारिश, हवा, पाला, UV, वायु गुणवत्ता, पराग और वायुदाब के अलर्ट</string>
+    <string name="al_channel_daily_title">दैनिक जानकारी</string>
+    <string name="al_channel_daily_desc">सुबह की जानकारी, आने वाले कल का मौसम और क्या पहनें</string>
+    <string name="al_channel_reminders_title">रिमाइंडर</string>
+    <string name="al_channel_reminders_desc">एलर्जी की गोली का रिमाइंडर</string>
+    <string name="al_channel_friends_title">परिवार और दोस्त</string>
+    <string name="al_channel_friends_desc">आपके परिवार और दोस्तों की जगहों की चेतावनियां</string>
+    <string name="al_channel_ongoing_title">स्टेटस बार में मौसम</string>
+    <string name="al_channel_ongoing_desc">अभी का मौसम, हमेशा सामने</string>
+
+    <string name="al_checking_weather">मौसम देखा जा रहा है…</string>
+
+    <string name="al_severity_minor">मामूली</string>
+    <string name="al_severity_moderate">मध्यम</string>
+    <string name="al_severity_severe">गंभीर</string>
+    <string name="al_severity_extreme">चरम</string>
+    <string name="al_level_blue">ब्लू</string>
+    <string name="al_level_yellow">येलो</string>
+    <string name="al_level_amber">ऑरेंज</string>
+    <string name="al_level_red">रेड</string>
+    <string name="al_hazard_thunderstorm">आंधी-तूफ़ान</string>
+    <string name="al_hazard_wind">हवा</string>
+    <string name="al_hazard_rain">बारिश</string>
+    <string name="al_hazard_flood">बाढ़</string>
+    <string name="al_hazard_snow_ice">बर्फ़बारी और बर्फ़</string>
+    <string name="al_hazard_fog">कोहरा</string>
+    <string name="al_hazard_heat">गर्मी</string>
+    <string name="al_hazard_cold">ठंड</string>
+    <string name="al_hazard_coastal">तटीय खतरा</string>
+    <string name="al_hazard_fire">आग</string>
+    <string name="al_hazard_avalanche">हिमस्खलन</string>
+    <string name="al_hazard_tornado">बवंडर</string>
+    <string name="al_hazard_hurricane">हरिकेन</string>
+    <string name="al_hazard_dust">धूल</string>
+    <string name="al_hazard_weather">मौसम</string>
+
+    <string name="al_warning_title">%1$s चेतावनी: %2$s</string>
+    <string name="al_warning_title_friend">%1$s: %2$s चेतावनी (%3$s)</string>
+    <string name="al_warning_from_until">%1$s से %2$s तक</string>
+    <string name="al_warning_until">%1$s तक</string>
+    <string name="al_warning_issued_by">जारीकर्ता: %1$s</string>
+    <string name="al_warning_issued_by_via">जारीकर्ता: %1$s · स्रोत: %2$s</string>
+    <string name="al_warning_card_label">%1$s चेतावनी · %2$s</string>
+    <string name="al_warning_what_to_do">क्या करें</string>
+
+    <string name="al_test_warning_event">येलो चेतावनी: हवा</string>
+    <string name="al_test_warning_headline">यह मौसम की चेतावनी वाली सूचनाओं का टेस्ट है।</string>
+    <string name="al_test_warning_desc">%1$s के लिए अभी कोई चेतावनी लागू नहीं है। असली चेतावनियां ऐसी दिखती हैं।</string>
+    <string name="al_test_source">टेस्ट</string>
+
+    <string name="al_nowcast_chip_rain">बारिश</string>
+    <string name="al_nowcast_chip_snow">बर्फ़</string>
+    <string name="al_nowcast_chip_minutes">%1$d मि</string>
+    <string name="al_nowcast_raining_now">अभी बारिश हो रही है</string>
+    <string name="al_nowcast_snowing_now">अभी बर्फ़बारी हो रही है</string>
+    <string name="al_nowcast_raining_now_in">%1$s में अभी बारिश हो रही है</string>
+    <string name="al_nowcast_snowing_now_in">%1$s में अभी बर्फ़बारी हो रही है</string>
+    <plurals name="al_nowcast_ending_in">
+        <item quantity="one">करीब %1$d मिनट में रुकेगी</item>
+        <item quantity="other">करीब %1$d मिनट में रुकेगी</item>
+    </plurals>
+    <string name="al_nowcast_continuing">कुछ देर तक जारी रहेगी</string>
+    <string name="al_nowcast_kind_light_rain">हल्की बारिश</string>
+    <string name="al_nowcast_kind_rain">बारिश</string>
+    <string name="al_nowcast_kind_heavy_rain">तेज़ बारिश</string>
+    <string name="al_nowcast_kind_light_snow">हल्की बर्फ़बारी</string>
+    <string name="al_nowcast_kind_snow">बर्फ़बारी</string>
+    <string name="al_nowcast_kind_heavy_snow">तेज़ बर्फ़बारी</string>
+    <string name="al_nowcast_approaching">%1$s होने वाली है</string>
+    <string name="al_nowcast_approaching_place">%2$s में %1$s होने वाली है</string>
+    <string name="al_nowcast_rain_any_moment">बारिश किसी भी पल शुरू हो सकती है</string>
+    <string name="al_nowcast_snow_any_moment">बर्फ़बारी किसी भी पल शुरू हो सकती है</string>
+    <plurals name="al_nowcast_starting_in">
+        <item quantity="one">करीब %1$d मिनट में शुरू होगी</item>
+        <item quantity="other">करीब %1$d मिनट में शुरू होगी</item>
+    </plurals>
+    <string name="al_nowcast_test_title">बारिश होने वाली है (टेस्ट)</string>
+
+    <string name="al_rain_expected_at">%1$s पर बारिश के आसार</string>
+    <string name="al_snow_expected_at">%1$s पर बर्फ़बारी के आसार</string>
+    <string name="al_rain_advice">बाहर निकलने से पहले छाता साथ लें।</string>
+    <string name="al_snow_advice">गर्म कपड़े पहनें और सफ़र के लिए ज़्यादा समय रखें।</string>
+    <string name="al_rain_big_amount">%1$s संभावना %2$d%%, अगले %4$d घंटे में करीब %3$s।</string>
+    <string name="al_rain_big">%1$s संभावना %2$d%%।</string>
+    <string name="al_no_rain_title">बारिश के आसार नहीं</string>
+    <plurals name="al_no_rain_text">
+        <item quantity="one">अगले एक घंटे तक बारिश नहीं होगी। बारिश की संभावना होती, तो आपको यहां सूचना मिलती।</item>
+        <item quantity="other">अगले %1$d घंटों तक बारिश नहीं होगी। बारिश की संभावना होती, तो आपको यहां सूचना मिलती।</item>
+    </plurals>
+
+    <string name="al_storm_thunder_title">%1$s से आंधी-तूफ़ान की संभावना</string>
+    <string name="al_storm_thunder_text">बिजली गिरने, मूसलाधार बारिश और तेज़ झोंकों की संभावना है। घर या इमारत के अंदर रहने की योजना बनाएं।</string>
+    <string name="al_storm_gust_title">%2$s के आसपास %1$s तक के झोंके</string>
+    <string name="al_storm_gust_text">%1$s से तेज़ हवा चलेगी। खुली रखी चीज़ें बांध दें और बाइक, साइकिल या ऊंची गाड़ियां चलाते समय सावधान रहें।</string>
+
+    <string name="al_pressure_rapid">वायुदाब में तेज़ गिरावट (−%1$s)</string>
+    <string name="al_pressure_significant">वायुदाब में बड़ी गिरावट (−%1$s)</string>
+    <string name="al_pressure_moderate">वायुदाब में मध्यम गिरावट (−%1$s)</string>
+    <string name="al_pressure_text">पूर्वानुमान है कि %2$s से 3 घंटे में वायुदाब %1$s गिरेगा। आप अपने दिन की योजना इसी हिसाब से बना सकते हैं।</string>
+
+    <string name="al_heat_safe">वेट-बल्ब अभी सुरक्षित है</string>
+    <string name="al_heat_danger_now">अभी खतरनाक वेट-बल्ब: %1$s</string>
+    <string name="al_heat_danger_from">%1$s से खतरनाक वेट-बल्ब</string>
+    <string name="al_heat_text_at">%3$s के आसपास वेट-बल्ब %1$s तक (%2$s)। %4$s</string>
+    <string name="al_heat_text">वेट-बल्ब %1$s तक (%2$s)। %3$s</string>
+
+    <string name="al_ongoing_feels">महसूस %1$s</string>
+    <string name="al_ongoing_feels_high_low">महसूस %1$s · ↑%2$s ↓%3$s</string>
+    <string name="al_ongoing_wind">हवा %1$s %2$s</string>
+
+    <string name="al_wardrobe_title_today">आज क्या पहनें</string>
+    <string name="al_wardrobe_title_tomorrow">कल क्या पहनें</string>
+    <string name="al_frost_title">आज रात पाले की चेतावनी</string>
+    <string name="al_frost_none_title">आज रात पाले के आसार नहीं</string>
+    <string name="al_frost_low">न्यूनतम %1$s।</string>
+    <string name="al_frost_low_advice">न्यूनतम %1$s। अपने पौधों और पाइप को बचाएं और कार से बर्फ़ हटाने का समय रखें।</string>
+    <string name="al_uv_title">UV इंडेक्स: %1$d (%2$s)</string>
+    <string name="al_uv_peaks">%1$s के आसपास सबसे ज़्यादा।</string>
+    <string name="al_uv_peaks_protect">%1$s के आसपास सबसे ज़्यादा। %2$s से %3$s के बीच अपनी त्वचा को बचाएं।</string>
+    <string name="al_air_title">वायु गुणवत्ता: %1$s</string>
+    <string name="al_air_text">%2$s के आसपास यूरोपीय AQI %1$d तक।</string>
+    <string name="al_air_text_advice">%2$s के आसपास यूरोपीय AQI %1$d तक। बाहर ज़्यादा मेहनत वाले काम कम करें।</string>
+    <string name="al_tablet_title">एलर्जी की गोली का रिमाइंडर</string>
+    <string name="al_tablet_text">आपकी रोज़ की गोली का समय हो गया है।</string>
+
+    <string name="al_pollen_tree">पेड़</string>
+    <string name="al_pollen_grass">घास</string>
+    <string name="al_pollen_weed">खरपतवार</string>
+    <string name="al_pollen_trees">पेड़</string>
+    <string name="al_pollen_grasses">घास</string>
+    <string name="al_pollen_weeds">खरपतवार</string>
+    <string name="al_pollen_low_title">आज पराग कम है</string>
+    <string name="al_pollen_low_text">स्तर आपकी सीमा से नीचे है: %1$s।</string>
+    <string name="al_pollen_one_very_high_title">आज %1$s का पराग बहुत ज़्यादा</string>
+    <string name="al_pollen_one_high_title">आज %1$s का पराग ज़्यादा</string>
+    <string name="al_pollen_one_elevated_title">आज %1$s का पराग बढ़ा हुआ</string>
+    <string name="al_pollen_one_very_high_text">%1$s का पराग बहुत ज़्यादा है। बाहर निकलने से पहले तैयारी कर लें।</string>
+    <string name="al_pollen_one_high_text">%1$s का पराग ज़्यादा है। खिड़कियां बंद रखना बेहतर है।</string>
+    <string name="al_pollen_one_elevated_text">%1$s का पराग आज बढ़ा हुआ है।</string>
+    <string name="al_pollen_many_very_high_title">आज पराग का स्तर बहुत ज़्यादा</string>
+    <string name="al_pollen_many_high_title">आज पराग का स्तर ज़्यादा</string>
+    <string name="al_pollen_many_elevated_title">आज पराग का स्तर बढ़ा हुआ</string>
+    <string name="al_pollen_many_text">बढ़ा हुआ: %1$s। खिड़कियां बंद रखना बेहतर है।</string>
+
+    <string name="al_test_choose_place">पहले कोई जगह चुनें</string>
+    <string name="al_test_load_failed">पूर्वानुमान लोड नहीं हो सका</string>
+    <string name="al_test_no_wet_bulb">इस जगह के लिए वेट-बल्ब डेटा नहीं है</string>
+    <string name="al_test_nothing_now">अभी बताने लायक कुछ नहीं है</string>
+    <string name="al_test_nothing_title">बताने लायक कुछ नहीं</string>
+    <string name="al_test_nothing_text">अगले कुछ घंटों में मौसम आपकी अलर्ट सीमा तक नहीं पहुंचेगा।</string>
+    <string name="al_test_sent">भेज दी गई। अपनी सूचनाएं देखें।</string>
+
+    <string name="al_cmp_same_1">मौसम लगभग बीते कल जैसा ही।</string>
+    <string name="al_cmp_same_2">तापमान बीते कल जैसा।</string>
+    <string name="al_cmp_same_3">बीते कल से कोई खास फ़र्क नहीं।</string>
+    <string name="al_cmp_warmer_slight_1">बीते कल से ज़रा सा गर्म।</string>
+    <string name="al_cmp_warmer_slight_2">बीते कल से थोड़ा गर्म।</string>
+    <string name="al_cmp_warmer_slight_3">बीते कल से तापमान थोड़ा ज़्यादा।</string>
+    <string name="al_cmp_cooler_slight_1">बीते कल से ज़रा सा ठंडा।</string>
+    <string name="al_cmp_cooler_slight_2">बीते कल से थोड़ा ठंडा।</string>
+    <string name="al_cmp_cooler_slight_3">बीते कल से तापमान थोड़ा कम।</string>
+    <string name="al_cmp_warmer_1">बीते कल से कुछ डिग्री गर्म।</string>
+    <string name="al_cmp_warmer_2">बीते कल से साफ़ तौर पर गर्म।</string>
+    <string name="al_cmp_warmer_3">बीते कल से ज़्यादा गर्म।</string>
+    <string name="al_cmp_cooler_1">बीते कल से कुछ डिग्री ठंडा।</string>
+    <string name="al_cmp_cooler_2">बीते कल से साफ़ तौर पर ठंडा।</string>
+    <string name="al_cmp_cooler_3">बीते कल से ज़्यादा ठंडा।</string>
+    <string name="al_cmp_warmer_big_1">बीते कल से काफ़ी ज़्यादा गर्म।</string>
+    <string name="al_cmp_warmer_big_2">बीते कल से बहुत गर्म।</string>
+    <string name="al_cmp_warmer_big_3">बीते कल से तापमान में बड़ा उछाल।</string>
+    <string name="al_cmp_colder_big_1">बीते कल से काफ़ी ज़्यादा ठंडा।</string>
+    <string name="al_cmp_colder_big_2">बीते कल से बहुत ठंडा।</string>
+    <string name="al_cmp_colder_big_3">बीते कल से तापमान में बड़ी गिरावट।</string>
+
+    <string name="al_cond_thunder">आंधी-तूफ़ान की संभावना है।</string>
+    <string name="al_cond_snow">बर्फ़बारी की संभावना है।</string>
+    <string name="al_cond_freezing">जमाने वाली बारिश हो सकती है, संभलकर चलें।</string>
+    <string name="al_cond_heavy_rain">तेज़ बारिश के आसार हैं, छाता साथ रखें।</string>
+    <string name="al_cond_rain">बारिश के आसार हैं, छाता साथ रखें।</string>
+    <string name="al_cond_drizzle">हल्की बूंदाबांदी की संभावना है।</string>
+    <string name="al_cond_fog">कोहरा रहेगा, गाड़ी सावधानी से चलाएं।</string>
+    <string name="al_cond_windy">दिन में काफ़ी हवा चलेगी, झोंके भी आ सकते हैं।</string>
+    <string name="al_cond_cloudy">दिन में ज़्यादातर समय बादल छाए रहेंगे।</string>
+    <string name="al_cond_partly">ज़्यादातर धूप रहेगी, कुछ बादल भी होंगे।</string>
+    <string name="al_cond_clear">आसमान साफ़ रहेगा।</string>
+    <string name="al_cond_mixed">मौसम मिला-जुला रहेगा।</string>
+
+    <string name="al_timing_rain_until">%1$s से %2$s तक बारिश की संभावना (%3$d%%)।</string>
+    <string name="al_timing_snow_until">%1$s से %2$s तक बर्फ़बारी की संभावना (%3$d%%)।</string>
+    <string name="al_timing_thunder_until">%1$s से %2$s तक आंधी-तूफ़ान की संभावना (%3$d%%)।</string>
+    <string name="al_timing_drizzle_until">%1$s से %2$s तक बूंदाबांदी की संभावना (%3$d%%)।</string>
+    <string name="al_timing_rain">%1$s से बारिश की संभावना (%2$d%%)।</string>
+    <string name="al_timing_snow">%1$s से बर्फ़बारी की संभावना (%2$d%%)।</string>
+    <string name="al_timing_thunder">%1$s से आंधी-तूफ़ान की संभावना (%2$d%%)।</string>
+    <string name="al_timing_drizzle">%1$s से बूंदाबांदी की संभावना (%2$d%%)।</string>
+
+    <string name="al_brief_gusts">%1$s तक के झोंके।</string>
+    <string name="al_brief_uv">दोपहर के आसपास UV %1$d (%2$s)।</string>
+    <string name="al_brief_today_title">आज: %1$s, %2$s / %3$s</string>
+    <string name="al_brief_tomorrow_title">कल: %1$s, %2$s / %3$s</string>
+    <string name="al_tmr_unknown">पूरा पूर्वानुमान ऐप में देखें।</string>
+    <string name="al_tmr_much_warmer">कल आज से काफ़ी ज़्यादा गर्मी रहेगी।</string>
+    <string name="al_tmr_warmer">कल आज से थोड़ी ज़्यादा गर्मी रहेगी।</string>
+    <string name="al_tmr_much_colder">कल आज से काफ़ी ज़्यादा ठंड रहेगी।</string>
+    <string name="al_tmr_colder">कल आज से थोड़ी ज़्यादा ठंड रहेगी।</string>
+    <string name="al_tmr_similar">तापमान आज जैसा ही रहेगा।</string>
+    <string name="al_tmr_snow">गर्म कपड़े पहनें, न्यूनतम तापमान करीब %1$s रहेगा।</string>
+    <string name="al_tmr_umbrella_must">छाता ज़रूर साथ रखें।</string>
+    <string name="al_tmr_umbrella_maybe">छाता काम आ सकता है।</string>
+    <string name="al_tmr_gusty">टोपी संभालकर रखें, तेज़ झोंके चलेंगे।</string>
+    <string name="al_tmr_highs">अधिकतम करीब %1$s, रात में %2$s तक गिरेगा।</string>
+
+    <string name="al_cool_critical">बेहद खतरनाक</string>
+    <string name="al_cool_critical_text">हालात खतरनाक हैं। ज़्यादा देर बाहर न रहें और एयर कंडीशनर वाली जगह पर जाएं।</string>
+    <string name="al_cool_very_difficult">बहुत मुश्किल</string>
+    <string name="al_cool_very_difficult_text">शरीर पर काफ़ी ज़ोर पड़ेगा। मेहनत वाले काम न करें और छांव में आराम करें।</string>
+    <string name="al_cool_difficult">मुश्किल</string>
+    <string name="al_cool_difficult_text">बाहर मेहनत वाले काम कम करें। ठंडी, छायादार जगह पर आराम करें और खूब पानी पिएं।</string>
+    <string name="al_cool_reduced">सीमित</string>
+    <string name="al_cool_reduced_text">सबसे गर्म घंटों में थोड़ी-थोड़ी देर में छांव में आराम करें और पानी पीते रहें।</string>
+    <string name="al_cool_good">अच्छा</string>
+    <string name="al_cool_good_text">बाहर के कामों के लिए आरामदायक। हमेशा की तरह पानी पीते रहें।</string>
+    <string name="al_cool_normal">सामान्य</string>
+    <string name="al_cool_normal_text">किसी सावधानी की ज़रूरत नहीं। बेफ़िक्र होकर बाहर समय बिताएं।</string>
+
+    <string name="al_eaqi_good">अच्छी</string>
+    <string name="al_eaqi_fair">ठीक-ठाक</string>
+    <string name="al_eaqi_moderate">मध्यम</string>
+    <string name="al_eaqi_poor">खराब</string>
+    <string name="al_eaqi_very_poor">बहुत खराब</string>
+    <string name="al_eaqi_extremely_poor">बेहद खराब</string>
+
+    <string name="al_wear_winter_coat">सर्दियों का कोट</string>
+    <string name="al_wear_hat_gloves">टोपी और दस्ताने</string>
+    <string name="al_wear_thermal_layers">थर्मल कपड़े</string>
+    <string name="al_wear_warm_sweater">गर्म स्वेटर</string>
+    <string name="al_wear_light_jacket">हल्की जैकेट</string>
+    <string name="al_wear_long_sleeve">पूरी बाजू के कपड़े</string>
+    <string name="al_wear_light_top">हल्का टॉप</string>
+    <string name="al_wear_layers">परतों में कपड़े</string>
+    <string name="al_wear_breathable_shoes">हवादार जूते</string>
+    <string name="al_wear_snow_boots">स्नो बूट</string>
+    <string name="al_wear_raincoat">रेनकोट</string>
+    <string name="al_wear_waterproof_shoes">वाटरप्रूफ़ जूते</string>
+    <string name="al_wear_rain_jacket">रेन जैकेट</string>
+    <string name="al_wear_water_resistant_shoes">पानी से बचाने वाले जूते</string>
+    <string name="al_wear_umbrella">छाता</string>
+    <string name="al_wear_waterproof_hood">वाटरप्रूफ़ हुड</string>
+    <string name="al_wear_windbreaker">विंडब्रेकर</string>
+    <string name="al_wear_sun">धूप का चश्मा और SPF</string>
+    <string name="al_wear_summary">अधिकतम %1$s, न्यूनतम %2$s।</string>
+    <string name="al_day_today">आज</string>
+    <string name="al_day_tomorrow">कल</string>
+
+    <string name="al_screen_title">अलर्ट</string>
+    <string name="al_screen_subtitle">चेतावनियों, बारिश और आपके रोज़ के प्लान के लिए सूचनाएं</string>
+    <string name="al_on">चालू</string>
+    <string name="al_off">बंद</string>
+    <string name="al_status_all_day">पूरे दिन, %1$s–%2$s</string>
+    <string name="al_status_daily_at">रोज़ %1$s पर</string>
+    <string name="al_status_always_on">हमेशा चालू</string>
+    <plurals name="al_status_checks_every">
+        <item quantity="one">हर %1$d मिनट में जांच</item>
+        <item quantity="other">हर %1$d मिनट में जांच</item>
+    </plurals>
+    <string name="al_banner_notif_title">सूचनाएं बंद हैं</string>
+    <string name="al_banner_notif_body">सूचनाओं की अनुमति दें, ताकि चेतावनियां और अलर्ट आप तक समय पर पहुंचें।</string>
+    <string name="al_banner_notif_action">सूचनाओं की अनुमति दें</string>
+    <string name="al_banner_exact_title">बिल्कुल सही समय के लिए</string>
+    <string name="al_banner_exact_body">“अलार्म और रिमाइंडर” की अनुमति दें, ताकि दैनिक अलर्ट ठीक आपके तय किए समय पर आएं (नहीं तो करीब 10 मिनट आगे-पीछे हो सकते हैं)।</string>
+    <string name="al_banner_exact_action">सेटिंग में अनुमति दें</string>
+    <string name="al_not_now">अभी नहीं</string>
+    <string name="al_active_warnings">लागू चेतावनियां</string>
+    <string name="al_active_warnings_place">लागू चेतावनियां · %1$s</string>
+    <string name="al_no_warnings">कोई चेतावनी लागू नहीं</string>
+    <string name="al_checked_with">%1$s से जांचा गया</string>
+    <string name="al_coverage">आधिकारिक चेतावनियां अमेरिका, कनाडा और 37 यूरोपीय देशों के लिए उपलब्ध हैं</string>
+    <string name="al_recent">हाल की सूचनाएं</string>
+    <string name="al_clear">मिटाएं</string>
+    <string name="al_quiet_hours">शांत घंटे</string>
+    <string name="al_quiet_hours_desc">रात में अलर्ट बिना आवाज़ के आते हैं। ऑरेंज और रेड चेतावनियों की आवाज़ फिर भी आएगी।</string>
+    <string name="al_quiet_from">कब से</string>
+    <string name="al_quiet_until">कब तक</string>
+    <string name="al_ok">ठीक है</string>
+    <string name="al_cancel">रद्द करें</string>
+
+    <string name="al_how_it_works">यह कैसे काम करता है</string>
+    <string name="al_active_hours">चालू रहने का समय</string>
+    <string name="al_notification_time">सूचना का समय</string>
+    <string name="al_check">जांच</string>
+    <string name="al_all_day">पूरे दिन</string>
+    <string name="al_once_daily">दिन में एक बार</string>
+    <string name="al_start">शुरू</string>
+    <string name="al_end">खत्म</string>
+    <string name="al_reminder_time">रिमाइंडर का समय</string>
+    <string name="al_alert_time">अलर्ट का समय</string>
+    <string name="al_location">जगह</string>
+    <string name="al_home_location">घर की जगह</string>
+    <string name="al_work_location">काम की जगह</string>
+    <string name="al_checking_forecast">पूर्वानुमान देखा जा रहा है…</string>
+    <string name="al_send_test">टेस्ट सूचना भेजें</string>
+
+    <string name="al_loc_not_set">सेट नहीं है</string>
+    <string name="al_loc_not_set_sub">पूरे दिन घर की जगह इस्तेमाल करें</string>
+    <string name="al_loc_auto">ऐप के मुताबिक</string>
+    <string name="al_loc_auto_sub">जो भी जगह आप देख रहे हों</string>
+    <string name="al_loc_current">मौजूदा जगह</string>
+    <string name="al_loc_current_sub">आपके डिवाइस की लोकेशन</string>
+
+    <string name="al_disclaimer_warnings">मौसम की चेतावनियां सिर्फ़ जानकारी के लिए हैं। हमेशा अपनी राष्ट्रीय मौसम सेवा और स्थानीय प्रशासन की आधिकारिक सलाह मानें।</string>
+    <string name="al_disclaimer_pollen">पराग का डेटा सिर्फ़ जानकारी के लिए है और विशेषज्ञ की सलाह की जगह नहीं ले सकता।</string>
+    <string name="al_disclaimer_health">यह चिकित्सीय सलाह नहीं है। सेहत से जुड़ी चिंता होने पर डॉक्टर से सलाह लें।</string>
+    <string name="al_disclaimer_precip">वर्षा के पूर्वानुमान सिर्फ़ अंदाज़ा होते हैं और असल मौसम से अलग हो सकते हैं।</string>
+
+    <string name="al_legend_yellow">खराब मौसम हो सकता है। सतर्क और तैयार रहें।</string>
+    <string name="al_legend_amber">खराब मौसम की काफ़ी संभावना है। सुरक्षित रहने के लिए कदम उठाएं।</string>
+    <string name="al_legend_red">बेहद खराब मौसम। जान को खतरा — तुरंत कदम उठाएं।</string>
+
+    <string name="al_opt_alert_levels">अलर्ट के स्तर</string>
+    <string name="al_opt_notify_from">इस स्तर से सूचना दें</string>
+    <string name="al_opt_saved_locations">सहेजी गई जगहें</string>
+    <string name="al_opt_saved_locations_sub">मौजूदा जगह और हर सहेजी गई जगह की चेतावनियों की भी सूचना दें</string>
+    <string name="al_opt_manage_friends">परिवार और दोस्त मैनेज करें</string>
+    <string name="al_opt_sensitivity">संवेदनशीलता</string>
+    <string name="al_opt_intensity">तीव्रता</string>
+    <string name="al_opt_intensity_any">कोई भी</string>
+    <string name="al_opt_intensity_moderate">मध्यम+</string>
+    <string name="al_opt_intensity_heavy">तेज़</string>
+    <string name="al_opt_heads_up">कितना पहले बताएं</string>
+    <plurals name="al_opt_min_before">
+        <item quantity="one">%1$d मिनट पहले</item>
+        <item quantity="other">%1$d मिनट पहले</item>
+    </plurals>
+    <string name="al_opt_include_snow">बर्फ़बारी भी शामिल करें</string>
+    <string name="al_opt_rain">बारिश</string>
+    <string name="al_opt_lookahead_window">कितने घंटे आगे तक</string>
+    <string name="al_opt_hours_short">%1$d घं</string>
+    <string name="al_opt_chance_of_rain">बारिश की संभावना</string>
+    <string name="al_opt_percent_or_more">%1$d%% या ज़्यादा</string>
+    <string name="al_opt_thresholds">सीमाएं</string>
+    <string name="al_opt_threshold">सीमा</string>
+    <string name="al_opt_gusts">झोंके</string>
+    <string name="al_opt_look_ahead">कितना आगे देखें</string>
+    <string name="al_opt_frost_low">रात का न्यूनतम तापमान इतना या कम</string>
+    <string name="al_opt_uv_above">UV इंडेक्स इससे ज़्यादा</string>
+    <string name="al_opt_uv_caption">अलर्ट के लिए UV का न्यूनतम स्तर स्लाइडर से तय करें।</string>
+    <string name="al_opt_warn_from">इस स्तर से चेतावनी दें</string>
+    <string name="al_opt_heat_caption">करीब 31° वेट-बल्ब पर शरीर खुद को ठंडा नहीं रख पाता, छांव में आराम करते हुए भी नहीं।</string>
+    <string name="al_opt_alert_from">इस स्तर से अलर्ट दें</string>
+    <string name="al_opt_my_allergies">मेरी एलर्जी</string>
+    <string name="al_opt_allergy_trees">पेड़ (एल्डर, बर्च, जैतून)</string>
+    <string name="al_opt_allergy_grass">घास</string>
+    <string name="al_opt_allergy_weeds">खरपतवार (मगवर्ट, रैगवीड)</string>
+    <string name="al_opt_sens_low">कम</string>
+    <string name="al_opt_sens_moderate">मध्यम</string>
+    <string name="al_opt_sens_high">ज़्यादा</string>
+    <string name="al_opt_options">विकल्प</string>
+    <string name="al_opt_pollen_days">सिर्फ़ ज़्यादा पराग वाले दिन</string>
+    <string name="al_opt_pollen_days_sub">पराग अलर्ट में चुनी गई एलर्जी और संवेदनशीलता के मुताबिक</string>
+    <string name="al_opt_drop_threshold">गिरावट की सीमा</string>
+    <string name="al_opt_drop_low">कम (%1$s hPa/3 घं)</string>
+    <string name="al_opt_drop_medium">मध्यम (%1$s hPa/3 घं)</string>
+    <string name="al_opt_drop_high">ज़्यादा (%1$s hPa/3 घं)</string>
+    <string name="al_opt_drop_sub">छोटी गिरावट चुनने पर अलर्ट ज़्यादा संवेदनशील होंगे</string>
+    <string name="al_opt_you">आप</string>
+    <string name="al_opt_commute">रोज़ का सफ़र</string>
+    <string name="al_opt_commute_walk">पैदल और साइकिल</string>
+    <string name="al_opt_commute_transit">बस, मेट्रो और कार</string>
+    <string name="al_opt_commute_mixed">मिला-जुला</string>
+    <string name="al_opt_commute_walk_sub">खुले में सफ़र, जिसमें हवा, पानी के छींटे और ठंड ज़्यादा लगती है</string>
+    <string name="al_opt_commute_transit_sub">मेट्रो, बस या कार, मौसम से ज़्यादातर बचाव</string>
+    <string name="al_opt_commute_mixed_sub">स्टेशन या स्टॉप तक पैदल, मिला-जुला सफ़र या सामान्य सलाह</string>
+    <string name="al_opt_temp_sensitivity">तापमान के प्रति संवेदनशीलता</string>
+    <string name="al_opt_feel_cold">ठंड लगती है</string>
+    <string name="al_opt_feel_normal">सामान्य</string>
+    <string name="al_opt_feel_warm">गर्मी लगती है</string>
+    <string name="al_opt_temp_sensitivity_sub">आपको ठंड या गर्मी कितनी जल्दी लगती है, उसके हिसाब से सलाह बदलती है</string>
+
+    <string name="al_how_warnings">करीब हर 30 मिनट में ऐप आपकी जगह के लिए राष्ट्रीय मौसम सेवा की जानकारी जांचता है। हर चेतावनी की सूचना एक बार मिलती है और उसका स्तर बढ़ने पर दोबारा। ऑरेंज और रेड चेतावनियां शांत घंटों में भी आवाज़ करती हैं।</string>
+    <string name="al_how_warnings_saved">करीब हर 30 मिनट में ऐप आपकी जगह और सहेजी गई जगहों के लिए राष्ट्रीय मौसम सेवा की जानकारी जांचता है। हर चेतावनी की सूचना एक बार मिलती है और उसका स्तर बढ़ने पर दोबारा। ऑरेंज और रेड चेतावनियां शांत घंटों में भी आवाज़ करती हैं।</string>
+    <string name="al_how_nowcast_rain">बारिश</string>
+    <string name="al_how_nowcast_rain_snow">बारिश या बर्फ़बारी</string>
+    <string name="al_how_nowcast_moderate_rain">मध्यम बारिश</string>
+    <string name="al_how_nowcast_moderate_rain_snow">मध्यम बारिश या बर्फ़बारी</string>
+    <string name="al_how_nowcast_heavy_rain">तेज़ बारिश</string>
+    <string name="al_how_nowcast_heavy_rain_snow">तेज़ बारिश या बर्फ़बारी</string>
+    <plurals name="al_how_nowcast">
+        <item quantity="one">हर 15 मिनट में ऐप वर्षा का 15 मिनट वाला तात्कालिक पूर्वानुमान जांचता है। जब %1$d मिनट के अंदर %2$s होने वाली हो, तो आपको लाइव काउंटडाउन मिलता है, जो शुरू होने तक अपडेट होता रहता है और फिर बताता है कि यह कब रुकेगी। Android 16 पर यह स्टेटस बार में लाइव अपडेट चिप के रूप में दिखता है।</item>
+        <item quantity="other">हर 15 मिनट में ऐप वर्षा का 15 मिनट वाला तात्कालिक पूर्वानुमान जांचता है। जब %1$d मिनट के अंदर %2$s होने वाली हो, तो आपको लाइव काउंटडाउन मिलता है, जो शुरू होने तक अपडेट होता रहता है और फिर बताता है कि यह कब रुकेगी। Android 16 पर यह स्टेटस बार में लाइव अपडेट चिप के रूप में दिखता है।</item>
+    </plurals>
+    <plurals name="al_how_rain_all_day">
+        <item quantity="one">%2$s से %3$s के बीच करीब हर 15 मिनट में ऐप अगले %1$d घंटे का पूर्वानुमान देखता है। बारिश की संभावना %4$d%% तक पहुंचने पर आपको सूचना मिलेगी, 3 घंटे में ज़्यादा से ज़्यादा एक बार।</item>
+        <item quantity="other">%2$s से %3$s के बीच करीब हर 15 मिनट में ऐप अगले %1$d घंटों का पूर्वानुमान देखता है। बारिश की संभावना %4$d%% तक पहुंचने पर आपको सूचना मिलेगी, 3 घंटे में ज़्यादा से ज़्यादा एक बार।</item>
+    </plurals>
+    <plurals name="al_how_rain_once">
+        <item quantity="one">%2$s पर ऐप अगले एक घंटे का पूर्वानुमान जांचता है। अगर बारिश की संभावना %3$d%% तक पहुंचती है, तो आपको बारिश शुरू होने के अनुमानित समय के साथ सूचना मिलेगी।</item>
+        <item quantity="other">%2$s पर ऐप अगले %1$d घंटों का पूर्वानुमान जांचता है। अगर बारिश की संभावना %3$d%% तक पहुंचती है, तो आपको बारिश शुरू होने के अनुमानित समय के साथ सूचना मिलेगी।</item>
+    </plurals>
+    <plurals name="al_how_storm">
+        <item quantity="one">हर 30 मिनट में ऐप देखता है कि अगले %1$d घंटे में %2$s या उससे तेज़ झोंके या आंधी-तूफ़ान तो नहीं आने वाले। 8 घंटे में ज़्यादा से ज़्यादा एक अलर्ट।</item>
+        <item quantity="other">हर 30 मिनट में ऐप देखता है कि अगले %1$d घंटों में %2$s या उससे तेज़ झोंके या आंधी-तूफ़ान तो नहीं आने वाले। 8 घंटे में ज़्यादा से ज़्यादा एक अलर्ट।</item>
+    </plurals>
+    <string name="al_how_today">%1$s पर आपको छोटी सी जानकारी मिलती है: मौसम, अधिकतम और न्यूनतम तापमान, बारिश की संभावना कब है, तेज़ हवा या UV और बीते कल से तुलना।</string>
+    <string name="al_how_tomorrow">%1$s पर ऐप आने वाले कल का पूर्वानुमान देखता है और छोटा, आसान सारांश भेजता है कि मौसम कैसा रहेगा और आज से कितना अलग होगा।</string>
+    <string name="al_how_wardrobe">%1$s पर (15:00 के बाद का समय चुनने पर एक शाम पहले) ऐप उन घंटों का मौसम देखता है जब आप बाहर होते हैं, आपको लगने वाली ठंड और आपके सफ़र का ध्यान रखता है और बताता है कि क्या पहनें और क्या साथ रखें।</string>
+    <string name="al_how_wardrobe_work">09:00–17:00 के लिए आपकी काम की जगह का पूर्वानुमान इस्तेमाल होता है।</string>
+    <string name="al_how_frost">%1$s पर ऐप आज रात से कल सुबह 10:00 तक का सबसे कम तापमान जांचता है। अगर यह %2$s या उससे नीचे जाएगा, तो आपको पाले की चेतावनी मिलेगी।</string>
+    <string name="al_how_uv">%1$s पर ऐप आज का UV पूर्वानुमान जांचता है। अगर यह %2$d से ऊपर जाएगा, तो आपको बताया जाएगा कि UV सबसे ज़्यादा कब होगा और त्वचा को कब बचाना है।</string>
+    <plurals name="al_how_heat">
+        <item quantity="one">हर 30 मिनट में ऐप अभी का और अगले एक घंटे का वेट-बल्ब तापमान जांचता है। इसके %2$s (%3$s) तक पहुंचने पर आपको तुरंत चेतावनी मिलती है और उसी दिन दोबारा तभी, जब हालात और बिगड़ें। ये अलर्ट शांत घंटों में भी आवाज़ करते हैं।</item>
+        <item quantity="other">हर 30 मिनट में ऐप अभी का और अगले %1$d घंटों का वेट-बल्ब तापमान जांचता है। इसके %2$s (%3$s) तक पहुंचने पर आपको तुरंत चेतावनी मिलती है और उसी दिन दोबारा तभी, जब हालात और बिगड़ें। ये अलर्ट शांत घंटों में भी आवाज़ करते हैं।</item>
+    </plurals>
+    <string name="al_how_air">%1$s पर ऐप अगले 18 घंटों के लिए यूरोपीय वायु गुणवत्ता सूचकांक जांचता है। अगर स्तर “%2$s” या उससे बदतर होगा, तो आपको अलर्ट मिलेगा।</string>
+    <string name="al_how_pollen">%1$s पर ऐप पराग का पूर्वानुमान जांचता है (%2$s)।</string>
+    <string name="al_how_pollen_fallback">आपके एलर्जन</string>
+    <string name="al_how_pollen_low">कम संवेदनशीलता पर आपको बहुत ज़्यादा स्तर से अलर्ट मिलता है।</string>
+    <string name="al_how_pollen_moderate">मध्यम संवेदनशीलता पर आपको ज़्यादा स्तर से अलर्ट मिलता है।</string>
+    <string name="al_how_pollen_high">ज़्यादा संवेदनशीलता पर आपको मध्यम स्तर से अलर्ट मिलता है।</string>
+    <string name="al_how_tablet">रोज़ %1$s पर रिमाइंडर।</string>
+    <string name="al_how_tablet_pollen">रोज़ %1$s पर रिमाइंडर, सिर्फ़ उन दिनों जब पराग आपकी अलर्ट सीमा तक पहुंचे।</string>
+    <string name="al_how_pressure">हर 30 मिनट में ऐप देखता है कि अगले 12 घंटों में वायुदाब 3 घंटे के अंदर %1$d hPa या उससे ज़्यादा तो नहीं गिरेगा। 18 घंटे में ज़्यादा से ज़्यादा एक अलर्ट।</string>
+    <string name="al_how_friends">करीब हर 40 मिनट में ऐप “परिवार और दोस्त” की हर जगह के लिए आधिकारिक चेतावनियां जांचता है और %1$s या उससे ऊपर के स्तर की चेतावनियों के बारे में आपको बताता है।</string>
+    <string name="al_how_ongoing">एक साइलेंट सूचना स्टेटस बार में मौजूदा तापमान दिखाती रहती है, साथ में आज का अधिकतम और न्यूनतम तापमान, बारिश का समय और अगले कुछ घंटे। यह बैकग्राउंड में हर 15–30 मिनट में रीफ़्रेश होती है।</string>
+
+    <plurals name="al_more_warnings">
+        <item quantity="one">+%1$d और चेतावनी</item>
+        <item quantity="other">+%1$d और चेतावनियां</item>
+    </plurals>
+    <string name="al_warnings_title">मौसम की चेतावनियां</string>
+    <string name="al_warning_notifications">चेतावनी की सूचनाएं</string>
+    <string name="al_no_warnings_sentence">कोई चेतावनी लागू नहीं है।</string>
+    <string name="al_no_warnings_for">%1$s के लिए कोई चेतावनी लागू नहीं है।</string>
+    <string name="al_warnings_sources">चेतावनियां हर जगह की राष्ट्रीय मौसम सेवा से आती हैं: NWS (अमेरिका), Environment and Climate Change Canada, Deutscher Wetterdienst (Bright Sky के ज़रिए) और 36 अन्य यूरोपीय देशों के लिए MeteoAlarm/EUMETNET। ये सिर्फ़ जानकारी के लिए हैं। हमेशा अपनी राष्ट्रीय मौसम सेवा और स्थानीय प्रशासन की आधिकारिक सलाह मानें।</string>
+    <string name="al_wardrobe_card_title">क्या पहनें</string>
+    <string name="al_wardrobe_settings">कपड़ों की सलाह की सेटिंग</string>
+    <string name="al_wardrobe_no_data">आपके बाहर रहने के घंटों के लिए पूर्वानुमान का पर्याप्त डेटा नहीं है।</string>
+</resources>

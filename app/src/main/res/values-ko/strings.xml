@@ -30,7 +30,6 @@
     <string name="radar_title">강수 레이더</string>
     <string name="radar_open_map">지도</string>
     <string name="radar_forecast">예보</string>
-    <string name="radar_unavailable">지금은 레이더를 사용할 수 없습니다</string>
     <string name="radar_credit">레이더 © RainViewer · 지도 © OpenStreetMap 기여자, © CARTO</string>
     <string name="graph_wind_legend">바람(%1$s)</string>
     <string name="graph_gust_legend">돌풍</string>

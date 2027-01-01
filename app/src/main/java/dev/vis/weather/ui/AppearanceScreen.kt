@@ -3,6 +3,14 @@
 package dev.vis.weather.ui
 
 import android.os.Build
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.Dispatchers
+import dev.vis.weather.data.CustomFont
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.material.icons.rounded.FontDownload
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
@@ -138,6 +146,15 @@ fun AppearanceScreen(settings: Settings, update: ((Settings) -> Settings) -> Uni
     val context = LocalContext.current
     val app = LocalAppColors.current
     val haptics = rememberWeatherHaptics(settings)
+    val scope = rememberCoroutineScope()
+    val ownFont = remember(settings.customFont) { CustomFont.file(context, settings.customFont) != null }
+    val pickFont = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) scope.launch {
+            val id = withContext(Dispatchers.IO) { CustomFont.import(context, uri) }
+            if (id == null) android.widget.Toast.makeText(context, R.string.s_ap_font_invalid, android.widget.Toast.LENGTH_LONG).show()
+            else update { it.copy(customFont = id, readingFont = ReadingFont.CUSTOM) }
+        }
+    }
     var previewKind by rememberSaveable { mutableStateOf(app.mood?.kind ?: SkyKind.Default) }
     var customOpen by remember { mutableStateOf(false) }
     var iconsOpen by rememberSaveable { mutableStateOf(false) }
@@ -222,12 +239,12 @@ fun AppearanceScreen(settings: Settings, update: ((Settings) -> Settings) -> Uni
 
         item(key = "text") {
             SettingsGroup(stringResource(R.string.s_ap_group_text), w) {
-                val n = 4
+                val n = 5
                 SettingsChoice(
                     stringResource(R.string.s_ap_font_style), Icons.Rounded.TextFields, MaterialShapes.Square, 0, n,
                     FontStyle.entries, settings.fontStyle,
                     { when (it) { FontStyle.DEFAULT -> L.s(R.string.s_ap_font_default); FontStyle.CHUNKY -> L.s(R.string.s_ap_font_chunky); FontStyle.TALL -> L.s(R.string.s_ap_font_tall) } },
-                    subtitle = if (settings.readingFont != ReadingFont.NONE) stringResource(R.string.s_ap_font_replaced) else "Google Sans Flex",
+                    subtitle = if (settings.readingFont != ReadingFont.NONE && (settings.readingFont != ReadingFont.CUSTOM || ownFont)) stringResource(R.string.s_ap_font_replaced) else "Google Sans Flex",
                 ) { v -> haptics.onTick(); update { it.copy(fontStyle = v) } }
                 SettingsChoice(
                     stringResource(R.string.s_ap_edges), Icons.Rounded.RoundedCorner, MaterialShapes.Cookie6Sided, 1, n,
@@ -237,10 +254,15 @@ fun AppearanceScreen(settings: Settings, update: ((Settings) -> Settings) -> Uni
                 FontSample(2, n)
                 SettingsChoice(
                     stringResource(R.string.s_ap_reading_font), Icons.Rounded.Accessibility, MaterialShapes.Circle, 3, n,
-                    ReadingFont.entries, settings.readingFont,
-                    { when (it) { ReadingFont.NONE -> L.s(R.string.s_ap_reading_none); ReadingFont.LEXEND -> "Lexend"; ReadingFont.OPEN_DYSLEXIC -> L.s(R.string.s_ap_reading_dyslexic) } },
+                    ReadingFont.entries.filter { it != ReadingFont.CUSTOM || ownFont }, settings.readingFont.takeIf { it != ReadingFont.CUSTOM || ownFont } ?: ReadingFont.NONE,
+                    { when (it) { ReadingFont.CUSTOM -> L.s(R.string.s_ap_reading_own); ReadingFont.NONE -> L.s(R.string.s_ap_reading_none); ReadingFont.LEXEND -> "Lexend"; ReadingFont.OPEN_DYSLEXIC -> L.s(R.string.s_ap_reading_dyslexic) } },
                     subtitle = stringResource(R.string.s_ap_reading_sub),
                 ) { v -> haptics.onTick(); update { it.copy(readingFont = v) } }
+                SettingsAction(
+                    stringResource(R.string.s_ap_font_import),
+                    if (ownFont) CustomFont.name(settings.customFont) else stringResource(R.string.s_ap_font_import_sub),
+                    Icons.Rounded.FontDownload, MaterialShapes.Gem, 4, n,
+                ) { launchPicker(context) { pickFont.launch(arrayOf("*/*")) } }
             }
         }
 

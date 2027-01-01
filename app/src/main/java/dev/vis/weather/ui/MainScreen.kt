@@ -102,7 +102,6 @@ import dev.vis.weather.ui.components.HourlyCard
 import dev.vis.weather.ui.components.NowcastCard
 import dev.vis.weather.ui.components.WeatherIcon
 import dev.vis.weather.ui.components.heroColors
-import dev.vis.weather.ui.components.nowcastText
 import kotlin.math.roundToInt
 
 @Composable

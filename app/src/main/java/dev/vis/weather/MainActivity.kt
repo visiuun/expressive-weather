@@ -37,6 +37,7 @@ class MainActivity : ComponentActivity() {
         super.onStop()
         // Apply the chosen (or weather-matched) launcher icon once the user has left the app.
         runCatching { dev.vis.weather.data.AppIcons.sync(this) }
+        runCatching { dev.vis.weather.data.AutoBackup.onLeave(applicationContext) }
     }
 
     override fun onNewIntent(intent: Intent) {

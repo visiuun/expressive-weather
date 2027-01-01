@@ -24,4 +24,9 @@
     <string name="m_metric_sea">Стан моря</string>
     <string name="m_metric_fire">Пожежна небезпека</string>
     <string name="m_tile_cooling">Охолодження тіла</string>
+    <string name="m_nowcast_dry">У найближчі 3 години опадів не очікується</string>
+    <string name="m_nowcast_stop">Опади мають припинитися близько %1$s</string>
+    <string name="m_nowcast_continue">Опади триватимуть щонайменше 3 години</string>
+    <string name="m_nowcast_start">Опади очікуються приблизно з %1$s</string>
+    <string name="radar_unavailable">Радар зараз недоступний</string>
 </resources>

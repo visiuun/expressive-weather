@@ -24,4 +24,9 @@
     <string name="m_metric_sea">해상 상태</string>
     <string name="m_metric_fire">산불 기상</string>
     <string name="m_tile_cooling">체온 조절 쾌적도</string>
+    <string name="m_nowcast_dry">앞으로 3시간 동안 강수 예보 없음</string>
+    <string name="m_nowcast_stop">%1$s경 강수가 그칠 것으로 보여요</string>
+    <string name="m_nowcast_continue">최소 3시간 동안 강수가 계속될 거예요</string>
+    <string name="m_nowcast_start">%1$s경부터 강수 예상</string>
+    <string name="radar_unavailable">지금은 레이더를 사용할 수 없습니다</string>
 </resources>

@@ -431,4 +431,25 @@
     <string name="s_map_auto_hide_sub">De fälls undan efter några sekunder eller när du flyttar kartan. Tryck på kartan för att få tillbaka dem</string>
     <string name="s_map_show_controls">Visa knappar</string>
     <string name="s_game_offline">Spela ett spel medan du väntar</string>
+    <string name="s_ap_reading_own">Egen</string>
+    <string name="s_ap_font_import">Använd ett eget typsnitt</string>
+    <string name="s_ap_font_import_sub">Välj en .ttf- eller .otf-fil. De stora siffrorna på widgetar använder det också</string>
+    <string name="s_ap_font_invalid">Filen går inte att använda som typsnitt</string>
+    <string name="s_autobackup">Automatisk säkerhetskopiering</string>
+    <string name="s_autobackup_sub">Sparar en kopia i en mapp du väljer</string>
+    <string name="s_autobackup_note">Sparar samma saker som en kopia du gör själv: inställningar, platser, aviseringar samt familj och vänner. Allt stannar i mappen du väljer, inget laddas upp.</string>
+    <string name="s_autobackup_folder">Mapp</string>
+    <string name="s_autobackup_folder_none">Välj var kopiorna ska sparas</string>
+    <string name="s_autobackup_every">Hur ofta</string>
+    <string name="s_autobackup_off">Av</string>
+    <string name="s_autobackup_daily">Dagligen</string>
+    <string name="s_autobackup_weekly">Veckovis</string>
+    <string name="s_autobackup_change">Vid ändring</string>
+    <string name="s_autobackup_change_sub">Sparas när du lämnar appen efter en ändring</string>
+    <string name="s_autobackup_keep">Kopior att behålla</string>
+    <string name="s_autobackup_keep_sub">Äldre automatiska kopior tas bort. Dina andra filer lämnas orörda</string>
+    <string name="s_autobackup_now">Säkerhetskopiera nu</string>
+    <string name="s_autobackup_last">Senaste kopian: %1$s</string>
+    <string name="s_autobackup_never">Ingen kopia ännu</string>
+    <string name="s_autobackup_failed">Den senaste kopian misslyckades. Välj mappen igen</string>
 </resources>

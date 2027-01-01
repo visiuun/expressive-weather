@@ -433,4 +433,25 @@
     <string name="s_map_auto_hide_sub">Elles se replient après quelques secondes ou quand vous déplacez la carte. Touchez la carte pour les faire revenir</string>
     <string name="s_map_show_controls">Afficher les commandes</string>
     <string name="s_game_offline">Jouer à un jeu en attendant</string>
+    <string name="s_ap_reading_own">La vôtre</string>
+    <string name="s_ap_font_import">Utiliser votre propre police</string>
+    <string name="s_ap_font_import_sub">Choisissez un fichier .ttf ou .otf. Les grands chiffres des widgets l’utilisent aussi</string>
+    <string name="s_ap_font_invalid">Ce fichier ne peut pas servir de police</string>
+    <string name="s_autobackup">Sauvegarde automatique</string>
+    <string name="s_autobackup_sub">Enregistre une copie dans un dossier de votre choix</string>
+    <string name="s_autobackup_note">Enregistre la même chose qu’une sauvegarde manuelle : réglages, lieux, alertes, famille et amis. Tout reste dans le dossier choisi, rien n’est envoyé.</string>
+    <string name="s_autobackup_folder">Dossier</string>
+    <string name="s_autobackup_folder_none">Choisissez où vont les sauvegardes</string>
+    <string name="s_autobackup_every">Fréquence</string>
+    <string name="s_autobackup_off">Non</string>
+    <string name="s_autobackup_daily">Par jour</string>
+    <string name="s_autobackup_weekly">Par semaine</string>
+    <string name="s_autobackup_change">Si modifié</string>
+    <string name="s_autobackup_change_sub">Enregistrée quand vous quittez l’appli après une modification</string>
+    <string name="s_autobackup_keep">Sauvegardes à garder</string>
+    <string name="s_autobackup_keep_sub">Les sauvegardes automatiques plus anciennes sont supprimées. Vos autres fichiers ne sont pas touchés</string>
+    <string name="s_autobackup_now">Sauvegarder maintenant</string>
+    <string name="s_autobackup_last">Dernière sauvegarde : %1$s</string>
+    <string name="s_autobackup_never">Aucune sauvegarde pour l’instant</string>
+    <string name="s_autobackup_failed">La dernière sauvegarde a échoué. Choisissez à nouveau le dossier</string>
 </resources>

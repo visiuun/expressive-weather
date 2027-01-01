@@ -447,4 +447,25 @@
 
     <!-- Offered when there is no internet -->
     <string name="s_game_offline">Play a game while you wait</string>
+    <string name="s_ap_reading_own">Your own</string>
+    <string name="s_ap_font_import">Use your own font</string>
+    <string name="s_ap_font_import_sub">Pick a .ttf or .otf file. The big numbers on widgets use it too</string>
+    <string name="s_ap_font_invalid">The app can\'t use this file as a font</string>
+    <string name="s_autobackup">Automatic backup</string>
+    <string name="s_autobackup_sub">Saves a copy to a folder you choose</string>
+    <string name="s_autobackup_note">Saves the same things as a backup you make yourself: settings, places, alerts, and family &amp; friends. Everything stays in the folder you choose; nothing is uploaded.</string>
+    <string name="s_autobackup_folder">Folder</string>
+    <string name="s_autobackup_folder_none">Choose where the backups go</string>
+    <string name="s_autobackup_every">How often</string>
+    <string name="s_autobackup_off">Off</string>
+    <string name="s_autobackup_daily">Daily</string>
+    <string name="s_autobackup_weekly">Weekly</string>
+    <string name="s_autobackup_change">On change</string>
+    <string name="s_autobackup_change_sub">Saved when you leave the app after changing something</string>
+    <string name="s_autobackup_keep">Backups to keep</string>
+    <string name="s_autobackup_keep_sub">Older automatic backups are deleted. Your other files are left alone</string>
+    <string name="s_autobackup_now">Back up now</string>
+    <string name="s_autobackup_last">Last backup: %1$s</string>
+    <string name="s_autobackup_never">No backup yet</string>
+    <string name="s_autobackup_failed">The last backup failed. Choose the folder again</string>
 </resources>

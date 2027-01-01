@@ -506,7 +506,7 @@ private fun CoolingTile(f: Forecast, fmt: Fmt, modifier: Modifier) {
         Spacer(Modifier.height(10.dp))
         if (peak != null) {
             val pb = Indices.coolingComfort(peak.wetBulb, peak.temp)
-            Caption(if (pb.level > band.level) stringResource(R.string.m_cooling_peak_around, pb.label, fmt.hour(peak.time)) else band.text.substringBefore('.') + ".")
+            Caption(if (pb.level > band.level) stringResource(R.string.m_cooling_peak_around, pb.label, fmt.hour(peak.time)) else band.text.let { t -> t.take(t.indexOfFirst { it in ".。।" } + 1).ifEmpty { t } })
         }
     }
 }

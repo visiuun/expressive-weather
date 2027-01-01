@@ -431,4 +431,25 @@
     <string name="s_map_auto_hide_sub">Ze klappen in na een paar seconden of als je de kaart verschuift. Tik op de kaart om ze terug te halen</string>
     <string name="s_map_show_controls">Knoppen tonen</string>
     <string name="s_game_offline">Speel een spelletje terwijl je wacht</string>
+    <string name="s_ap_reading_own">Eigen</string>
+    <string name="s_ap_font_import">Je eigen lettertype gebruiken</string>
+    <string name="s_ap_font_import_sub">Kies een .ttf- of .otf-bestand. De grote cijfers op widgets gebruiken het ook</string>
+    <string name="s_ap_font_invalid">Dit bestand kan niet als lettertype worden gebruikt</string>
+    <string name="s_autobackup">Automatische back-up</string>
+    <string name="s_autobackup_sub">Bewaart een kopie in een map die je kiest</string>
+    <string name="s_autobackup_note">Bewaart hetzelfde als een back-up die je zelf maakt: instellingen, plaatsen, meldingen, en familie en vrienden. Alles blijft in de gekozen map; er wordt niets geüpload.</string>
+    <string name="s_autobackup_folder">Map</string>
+    <string name="s_autobackup_folder_none">Kies waar de back-ups komen</string>
+    <string name="s_autobackup_every">Hoe vaak</string>
+    <string name="s_autobackup_off">Uit</string>
+    <string name="s_autobackup_daily">Dagelijks</string>
+    <string name="s_autobackup_weekly">Wekelijks</string>
+    <string name="s_autobackup_change">Bij wijziging</string>
+    <string name="s_autobackup_change_sub">Wordt bewaard als je de app verlaat nadat je iets hebt gewijzigd</string>
+    <string name="s_autobackup_keep">Te bewaren back-ups</string>
+    <string name="s_autobackup_keep_sub">Oudere automatische back-ups worden verwijderd. Je andere bestanden blijven staan</string>
+    <string name="s_autobackup_now">Nu een back-up maken</string>
+    <string name="s_autobackup_last">Laatste back-up: %1$s</string>
+    <string name="s_autobackup_never">Nog geen back-up</string>
+    <string name="s_autobackup_failed">De laatste back-up is mislukt. Kies de map opnieuw</string>
 </resources>

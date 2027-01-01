@@ -73,7 +73,7 @@ Twelve home screen widgets with big, chunky numbers and rounded tiles nested ins
 
 - **A sky that changes with the weather**: the theme shifts with the conditions (golden on a clear afternoon, slate under cloud, charcoal in a storm, deep blue at night), with **live effects** behind the forecast: rain angled by the wind, snow, hail, fog, lightning, sun rays and twinkling stars. Subtle **haptics** match the weather
 - **Current conditions** with a plain-language summary, compared with yesterday, and a **"Locally verified" correction** from the nearest airport weather station (METAR). Optionally show the **wet-bulb temperature** next to "feels like"
-- **48-hour forecast** as a graph, compact list or cards (the wind graph shows **gusts** too), and up to **16 days**. Tap any day for its hour-by-hour breakdown
+- **48-hour forecast** as a graph, compact list or cards (the wind graph shows **gusts** too), and up to **16 days**. Tap any day for a **chart you can slide over** to read any hour: temperature and feels like, precipitation, wind and gusts, UV or humidity
 - **Choose your forecast model** or let Auto pick the best high-resolution regional model (ICON, AROME, HARMONIE, HRRR, UKMO, MET Nordic, GEM, JMA…)
 - **A detail screen for every stat**: wind (a compass that turns with your phone), humidity (water that sloshes when you tilt the phone) with **cooling comfort** (wet bulb), UV with the hours you need protection, pressure trend with a headache note, visibility, precipitation (today's total, rain/snow/ice), cloud cover, **fire weather index**, sun (first and last light, solar noon, daylight change, solstices), moon (rise, set, next full moon, **stargazing tonight**), air quality (US and European AQI against WHO limits) and pollen
 - **Sea conditions** on the coast: waves, swell, wave period, sea temperature with wetsuit advice, currents and tides, with guidance for swimming, surfing and sailing
@@ -85,11 +85,11 @@ Twelve home screen widgets with big, chunky numbers and rounded tiles nested ins
 - **15-minute rain nowcast**, **air quality** and **pollen** for six plant types
 - **Any place, however small**: search by name, with OpenStreetMap for the villages other lists miss, type or paste coordinates, or pick a spot on the map. Give saved places your own names
 - **Several locations**, and **works offline**: the last forecast for each place is cached
-- **Make it yours**: weather, wallpaper (Material You), any of 48 preset colours or your own, in six palette styles; system, light, dark and **OLED black**; fonts in Default, Chunky or Tall with sharp or rounded edges, plus **Lexend** and **OpenDyslexic** for readability; **customize the home screen**: drag sections and detail tiles into your own order and hide what you don't need
+- **Make it yours**: weather, wallpaper (Material You), any of 48 preset colours or your own, in six palette styles; system, light, dark and **OLED black**; fonts in Default, Chunky or Tall with sharp or rounded edges, plus **your own font file**, **Lexend** and **OpenDyslexic** for readability; **customize the home screen**: drag sections and detail tiles into your own order and hide what you don't need
 - **Weather icon packs**: use packs made for Breezy Weather, Geometric Weather or Chronus, or the Weather Icons font, in the app and on widgets
-- **Backup and restore**: settings, places, alerts, and family & friends in one file you keep
+- **Backup and restore**: settings, places, alerts, and family & friends in one file you keep, or saved **automatically** to a folder you choose, every day, every week or when something changed
 - **A minimal app icon** (the Material 3 Expressive sun shape in white on black), or one that **changes with the weather**, or any of 12 icons; plus app shortcuts for the map, alerts and friends
-- **Speaks your language**: English, German, French, Spanish, Italian, Dutch, Polish, Brazilian Portuguese, Swedish, Czech, Greek, Russian, Ukrainian, Turkish, Japanese, Korean and Simplified Chinese, following your phone's language or the one you pick in *Settings → Language*. Yours isn't there? [Request it](https://github.com/visiuun/expressive-weather/issues/new?template=language_request.yml)
+- **Speaks your language**: English, German, French, Spanish, Italian, Dutch, Polish, Brazilian Portuguese, Swedish, Czech, Greek, Russian, Ukrainian, Turkish, Japanese, Korean, Simplified Chinese and Hindi, following your phone's language or the one you pick in *Settings → Language*. Yours isn't there? [Request it](https://github.com/visiuun/expressive-weather/issues/new?template=language_request.yml)
 - **Units**: °C/°F, km/h, m/s, mph, knots, Beaufort, mm/in, hPa, inHg, mmHg, km/mi, 12/24-hour clock
 - **Your activity**: check-in streaks, the hottest and coldest weather you've seen and the conditions you've collected, kept only on your phone
 - **Automatic updates** straight from this repository's releases
@@ -124,6 +124,8 @@ Expressive Weather also runs on **Wear OS** watches (Wear OS 3 and newer). It wo
 <p>
 <img src="wear/src/test/screenshots/large/app_sunny_top.png" alt="Watch app: current conditions" width="24%" />
 <img src="wear/src/test/screenshots/large/app_sunny_hourly.png" alt="Watch app: next hours" width="24%" />
+<img src="wear/src/test/screenshots/large/app_rain_starts.png" alt="Watch app: rain in the next 3 hours" width="24%" />
+<img src="wear/src/test/screenshots/large/app_radar.png" alt="Watch app: rain radar" width="24%" />
 </p>
 <p>
 <img src="wear/src/test/screenshots/large/tile_sunny.png" alt="Weather Tile" width="24%" />
@@ -132,7 +134,7 @@ Expressive Weather also runs on **Wear OS** watches (Wear OS 3 and newer). It wo
 <img src="wear/src/test/screenshots/large/tile_now_hours.png" alt="Now and next hours Tile" width="24%" />
 </p>
 
-- **App:** current conditions, the next 12 hours, the next 7 days, wind, rain, humidity and UV.
+- **App:** current conditions, the next 12 hours, when rain starts or stops in the next 3 hours, a rain radar of the past 2 hours, the next 7 days, wind, rain, humidity and UV.
 - **Four Tiles:** *Weather* (now, with what it feels like, the chance of rain and the wind), *Next hours* (temperature and chance of rain per hour), *Next days* (highest and lowest temperature per day), and *Now and next hours* together.
 - **Complications** for your watch face: temperature and chance of rain.
 

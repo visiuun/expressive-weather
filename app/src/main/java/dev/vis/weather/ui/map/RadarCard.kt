@@ -206,7 +206,7 @@ fun RadarCard(lat: Double, lon: Double, settings: Settings, fmt: Fmt, onOpen: ()
                     }
                 } else if (s.error != null && s.loading == 0) {
                     Text(
-                        stringResource(R.string.radar_unavailable),
+                        stringResource(dev.vis.weather.core.R.string.radar_unavailable),
                         Modifier.align(Alignment.BottomCenter).padding(12.dp),
                         style = MaterialTheme.typography.labelLarge, color = cs.onSurfaceVariant,
                     )

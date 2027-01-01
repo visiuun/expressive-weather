@@ -78,7 +78,7 @@ import dev.vis.weather.ui.theme.WeatherTheme
 enum class Screen(val tab: Boolean = false) {
     MAIN(true), MAP(true), ALERTS(true),
     LOCATIONS, PICK_PLACE, SETTINGS, DAY, METRIC, ALERT_DETAIL, WARNINGS, FRIENDS,
-    APPEARANCE, LAYOUT, UNITS, APP_ICON, WIDGETS, LANGUAGE, DATA, STATS, CHANGELOG, GAME,
+    APPEARANCE, LAYOUT, UNITS, APP_ICON, WIDGETS, LANGUAGE, DATA, STATS, CHANGELOG, GAME, AUTO_BACKUP,
 }
 
 private val stackSaver = listSaver<List<Screen>, String>(
@@ -321,6 +321,7 @@ fun WeatherApp(vm: WeatherViewModel) {
                                         SettingsPage.STATS -> push(Screen.STATS)
                                         SettingsPage.CHANGELOG -> push(Screen.CHANGELOG)
                                         SettingsPage.GAME -> push(Screen.GAME)
+                                        SettingsPage.AUTO_BACKUP -> push(Screen.AUTO_BACKUP)
                                     }
                                 },
                             )
@@ -330,6 +331,7 @@ fun WeatherApp(vm: WeatherViewModel) {
                             Screen.APP_ICON -> AppIconScreen(settings, vm::updateSettings, onBack = ::pop)
                             Screen.WIDGETS -> WidgetsScreen(settings, vm::updateSettings, onBack = ::pop)
                             Screen.LANGUAGE -> LanguageScreen(onBack = ::pop)
+                            Screen.AUTO_BACKUP -> AutoBackupScreen(onBack = ::pop)
                             Screen.STATS -> StatsScreen(settings, onBack = ::pop)
                             Screen.CHANGELOG -> ChangelogScreen(onBack = ::pop)
                             Screen.GAME -> dev.vis.weather.ui.game.CloudNineScreen(haptics = settings.haptics, onExit = ::pop)

@@ -489,4 +489,6 @@
     <string name="dt_hour_line">%1$s %2$s · 湿度 %3$s</string>
     <string name="dt_hour_line_snow">%1$s %2$s · 湿度 %3$s · 雪 %4$s</string>
     <string name="dt_hour_line_precip">%1$s %2$s · 湿度 %3$s · %4$s</string>
+    <string name="dt_show_chart">グラフで表示</string>
+    <string name="dt_show_hours">1時間ごとに表示</string>
 </resources>

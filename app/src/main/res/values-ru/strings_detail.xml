@@ -512,4 +512,6 @@
     <string name="dt_hour_line">%1$s %2$s · влажн. %3$s</string>
     <string name="dt_hour_line_snow">%1$s %2$s · влажн. %3$s · снег %4$s</string>
     <string name="dt_hour_line_precip">%1$s %2$s · влажн. %3$s · %4$s</string>
+    <string name="dt_show_chart">Показать графиком</string>
+    <string name="dt_show_hours">Показать каждый час</string>
 </resources>

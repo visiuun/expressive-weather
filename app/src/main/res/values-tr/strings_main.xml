@@ -116,10 +116,7 @@
         <item quantity="other">%1$d günlük tahmin</item>
     </plurals>
     <!-- Rain nowcast card title. %1$s = time -->
-    <string name="m_nowcast_stop">Yağışın %1$s civarında dinmesi bekleniyor</string>
-    <string name="m_nowcast_continue">Yağış en az 3 saat daha sürecek</string>
     <!-- %1$s = time -->
-    <string name="m_nowcast_start">%1$s civarından itibaren yağış bekleniyor</string>
 
     <!-- ===== Detail tiles (grid on the main screen) ===== -->
     <!-- Letter marking real north on the wind compass -->

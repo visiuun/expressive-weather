@@ -24,4 +24,9 @@
     <string name="m_metric_sea">Κατάσταση θάλασσας</string>
     <string name="m_metric_fire">Κίνδυνος πυρκαγιάς</string>
     <string name="m_tile_cooling">Άνεση ψύξης</string>
+    <string name="m_nowcast_dry">Δεν αναμένεται υετός τις επόμενες 3 ώρες</string>
+    <string name="m_nowcast_stop">Η βροχόπτωση αναμένεται να σταματήσει γύρω στις %1$s</string>
+    <string name="m_nowcast_continue">Η βροχόπτωση θα συνεχιστεί για τουλάχιστον 3 ώρες</string>
+    <string name="m_nowcast_start">Βροχόπτωση αναμένεται από τις %1$s περίπου</string>
+    <string name="radar_unavailable">Το ραντάρ δεν είναι διαθέσιμο αυτή τη στιγμή</string>
 </resources>

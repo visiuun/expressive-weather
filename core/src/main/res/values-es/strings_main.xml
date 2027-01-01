@@ -24,4 +24,9 @@
     <string name="m_metric_sea">Estado del mar</string>
     <string name="m_metric_fire">Riesgo de incendio</string>
     <string name="m_tile_cooling">Confort térmico</string>
+    <string name="m_nowcast_dry">No se esperan precipitaciones en las próximas 3 horas</string>
+    <string name="m_nowcast_stop">La precipitación debería parar hacia las %1$s</string>
+    <string name="m_nowcast_continue">La precipitación continuará al menos 3 horas</string>
+    <string name="m_nowcast_start">Precipitación prevista a partir de las %1$s</string>
+    <string name="radar_unavailable">Radar no disponible en este momento</string>
 </resources>

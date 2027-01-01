@@ -30,7 +30,6 @@
     <string name="radar_title">Радар опадів</string>
     <string name="radar_open_map">Карта</string>
     <string name="radar_forecast">Прогноз</string>
-    <string name="radar_unavailable">Радар зараз недоступний</string>
     <string name="radar_credit">Радар © RainViewer · Карта © учасники OpenStreetMap, © CARTO</string>
     <string name="graph_wind_legend">Вітер (%1$s)</string>
     <string name="graph_gust_legend">Пориви</string>

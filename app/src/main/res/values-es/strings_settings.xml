@@ -433,4 +433,25 @@
     <string name="s_map_auto_hide_sub">Se pliegan tras unos segundos o al mover el mapa. Toca el mapa para que vuelvan</string>
     <string name="s_map_show_controls">Mostrar controles</string>
     <string name="s_game_offline">Juega mientras esperas</string>
+    <string name="s_ap_reading_own">Propia</string>
+    <string name="s_ap_font_import">Usar tu propia fuente</string>
+    <string name="s_ap_font_import_sub">Elige un archivo .ttf u .otf. Los números grandes de los widgets también la usan</string>
+    <string name="s_ap_font_invalid">Este archivo no se puede usar como fuente</string>
+    <string name="s_autobackup">Copia de seguridad automática</string>
+    <string name="s_autobackup_sub">Guarda una copia en la carpeta que elijas</string>
+    <string name="s_autobackup_note">Guarda lo mismo que una copia manual: ajustes, lugares, alertas, y familia y amigos. Todo se queda en la carpeta elegida; no se sube nada.</string>
+    <string name="s_autobackup_folder">Carpeta</string>
+    <string name="s_autobackup_folder_none">Elige dónde se guardan las copias</string>
+    <string name="s_autobackup_every">Frecuencia</string>
+    <string name="s_autobackup_off">No</string>
+    <string name="s_autobackup_daily">A diario</string>
+    <string name="s_autobackup_weekly">Semanal</string>
+    <string name="s_autobackup_change">Al cambiar</string>
+    <string name="s_autobackup_change_sub">Se guarda al salir de la app después de cambiar algo</string>
+    <string name="s_autobackup_keep">Copias que se conservan</string>
+    <string name="s_autobackup_keep_sub">Las copias automáticas más antiguas se borran. Tus otros archivos no se tocan</string>
+    <string name="s_autobackup_now">Hacer copia ahora</string>
+    <string name="s_autobackup_last">Última copia: %1$s</string>
+    <string name="s_autobackup_never">Aún no hay copias</string>
+    <string name="s_autobackup_failed">La última copia falló. Vuelve a elegir la carpeta</string>
 </resources>

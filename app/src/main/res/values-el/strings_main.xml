@@ -116,10 +116,7 @@
         <item quantity="other">Πρόγνωση %1$d ημερών</item>
     </plurals>
     <!-- Rain nowcast card title. %1$s = time -->
-    <string name="m_nowcast_stop">Η βροχόπτωση αναμένεται να σταματήσει γύρω στις %1$s</string>
-    <string name="m_nowcast_continue">Η βροχόπτωση θα συνεχιστεί για τουλάχιστον 3 ώρες</string>
     <!-- %1$s = time -->
-    <string name="m_nowcast_start">Βροχόπτωση αναμένεται από τις %1$s περίπου</string>
 
     <!-- ===== Detail tiles (grid on the main screen) ===== -->
     <!-- Letter marking real north on the wind compass -->

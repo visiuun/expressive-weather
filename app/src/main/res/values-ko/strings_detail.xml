@@ -489,4 +489,6 @@
     <string name="dt_hour_line">%1$s %2$s · 습도 %3$s</string>
     <string name="dt_hour_line_snow">%1$s %2$s · 습도 %3$s · 눈 %4$s</string>
     <string name="dt_hour_line_precip">%1$s %2$s · 습도 %3$s · %4$s</string>
+    <string name="dt_show_chart">그래프로 보기</string>
+    <string name="dt_show_hours">시간별로 보기</string>
 </resources>

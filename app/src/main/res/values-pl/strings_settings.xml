@@ -435,4 +435,25 @@
     <string name="s_map_auto_hide_sub">Chowają się po kilku sekundach lub gdy przesuwasz mapę. Dotknij mapy, aby wróciły</string>
     <string name="s_map_show_controls">Pokaż przyciski</string>
     <string name="s_game_offline">Zagraj w grę, czekając</string>
+    <string name="s_ap_reading_own">Własna</string>
+    <string name="s_ap_font_import">Użyj własnej czcionki</string>
+    <string name="s_ap_font_import_sub">Wybierz plik .ttf lub .otf. Używają jej też duże cyfry na widżetach</string>
+    <string name="s_ap_font_invalid">Tego pliku nie można użyć jako czcionki</string>
+    <string name="s_autobackup">Automatyczna kopia zapasowa</string>
+    <string name="s_autobackup_sub">Zapisuje kopię w wybranym folderze</string>
+    <string name="s_autobackup_note">Zapisuje to samo co kopia robiona ręcznie: ustawienia, miejsca, alerty oraz rodzinę i znajomych. Wszystko zostaje w wybranym folderze, nic nie jest wysyłane.</string>
+    <string name="s_autobackup_folder">Folder</string>
+    <string name="s_autobackup_folder_none">Wybierz miejsce na kopie</string>
+    <string name="s_autobackup_every">Jak często</string>
+    <string name="s_autobackup_off">Wył.</string>
+    <string name="s_autobackup_daily">Codziennie</string>
+    <string name="s_autobackup_weekly">Co tydzień</string>
+    <string name="s_autobackup_change">Po zmianie</string>
+    <string name="s_autobackup_change_sub">Zapisywana po wyjściu z aplikacji, gdy coś zmienisz</string>
+    <string name="s_autobackup_keep">Ile kopii zachować</string>
+    <string name="s_autobackup_keep_sub">Starsze automatyczne kopie są usuwane. Inne pliki pozostają nietknięte</string>
+    <string name="s_autobackup_now">Utwórz kopię teraz</string>
+    <string name="s_autobackup_last">Ostatnia kopia: %1$s</string>
+    <string name="s_autobackup_never">Nie ma jeszcze kopii</string>
+    <string name="s_autobackup_failed">Ostatnia kopia się nie udała. Wybierz folder ponownie</string>
 </resources>

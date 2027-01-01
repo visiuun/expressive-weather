@@ -116,10 +116,7 @@
         <item quantity="other">%1$d-daagse verwachting</item>
     </plurals>
     <!-- Rain nowcast card title. %1$s = time -->
-    <string name="m_nowcast_stop">Neerslag stopt naar verwachting rond %1$s</string>
-    <string name="m_nowcast_continue">Neerslag houdt nog minstens 3 uur aan</string>
     <!-- %1$s = time -->
-    <string name="m_nowcast_start">Neerslag verwacht vanaf ongeveer %1$s</string>
 
     <!-- ===== Detail tiles (grid on the main screen) ===== -->
     <!-- Letter marking real north on the wind compass -->

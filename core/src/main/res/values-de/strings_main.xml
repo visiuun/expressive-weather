@@ -24,4 +24,9 @@
     <string name="m_metric_sea">Seegang</string>
     <string name="m_metric_fire">Waldbrandgefahr</string>
     <string name="m_tile_cooling">Abkühlungskomfort</string>
+    <string name="m_nowcast_dry">In den nächsten 3 Stunden kein Niederschlag erwartet</string>
+    <string name="m_nowcast_stop">Niederschlag hört voraussichtlich gegen %1$s auf</string>
+    <string name="m_nowcast_continue">Niederschlag hält noch mindestens 3 Stunden an</string>
+    <string name="m_nowcast_start">Niederschlag ab etwa %1$s erwartet</string>
+    <string name="radar_unavailable">Radar gerade nicht verfügbar</string>
 </resources>

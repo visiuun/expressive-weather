@@ -24,4 +24,9 @@
     <string name="m_metric_sea">Stav moře</string>
     <string name="m_metric_fire">Riziko požárů</string>
     <string name="m_tile_cooling">Komfort ochlazování</string>
+    <string name="m_nowcast_dry">V příštích 3 hodinách se srážky nečekají</string>
+    <string name="m_nowcast_stop">Srážky by měly ustat kolem %1$s</string>
+    <string name="m_nowcast_continue">Srážky potrvají ještě nejméně 3 hodiny</string>
+    <string name="m_nowcast_start">Srážky se očekávají zhruba od %1$s</string>
+    <string name="radar_unavailable">Radar teď není k dispozici</string>
 </resources>

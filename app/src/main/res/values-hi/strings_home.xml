@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="h_customize_home">होम कस्टमाइज़ करें</string>
+    <string name="h_sections_hint">सेक्शन का क्रम बदलने के लिए हैंडल खींचें। जिसकी ज़रूरत नहीं, उसे बंद करें और किसी सेक्शन में बदलाव करने के लिए उस पर टैप करें।</string>
+    <string name="h_customize_sub">सेक्शन और टाइल का क्रम बदलें, गैर-ज़रूरी चीज़ें छिपाएं</string>
+    <string name="h_drag_handle">क्रम बदलने के लिए खींचें</string>
+    <string name="h_options">विकल्प</string>
+    <string name="h_warnings_always">कोई चेतावनी लागू होने पर हमेशा दिखता है</string>
+    <string name="h_tiles_shown">%2$d में से %1$d टाइल</string>
+    <string name="h_tiles_hint">टाइल चुनें और उनका क्रम तय करें। आग का खतरा, शरीर की ठंडक, समुद्र और पराग जैसी कुछ टाइल तभी दिखती हैं, जब उनमें बताने लायक कुछ हो।</string>
+    <string name="h_tile_wide">चौड़ी</string>
+</resources>

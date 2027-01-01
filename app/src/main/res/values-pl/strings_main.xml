@@ -118,10 +118,7 @@
         <item quantity="other">Prognoza na %1$d dnia</item>
     </plurals>
     <!-- Rain nowcast card title. %1$s = time -->
-    <string name="m_nowcast_stop">Opady powinny ustać około %1$s</string>
-    <string name="m_nowcast_continue">Opady potrwają co najmniej 3 godziny</string>
     <!-- %1$s = time -->
-    <string name="m_nowcast_start">Opady spodziewane od około %1$s</string>
 
     <!-- ===== Detail tiles (grid on the main screen) ===== -->
     <!-- Letter marking real north on the wind compass -->

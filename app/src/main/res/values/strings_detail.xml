@@ -496,4 +496,6 @@
     <string name="dt_hour_line">%1$s %2$s · %3$s RH</string>
     <string name="dt_hour_line_snow">%1$s %2$s · %3$s RH · %4$s snow</string>
     <string name="dt_hour_line_precip">%1$s %2$s · %3$s RH · %4$s</string>
+    <string name="dt_show_chart">Show as a chart</string>
+    <string name="dt_show_hours">Show every hour</string>
 </resources>

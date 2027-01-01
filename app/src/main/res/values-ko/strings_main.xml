@@ -115,10 +115,7 @@
         <item quantity="other">%1$d일 예보</item>
     </plurals>
     <!-- Rain nowcast card title. %1$s = time -->
-    <string name="m_nowcast_stop">%1$s경 강수가 그칠 것으로 보여요</string>
-    <string name="m_nowcast_continue">최소 3시간 동안 강수가 계속될 거예요</string>
     <!-- %1$s = time -->
-    <string name="m_nowcast_start">%1$s경부터 강수 예상</string>
 
     <!-- ===== Detail tiles (grid on the main screen) ===== -->
     <!-- Letter marking real north on the wind compass -->

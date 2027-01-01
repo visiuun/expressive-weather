@@ -496,4 +496,6 @@
     <string name="dt_hour_line">%1$s %2$s · %3$s nem</string>
     <string name="dt_hour_line_snow">%1$s %2$s · %3$s nem · %4$s kar</string>
     <string name="dt_hour_line_precip">%1$s %2$s · %3$s nem · %4$s</string>
+    <string name="dt_show_chart">Grafik olarak göster</string>
+    <string name="dt_show_hours">Her saati göster</string>
 </resources>

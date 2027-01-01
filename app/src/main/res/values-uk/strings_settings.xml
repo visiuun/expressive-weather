@@ -435,4 +435,25 @@
     <string name="s_map_auto_hide_sub">Вони згортаються за кілька секунд або коли ви рухаєте карту. Торкніться карти, щоб повернути їх</string>
     <string name="s_map_show_controls">Показати кнопки</string>
     <string name="s_game_offline">Зіграти в гру, поки немає мережі</string>
+    <string name="s_ap_reading_own">Свій</string>
+    <string name="s_ap_font_import">Використати власний шрифт</string>
+    <string name="s_ap_font_import_sub">Виберіть файл .ttf або .otf. Великі цифри на віджетах теж будуть ним</string>
+    <string name="s_ap_font_invalid">Цей файл не можна використати як шрифт</string>
+    <string name="s_autobackup">Автоматичне резервне копіювання</string>
+    <string name="s_autobackup_sub">Зберігає копію у вибрану теку</string>
+    <string name="s_autobackup_note">Зберігає те саме, що й ручна копія: налаштування, місця, сповіщення, родину й друзів. Усе лишається у вибраній теці, нічого не надсилається.</string>
+    <string name="s_autobackup_folder">Тека</string>
+    <string name="s_autobackup_folder_none">Виберіть, куди зберігати копії</string>
+    <string name="s_autobackup_every">Як часто</string>
+    <string name="s_autobackup_off">Вимк.</string>
+    <string name="s_autobackup_daily">Щодня</string>
+    <string name="s_autobackup_weekly">Щотижня</string>
+    <string name="s_autobackup_change">При зміні</string>
+    <string name="s_autobackup_change_sub">Зберігається, коли ви виходите із застосунку після змін</string>
+    <string name="s_autobackup_keep">Скільки копій зберігати</string>
+    <string name="s_autobackup_keep_sub">Старіші автоматичні копії видаляються. Інші ваші файли лишаються недоторканими</string>
+    <string name="s_autobackup_now">Створити копію зараз</string>
+    <string name="s_autobackup_last">Остання копія: %1$s</string>
+    <string name="s_autobackup_never">Копій поки немає</string>
+    <string name="s_autobackup_failed">Остання копія не вдалася. Виберіть теку ще раз</string>
 </resources>

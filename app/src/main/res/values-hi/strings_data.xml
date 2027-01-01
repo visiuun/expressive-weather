@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="d_icon_black">काला</string>
+    <string name="d_icon_white">सफ़ेद</string>
+    <string name="d_icon_color">रंगीन</string>
+    <string name="d_icon_dynamic">डायनैमिक</string>
+    <string name="d_icon_sunny">धूप</string>
+    <string name="d_icon_clear_night">साफ़ रात</string>
+    <string name="d_icon_partly">आंशिक बादल</string>
+    <string name="d_icon_partly_night">बादलों वाली रात</string>
+    <string name="d_icon_cloudy">बादल छाए</string>
+    <string name="d_icon_foggy">कोहरा</string>
+    <string name="d_icon_rainy">बारिश</string>
+    <string name="d_icon_snowy">बर्फ़बारी</string>
+    <string name="d_icon_stormy">आंधी-तूफ़ान</string>
+
+    <string name="d_update_http_error">GitHub से HTTP %1$d जवाब मिला</string>
+    <string name="d_update_download_failed">डाउनलोड नहीं हो सका (HTTP %1$d)</string>
+
+    <string name="d_fr_title">परिवार और दोस्त</string>
+    <string name="d_fr_you">आप</string>
+    <string name="d_fr_you_at">आप · %1$s</string>
+    <string name="d_fr_card_empty">अपने करीबी लोगों के यहां का मौसम देखें और उनकी जगहों की चेतावनियां पाएं।</string>
+    <string name="d_fr_add_someone">किसी को जोड़ें</string>
+    <string name="d_fr_similar">सबके यहां मौसम लगभग एक जैसा है</string>
+    <string name="d_fr_warmest_coldest">सबसे गर्म: %1$s · सबसे ठंडा: %2$s</string>
+    <string name="d_fr_two_names">%1$s और %2$s</string>
+    <string name="d_fr_cmp_temp">तापमान</string>
+    <string name="d_fr_cmp_rain">बारिश की संभावना</string>
+    <string name="d_fr_cmp_uv">UV इंडेक्स</string>
+    <string name="d_fr_now">अभी</string>
+    <string name="d_fr_today">आज</string>
+    <string name="d_fr_tomorrow">कल</string>
+    <string name="d_fr_add">जोड़ें</string>
+    <string name="d_fr_intro_title">परिवार और दोस्तों का मौसम</string>
+    <string name="d_fr_intro_compare">अपने करीबी लोगों के साथ तापमान, बारिश और UV की तुलना करें</string>
+    <string name="d_fr_intro_warnings">उनकी जगहों के लिए मौसम की आधिकारिक चेतावनियां पाएं</string>
+    <string name="d_fr_intro_map">सभी को मौसम के नक्शे पर देखें</string>
+    <string name="d_fr_privacy">नाम और फ़ोटो आपके चुने हुए संपर्कों से आते हैं और इसी डिवाइस पर रहते हैं। मौसम सेवा को उनकी जगह के निर्देशांक भेजने के अलावा कुछ भी अपलोड नहीं होता।</string>
+    <string name="d_fr_see_on_map">सभी को नक्शे पर देखें</string>
+    <string name="d_fr_remove_title">%1$s को हटाएं?</string>
+    <string name="d_fr_remove_text">ये अब \"परिवार और दोस्त\" में नहीं दिखेंगे और आपको %1$s की चेतावनियां नहीं मिलेंगी।</string>
+    <string name="d_fr_remove">हटाएं</string>
+    <string name="d_fr_cancel">रद्द करें</string>
+    <string name="d_fr_warning">%1$s अलर्ट: %2$s</string>
+    <string name="d_fr_contact">संपर्क</string>
+    <string name="d_fr_add_title">परिवार के सदस्य या दोस्त को जोड़ें</string>
+    <string name="d_fr_name">नाम</string>
+    <string name="d_fr_pick_contact">संपर्क चुनें</string>
+    <string name="d_fr_where">वे कहां रहते हैं?</string>
+</resources>

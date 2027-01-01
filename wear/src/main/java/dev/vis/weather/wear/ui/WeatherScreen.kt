@@ -69,6 +69,10 @@ import java.time.LocalDate
 import dev.vis.weather.core.R as CoreR
 import dev.vis.weather.data.WeatherInfo
 import dev.vis.weather.ui.Fmt
+import dev.vis.weather.ui.nextMinutes
+import dev.vis.weather.ui.nowcastText
+import dev.vis.weather.wear.RadarSource
+import dev.vis.weather.wear.RainViewer
 import dev.vis.weather.wear.Conditions
 import dev.vis.weather.wear.R
 import dev.vis.weather.wear.RAIN_MATTERS
@@ -94,6 +98,7 @@ fun WeatherApp(
     onImperial: (Boolean) -> Unit,
     listState: TransformingLazyColumnState = rememberTransformingLazyColumnState(),
     nowSec: Long = System.currentTimeMillis() / 1000,
+    radar: RadarSource = RainViewer,
 ) {
     val look = when (state) {
         is WeatherUiState.Ready -> Conditions.of(state.forecast, nowSec).let { Look.of(it.sky, it.isDay) }
@@ -119,7 +124,7 @@ fun WeatherApp(
                     onAction = onRefresh,
                     listState = listState,
                 )
-                is WeatherUiState.Ready -> WeatherList(state, nowSec, onRefresh, onImperial, listState)
+                is WeatherUiState.Ready -> WeatherList(state, nowSec, onRefresh, onImperial, listState, radar)
             }
         }
     }
@@ -132,6 +137,7 @@ private fun WeatherList(
     onRefresh: () -> Unit,
     onImperial: (Boolean) -> Unit,
     listState: TransformingLazyColumnState,
+    radar: RadarSource,
 ) {
     val f = state.forecast
     val fmt = Fmt(state.settings, f.zone)
@@ -140,6 +146,7 @@ private fun WeatherList(
     val hours = nextHours(f, nowSec, 12)
     val today = fmt.localDate(nowSec)
     val days = nextDays(f, nowSec, 7)
+    val minutes = nextMinutes(f, nowSec)
     val stats = listOf(
         Stat(Icons.Rounded.Thermostat, stringResource(CoreR.string.m_metric_feels), fmt.temp(now.feelsLike)),
         Stat(Icons.Rounded.Air, stringResource(CoreR.string.m_metric_wind), "${fmt.wind(now.windKmh)} ${WeatherInfo.compass(now.windDir)}"),
@@ -197,6 +204,30 @@ private fun WeatherList(
             item { SectionHeader(stringResource(CoreR.string.d_card_hourly), spec) }
             item {
                 HourCard(hours, fmt, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec))
+            }
+            // Without these a forecast that's hours old says nothing about the next ones.
+            if (minutes.isNotEmpty()) {
+                item { SectionHeader(stringResource(CoreR.string.d_card_nowcast), spec) }
+                item {
+                    RainCard(
+                        nowcastText(f, fmt, nowSec) ?: stringResource(CoreR.string.m_nowcast_dry), minutes, fmt,
+                        Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec),
+                    )
+                }
+            }
+            item { SectionHeader(stringResource(CoreR.string.d_card_radar), spec) }
+            item {
+                RadarCard(state.place, radar, fmt, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec))
+            }
+            item {
+                Text(
+                    RainViewer.CREDIT,
+                    modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp).then(morph(spec)),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    textAlign = TextAlign.Center,
+                    maxLines = 2,
+                )
             }
             item { SectionHeader(stringResource(CoreR.string.d_card_daily), spec) }
             days.forEach { d ->

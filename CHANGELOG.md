@@ -2,6 +2,17 @@
 
 What's new in every version of Expressive Weather, newest first. The app shows this same list in **Settings → Updates → What's new**.
 
+## 1.15.0 (2027-01-01)
+
+### New
+- **Charts you can slide over:** hold or drag on the chart of a day to read the exact values of any hour. Chips switch between temperature and feels like, precipitation in amount and chance, wind and gusts, UV index, and humidity. The charts on the detail pages work the same way, and a button there brings back the hour by hour view.
+- **Your own font:** *Settings → Appearance* can use a .ttf or .otf file of yours in the whole app and for the big numbers on widgets. It's part of your backups.
+- **Automatic backup:** *Settings → Automatic backup* saves your settings, places, alerts, and family & friends to a folder you choose: every day, every week or when something changed. It keeps the newest 3, 5 or 10 and never touches your other files.
+- **Hindi:** the app, widgets, notifications and the watch app now speak Hindi.
+
+### Fixed
+- The German morning and evening notifications now write *Leichte Schauer* instead of *Leichte schauer*, and the same for other kinds of weather.
+
 ## 1.14.0 (2026-12-31)
 
 ### New

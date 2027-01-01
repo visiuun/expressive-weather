@@ -431,4 +431,25 @@
     <string name="s_map_auto_hide_sub">Κρύβονται μετά από λίγα δευτερόλεπτα ή όταν μετακινείτε τον χάρτη. Πατήστε τον χάρτη για να επανέλθουν</string>
     <string name="s_map_show_controls">Εμφάνιση χειριστηρίων</string>
     <string name="s_game_offline">Παίξτε ένα παιχνίδι όσο περιμένετε</string>
+    <string name="s_ap_reading_own">Δική σας</string>
+    <string name="s_ap_font_import">Χρήση δικής σας γραμματοσειράς</string>
+    <string name="s_ap_font_import_sub">Επιλέξτε αρχείο .ttf ή .otf. Τη χρησιμοποιούν και οι μεγάλοι αριθμοί στα γραφικά στοιχεία</string>
+    <string name="s_ap_font_invalid">Αυτό το αρχείο δεν μπορεί να χρησιμοποιηθεί ως γραμματοσειρά</string>
+    <string name="s_autobackup">Αυτόματο αντίγραφο ασφαλείας</string>
+    <string name="s_autobackup_sub">Αποθηκεύει ένα αντίγραφο σε φάκελο που επιλέγετε</string>
+    <string name="s_autobackup_note">Αποθηκεύει ό,τι και ένα χειροκίνητο αντίγραφο: ρυθμίσεις, τοποθεσίες, ειδοποιήσεις, οικογένεια και φίλους. Όλα μένουν στον φάκελο που επιλέγετε· τίποτα δεν μεταφορτώνεται.</string>
+    <string name="s_autobackup_folder">Φάκελος</string>
+    <string name="s_autobackup_folder_none">Επιλέξτε πού θα αποθηκεύονται</string>
+    <string name="s_autobackup_every">Συχνότητα</string>
+    <string name="s_autobackup_off">Όχι</string>
+    <string name="s_autobackup_daily">Ημέρα</string>
+    <string name="s_autobackup_weekly">Εβδομάδα</string>
+    <string name="s_autobackup_change">Αλλαγή</string>
+    <string name="s_autobackup_change_sub">Αποθηκεύεται όταν βγαίνετε από την εφαρμογή μετά από μια αλλαγή</string>
+    <string name="s_autobackup_keep">Αντίγραφα που διατηρούνται</string>
+    <string name="s_autobackup_keep_sub">Τα παλαιότερα αυτόματα αντίγραφα διαγράφονται. Τα άλλα αρχεία σας δεν αλλάζουν</string>
+    <string name="s_autobackup_now">Δημιουργία αντιγράφου τώρα</string>
+    <string name="s_autobackup_last">Τελευταίο αντίγραφο: %1$s</string>
+    <string name="s_autobackup_never">Δεν υπάρχει αντίγραφο ακόμη</string>
+    <string name="s_autobackup_failed">Το τελευταίο αντίγραφο απέτυχε. Επιλέξτε ξανά τον φάκελο</string>
 </resources>

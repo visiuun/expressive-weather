@@ -113,7 +113,7 @@ object Briefings {
         if (gust >= 45) parts += L.s(R.string.al_brief_gusts, fmt.wind(gust))
         if (day.uvMax.ok() && day.uvMax >= 6) parts += L.s(R.string.al_brief_uv, day.uvMax.roundToInt(), WeatherInfo.uvLevel(day.uvMax).inSentence())
         yesterday(f)?.let { (yMax, _) -> compareYesterday(day.max, yMax).takeIf { it.isNotBlank() }?.let { parts += it } }
-        val title = L.s(R.string.al_brief_today_title, cond.lowercase().replaceFirstChar { it.titlecase() }, fmt.temp(day.max), fmt.temp(day.min))
+        val title = L.s(R.string.al_brief_today_title, cond.inSentence().replaceFirstChar { it.titlecase() }, fmt.temp(day.max), fmt.temp(day.min))
         val text = parts.take(2).joinToString(" ")
         return Brief(title, text, parts.joinToString(" "))
     }
@@ -145,7 +145,7 @@ object Briefings {
             else -> L.s(R.string.al_tmr_highs, fmt.temp(day.max), fmt.temp(day.min))
         }
         val rain = rainTiming(hours, fmt)
-        val title = L.s(R.string.al_brief_tomorrow_title, WeatherInfo.describe(day.code).lowercase().replaceFirstChar { it.titlecase() }, fmt.temp(day.max), fmt.temp(day.min))
+        val title = L.s(R.string.al_brief_tomorrow_title, WeatherInfo.describe(day.code).inSentence().replaceFirstChar { it.titlecase() }, fmt.temp(day.max), fmt.temp(day.min))
         val text = "$cond $temp"
         return Brief(title, "$text $highlight", listOfNotNull(cond, temp, rain, highlight).joinToString(" "))
     }

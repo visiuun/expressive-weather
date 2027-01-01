@@ -9,6 +9,7 @@ import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.performSemanticsAction
+import kotlinx.coroutines.flow.flowOf
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -37,12 +38,12 @@ class AppScreenshotTest(private val watch: Watch) {
     private fun ready(place: Place, forecast: Forecast, settings: Settings = metric, failed: Boolean = false) =
         WeatherUiState.Ready(place, forecast, settings, failed = failed)
 
-    private fun show(state: WeatherUiState) = rule.setContent {
-        WeatherApp(state, onRefresh = {}, onAllowLocation = {}, onImperial = {}, nowSec = NOW)
+    private fun show(state: WeatherUiState, radar: RadarSource = fakeRadar()) = rule.setContent {
+        WeatherApp(state, onRefresh = {}, onAllowLocation = {}, onImperial = {}, nowSec = NOW, radar = radar)
     }
 
-    // header, hero, condition, range, "Hourly" + one card, "Daily" + 7 days, "Right now" + 5 stats, units, updated.
-    private val dailyIndex get() = 6
+    // header, hero, condition, range, "Hourly" + one card, "Radar" + card + credit, "Daily" + 7 days, "Right now" + 5 stats, units, updated.
+    private val dailyIndex get() = 9
     private val nowIndex get() = dailyIndex + 8
     private val lastIndex get() = nowIndex + 7
 
@@ -88,6 +89,34 @@ class AppScreenshotTest(private val watch: Watch) {
         show(ready(GHENT, fakeForecast()))
         rule.scrollToEnd(nowIndex + 2)
         rule.captureRound(watch, "app_sunny_details")
+    }
+
+    @Test
+    fun rainStarts() {
+        show(ready(GHENT, fakeForecast(rain = 90.0, minutes = listOf(0.0, 0.0, 0.0, 0.0, 0.2, 0.5, 1.4, 2.1, 0.9, 0.4, 0.0, 0.0))))
+        rule.scrollToEnd(7)
+        rule.captureRound(watch, "app_rain_starts")
+    }
+
+    @Test
+    fun staysDry() {
+        show(ready(GHENT, fakeForecast(minutes = List(12) { 0.0 })))
+        rule.scrollToEnd(7)
+        rule.captureRound(watch, "app_rain_dry")
+    }
+
+    @Test
+    fun radar() {
+        show(ready(GHENT, fakeForecast(), twelveHour))
+        rule.scrollToEnd(7)
+        rule.captureRound(watch, "app_radar")
+    }
+
+    @Test
+    fun radarUnavailable() {
+        show(ready(GHENT, fakeForecast()), { _, _ -> flowOf(Radar(null, emptyList())) })
+        rule.scrollToEnd(7)
+        rule.captureRound(watch, "app_radar_unavailable")
     }
 
     @Test

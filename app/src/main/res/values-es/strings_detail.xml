@@ -503,4 +503,6 @@
     <string name="dt_hour_line">%1$s %2$s · %3$s HR</string>
     <string name="dt_hour_line_snow">%1$s %2$s · %3$s HR · %4$s de nieve</string>
     <string name="dt_hour_line_precip">%1$s %2$s · %3$s HR · %4$s</string>
+    <string name="dt_show_chart">Mostrar como gráfico</string>
+    <string name="dt_show_hours">Mostrar cada hora</string>
 </resources>

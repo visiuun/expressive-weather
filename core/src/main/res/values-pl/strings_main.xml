@@ -24,4 +24,9 @@
     <string name="m_metric_sea">Warunki morskie</string>
     <string name="m_metric_fire">Ryzyko pożarowe</string>
     <string name="m_tile_cooling">Komfort chłodzenia</string>
+    <string name="m_nowcast_dry">Brak opadów w ciągu najbliższych 3 godzin</string>
+    <string name="m_nowcast_stop">Opady powinny ustać około %1$s</string>
+    <string name="m_nowcast_continue">Opady potrwają co najmniej 3 godziny</string>
+    <string name="m_nowcast_start">Opady spodziewane od około %1$s</string>
+    <string name="radar_unavailable">Radar jest teraz niedostępny</string>
 </resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Expressive Weather</string>
+
+    <string name="widget_now_label">अभी</string>
+    <string name="widget_now_desc">अभी का मौसम। छोटा करके पिल बनाएं या बड़ा करके प्रति घंटा पूर्वानुमान जोड़ें।</string>
+    <string name="widget_hourly_label">प्रति घंटा</string>
+    <string name="widget_hourly_desc">अगले 48 घंटे, तीरों से पेज बदलें।</string>
+    <string name="widget_daily_label">16 दिन का पूर्वानुमान</string>
+    <string name="widget_daily_desc">तापमान की रेंज के साथ स्क्रॉल होने वाला दैनिक पूर्वानुमान।</string>
+    <string name="widget_forecast_label">पूर्वानुमान हब</string>
+    <string name="widget_forecast_desc">इंटरैक्टिव: प्रति घंटा, दैनिक और विवरण टैब के बीच स्विच करें।</string>
+    <string name="widget_clock_label">घड़ी और मौसम</string>
+    <string name="widget_clock_desc">बड़ी घड़ी और तारीख के साथ अभी का मौसम। अलार्म के लिए समय पर टैप करें।</string>
+    <string name="widget_details_label">विवरण</string>
+    <string name="widget_details_desc">महसूस होने वाला तापमान, हवा, नमी, UV, वायु गुणवत्ता और बहुत कुछ। विवरण के लिए किसी टाइल पर टैप करें।</string>
+    <string name="widget_rain_label">बारिश</string>
+    <string name="widget_rain_desc">कुछ ही देर में होने वाली बारिश और अगले घंटों में वर्षा की संभावना।</string>
+    <string name="widget_sunmoon_label">सूर्य और चंद्रमा</string>
+    <string name="widget_sunmoon_desc">सूर्य की स्थिति, सूर्योदय, सूर्यास्त और चंद्रमा की कला।</string>
+    <string name="widget_air_label">वायु गुणवत्ता</string>
+    <string name="widget_air_desc">US AQI और उसका स्तर, हवा में मौजूद कण और पराग।</string>
+
+    <string name="shortcut_map">नक्शा</string>
+    <string name="shortcut_map_long">मौसम का नक्शा और रडार</string>
+    <string name="shortcut_alerts">अलर्ट</string>
+    <string name="shortcut_alerts_long">अलर्ट और चेतावनियां</string>
+    <string name="shortcut_friends">दोस्त</string>
+    <string name="shortcut_friends_long">परिवार और दोस्त</string>
+
+    <string name="radar_title">बारिश का रडार</string>
+    <string name="radar_open_map">नक्शा</string>
+    <string name="radar_forecast">पूर्वानुमान</string>
+    <string name="radar_credit">रडार © RainViewer · नक्शा © OpenStreetMap के योगदानकर्ता, © CARTO</string>
+    <string name="graph_wind_legend">हवा (%1$s)</string>
+    <string name="graph_gust_legend">झोंके</string>
+</resources>

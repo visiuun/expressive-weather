@@ -27,6 +27,7 @@ import kotlin.math.sqrt
  * Glance can't use font files, so big numbers are drawn into bitmaps with the same Google Sans Flex
  * cut the app uses (font style, rounded or sharp edges, weight and optical size follow the user's
  * Appearance settings) and shown with Image. Bitmaps are white masks: tint them with a theme colour.
+ * With the user's own font chosen for reading, that one is used instead.
  * A trailing "°" is drawn like the app's hero: smaller and raised.
  */
 object ChunkyText {
@@ -64,8 +65,9 @@ object ChunkyText {
         }
     }
 
-    private fun paint(context: Context, axes: String, sizePx: Float): Paint {
+    private fun paint(context: Context, axes: String, sizePx: Float, own: Typeface?): Paint {
         val p = Paint(Paint.ANTI_ALIAS_FLAG or Paint.SUBPIXEL_TEXT_FLAG).apply { color = android.graphics.Color.WHITE; textSize = sizePx }
+        if (own != null) return p.apply { typeface = own }
         val baked = face(context, axes)
         when {
             baked != null -> p.typeface = baked
@@ -85,16 +87,17 @@ object ChunkyText {
     fun render(context: Context, text: String, sizePx: Float, maxWidthPx: Float, opsz: Int): Glyphs {
         val settings = dev.vis.weather.data.Prefs(context).settings.value
         val ax = axes(settings, opsz)
-        val key = "$text|${sizePx.toInt()}|${maxWidthPx.toInt()}|$ax"
+        val own = dev.vis.weather.data.CustomFont.typeface(context, settings)
+        val key = "$text|${sizePx.toInt()}|${maxWidthPx.toInt()}|${if (own != null) settings.customFont else ax}"
         cache.get(key)?.let { return it }
 
         val degree = text.endsWith("°") && text.length > 1
         val body = if (degree) text.dropLast(1) else text
         val display = opsz >= 36
-        val p = paint(context, ax, sizePx)
+        val p = paint(context, ax, sizePx, own)
         // The hero's tight tracking (-6 sp at 136 sp).
-        if (display && settings.fontStyle == dev.vis.weather.data.FontStyle.CHUNKY) p.letterSpacing = -0.044f
-        val dp = if (degree) paint(context, axes(settings, (opsz * 0.53f).toInt().coerceAtLeast(9), if (settings.fontStyle == dev.vis.weather.data.FontStyle.CHUNKY) 500 else 400), sizePx * 0.53f) else null
+        if (own == null && display && settings.fontStyle == dev.vis.weather.data.FontStyle.CHUNKY) p.letterSpacing = -0.044f
+        val dp = if (degree) paint(context, axes(settings, (opsz * 0.53f).toInt().coerceAtLeast(9), if (settings.fontStyle == dev.vis.weather.data.FontStyle.CHUNKY) 500 else 400), sizePx * 0.53f, own) else null
 
         fun measure(): Pair<Rect, Float> {
             val b = Rect(); p.getTextBounds(body, 0, body.length, b)

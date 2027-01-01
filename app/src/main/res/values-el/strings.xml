@@ -30,7 +30,6 @@
     <string name="radar_title">Ραντάρ βροχής</string>
     <string name="radar_open_map">Χάρτης</string>
     <string name="radar_forecast">Πρόγνωση</string>
-    <string name="radar_unavailable">Το ραντάρ δεν είναι διαθέσιμο αυτή τη στιγμή</string>
     <string name="radar_credit">Ραντάρ © RainViewer · Χάρτης © συντελεστές OpenStreetMap, © CARTO</string>
     <string name="graph_wind_legend">Άνεμος (%1$s)</string>
     <string name="graph_gust_legend">Ριπές</string>

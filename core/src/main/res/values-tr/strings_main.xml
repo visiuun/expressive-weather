@@ -24,4 +24,9 @@
     <string name="m_metric_sea">Deniz durumu</string>
     <string name="m_metric_fire">Yangın riski</string>
     <string name="m_tile_cooling">Serinleme konforu</string>
+    <string name="m_nowcast_dry">Önümüzdeki 3 saatte yağış beklenmiyor</string>
+    <string name="m_nowcast_stop">Yağışın %1$s civarında dinmesi bekleniyor</string>
+    <string name="m_nowcast_continue">Yağış en az 3 saat daha sürecek</string>
+    <string name="m_nowcast_start">%1$s civarından itibaren yağış bekleniyor</string>
+    <string name="radar_unavailable">Radar şu anda kullanılamıyor</string>
 </resources>

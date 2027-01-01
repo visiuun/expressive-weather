@@ -431,4 +431,25 @@
     <string name="s_map_auto_hide_sub">Birkaç saniye sonra veya haritayı hareket ettirince kapanırlar. Geri getirmek için haritaya dokunun</string>
     <string name="s_map_show_controls">Düğmeleri göster</string>
     <string name="s_game_offline">Beklerken bir oyun oyna</string>
+    <string name="s_ap_reading_own">Sizinki</string>
+    <string name="s_ap_font_import">Kendi yazı tipinizi kullanın</string>
+    <string name="s_ap_font_import_sub">Bir .ttf veya .otf dosyası seçin. Widget’lardaki büyük sayılar da bunu kullanır</string>
+    <string name="s_ap_font_invalid">Bu dosya yazı tipi olarak kullanılamıyor</string>
+    <string name="s_autobackup">Otomatik yedekleme</string>
+    <string name="s_autobackup_sub">Seçtiğiniz klasöre bir kopya kaydeder</string>
+    <string name="s_autobackup_note">Elle aldığınız yedekle aynı şeyleri kaydeder: ayarlar, yerler, uyarılar, aile ve arkadaşlar. Her şey seçtiğiniz klasörde kalır; hiçbir şey yüklenmez.</string>
+    <string name="s_autobackup_folder">Klasör</string>
+    <string name="s_autobackup_folder_none">Yedeklerin nereye kaydedileceğini seçin</string>
+    <string name="s_autobackup_every">Ne sıklıkta</string>
+    <string name="s_autobackup_off">Kapalı</string>
+    <string name="s_autobackup_daily">Günlük</string>
+    <string name="s_autobackup_weekly">Haftalık</string>
+    <string name="s_autobackup_change">Değişince</string>
+    <string name="s_autobackup_change_sub">Bir şeyi değiştirip uygulamadan çıktığınızda kaydedilir</string>
+    <string name="s_autobackup_keep">Saklanacak yedek sayısı</string>
+    <string name="s_autobackup_keep_sub">Eski otomatik yedekler silinir. Diğer dosyalarınıza dokunulmaz</string>
+    <string name="s_autobackup_now">Şimdi yedekle</string>
+    <string name="s_autobackup_last">Son yedek: %1$s</string>
+    <string name="s_autobackup_never">Henüz yedek yok</string>
+    <string name="s_autobackup_failed">Son yedekleme başarısız oldu. Klasörü yeniden seçin</string>
 </resources>

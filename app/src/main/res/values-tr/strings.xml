@@ -30,7 +30,6 @@
     <string name="radar_title">Yağmur radarı</string>
     <string name="radar_open_map">Harita</string>
     <string name="radar_forecast">Tahmin</string>
-    <string name="radar_unavailable">Radar şu anda kullanılamıyor</string>
     <string name="radar_credit">Radar © RainViewer · Harita © OpenStreetMap katkıda bulunanlar, © CARTO</string>
     <string name="graph_wind_legend">Rüzgar (%1$s)</string>
     <string name="graph_gust_legend">Hamleler</string>

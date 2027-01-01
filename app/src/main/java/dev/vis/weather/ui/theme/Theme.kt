@@ -181,8 +181,10 @@ fun WeatherTheme(settings: Settings, mood: WeatherMood? = null, content: @Compos
     val scheme = animateColorScheme(rememberTargetScheme(settings, mood, dark))
     val kind = mood?.kind ?: SkyKind.Default
     val sky = remember(kind, dark, settings.oled, secret) { skyPalette(kind, dark, settings.oled, secret?.sky) }
-    val typography = remember(settings.fontStyle, settings.fontEdges, settings.readingFont) {
-        AppType.typography(settings.fontStyle, settings.fontEdges, settings.readingFont)
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val typography = remember(settings.fontStyle, settings.fontEdges, settings.readingFont, settings.customFont) {
+        val custom = if (settings.readingFont == dev.vis.weather.data.ReadingFont.CUSTOM) dev.vis.weather.data.CustomFont.file(context, settings.customFont) else null
+        AppType.typography(settings.fontStyle, settings.fontEdges, settings.readingFont, custom)
     }
 
     val view = LocalView.current

@@ -24,4 +24,9 @@
     <string name="m_metric_sea">Zeecondities</string>
     <string name="m_metric_fire">Brandgevaar</string>
     <string name="m_tile_cooling">Afkoelcomfort</string>
+    <string name="m_nowcast_dry">De komende 3 uur geen neerslag verwacht</string>
+    <string name="m_nowcast_stop">Neerslag stopt naar verwachting rond %1$s</string>
+    <string name="m_nowcast_continue">Neerslag houdt nog minstens 3 uur aan</string>
+    <string name="m_nowcast_start">Neerslag verwacht vanaf ongeveer %1$s</string>
+    <string name="radar_unavailable">Radar is nu niet beschikbaar</string>
 </resources>

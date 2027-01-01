@@ -115,10 +115,7 @@
         <item quantity="other">%1$d 天预报</item>
     </plurals>
     <!-- Rain nowcast card title. %1$s = time -->
-    <string name="m_nowcast_stop">降水预计在 %1$s 前后停止</string>
-    <string name="m_nowcast_continue">降水将至少持续 3 小时</string>
     <!-- %1$s = time -->
-    <string name="m_nowcast_start">预计 %1$s 前后开始降水</string>
 
     <!-- ===== Detail tiles (grid on the main screen) ===== -->
     <!-- Letter marking real north on the wind compass -->

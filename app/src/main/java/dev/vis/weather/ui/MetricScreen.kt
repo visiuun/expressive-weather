@@ -4,6 +4,15 @@ package dev.vis.weather.ui
 
 import dev.vis.weather.inSentence
 import androidx.compose.foundation.Canvas
+import dev.vis.weather.ui.effects.rememberWeatherHaptics
+import dev.vis.weather.ui.components.ScrubLine
+import dev.vis.weather.ui.components.ScrubChart
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.material3.IconButton
+import androidx.compose.material.icons.rounded.ViewTimeline
+import androidx.compose.material.icons.automirrored.rounded.ShowChart
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -145,6 +154,10 @@ private class Series(
     val barColor: ((Double) -> Color)? = null,
     val bottom: ((Int) -> String)? = null,
     val bottomColor: Color? = null,
+    /** Written after a value in the chart to slide over. */
+    val unit: String = "",
+    /** What [bottom] is, for the same chart. */
+    val bottomName: String = "",
 )
 
 /** A day row: bar from [min] to [max] on the shared scale. */
@@ -155,6 +168,7 @@ fun MetricScreen(f: Forecast, settings: Settings, metric: Metric, onBack: () -> 
     val fmt = remember(settings, f.zone) { Fmt(settings, f.zone) }
     val series = remember(f, settings, metric) { seriesFor(f, fmt, metric) }
     val days = remember(f, settings, metric) { daysFor(f, fmt, metric) }
+    var asList by rememberSaveable { mutableStateOf(false) }
 
     Column(Modifier.fillMaxSize().statusBarsPadding()) {
         Row(Modifier.padding(horizontal = 8.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -177,7 +191,15 @@ fun MetricScreen(f: Forecast, settings: Settings, metric: Metric, onBack: () -> 
             if (series != null && series.values.isNotEmpty()) {
                 item(key = "chart") {
                     Box(w) {
-                        SectionCard(pluralStringResource(R.plurals.dt_next_hours, series.values.size, series.values.size), Icons.Rounded.Schedule, MaterialShapes.Cookie4Sided) {
+                        SectionCard(pluralStringResource(R.plurals.dt_next_hours, series.values.size, series.values.size), Icons.Rounded.Schedule, MaterialShapes.Cookie4Sided, trailing = {
+                            IconButton(onClick = { asList = !asList }) {
+                                Icon(
+                                    if (asList) Icons.AutoMirrored.Rounded.ShowChart else Icons.Rounded.ViewTimeline,
+                                    stringResource(if (asList) R.string.dt_show_chart else R.string.dt_show_hours),
+                                    tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                        }) {
                             if (series.secondName != null) {
                                 Row(Modifier.padding(horizontal = 18.dp), verticalAlignment = Alignment.CenterVertically) {
                                     Legend(series.color, metric.title, dashed = false)
@@ -186,7 +208,8 @@ fun MetricScreen(f: Forecast, settings: Settings, metric: Metric, onBack: () -> 
                                 }
                                 Spacer(Modifier.height(8.dp))
                             }
-                            Chart(series, fmt)
+                            if (asList) Chart(series, fmt)
+                            else ScrubSeries(metric, series, fmt)
                         }
                     }
                 }
@@ -551,24 +574,24 @@ private fun seriesFor(f: Forecast, fmt: Fmt, m: Metric): Series? {
         Metric.WIND -> Series(
             times, icons, hrs.map { fmt.windValue(it.windSpeed) }, { dash(it) }, false, Teal,
             lo = 0.0, second = hrs.map { fmt.windValue(it.windGust) }, secondName = L.s(R.string.dt_gusts),
-            bottom = { WeatherInfo.compass(hrs[it].windDir) },
+            bottom = { WeatherInfo.compass(hrs[it].windDir) }, unit = " ${fmt.windUnit}",
         )
         Metric.HUMIDITY -> Series(
             times, icons, hrs.map { it.humidity }, { "${dash(it)}%" }, false, Blue, lo = 0.0, hi = 100.0,
-            bottom = { fmt.temp(hrs[it].dewPoint) },
+            bottom = { fmt.temp(hrs[it].dewPoint) }, bottomName = L.s(R.string.dt_dew_point),
         )
         Metric.UV -> Series(times, icons, hrs.map { it.uv }, { dash(it) }, true, Amber, lo = 0.0, hi = maxOf(hrs.map { it.uv }.cleanMax().takeIf { it.ok() } ?: 0.0, 8.0), barColor = { uvColor(it) })
         Metric.FEELS -> Series(
             times, icons, hrs.map { fmt.tempValue(it.feelsLike) }, { "${dash(it)}°" }, false, Color(0xFFFF8A3D),
             second = hrs.map { fmt.tempValue(it.temp) }, secondName = L.s(R.string.dt_actual),
         )
-        Metric.PRESSURE -> Series(times, icons, hrs.map { fmt.pressureValue(it.pressure) }, { fmt.pressureNum(it / fmt.pressureValue(1.0)) }, false, Color(0xFF9C7CFF))
-        Metric.VISIBILITY -> Series(times, icons, hrs.map { it.visibility / 1000 }, { fmt.distanceNum(it * 1000) }, false, Teal, lo = 0.0)
+        Metric.PRESSURE -> Series(times, icons, hrs.map { fmt.pressureValue(it.pressure) }, { fmt.pressureNum(it / fmt.pressureValue(1.0)) }, false, Color(0xFF9C7CFF), unit = " ${fmt.pressureUnit}")
+        Metric.VISIBILITY -> Series(times, icons, hrs.map { it.visibility / 1000 }, { fmt.distanceNum(it * 1000) }, false, Teal, lo = 0.0, unit = " ${fmt.distanceUnit}")
         Metric.PRECIP -> Series(
             times, icons, hrs.map { if (it.precip.ok()) it.precip else 0.0 },
             { if (it <= 0) "" else fmt.precip(it).substringBefore(' ') }, true, Blue,
             lo = 0.0, hi = maxOf(hrs.map { it.precip }.cleanMax().takeIf { it.ok() } ?: 0.0, 2.0),
-            bottom = { val p = hrs[it].precipProb; if (p.ok()) "${p.roundToInt()}%" else "" }, bottomColor = Blue,
+            bottom = { val p = hrs[it].precipProb; if (p.ok()) "${p.roundToInt()}%" else "" }, bottomColor = Blue, unit = " " + fmt.precip(0.0).substringAfter(' '),
         )
         Metric.CLOUD -> Series(times, icons, hrs.map { it.cloudCover }, { "${dash(it)}%" }, true, Slate, lo = 0.0, hi = 100.0)
         Metric.AIR -> {
@@ -576,7 +599,7 @@ private fun seriesFor(f: Forecast, fmt: Fmt, m: Metric): Series? {
             if (ah.isEmpty()) null else Series(
                 ah.map { it.time }, null, ah.map { it.usAqi }, { dash(it) }, true, Teal,
                 lo = 0.0, hi = maxOf(ah.map { it.usAqi }.cleanMax().takeIf { it.ok() } ?: 0.0, 100.0), barColor = { aqiColor(it) },
-                bottom = { val p = ah[it].pm25; if (p.ok()) "${p.roundToInt()}" else "" },
+                bottom = { val p = ah[it].pm25; if (p.ok()) "${p.roundToInt()}" else "" }, bottomName = "PM2.5",
             )
         }
         Metric.POLLEN -> {
@@ -593,13 +616,50 @@ private fun seriesFor(f: Forecast, fmt: Fmt, m: Metric): Series? {
             if (v.all { it.isNaN() }) null else Series(
                 times, icons, v, { dash(it) }, true, Color(0xFFFF9800),
                 lo = 0.0, hi = maxOf(v.cleanMax().takeIf { it.ok() } ?: 0.0, 50.0), barColor = { Color(Indices.fireBand(it).color) },
-                bottom = { fmt.pct(hrs[it].humidity) },
+                bottom = { fmt.pct(hrs[it].humidity) }, bottomName = L.s(R.string.dt_humidity),
             )
         }
         Metric.SUN, Metric.MOON, Metric.SEA -> null
     }
 }
 
+/** The hours as one chart to slide over. */
+@Composable
+private fun ScrubSeries(metric: Metric, s: Series, fmt: Fmt) {
+    val today = fmt.localDate(s.times[0])
+    fun text(v: Double) = if (v.ok()) s.label(v).ifEmpty { "0" } + s.unit else "–"
+    ScrubChart(
+        name = metric.title,
+        count = s.values.size,
+        main = remember(s) { ScrubLine(s.values, s.color, s.lo, s.hi, s.bars, s.barColor) },
+        second = remember(s) { s.second?.let { ScrubLine(it, s.color.copy(alpha = 0.6f)) } },
+        axis = { fmt.hour(s.times[it]) },
+        time = { i ->
+            val date = fmt.localDate(s.times[i])
+            when {
+                i == 0 -> L.s(R.string.dt_now)
+                date == today -> fmt.hour(s.times[i])
+                else -> "${fmt.dayName(date, today)} ${fmt.hour(s.times[i])}"
+            }
+        },
+        readout = { i ->
+            val extra = s.bottom?.invoke(i).orEmpty()
+            listOf(
+                text(s.values[i]),
+                s.second?.let { "${s.secondName} ${text(it[i])}" }.orEmpty(),
+                if (extra.isEmpty()) "" else "${s.bottomName} $extra".trim(),
+            )
+        },
+        bound = ::text,
+        start = 0,
+        haptics = rememberWeatherHaptics(fmt.s),
+        icon = s.icons?.let { icons -> { i: Int -> icons[i] } },
+        key = metric,
+        modifier = Modifier.padding(horizontal = 18.dp),
+    )
+}
+
+/** Every hour with its own numbers, to scroll through. */
 @Composable
 private fun Chart(s: Series, fmt: Fmt) {
     val n = s.values.size

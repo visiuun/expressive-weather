@@ -118,10 +118,7 @@
         <item quantity="other">Předpověď na %1$d dní</item>
     </plurals>
     <!-- Rain nowcast card title. %1$s = time -->
-    <string name="m_nowcast_stop">Srážky by měly ustat kolem %1$s</string>
-    <string name="m_nowcast_continue">Srážky potrvají ještě nejméně 3 hodiny</string>
     <!-- %1$s = time -->
-    <string name="m_nowcast_start">Srážky se očekávají zhruba od %1$s</string>
 
     <!-- ===== Detail tiles (grid on the main screen) ===== -->
     <!-- Letter marking real north on the wind compass -->

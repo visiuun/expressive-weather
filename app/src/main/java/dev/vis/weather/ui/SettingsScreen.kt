@@ -43,7 +43,9 @@ import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.Air
 import androidx.compose.material.icons.rounded.BugReport
 import androidx.compose.material.icons.rounded.Save
+import androidx.compose.material.icons.rounded.Autorenew
 import androidx.compose.material.icons.rounded.SettingsBackupRestore
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.material.icons.rounded.Groups
 import androidx.compose.material.icons.rounded.Insights
 import androidx.compose.material.icons.rounded.Notifications
@@ -108,7 +110,7 @@ import dev.vis.weather.widget.NowWidgetReceiver
 import dev.vis.weather.widget.RainWidgetReceiver
 import dev.vis.weather.widget.SunMoonWidgetReceiver
 
-enum class SettingsPage { APPEARANCE, LAYOUT, UNITS, ALERTS, FRIENDS, APP_ICON, WIDGETS, LANGUAGE, DATA, STATS, CHANGELOG, GAME }
+enum class SettingsPage { APPEARANCE, LAYOUT, UNITS, ALERTS, FRIENDS, APP_ICON, WIDGETS, LANGUAGE, DATA, STATS, CHANGELOG, GAME, AUTO_BACKUP }
 
 @Composable
 fun SettingsScreen(
@@ -198,13 +200,17 @@ fun SettingsScreen(
             Group(stringResource(R.string.s_group_backup), w) {
                 ActionItem(
                     stringResource(R.string.s_backup_save), stringResource(R.string.s_backup_save_sub),
-                    Icons.Rounded.Save, MaterialShapes.Cookie4Sided, 0, 2,
+                    Icons.Rounded.Save, MaterialShapes.Cookie4Sided, 0, 3,
                 ) { launchPicker(context) { saveBackup.launch(Backup.fileName()) } }
                 // Some file managers don't know JSON, so any file can be picked; the contents are checked instead.
                 ActionItem(
                     stringResource(R.string.s_backup_restore), stringResource(R.string.s_backup_restore_sub),
-                    Icons.Rounded.SettingsBackupRestore, MaterialShapes.Cookie7Sided, 1, 2,
+                    Icons.Rounded.SettingsBackupRestore, MaterialShapes.Cookie7Sided, 1, 3,
                 ) { launchPicker(context) { openBackup.launch(arrayOf("*/*")) } }
+                val auto by remember { dev.vis.weather.data.AutoBackup.state(context) }.collectAsStateWithLifecycle()
+                dev.vis.weather.ui.components.SettingsAction(
+                    stringResource(R.string.s_autobackup), autoBackupStatus(auto), Icons.Rounded.Autorenew, MaterialShapes.Sunny, 2, 3, chevron = true,
+                ) { onOpen(SettingsPage.AUTO_BACKUP) }
             }
         }
         item {

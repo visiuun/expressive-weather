@@ -435,4 +435,25 @@
     <string name="s_map_auto_hide_sub">Schová se po pár sekundách nebo když mapou pohnete. Klepnutím na mapu ho vrátíte</string>
     <string name="s_map_show_controls">Zobrazit ovládání</string>
     <string name="s_game_offline">Zahrajte si hru, než se připojíte</string>
+    <string name="s_ap_reading_own">Vlastní</string>
+    <string name="s_ap_font_import">Použít vlastní písmo</string>
+    <string name="s_ap_font_import_sub">Vyberte soubor .ttf nebo .otf. Použijí ho i velká čísla na widgetech</string>
+    <string name="s_ap_font_invalid">Tento soubor nelze použít jako písmo</string>
+    <string name="s_autobackup">Automatické zálohování</string>
+    <string name="s_autobackup_sub">Ukládá kopii do složky, kterou si zvolíte</string>
+    <string name="s_autobackup_note">Ukládá totéž co ruční záloha: nastavení, místa, upozornění a rodinu s přáteli. Vše zůstává ve zvolené složce, nic se nikam neodesílá.</string>
+    <string name="s_autobackup_folder">Složka</string>
+    <string name="s_autobackup_folder_none">Zvolte, kam se zálohy ukládají</string>
+    <string name="s_autobackup_every">Jak často</string>
+    <string name="s_autobackup_off">Vyp.</string>
+    <string name="s_autobackup_daily">Denně</string>
+    <string name="s_autobackup_weekly">Týdně</string>
+    <string name="s_autobackup_change">Při změně</string>
+    <string name="s_autobackup_change_sub">Uloží se, když po změně opustíte aplikaci</string>
+    <string name="s_autobackup_keep">Kolik záloh ponechat</string>
+    <string name="s_autobackup_keep_sub">Starší automatické zálohy se mažou. Ostatních souborů se to netýká</string>
+    <string name="s_autobackup_now">Zálohovat teď</string>
+    <string name="s_autobackup_last">Poslední záloha: %1$s</string>
+    <string name="s_autobackup_never">Zatím žádná záloha</string>
+    <string name="s_autobackup_failed">Poslední záloha se nezdařila. Zvolte složku znovu</string>
 </resources>

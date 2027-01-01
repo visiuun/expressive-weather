@@ -30,7 +30,10 @@ enum class FontStyle { DEFAULT, CHUNKY, TALL }
 enum class FontEdges { SHARP, ROUNDED }
 
 /** Optional typeface designed for readability; overrides [FontStyle] when not NONE. */
-enum class ReadingFont { NONE, LEXEND, OPEN_DYSLEXIC }
+enum class ReadingFont { NONE, LEXEND, OPEN_DYSLEXIC,
+    /** The one in [Settings.customFont]. */
+    CUSTOM,
+}
 
 enum class HourlyStyle { STANDARD, COMPACT, CARDS }
 
@@ -103,6 +106,8 @@ data class Settings(
     val fontStyle: FontStyle = FontStyle.CHUNKY,
     val fontEdges: FontEdges = FontEdges.ROUNDED,
     val readingFont: ReadingFont = ReadingFont.NONE,
+    /** The font the user imported (phone app only), "" without one. It stays when another font is chosen. */
+    val customFont: String = "",
     val heroBackground: Boolean = true,
     val cardStyle: CardStyle = CardStyle.FILLED,
     val monoIcons: Boolean = false,

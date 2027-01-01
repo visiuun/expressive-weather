@@ -30,7 +30,6 @@
     <string name="radar_title">Srážkový radar</string>
     <string name="radar_open_map">Mapa</string>
     <string name="radar_forecast">Předpověď</string>
-    <string name="radar_unavailable">Radar teď není k dispozici</string>
     <string name="radar_credit">Radar © RainViewer · Mapa © přispěvatelé OpenStreetMap, © CARTO</string>
     <string name="graph_wind_legend">Vítr (%1$s)</string>
     <string name="graph_gust_legend">Nárazy</string>

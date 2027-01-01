@@ -30,7 +30,6 @@
     <string name="radar_title">雨雲レーダー</string>
     <string name="radar_open_map">マップ</string>
     <string name="radar_forecast">予報</string>
-    <string name="radar_unavailable">現在レーダーを利用できません</string>
     <string name="radar_credit">レーダー © RainViewer · 地図 © OpenStreetMap contributors, © CARTO</string>
     <string name="graph_wind_legend">風速（%1$s）</string>
     <string name="graph_gust_legend">最大瞬間風速</string>

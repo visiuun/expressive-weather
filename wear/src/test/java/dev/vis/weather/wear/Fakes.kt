@@ -4,7 +4,13 @@ import dev.vis.weather.data.Current
 import dev.vis.weather.data.Day
 import dev.vis.weather.data.Forecast
 import dev.vis.weather.data.Hour
+import dev.vis.weather.data.Minute
 import dev.vis.weather.data.Place
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Paint
+import androidx.core.graphics.createBitmap
+import kotlinx.coroutines.flow.flowOf
 import java.time.Instant
 import java.time.ZoneId
 
@@ -22,6 +28,8 @@ fun fakeForecast(
     humidity: Double = 59.0,
     rain: Double = 40.0,
     uv: Double = 2.0,
+    /** Rain for every 15 minutes from now on. */
+    minutes: List<Double> = emptyList(),
 ): Forecast {
     val current = Current(
         time = NOW - 300, temp = temp, feelsLike = temp - 3, humidity = humidity, dewPoint = 4.0,
@@ -49,7 +57,7 @@ fun fakeForecast(
     }
     return Forecast(
         zone = ZONE, latitude = 51.05, longitude = 3.72, elevation = 10.0, current = current,
-        hourlyAll = hours, daily = days, minutely = emptyList(), air = null, fetchedAt = (NOW - 300) * 1000,
+        hourlyAll = hours, daily = days, minutely = minutes.mapIndexed { i, mm -> Minute(NOW - NOW % 900 + i * 900L, mm) }, air = null, fetchedAt = (NOW - 300) * 1000,
     )
 }
 
@@ -63,3 +71,23 @@ val GHENT = Place("Ghent", "East Flanders, Belgium", 51.05, 3.72)
 
 /** One of the longest place names there is, to check that the header wraps instead of clipping. */
 val LONG_PLACE = Place("Llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogoch", "Wales, United Kingdom", 53.22, -4.2)
+
+/** A light map with a road and one shower, so the tests don't need the internet. */
+fun fakeRadar(): RadarSource {
+    fun picture(draw: (Canvas, Paint) -> Unit) = createBitmap(RainViewer.WIDTH, RainViewer.HEIGHT).also { draw(Canvas(it), Paint(Paint.ANTI_ALIAS_FLAG)) }
+    val map = picture { c, p ->
+        c.drawColor(Color.rgb(242, 239, 233))
+        p.color = Color.rgb(170, 211, 223)
+        c.drawRect(0f, 0f, 140f, 110f, p)
+        p.color = Color.rgb(230, 120, 140)
+        p.strokeWidth = 5f
+        c.drawLine(0f, 260f, 400f, 60f, p)
+    }
+    val rain = picture { c, p ->
+        p.color = Color.argb(200, 0, 160, 220)
+        c.drawOval(60f, 60f, 230f, 190f, p)
+        p.color = Color.argb(220, 255, 220, 0)
+        c.drawOval(110f, 95f, 180f, 150f, p)
+    }
+    return RadarSource { _, _ -> flowOf(Radar(map, listOf(Radar.Frame(NOW - 300, rain)))) }
+}

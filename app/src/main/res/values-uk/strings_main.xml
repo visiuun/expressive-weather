@@ -118,10 +118,7 @@
         <item quantity="other">Прогноз на %1$d дня</item>
     </plurals>
     <!-- Rain nowcast card title. %1$s = time -->
-    <string name="m_nowcast_stop">Опади мають припинитися близько %1$s</string>
-    <string name="m_nowcast_continue">Опади триватимуть щонайменше 3 години</string>
     <!-- %1$s = time -->
-    <string name="m_nowcast_start">Опади очікуються приблизно з %1$s</string>
 
     <!-- ===== Detail tiles (grid on the main screen) ===== -->
     <!-- Letter marking real north on the wind compass -->

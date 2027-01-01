@@ -3,6 +3,15 @@
 package dev.vis.weather.ui
 
 import androidx.compose.animation.AnimatedContent
+import dev.vis.weather.ui.effects.rememberWeatherHaptics
+import dev.vis.weather.ui.components.ScrubLine
+import dev.vis.weather.ui.components.uvColor
+import dev.vis.weather.ui.components.ScrubChart
+import dev.vis.weather.data.PrecipUnit
+import androidx.compose.material3.FilterChip
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.fadeIn
@@ -86,9 +95,6 @@ import dev.vis.weather.data.Settings
 import dev.vis.weather.data.Sky
 import dev.vis.weather.data.WeatherInfo
 import dev.vis.weather.ui.components.AppCard
-import dev.vis.weather.ui.components.ConnectedChoice
-import dev.vis.weather.ui.components.HourlyGraph
-import dev.vis.weather.ui.components.HourlyMetric
 import dev.vis.weather.ui.components.LocalTileShape
 import dev.vis.weather.ui.components.MoonPhase
 import dev.vis.weather.ui.components.MorphingBlob
@@ -103,6 +109,8 @@ import java.util.Locale
 import kotlin.math.roundToInt
 
 private val RainBlue = Color(0xFF4A9EFF)
+private val WindTeal = Color(0xFF35C7B0)
+private val UvAmber = Color(0xFFFFB627)
 
 @Composable
 fun DayScreen(
@@ -206,7 +214,7 @@ private fun maxOf(v: List<Double>): Double = v.filter { !it.isNaN() }.maxOrNull(
 @Composable
 private fun DayContent(f: Forecast, d: Day, fmt: Fmt) {
     val hours = remember(f, d) { f.hourlyAll.filter { fmt.localDate(it.time) == d.date } }
-    var metric by rememberSaveable { mutableStateOf(HourlyMetric.TEMP) }
+    var metric by rememberSaveable { mutableStateOf(DayMetric.TEMP) }
     val cs = MaterialTheme.colorScheme
 
     LazyColumn(
@@ -226,15 +234,7 @@ private fun DayContent(f: Forecast, d: Day, fmt: Fmt) {
             item(key = "graph") {
                 Box(w) {
                     SectionCard(stringResource(R.string.dt_through_the_day), Icons.Rounded.Schedule, MaterialShapes.Cookie4Sided) {
-                        ConnectedChoice(
-                            options = HourlyMetric.entries,
-                            selected = metric,
-                            label = { it.label },
-                            onSelect = { metric = it },
-                            modifier = Modifier.padding(horizontal = 18.dp).fillMaxWidth(),
-                        )
-                        Spacer(Modifier.height(12.dp))
-                        HourlyGraph(hours, fmt, metric, firstIsNow = false)
+                        DayChart(hours, fmt, metric, f.current.time) { metric = it }
                     }
                 }
             }
@@ -263,6 +263,87 @@ private fun DayContent(f: Forecast, d: Day, fmt: Fmt) {
             )
         }
     }
+}
+
+/** What the day's chart can show. */
+private enum class DayMetric(val label: Int) {
+    TEMP(R.string.m_hourly_temp), RAIN(R.string.m_hourly_rain), WIND(R.string.m_hourly_wind), UV(R.string.m_hourly_uv), HUMIDITY(R.string.dt_humidity)
+}
+
+/** The whole day in one chart to slide over. The same hours are in the list below it. */
+@Composable
+private fun DayChart(hours: List<Hour>, fmt: Fmt, metric: DayMetric, now: Long, onMetric: (DayMetric) -> Unit) {
+    val cs = MaterialTheme.colorScheme
+    val haptics = rememberWeatherHaptics(fmt.s)
+    val rain = fmt.s.precipUnit == PrecipUnit.IN
+    fun num(v: Double) = if (v.isNaN()) "–" else v.roundToInt().toString()
+    val feels = stringResource(R.string.dt_feels_like)
+    val gusts = stringResource(R.string.dt_gusts)
+    val soft = cs.onSurfaceVariant
+    val main = remember(hours, fmt, metric, cs) {
+        when (metric) {
+            DayMetric.TEMP -> ScrubLine(hours.map { fmt.tempValue(it.temp) }, cs.primary)
+            DayMetric.RAIN -> hours.map { it.precip.let { v -> if (rain) v / 25.4 else v } }.let { v ->
+                // A drizzle shouldn't fill the chart like a downpour would.
+                ScrubLine(v, RainBlue, lo = 0.0, hi = maxOf(maxOf(v).takeIf { !it.isNaN() } ?: 0.0, if (rain) 0.1 else 2.0), bars = true)
+            }
+            DayMetric.WIND -> ScrubLine(hours.map { fmt.windValue(it.windSpeed) }, WindTeal, lo = 0.0)
+            DayMetric.UV -> hours.map { it.uv }.let { v ->
+                ScrubLine(v, UvAmber, lo = 0.0, hi = maxOf(maxOf(v).takeIf { !it.isNaN() } ?: 0.0, 8.0), bars = true, barColor = { uvColor(it) })
+            }
+            DayMetric.HUMIDITY -> ScrubLine(hours.map { it.humidity }, RainBlue, lo = 0.0, hi = 100.0)
+        }
+    }
+    val second = remember(hours, fmt, metric, cs) {
+        when (metric) {
+            DayMetric.TEMP -> ScrubLine(hours.map { fmt.tempValue(it.feelsLike) }, soft)
+            DayMetric.RAIN -> ScrubLine(hours.map { it.precipProb }, soft, lo = 0.0, hi = 100.0)
+            DayMetric.WIND -> ScrubLine(hours.map { fmt.windValue(it.windGust) }, soft)
+            else -> null
+        }
+    }
+    val title = stringResource(metric.label)
+    Row(
+        Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 18.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        DayMetric.entries.forEach { m ->
+            FilterChip(selected = m == metric, onClick = { haptics.onTick(); onMetric(m) }, label = { Text(stringResource(m.label)) }, shape = CircleShape)
+        }
+    }
+    Spacer(Modifier.height(10.dp))
+    ScrubChart(
+        name = title,
+        count = hours.size,
+        main = main,
+        second = second,
+        axis = { fmt.hour(hours[it].time) },
+        time = { fmt.hour(hours[it].time) },
+        readout = { i ->
+            val h = hours[i]
+            when (metric) {
+                DayMetric.TEMP -> listOf(fmt.temp(h.temp), "$feels ${fmt.temp(h.feelsLike)}")
+                DayMetric.RAIN -> listOf(fmt.precip(h.precip), if (h.precipProb.isNaN()) "" else L.s(R.string.dt_pct_chance, h.precipProb.roundToInt()))
+                DayMetric.WIND -> listOf("${fmt.wind(h.windSpeed)} ${WeatherInfo.compass(h.windDir)}", "$gusts ${fmt.windNum(h.windGust)}")
+                DayMetric.UV -> listOf(num(h.uv), if (h.uv.isNaN()) "" else WeatherInfo.uvLevel(h.uv))
+                DayMetric.HUMIDITY -> listOf(fmt.pct(h.humidity))
+            }
+        },
+        bound = { v ->
+            when (metric) {
+                DayMetric.TEMP -> "${num(v)}°"
+                DayMetric.RAIN -> fmt.precip(if (rain) v * 25.4 else v)
+                DayMetric.WIND -> "${num(v)} ${fmt.windUnit}"
+                DayMetric.UV -> num(v)
+                DayMetric.HUMIDITY -> "${num(v)}%"
+            }
+        },
+        start = hours.indexOfLast { it.time <= now }.let { i -> if (i < 0 || i == hours.lastIndex) hours.size / 2 else i },
+        haptics = haptics,
+        icon = { hours[it].code to hours[it].isDay },
+        key = hours.first().time,
+        modifier = Modifier.padding(horizontal = 18.dp),
+    )
 }
 
 @Composable

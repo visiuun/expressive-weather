@@ -30,7 +30,6 @@
     <string name="radar_title">Радар осадков</string>
     <string name="radar_open_map">Карта</string>
     <string name="radar_forecast">Прогноз</string>
-    <string name="radar_unavailable">Радар сейчас недоступен</string>
     <string name="radar_credit">Радар © RainViewer · Карта © участники OpenStreetMap, © CARTO</string>
     <string name="graph_wind_legend">Ветер (%1$s)</string>
     <string name="graph_gust_legend">Порывы</string>

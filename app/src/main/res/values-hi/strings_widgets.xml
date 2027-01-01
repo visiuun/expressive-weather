@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_shape_label">मौसम आकृति</string>
+    <string name="widget_shape_desc">एक आकर्षक आकृति में तापमान और आसमान का हाल। आकृति और रंग इसकी सेटिंग में चुनें।</string>
+    <string name="widget_shape_config_title">मौसम आकृति</string>
+    <string name="widget_stack_label">पूर्वानुमान स्टैक</string>
+    <string name="widget_stack_desc">अभी, अगले कुछ घंटे और अगले कुछ दिन, एक के नीचे एक पैनल में।</string>
+    <string name="widget_tile_label">डेटा टाइल</string>
+    <string name="widget_tile_desc">एक संख्या, बड़े आकार में: हवा, UV, वायु गुणवत्ता, नमी, वायुदाब, बारिश, सूरज, चंद्रमा वगैरह। इसे विजेट की सेटिंग में चुनें।</string>
+    <string name="widget_tile_config_title">डेटा टाइल</string>
+
+    <string name="w_pick_location">ऐप में जगह चुनें</string>
+    <string name="w_loading_place">%1$s लोड हो रहा है…</string>
+    <string name="w_tap_to_load_place">%1$s लोड करने के लिए टैप करें</string>
+    <string name="w_pick_place">जगह चुनें</string>
+    <string name="w_loading">लोड हो रहा है…</string>
+    <string name="w_tap_to_load">टैप करके लोड करें</string>
+
+    <string name="w_now">अभी</string>
+    <string name="w_switch_location">जगह बदलें</string>
+    <string name="w_wind_direction">हवा की दिशा</string>
+    <string name="w_feels">महसूस %1$s</string>
+    <string name="w_feels_hilo">महसूस %1$s · %2$s</string>
+    <string name="w_earlier">पहले</string>
+    <string name="w_later">बाद में</string>
+
+    <string name="w_tab_hourly">प्रति घंटा</string>
+    <string name="w_tab_daily">दैनिक</string>
+    <string name="w_tab_details">विवरण</string>
+
+    <string name="w_metric_wind">हवा</string>
+    <string name="w_metric_uv">UV इंडेक्स</string>
+    <string name="w_metric_air">वायु गुणवत्ता</string>
+    <string name="w_metric_feels">महसूस</string>
+    <string name="w_metric_humidity">नमी</string>
+    <string name="w_metric_pressure">वायुदाब</string>
+    <string name="w_metric_rain">बारिश की संभावना</string>
+    <string name="w_metric_sun">सूर्योदय और सूर्यास्त</string>
+    <string name="w_metric_moon">चंद्रमा</string>
+    <string name="w_metric_visibility">दृश्यता</string>
+    <string name="w_metric_cloud">बादल</string>
+    <string name="w_sunrise">सूर्योदय</string>
+    <string name="w_sunset">सूर्यास्त</string>
+
+    <string name="w_note_actual">असल %1$s</string>
+    <string name="w_note_dew">ओस %1$s</string>
+    <string name="w_note_dew_point">ओस बिंदु %1$s</string>
+    <string name="w_note_from">%1$s से</string>
+    <string name="w_note_today_precip">आज %1$s</string>
+    <string name="w_note_set">अस्त %1$s</string>
+    <string name="w_note_sunrise_at">सूर्योदय %1$s</string>
+    <string name="w_note_sunset_at">सूर्यास्त %1$s</string>
+
+    <string name="w_tile_wind_from">हवा %1$s से</string>
+    <string name="w_tile_gusts">झोंके %1$s</string>
+    <string name="w_tile_uv_max">आज अधिकतम %1$d</string>
+    <string name="w_unavailable_here">यहां उपलब्ध नहीं</string>
+    <string name="w_tile_feels_colder">असल से ठंडा</string>
+    <string name="w_tile_feels_warmer">असल से गर्म</string>
+    <string name="w_tile_feels_close">असल के करीब</string>
+    <string name="w_tile_humidity_dry">शुष्क</string>
+    <string name="w_tile_humidity_comfortable">आरामदायक</string>
+    <string name="w_tile_humidity_humid">नम</string>
+    <string name="w_tile_humidity_muggy">उमस भरा</string>
+    <string name="w_tile_pressure_rising">बढ़ रहा है</string>
+    <string name="w_tile_pressure_falling">गिर रहा है</string>
+    <string name="w_tile_pressure_steady">स्थिर</string>
+    <string name="w_tile_pressure_note">पिछले 3 घंटों में</string>
+    <string name="w_tile_rain_likely_at">%1$s पर संभावित</string>
+    <string name="w_tile_rain_possible">हो सकती है</string>
+    <string name="w_tile_rain_unlikely">संभावना कम</string>
+    <string name="w_tile_rain_note">अगले 12 घंटे · %1$s</string>
+    <string name="w_tile_daylight">दिन की रोशनी %1$s</string>
+    <string name="w_tile_moon_full_tonight">आज पूर्णिमा</string>
+    <plurals name="w_tile_moon_full_in">
+        <item quantity="one">पूर्णिमा %1$d दिन में</item>
+        <item quantity="other">पूर्णिमा %1$d दिन में</item>
+    </plurals>
+    <string name="w_tile_moon_illuminated">रोशन</string>
+
+    <string name="w_rain_max_chance">अधिकतम संभावना</string>
+    <string name="w_rain_next_2h">कम से कम अगले 2 घंटे बारिश</string>
+    <plurals name="w_rain_stopping">
+        <item quantity="one">~%1$d मिनट में बारिश रुकेगी</item>
+        <item quantity="other">~%1$d मिनट में बारिश रुकेगी</item>
+    </plurals>
+    <plurals name="w_rain_starting">
+        <item quantity="one">~%1$d मिनट में बारिश शुरू होगी</item>
+        <item quantity="other">~%1$d मिनट में बारिश शुरू होगी</item>
+    </plurals>
+    <string name="w_rain_likely_around">%1$s के आसपास बारिश की संभावना</string>
+    <string name="w_rain_slight_chance">अगले 12 घंटों में बारिश की थोड़ी संभावना</string>
+    <string name="w_rain_none">अगले 12 घंटों में बारिश की संभावना नहीं</string>
+
+    <string name="w_sun_of_daylight">दिन की रोशनी %1$s</string>
+    <string name="w_moon_full_tonight">%1$d%% · आज पूर्णिमा</string>
+    <plurals name="w_moon_full_in">
+        <item quantity="one">%1$d%% · पूर्णिमा %2$d दिन में</item>
+        <item quantity="other">%1$d%% · पूर्णिमा %2$d दिन में</item>
+    </plurals>
+
+    <string name="w_air_pollen">%1$s: %2$s</string>
+    <string name="w_aqi_good">अच्छी</string>
+    <string name="w_aqi_moderate">मध्यम</string>
+    <string name="w_aqi_sensitive">कुछ लोगों के लिए खराब</string>
+    <string name="w_aqi_unhealthy">खराब</string>
+    <string name="w_aqi_very_unhealthy">बहुत खराब</string>
+    <string name="w_aqi_hazardous">खतरनाक</string>
+
+    <string name="w_cfg_cancel">रद्द करें</string>
+    <string name="w_cfg_save">सेव करें</string>
+    <string name="w_cfg_show">दिखाएं</string>
+    <string name="w_cfg_location">जगह</string>
+    <string name="w_cfg_follow_app">ऐप के अनुसार</string>
+    <string name="w_cfg_follow_app_desc">ऐप में खुली जगह दिखाता है</string>
+    <string name="w_cfg_your_location">आपकी मौजूदा जगह</string>
+    <string name="w_cfg_shape">आकृति</string>
+    <string name="w_cfg_colours">रंग</string>
+    <string name="w_cfg_colour">रंग</string>
+    <string name="w_cfg_app_colours">ऐप के रंग</string>
+    <string name="w_cfg_background_opacity">बैकग्राउंड</string>
+    <string name="w_cfg_background_caption">इसे कम करने पर आकृति के पीछे वॉलपेपर दिखेगा।</string>
+    <string name="w_cfg_hilo">अधिकतम और न्यूनतम</string>
+    <string name="w_cfg_hilo_desc">आज का अधिकतम और न्यूनतम तापमान, जब विजेट में जगह हो</string>
+    <string name="w_cfg_place_name">जगह का नाम</string>
+    <string name="w_cfg_place_name_desc">बड़े विजेट पर दिखता है</string>
+    <string name="w_cfg_dark_home">गहरी होम स्क्रीन</string>
+    <string name="w_cfg_light_home">हल्की होम स्क्रीन</string>
+
+    <string name="w_shape_cookie_9">कुकी 9</string>
+    <string name="w_shape_circle">गोला</string>
+    <string name="w_shape_square">चौकोर</string>
+    <string name="w_shape_pill">कैप्सूल</string>
+    <string name="w_shape_cookie_4">कुकी 4</string>
+    <string name="w_shape_cookie_6">कुकी 6</string>
+    <string name="w_shape_cookie_7">कुकी 7</string>
+    <string name="w_shape_cookie_12">कुकी 12</string>
+    <string name="w_shape_clover_4">क्लोवर 4</string>
+    <string name="w_shape_clover_8">क्लोवर 8</string>
+    <string name="w_shape_sunny">सूरज</string>
+    <string name="w_shape_very_sunny">चमकता सूरज</string>
+    <string name="w_shape_soft_burst">सॉफ़्ट बर्स्ट</string>
+    <string name="w_shape_soft_boom">सॉफ़्ट बूम</string>
+    <string name="w_shape_flower">फूल</string>
+    <string name="w_shape_pixel_circle">पिक्सल गोला</string>
+    <string name="w_shape_gem">रत्न</string>
+    <string name="w_shape_pentagon">पंचकोण</string>
+    <string name="w_shape_diamond">हीरा</string>
+    <string name="w_shape_slanted">तिरछा</string>
+    <string name="w_shape_bun">बन</string>
+    <string name="w_shape_ghost">भूत</string>
+    <string name="w_shape_arch">मेहराब</string>
+    <string name="w_shape_clamshell">सीप</string>
+    <string name="w_shape_oval">अंडाकार</string>
+    <string name="w_shape_heart">दिल</string>
+
+    <string name="w_color_wallpaper">वॉलपेपर</string>
+    <string name="w_color_sky">आसमान</string>
+    <string name="w_color_black">काला</string>
+    <string name="w_color_white">सफ़ेद</string>
+    <string name="w_color_coral">कोरल</string>
+    <string name="w_color_amber">एंबर</string>
+    <string name="w_color_mint">मिंट</string>
+    <string name="w_color_sky_blue">आसमानी</string>
+    <string name="w_color_rose">गुलाबी</string>
+    <string name="w_color_slate">स्लेटी</string>
+</resources>

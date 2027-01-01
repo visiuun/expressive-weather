@@ -30,7 +30,6 @@
     <string name="radar_title">Buienradar</string>
     <string name="radar_open_map">Kaart</string>
     <string name="radar_forecast">Verwachting</string>
-    <string name="radar_unavailable">Radar is nu niet beschikbaar</string>
     <string name="radar_credit">Radar © RainViewer · Kaart © OpenStreetMap-bijdragers, © CARTO</string>
     <string name="graph_wind_legend">Wind (%1$s)</string>
     <string name="graph_gust_legend">Windstoten</string>

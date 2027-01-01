@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="map_layer_none_title">नक्शा</string>
+    <string name="map_layer_none_short">नक्शा</string>
+    <string name="map_layer_radar_title">रडार</string>
+    <string name="map_layer_radar_short">रडार</string>
+    <string name="map_layer_temperature_title">तापमान</string>
+    <string name="map_layer_temperature_short">तापमान</string>
+    <string name="map_layer_wind_title">हवा</string>
+    <string name="map_layer_wind_short">हवा</string>
+    <string name="map_layer_clouds_title">बादल</string>
+    <string name="map_layer_clouds_short">बादल</string>
+    <string name="map_layer_pressure_title">वायुदाब</string>
+    <string name="map_layer_pressure_short">वायुदाब</string>
+    <string name="map_layer_precipitation_title">वर्षा</string>
+    <string name="map_layer_precipitation_short">बारिश</string>
+    <string name="map_layer_storms_title">उष्णकटिबंधीय तूफ़ान</string>
+    <string name="map_layer_storms_short">तूफ़ान</string>
+
+    <string name="map_error_radar">रडार लोड नहीं हो सका</string>
+    <string name="map_error_forecast">पूर्वानुमान का नक्शा लोड नहीं हो सका</string>
+    <string name="map_error_storms">तूफ़ान लोड नहीं हो सके</string>
+    <string name="map_error_generic">नक्शे का डेटा लोड नहीं हो सका</string>
+    <string name="map_retry">फिर कोशिश करें</string>
+
+    <string name="map_now">अभी</string>
+    <string name="map_rel_minutes">%1$s%2$d मिनट</string>
+    <string name="map_rel_hours">%1$s%2$d घं</string>
+    <string name="map_rel_hours_minutes">%1$s%2$d घं %3$d मि</string>
+    <string name="map_day_time">%1$s %2$s</string>
+    <string name="map_radar_forecast_time">पूर्वानुमान · %1$s</string>
+
+    <string name="map_sub_radar">%1$s · %2$s · RainViewer</string>
+    <string name="map_sub_radar_empty">अभी कोई रडार फ़्रेम उपलब्ध नहीं है</string>
+    <string name="map_sub_model">%1$s · %2$s · Open-Meteo</string>
+    <plurals name="map_sub_storms_active">
+        <item quantity="one">%1$d सक्रिय · NOAA NHC</item>
+        <item quantity="other">%1$d सक्रिय · NOAA NHC</item>
+    </plurals>
+    <string name="map_loading">लोड हो रहा है…</string>
+    <string name="map_no_storms">अभी कोई सक्रिय उष्णकटिबंधीय तूफ़ान नहीं है</string>
+
+    <string name="map_legend_radar_light">हल्की</string>
+    <string name="map_legend_radar_moderate">मध्यम</string>
+    <string name="map_legend_radar_heavy">तेज़</string>
+    <string name="map_legend_cloud_clear">साफ़</string>
+    <string name="map_legend_cloud_partly">आंशिक</string>
+    <string name="map_legend_cloud_overcast">घने बादल</string>
+    <string name="map_legend_per_hour">%1$s/घं</string>
+
+    <string name="map_cd_sources">नक्शे के डेटा के स्रोत</string>
+    <string name="map_cd_recenter">मेरी जगह को बीच में लाएं</string>
+    <string name="map_cd_play">चलाएं</string>
+    <string name="map_cd_pause">रोकें</string>
+    <string name="map_cd_back_to_now">अभी पर वापस जाएं</string>
+
+    <string name="map_sources_title">नक्शे का डेटा</string>
+    <string name="map_sources_body">नक्शे की टाइल और मौसम का डेटा सीधे इन सेवाओं से लिया जाता है। न कोई खाता चाहिए, न API कुंजी। आप नक्शे का जो हिस्सा देख रहे हैं, उसके अलावा आपके बारे में कुछ भी नहीं भेजा जाता।</string>
+    <string name="map_source_line">%1$s · %2$s</string>
+    <string name="map_source_osm_what">नक्शे का डेटा और नक्शे की स्टैंडर्ड टाइल</string>
+    <string name="map_source_carto_what">Positron और Dark Matter बेसमैप</string>
+    <string name="map_source_rainviewer_what">रडार की तस्वीरें</string>
+    <string name="map_source_rainviewer_license">मुफ़्त RainViewer API</string>
+    <string name="map_source_openmeteo_what">तापमान, हवा, बादल, वायुदाब और वर्षा</string>
+    <string name="map_source_nhc_what">उष्णकटिबंधीय तूफ़ान</string>
+    <string name="map_source_nhc_license">अमेरिकी पब्लिक डोमेन</string>
+
+    <string name="map_storm_td">उष्णकटिबंधीय अवदाब</string>
+    <string name="map_storm_std">उपोष्णकटिबंधीय अवदाब</string>
+    <string name="map_storm_ts">उष्णकटिबंधीय तूफ़ान</string>
+    <string name="map_storm_sts">उपोष्णकटिबंधीय तूफ़ान</string>
+    <string name="map_storm_hu">हरिकेन</string>
+    <string name="map_storm_hu_cat">हरिकेन · श्रेणी %1$d</string>
+    <string name="map_storm_ty">टाइफ़ून</string>
+    <string name="map_storm_ty_cat">टाइफ़ून · श्रेणी %1$d</string>
+    <string name="map_storm_ptc">उत्तर-उष्णकटिबंधीय चक्रवात</string>
+    <string name="map_storm_pc">संभावित उष्णकटिबंधीय चक्रवात</string>
+    <string name="map_storm_generic">उष्णकटिबंधीय चक्रवात</string>
+    <string name="map_storm_unnamed">बेनाम</string>
+
+    <string name="map_storm_marker">%1$s · %2$s</string>
+    <string name="map_storm_cat_short">श्रेणी %1$d</string>
+    <string name="map_storm_cd">%1$s %2$s</string>
+
+    <string name="map_storm_wind">लगातार चलने वाली हवा</string>
+    <string name="map_storm_pressure">वायुदाब</string>
+    <string name="map_storm_moving">दिशा और गति</string>
+    <string name="map_storm_stationary">स्थिर या अज्ञात</string>
+    <string name="map_storm_moving_value">%1$s, %2$s</string>
+    <string name="map_storm_position">स्थिति</string>
+    <string name="map_storm_updated">अपडेट किया गया</string>
+    <string name="map_storm_advisory">NHC की एडवाइज़री पढ़ें</string>
+    <string name="map_hemi_north">N</string>
+    <string name="map_hemi_south">S</string>
+    <string name="map_hemi_east">E</string>
+    <string name="map_hemi_west">W</string>
+
+</resources>

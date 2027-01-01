@@ -13,6 +13,8 @@ import androidx.compose.ui.unit.sp
 import dev.vis.weather.R
 import dev.vis.weather.data.FontEdges
 import dev.vis.weather.data.ReadingFont
+import dev.vis.weather.data.SfntInfo
+import java.io.File
 import androidx.compose.ui.text.font.FontStyle as TextFontStyle
 import dev.vis.weather.data.FontStyle as AppFontStyle
 
@@ -24,14 +26,14 @@ import dev.vis.weather.data.FontStyle as AppFontStyle
  *  - DEFAULT: wdth 100.  CHUNKY: wide (wdth 125, 118 for display sizes) and one weight step heavier.
  *  - TALL: condensed (wdth 76) and set slightly larger, which reads as taller.
  *  - SHARP / ROUNDED: ROND 0 / 100.
- * Reading fonts (Lexend, OpenDyslexic) replace the face entirely. Below API 26 variable axes are
+ * Reading fonts (Lexend, OpenDyslexic, one of the user's own) replace the face entirely. Below API 26 variable axes are
  * unavailable, so the system sans is used (reading fonts still apply).
  */
 object AppType {
     private data class FlexKey(val opsz: Int, val wdth: Int, val rond: Int, val shift: Int)
 
     private val families = HashMap<FlexKey, FontFamily>()
-    private val typographies = HashMap<Triple<AppFontStyle, FontEdges, ReadingFont>, Typography>()
+    private val typographies = HashMap<List<Any?>, Typography>()
 
     private val weights = (100..900 step 100).toList()
 
@@ -75,13 +77,24 @@ object AppType {
         )
     }
 
-    fun typography(style: AppFontStyle, edges: FontEdges, reading: ReadingFont): Typography = synchronized(typographies) {
-        typographies.getOrPut(Triple(style, edges, reading)) { build(style, edges, reading) }
+    /** The user's own font: every weight of a variable one, else the one weight it has (bold is then drawn by Android). */
+    private fun custom(file: File): FontFamily {
+        val range = if (Build.VERSION.SDK_INT >= 26) SfntInfo.weights(file) else null
+        return if (range == null) FontFamily(Font(file, FontWeight.Normal))
+        else FontFamily(weights.map { w ->
+            Font(file, FontWeight(w), variationSettings = FontVariation.Settings(FontVariation.weight(w.coerceIn(range))))
+        })
     }
 
-    private fun build(style: AppFontStyle, edges: FontEdges, reading: ReadingFont): Typography {
+    /** [custom] is the user's own font file, for [ReadingFont.CUSTOM]. */
+    fun typography(style: AppFontStyle, edges: FontEdges, reading: ReadingFont, custom: File? = null): Typography = synchronized(typographies) {
+        typographies.getOrPut(listOf(style, edges, reading, custom)) { build(style, edges, reading, custom) }
+    }
+
+    private fun build(style: AppFontStyle, edges: FontEdges, reading: ReadingFont, custom: File?): Typography {
         val base = Typography()
         return when {
+            reading == ReadingFont.CUSTOM && custom != null -> custom(custom).let { f -> base.map { it.copy(fontFamily = f) } }
             reading == ReadingFont.LEXEND -> base.map { it.copy(fontFamily = lexend) }
             reading == ReadingFont.OPEN_DYSLEXIC -> base.map {
                 // OpenDyslexic is wide with tall ascenders: a touch smaller and more line height.

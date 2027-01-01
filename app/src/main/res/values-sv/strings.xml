@@ -30,7 +30,6 @@
     <string name="radar_title">Regnradar</string>
     <string name="radar_open_map">Karta</string>
     <string name="radar_forecast">Prognos</string>
-    <string name="radar_unavailable">Radarn är inte tillgänglig just nu</string>
     <string name="radar_credit">Radar © RainViewer · Karta © OpenStreetMap-bidragsgivare, © CARTO</string>
     <string name="graph_wind_legend">Vind (%1$s)</string>
     <string name="graph_gust_legend">Byar</string>

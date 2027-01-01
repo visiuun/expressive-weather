@@ -489,4 +489,6 @@
     <string name="dt_hour_line">%1$s %2$s · 湿度 %3$s</string>
     <string name="dt_hour_line_snow">%1$s %2$s · 湿度 %3$s · 降雪 %4$s</string>
     <string name="dt_hour_line_precip">%1$s %2$s · 湿度 %3$s · %4$s</string>
+    <string name="dt_show_chart">以图表显示</string>
+    <string name="dt_show_hours">逐小时显示</string>
 </resources>

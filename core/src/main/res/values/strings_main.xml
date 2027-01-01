@@ -24,4 +24,9 @@
     <string name="m_metric_sea">Sea conditions</string>
     <string name="m_metric_fire">Fire weather</string>
     <string name="m_tile_cooling">Cooling comfort</string>
+    <string name="m_nowcast_dry">No precipitation expected in the next 3 hours</string>
+    <string name="m_nowcast_stop">Precipitation should stop around %1$s</string>
+    <string name="m_nowcast_continue">Precipitation will continue for at least 3 hours</string>
+    <string name="m_nowcast_start">Precipitation expected from around %1$s</string>
+    <string name="radar_unavailable">Radar unavailable right now</string>
 </resources>

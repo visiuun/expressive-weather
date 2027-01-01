@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="m_now">अभी</string>
+    <string name="m_sunrise">सूर्योदय</string>
+    <string name="m_sunset">सूर्यास्त</string>
+    <string name="m_back">वापस जाएं</string>
+
+    <string name="m_nav_weather">मौसम</string>
+    <string name="m_nav_map">नक्शा</string>
+    <string name="m_nav_alerts">अलर्ट</string>
+    <string name="m_choose_place_first">पहले कोई जगह चुनें</string>
+
+    <string name="m_current_location">मौजूदा जगह</string>
+    <string name="m_choose_place">जगह चुनें</string>
+    <string name="m_settings">सेटिंग</string>
+
+    <string name="m_hero_feels">महसूस %1$s</string>
+    <string name="m_hero_wet_bulb">वेट बल्ब %1$s</string>
+
+    <string name="m_hl_wind">%1$s %2$s</string>
+    <string name="m_hl_humidity">नमी</string>
+    <string name="m_hl_rain_12h">बारिश 12 घंटे</string>
+    <string name="m_hl_uv">UV %1$s</string>
+    <string name="m_hl_air">वायु गुणवत्ता</string>
+    <string name="m_hl_visibility">%1$s दृश्यता</string>
+
+    <string name="m_summary_rain_likely">%1$s के आसपास बारिश की संभावना है।</string>
+    <string name="m_summary_snow_likely">%1$s के आसपास बर्फ़बारी की संभावना है।</string>
+    <string name="m_summary_thunder_likely">%1$s के आसपास आंधी-तूफ़ान की संभावना है।</string>
+    <string name="m_summary_today">आज: %1$s, अधिकतम %2$s।</string>
+    <string name="m_summary_warmer">कल ज़्यादा गर्मी रहेगी (%1$s)।</string>
+    <string name="m_summary_cooler">कल तापमान कम रहेगा (%1$s)।</string>
+    <string name="m_summary_similar">कल भी तापमान लगभग ऐसा ही रहेगा।</string>
+    <string name="m_summary_gusts">%1$s तक के तेज़ झोंके।</string>
+
+    <string name="m_error_showing_cached">%1$s — %2$s का डेटा दिखाया जा रहा है।</string>
+    <string name="m_updated_just_now">अभी-अभी अपडेट हुआ</string>
+    <string name="m_updated_at">अपडेट: %1$s</string>
+    <string name="m_footer_credits">मौसम का डेटा: Open-Meteo.com (CC BY 4.0) · वायु गुणवत्ता: Copernicus CAMS · जगहें: © OpenStreetMap के योगदानकर्ता</string>
+    <string name="m_footer_elevation">ऊंचाई %1$d m · %2$s</string>
+
+    <string name="m_loading">पूर्वानुमान लोड हो रहा है…</string>
+    <string name="m_no_data_yet">अभी कोई डेटा नहीं है</string>
+    <string name="m_welcome_title">नमस्ते, मौसम</string>
+    <string name="m_welcome_body">ओपन डेटा से विस्तृत पूर्वानुमान। अपनी मौजूदा जगह इस्तेमाल करें या दुनिया की कोई भी जगह खोजें।</string>
+    <string name="m_use_my_location">मेरी जगह इस्तेमाल करें</string>
+    <string name="m_search_place">कोई जगह खोजें</string>
+    <string name="m_permission_title">जगह की जानकारी का ऐक्सेस</string>
+    <string name="m_permission_body">आप जहां हैं, वहां का पूर्वानुमान पाने के लिए जगह की जानकारी की अनुमति दें। अनुमानित जगह काफ़ी है।</string>
+    <string name="m_allow_location">जगह की अनुमति दें</string>
+    <string name="m_open_app_settings">ऐप सेटिंग खोलें</string>
+    <string name="m_search_instead">इसके बजाय खोजें</string>
+    <string name="m_error_title">मौसम लोड नहीं हो सका</string>
+    <string name="m_try_again">फिर से कोशिश करें</string>
+    <string name="m_choose_another_place">कोई दूसरी जगह चुनें</string>
+
+    <string name="m_err_no_internet">इंटरनेट कनेक्शन नहीं है</string>
+    <string name="m_err_timeout">मौसम सेवा से समय पर जवाब नहीं मिला</string>
+    <string name="m_err_generic">कोई गड़बड़ी हुई</string>
+    <string name="m_err_location_off">जगह की जानकारी बंद है। इसे चालू करें या कोई शहर खोजें।</string>
+    <string name="m_err_location_failed">आपकी जगह का पता नहीं चल सका। फिर से कोशिश करें या कोई शहर खोजें।</string>
+    <string name="m_err_permission_denied">जगह की जानकारी की अनुमति नहीं मिली। इसके बजाय आप कोई शहर खोज सकते हैं।</string>
+    <string name="m_search_failed">खोज नहीं हो सकी — अपना कनेक्शन देखें</string>
+    <string name="m_secret_theme_unlocked">सीक्रेट थीम अनलॉक हुई: %1$s</string>
+
+    <string name="m_update_latest">आपके पास सबसे नया वर्शन है (%1$s)</string>
+    <string name="m_update_available">वर्शन %1$s उपलब्ध है</string>
+    <string name="m_update_check_failed">अपडेट की जांच नहीं हो सकी</string>
+    <string name="m_update_allow_install">Expressive Weather को ऐप इंस्टॉल करने की अनुमति दें, फिर दोबारा \"अपडेट करें\" पर टैप करें</string>
+    <string name="m_update_installing">%1$s इंस्टॉल हो रहा है…</string>
+    <string name="m_update_failed">अपडेट नहीं हो सका: %1$s</string>
+    <string name="m_unknown_error">अनजान गड़बड़ी</string>
+
+    <string name="m_next_48_hours">अगले 48 घंटे</string>
+    <string name="m_hourly_temp">तापमान</string>
+    <string name="m_hourly_rain">बारिश</string>
+    <string name="m_hourly_wind">हवा</string>
+    <string name="m_hourly_uv">UV</string>
+    <plurals name="m_daily_forecast_title">
+        <item quantity="one">%1$d दिन का पूर्वानुमान</item>
+        <item quantity="other">%1$d दिन का पूर्वानुमान</item>
+    </plurals>
+
+    <string name="m_compass_north">उ</string>
+    <string name="m_wind_from_gusts">%1$s से · झोंके %2$s</string>
+    <string name="m_dew_point">ओस बिंदु %1$s</string>
+    <string name="m_uv_today_max">आज का अधिकतम %1$d। %2$s</string>
+    <string name="m_feels_actual">वास्तविक %1$s</string>
+    <string name="m_feels_wind_colder">हवा की वजह से ज़्यादा ठंड महसूस हो रही है।</string>
+    <string name="m_feels_colder">वास्तविक तापमान से ज़्यादा ठंड महसूस हो रही है।</string>
+    <string name="m_feels_humid_warmer">नमी की वजह से ज़्यादा गर्मी महसूस हो रही है।</string>
+    <string name="m_feels_warmer">वास्तविक तापमान से ज़्यादा गर्मी महसूस हो रही है।</string>
+    <string name="m_feels_similar">लगभग वास्तविक तापमान जैसा।</string>
+    <string name="m_pressure_headache">संवेदनशील लोगों को सिरदर्द हो सकता है</string>
+    <string name="m_pressure_last_3h">पिछले 3 घंटों में</string>
+    <string name="m_precip_next_24h">अगले 24 घंटों में संभावित</string>
+    <string name="m_precip_last_24h">पिछले 24 घंटों में %1$s</string>
+    <string name="m_precip_chance_today">आज की संभावना %1$d%%</string>
+    <string name="m_cloud_clear">साफ़ आसमान</string>
+    <string name="m_cloud_mostly_clear">ज़्यादातर साफ़</string>
+    <string name="m_cloud_partly">आंशिक बादल</string>
+    <string name="m_cloud_mostly_cloudy">ज़्यादातर बादल</string>
+    <string name="m_cloud_overcast">घने बादल</string>
+    <string name="m_tile_today_precip">आज</string>
+    <string name="m_snow_today">आज बर्फ़ %1$s</string>
+    <string name="m_precip_more_later">आगे %1$s और</string>
+    <string name="m_fire_peak_by">%2$s तक %1$s</string>
+    <string name="m_fire_scale">Fosberg इंडेक्स, 0–100</string>
+    <string name="m_wet_bulb_temp">वेट बल्ब तापमान</string>
+    <string name="m_cooling_peak_around">%2$s के आसपास %1$s</string>
+    <string name="m_sea_water">पानी %1$s</string>
+    <string name="m_sea_swell">%1$d s की महातरंग</string>
+    <string name="m_sea_from">%1$s से</string>
+    <string name="m_next_24_hours">अगले 24 घंटे</string>
+    <string name="m_tide_high">ज्वार %1$s</string>
+    <string name="m_tide_low">भाटा %1$s</string>
+    <string name="m_sea_current_caution">तैरने वाले सावधान रहें: तेज़ धारा</string>
+    <string name="m_daylight">दिन की अवधि</string>
+    <string name="m_sunshine_today">आज कुल %1$s धूप रहने की उम्मीद है।</string>
+    <plurals name="m_daylight_longer">
+        <item quantity="one">कल का दिन %1$d मिनट लंबा होगा।</item>
+        <item quantity="other">कल का दिन %1$d मिनट लंबा होगा।</item>
+    </plurals>
+    <plurals name="m_daylight_shorter">
+        <item quantity="one">कल का दिन %1$d मिनट छोटा होगा।</item>
+        <item quantity="other">कल का दिन %1$d मिनट छोटा होगा।</item>
+    </plurals>
+    <string name="m_daylight_same">कल का दिन लगभग इतना ही लंबा होगा।</string>
+    <string name="m_moon_illuminated">%1$d%% प्रकाशित</string>
+    <string name="m_moon_full_on">पूर्णिमा %1$s</string>
+    <string name="m_moon_new_on">अमावस्या %1$s</string>
+    <string name="m_aqi_us">US AQI</string>
+    <string name="m_aqi_us_eu">US AQI · यूरोपीय AQI %1$d (%2$s)</string>
+    <string name="m_pollen_footer">कण/m³ · केवल यूरोप</string>
+</resources>

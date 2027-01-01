@@ -71,6 +71,7 @@ import dev.vis.weather.R
 import dev.vis.weather.data.Forecast
 import dev.vis.weather.data.WeatherInfo
 import dev.vis.weather.ui.Fmt
+import dev.vis.weather.ui.nextMinutes
 import kotlin.math.roundToInt
 
 private val RainBlue = Color(0xFF4A9EFF)
@@ -392,24 +393,9 @@ fun RangeBar(lo: Double, hi: Double, min: Double, max: Double, current: Double?,
     }
 }
 
-/** Minute-level (15 min) precipitation for the next 3 hours. Returns null if dry. */
-fun nowcastText(f: Forecast, fmt: Fmt): String? {
-    val mins = f.minutely.filter { it.time >= f.current.time - 900 }
-    if (mins.isEmpty()) return null
-    val wet = { p: Double -> !p.isNaN() && p >= 0.1 }
-    val rainingNow = wet(mins.first().precip) || (!f.current.precipitation.isNaN() && f.current.precipitation >= 0.1)
-    return if (rainingNow) {
-        val stop = mins.indexOfFirst { !wet(it.precip) }
-        if (stop > 0) L.s(R.string.m_nowcast_stop, fmt.time(mins[stop].time)) else L.s(R.string.m_nowcast_continue)
-    } else {
-        val start = mins.indexOfFirst { wet(it.precip) }
-        if (start >= 0) L.s(R.string.m_nowcast_start, fmt.time(mins[start].time)) else null
-    }
-}
-
 @Composable
 fun NowcastCard(f: Forecast, fmt: Fmt, text: String) {
-    val mins = f.minutely.filter { it.time >= f.current.time - 900 }
+    val mins = nextMinutes(f)
     val maxP = maxOf(mins.maxOfOrNull { if (it.precip.isNaN()) 0.0 else it.precip } ?: 0.0, 1.0)
     val track = MaterialTheme.colorScheme.surfaceContainerHighest
     SectionCard(text, Icons.Rounded.Umbrella, MaterialShapes.Pill) {

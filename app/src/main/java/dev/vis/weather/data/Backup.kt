@@ -12,14 +12,14 @@ import org.json.JSONObject
 import java.time.Instant
 
 /**
- * Settings, places, family & friends and alerts as one JSON file, saved and opened with the system file
+ * Settings (with the user's own font), places, family & friends and alerts as one JSON file, saved and opened with the system file
  * picker. Forecasts, statistics and the last known location are left out: the first two belong to the
  * device, and the last one is nobody else's business.
  */
 object Backup {
     private const val APP = "expressive-weather"
     private const val FORMAT = 1
-    private const val MAX_BYTES = 16 * 1024 * 1024
+    private const val MAX_BYTES = 32 * 1024 * 1024
     const val MIME = "application/json"
 
     fun fileName(): String = "expressive-weather-backup-${java.time.LocalDate.now()}.json"
@@ -43,6 +43,7 @@ object Backup {
         })
         .put("alerts", AlertPrefs.get(context).export())
         .put("secret_themes", JSONArray(SecretThemes.unlocked(context).map { it.id }))
+        .apply { CustomFont.export(context, prefs.settings.value)?.let { put("font", it) } }
         .toString(2)
 
     fun write(context: Context, prefs: Prefs, uri: Uri) {
@@ -58,6 +59,7 @@ object Backup {
         internal val friends: List<Pair<Friend, ByteArray?>>,
         internal val alerts: JSONObject,
         internal val secretThemes: List<String>,
+        internal val font: JSONObject?,
     ) {
         val placeCount: Int get() = places.size
         val friendCount: Int get() = friends.size
@@ -83,11 +85,16 @@ object Backup {
             },
             alerts = o.getJSONObject("alerts"),
             secretThemes = (0 until secrets.length()).map { secrets.getString(it) },
+            font = o.optJSONObject("font"),
         )
     }.getOrNull()
 
     fun restore(context: Context, prefs: Prefs, c: Contents) {
         prefs.importSettings(c.settings)
+        val font = CustomFont.restore(context, c.font)
+        prefs.updateSettings {
+            it.copy(customFont = font, readingFont = if (font.isEmpty() && it.readingFont == ReadingFont.CUSTOM) ReadingFont.NONE else it.readingFont)
+        }
         prefs.places = c.places
         Friends.replaceAll(context, c.friends)
         AlertPrefs.get(context).import(c.alerts)

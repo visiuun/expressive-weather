@@ -429,4 +429,25 @@
     <string name="s_map_auto_hide_sub">몇 초가 지나거나 지도를 움직이면 숨겨집니다. 지도를 탭하면 다시 나타납니다</string>
     <string name="s_map_show_controls">버튼 표시</string>
     <string name="s_game_offline">기다리는 동안 게임하기</string>
+    <string name="s_ap_reading_own">내 글꼴</string>
+    <string name="s_ap_font_import">내 글꼴 사용</string>
+    <string name="s_ap_font_import_sub">.ttf 또는 .otf 파일을 선택하세요. 위젯의 큰 숫자에도 적용됩니다</string>
+    <string name="s_ap_font_invalid">이 파일은 글꼴로 사용할 수 없습니다</string>
+    <string name="s_autobackup">자동 백업</string>
+    <string name="s_autobackup_sub">선택한 폴더에 사본을 저장합니다</string>
+    <string name="s_autobackup_note">직접 만드는 백업과 같은 내용(설정, 장소, 알림, 가족 및 친구)을 저장합니다. 모두 선택한 폴더에만 남으며 업로드되지 않습니다.</string>
+    <string name="s_autobackup_folder">폴더</string>
+    <string name="s_autobackup_folder_none">백업을 저장할 위치를 선택하세요</string>
+    <string name="s_autobackup_every">빈도</string>
+    <string name="s_autobackup_off">끔</string>
+    <string name="s_autobackup_daily">매일</string>
+    <string name="s_autobackup_weekly">매주</string>
+    <string name="s_autobackup_change">변경 시</string>
+    <string name="s_autobackup_change_sub">변경 후 앱에서 나가면 저장됩니다</string>
+    <string name="s_autobackup_keep">보관할 백업 수</string>
+    <string name="s_autobackup_keep_sub">오래된 자동 백업은 삭제됩니다. 다른 파일은 그대로 유지됩니다</string>
+    <string name="s_autobackup_now">지금 백업</string>
+    <string name="s_autobackup_last">마지막 백업: %1$s</string>
+    <string name="s_autobackup_never">아직 백업이 없습니다</string>
+    <string name="s_autobackup_failed">마지막 백업에 실패했습니다. 폴더를 다시 선택하세요</string>
 </resources>

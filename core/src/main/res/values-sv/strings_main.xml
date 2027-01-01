@@ -24,4 +24,9 @@
     <string name="m_metric_sea">Havsförhållanden</string>
     <string name="m_metric_fire">Brandrisk</string>
     <string name="m_tile_cooling">Avkylningskomfort</string>
+    <string name="m_nowcast_dry">Ingen nederbörd väntas de närmaste 3 timmarna</string>
+    <string name="m_nowcast_stop">Nederbörden bör upphöra runt %1$s</string>
+    <string name="m_nowcast_continue">Nederbörden fortsätter i minst 3 timmar</string>
+    <string name="m_nowcast_start">Nederbörd väntas från runt %1$s</string>
+    <string name="radar_unavailable">Radarn är inte tillgänglig just nu</string>
 </resources>

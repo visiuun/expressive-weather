@@ -24,4 +24,9 @@
     <string name="m_metric_sea">Состояние моря</string>
     <string name="m_metric_fire">Пожароопасность</string>
     <string name="m_tile_cooling">Теплоотдача тела</string>
+    <string name="m_nowcast_dry">В ближайшие 3 часа осадков не ожидается</string>
+    <string name="m_nowcast_stop">Осадки прекратятся около %1$s</string>
+    <string name="m_nowcast_continue">Осадки продлятся ещё минимум 3 часа</string>
+    <string name="m_nowcast_start">Осадки ожидаются примерно с %1$s</string>
+    <string name="radar_unavailable">Радар сейчас недоступен</string>
 </resources>

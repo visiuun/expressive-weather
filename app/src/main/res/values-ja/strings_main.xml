@@ -115,10 +115,7 @@
         <item quantity="other">%1$d日間予報</item>
     </plurals>
     <!-- Rain nowcast card title. %1$s = time -->
-    <string name="m_nowcast_stop">%1$s頃に降水がやむ見込みです</string>
-    <string name="m_nowcast_continue">少なくとも3時間は降水が続く見込みです</string>
     <!-- %1$s = time -->
-    <string name="m_nowcast_start">%1$s頃から降水が予想されます</string>
 
     <!-- ===== Detail tiles (grid on the main screen) ===== -->
     <!-- Letter marking real north on the wind compass -->

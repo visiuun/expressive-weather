@@ -24,4 +24,9 @@
     <string name="m_metric_sea">海况</string>
     <string name="m_metric_fire">火险天气</string>
     <string name="m_tile_cooling">散热舒适度</string>
+    <string name="m_nowcast_dry">未来 3 小时无降水</string>
+    <string name="m_nowcast_stop">降水预计在 %1$s 前后停止</string>
+    <string name="m_nowcast_continue">降水将至少持续 3 小时</string>
+    <string name="m_nowcast_start">预计 %1$s 前后开始降水</string>
+    <string name="radar_unavailable">雷达暂时不可用</string>
 </resources>

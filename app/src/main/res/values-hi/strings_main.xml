@@ -24,14 +24,6 @@
     <string name="m_hl_air">वायु गुणवत्ता</string>
     <string name="m_hl_visibility">%1$s दृश्यता</string>
 
-    <string name="m_summary_rain_likely">%1$s के आसपास बारिश की संभावना है।</string>
-    <string name="m_summary_snow_likely">%1$s के आसपास बर्फ़बारी की संभावना है।</string>
-    <string name="m_summary_thunder_likely">%1$s के आसपास आंधी-तूफ़ान की संभावना है।</string>
-    <string name="m_summary_today">आज: %1$s, अधिकतम %2$s।</string>
-    <string name="m_summary_warmer">कल ज़्यादा गर्मी रहेगी (%1$s)।</string>
-    <string name="m_summary_cooler">कल तापमान कम रहेगा (%1$s)।</string>
-    <string name="m_summary_similar">कल भी तापमान लगभग ऐसा ही रहेगा।</string>
-    <string name="m_summary_gusts">%1$s तक के तेज़ झोंके।</string>
 
     <string name="m_error_showing_cached">%1$s — %2$s का डेटा दिखाया जा रहा है।</string>
     <string name="m_updated_just_now">अभी-अभी अपडेट हुआ</string>

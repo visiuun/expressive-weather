@@ -29,4 +29,56 @@
     <string name="m_nowcast_continue">Опади триватимуть щонайменше 3 години</string>
     <string name="m_nowcast_start">Опади очікуються приблизно з %1$s</string>
     <string name="radar_unavailable">Радар зараз недоступний</string>
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">Ймовірний дощ близько %1$s.</string>
+    <string name="m_summary_snow_likely">Ймовірний сніг близько %1$s.</string>
+    <string name="m_summary_thunder_likely">Ймовірні грози близько %1$s.</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">Сьогодні: %1$s, до %2$s.</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">Завтра буде тепліше (%1$s).</string>
+    <string name="m_summary_cooler">Завтра буде прохолодніше (%1$s).</string>
+    <string name="m_summary_similar">Завтра температура буде схожою.</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">Сильні пориви до %1$s.</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Пориви</string>
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">З %1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Пориви до %1$s.</string>
+    <string name="s_data_group_model">Модель прогнозу</string>
+    <string name="al_warning_until">До %1$s</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">З %1$s до %2$s</string>
+    <string name="al_warning_what_to_do">Що робити</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">Джерело: %1$s · через %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s попередження · %2$s</string>
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">Незначне</string>
+    <string name="al_severity_moderate">Помірне</string>
+    <string name="al_severity_severe">Сильне</string>
+    <string name="al_severity_extreme">Екстремальне</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">Синє</string>
+    <string name="al_level_yellow">Жовте</string>
+    <string name="al_level_amber">Помаранчеве</string>
+    <string name="al_level_red">Червоне</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">Гроза</string>
+    <string name="al_hazard_wind">Вітер</string>
+    <string name="al_hazard_rain">Дощ</string>
+    <string name="al_hazard_flood">Повінь</string>
+    <string name="al_hazard_snow_ice">Сніг і ожеледь</string>
+    <string name="al_hazard_fog">Туман</string>
+    <string name="al_hazard_heat">Спека</string>
+    <string name="al_hazard_cold">Холод</string>
+    <string name="al_hazard_coastal">Узбережжя</string>
+    <string name="al_hazard_fire">Пожежі</string>
+    <string name="al_hazard_avalanche">Лавини</string>
+    <string name="al_hazard_tornado">Торнадо</string>
+    <string name="al_hazard_hurricane">Ураган</string>
+    <string name="al_hazard_dust">Пил</string>
+    <string name="al_hazard_weather">Погода</string>
 </resources>

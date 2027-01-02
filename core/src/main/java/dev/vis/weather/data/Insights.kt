@@ -111,11 +111,11 @@ object Indices {
 
     data class PressureTrend(val label: String, val change3h: Double, val text: String, val fast: Boolean, val headache: String?)
 
-    /** 3-hour pressure tendency at the current time (hPa). */
-    fun pressureTrend(f: Forecast): PressureTrend? {
-        val idx = f.hourlyAll.indexOfLast { it.time <= f.current.time }
+    /** 3-hour pressure tendency at [nowSec] (hPa). */
+    fun pressureTrend(f: Forecast, nowSec: Long = f.current.time): PressureTrend? {
+        val idx = f.hourlyAll.indexOfLast { it.time <= nowSec }
         if (idx < 3) return null
-        val now = f.current.pressure.takeIf { it.ok() } ?: f.hourlyAll[idx].pressure
+        val now = f.current.pressure.takeIf { it.ok() && nowSec - f.current.time < 3600 } ?: f.hourlyAll[idx].pressure
         val past = f.hourlyAll[idx - 3].pressure
         if (now.isNaN() || past.isNaN()) return null
         val d = now - past

@@ -2,6 +2,11 @@
 
 What's new in every version of Expressive Weather, newest first. The app shows this same list in **Settings → Updates → What's new**.
 
+## 1.16.0 (2027-01-02)
+
+### New
+- **Indonesian:** the app, widgets, notifications and the watch app now speak Indonesian.
+
 ## 1.15.0 (2027-01-01)
 
 ### New

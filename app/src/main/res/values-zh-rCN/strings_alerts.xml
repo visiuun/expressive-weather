@@ -92,47 +92,13 @@
     <string name="al_checking_weather">正在查看天气…</string>
 
     <!-- ============================================================ Official warnings -->
-    <!-- CAP severity labels -->
-    <string name="al_severity_minor">轻微</string>
-    <string name="al_severity_moderate">中等</string>
-    <string name="al_severity_severe">严重</string>
-    <string name="al_severity_extreme">极端</string>
-    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
-    <string name="al_level_blue">蓝色</string>
-    <string name="al_level_yellow">黄色</string>
-    <string name="al_level_amber">橙色</string>
-    <string name="al_level_red">红色</string>
-    <!-- Hazard types of an official warning -->
-    <string name="al_hazard_thunderstorm">雷暴</string>
-    <string name="al_hazard_wind">大风</string>
-    <string name="al_hazard_rain">暴雨</string>
-    <string name="al_hazard_flood">洪水</string>
-    <string name="al_hazard_snow_ice">冰雪</string>
-    <string name="al_hazard_fog">大雾</string>
-    <string name="al_hazard_heat">高温</string>
-    <string name="al_hazard_cold">低温</string>
-    <string name="al_hazard_coastal">沿海</string>
-    <string name="al_hazard_fire">火险</string>
-    <string name="al_hazard_avalanche">雪崩</string>
-    <string name="al_hazard_tornado">龙卷风</string>
-    <string name="al_hazard_hurricane">飓风</string>
-    <string name="al_hazard_dust">沙尘</string>
-    <string name="al_hazard_weather">天气</string>
 
     <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
     <string name="al_warning_title">%2$s%1$s预警</string>
     <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
     <string name="al_warning_title_friend">%1$s：%3$s%2$s预警</string>
-    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
-    <string name="al_warning_from_until">%1$s 至 %2$s</string>
-    <string name="al_warning_until">截至 %1$s</string>
     <!-- %1$s = issuing weather service -->
     <string name="al_warning_issued_by">发布机构：%1$s</string>
-    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
-    <string name="al_warning_issued_by_via">发布机构：%1$s · 来源：%2$s</string>
-    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
-    <string name="al_warning_card_label">%1$s预警 · %2$s</string>
-    <string name="al_warning_what_to_do">应对措施</string>
 
     <!-- Test warning notification (sent by "Send a test notification") -->
     <string name="al_test_warning_event">大风黄色预警</string>

@@ -1,0 +1,474 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="al_group_safety">Peringatan &amp; hujan</string>
+    <string name="al_group_daily">Ringkasan harian</string>
+    <string name="al_group_health">Kesehatan &amp; kenyamanan</string>
+    <string name="al_group_more">Lainnya</string>
+
+    <string name="al_type_warnings_title">Peringatan cuaca</string>
+    <string name="al_type_warnings_subtitle">Peringatan resmi level kuning, oranye &amp; merah</string>
+    <string name="al_type_warnings_desc">Dapatkan notifikasi segera setelah layanan cuaca nasional mengeluarkan peringatan untuk lokasi Anda, dan saat levelnya dinaikkan. Mencakup AS (NWS), Kanada (ECCC), Jerman (DWD), dan 36 negara Eropa lainnya (MeteoAlarm).</string>
+
+    <string name="al_type_nowcast_title">Hujan &amp; salju segera turun</string>
+    <string name="al_type_nowcast_subtitle">Beberapa menit sebelum hujan atau salju turun</string>
+    <string name="al_type_nowcast_desc">Pemberitahuan sesaat sebelum hujan atau salju tiba, dengan hitung mundur langsung yang terus diperbarui hingga mulai turun dan memberi tahu kapan akan berhenti. Menggunakan prakiraan jangka pendek per 15 menit, yaitu data radar resolusi tinggi di Eropa dan Amerika Utara.</string>
+
+    <string name="al_type_rain_title">Notifikasi hujan</string>
+    <string name="al_type_rain_subtitle">Hujan diperkirakan turun dalam beberapa jam ke depan</string>
+    <string name="al_type_rain_desc">Siapkan payung: dapatkan notifikasi saat hujan kemungkinan turun dalam beberapa jam ke depan. Periksa sekali pada waktu tertentu, atau sepanjang hari selama jam yang Anda pilih.</string>
+
+    <string name="al_type_storm_title">Notifikasi angin &amp; badai</string>
+    <string name="al_type_storm_subtitle">Embusan kencang atau badai petir akan datang</string>
+    <string name="al_type_storm_desc">Dapatkan notifikasi saat embusan angin di atas batas Anda atau badai petir diperkirakan terjadi dalam 12 jam ke depan, meskipun belum ada peringatan resmi.</string>
+
+    <string name="al_type_today_title">Ringkasan pagi</string>
+    <string name="al_type_today_subtitle">Sekilas cuaca hari ini</string>
+    <string name="al_type_today_desc">Ringkasan singkat setiap pagi: kondisi cuaca, suhu tertinggi dan terendah, waktu hujan, angin, dan hal penting lainnya, dibandingkan dengan kemarin.</string>
+
+    <string name="al_type_tomorrow_title">Cuaca besok</string>
+    <string name="al_type_tomorrow_subtitle">Ringkasan cuaca besok di malam hari</string>
+    <string name="al_type_tomorrow_desc">Setiap malam, ringkasan cuaca besok yang mudah dibaca agar Anda bisa bersiap: perbandingan dengan hari ini, hujan, angin, dan salju.</string>
+
+    <string name="al_type_wardrobe_title">Saran pakaian</string>
+    <string name="al_type_wardrobe_subtitle">Saran pakaian dan barang bawaan</string>
+    <string name="al_type_wardrobe_desc">Saran harian tentang apa yang perlu dipakai dan dibawa, disesuaikan dengan perjalanan Anda, kepekaan Anda terhadap dingin, serta cuaca di rumah dan di tempat kerja.</string>
+
+    <string name="al_type_frost_title">Notifikasi embun beku</string>
+    <string name="al_type_frost_subtitle">Suhu malam di titik beku atau lebih rendah</string>
+    <string name="al_type_frost_desc">Dapatkan notifikasi pada malam sebelumnya saat suhu malam diperkirakan turun hingga batas Anda, agar Anda bisa melindungi tanaman, pipa, dan hewan peliharaan, serta menyiapkan waktu untuk membersihkan es dari mobil.</string>
+
+    <string name="al_type_uv_title">Notifikasi UV</string>
+    <string name="al_type_uv_subtitle">Indeks UV di atas batas Anda</string>
+    <string name="al_type_uv_desc">Setiap pagi, pengingat untuk melindungi kulit saat indeks UV akan melampaui batas Anda, lengkap dengan jam-jam saat perlindungan diperlukan.</string>
+
+    <string name="al_type_heat_title">Suhu bola basah berbahaya</string>
+    <string name="al_type_heat_subtitle">Saat panas dan kelembapan jadi berbahaya</string>
+    <string name="al_type_heat_desc">Suhu bola basah menggabungkan panas dan kelembapan untuk menunjukkan seberapa baik keringat dapat mendinginkan tubuh. Dapatkan peringatan segera setelah suhunya diperkirakan mencapai tingkat berbahaya, agar Anda bisa mengurangi aktivitas berat, mencari tempat teduh atau sejuk, dan cukup minum.</string>
+
+    <string name="al_type_air_title">Notifikasi kualitas udara</string>
+    <string name="al_type_air_subtitle">Kualitas udara mencapai batas Anda atau lebih buruk</string>
+    <string name="al_type_air_desc">Pada waktu notifikasi, aplikasi memeriksa prakiraan Indeks Kualitas Udara Eropa. Jika mencapai batas Anda atau lebih buruk, Anda akan diberi tahu agar mengurangi aktivitas berat di luar ruangan.</string>
+
+    <string name="al_type_pollen_title">Notifikasi serbuk sari</string>
+    <string name="al_type_pollen_subtitle">Serbuk sari pemicu alergi Anda meningkat</string>
+    <string name="al_type_pollen_desc">Setiap pagi, aplikasi memeriksa prakiraan serbuk sari untuk alergen yang Anda pilih dan memberi tahu saat kadarnya melampaui sensitivitas Anda. Prakiraan serbuk sari mencakup wilayah Eropa.</string>
+
+    <string name="al_type_tablet_title">Pengingat obat alergi</string>
+    <string name="al_type_tablet_subtitle">Pengingat harian untuk minum obat alergi serbuk sari</string>
+    <string name="al_type_tablet_desc">Pengingat harian sederhana pada waktu yang Anda pilih. Bisa juga hanya pada hari saat batas notifikasi serbuk sari tercapai.</string>
+
+    <string name="al_type_pressure_title">Notifikasi penurunan tekanan</string>
+    <string name="al_type_pressure_subtitle">Tekanan udara turun dengan cepat</string>
+    <string name="al_type_pressure_desc">Penurunan tekanan udara yang cepat sering terjadi sebelum cuaca badai dan dapat memicu sakit kepala atau migrain pada sebagian orang. Dapatkan notifikasi saat tekanan diperkirakan turun cepat dalam 3 jam.</string>
+
+    <string name="al_type_friends_title">Keluarga &amp; teman</string>
+    <string name="al_type_friends_subtitle">Peringatan di tempat orang terdekat Anda</string>
+    <string name="al_type_friends_desc">Dapatkan notifikasi saat peringatan resmi dikeluarkan untuk tempat seseorang di daftar Keluarga &amp; teman.</string>
+
+    <string name="al_type_ongoing_title">Cuaca di status bar</string>
+    <string name="al_type_ongoing_subtitle">Suhu saat ini selalu terlihat</string>
+    <string name="al_type_ongoing_desc">Menampilkan suhu saat ini di status bar dan notifikasi senyap dengan prakiraan hari ini, diperbarui di latar belakang.</string>
+
+    <string name="al_channel_warnings_title">Peringatan cuaca</string>
+    <string name="al_channel_warnings_desc">Peringatan cuaca buruk resmi</string>
+    <string name="al_channel_nowcast_title">Hujan &amp; salju segera turun</string>
+    <string name="al_channel_nowcast_desc">Hujan atau salju yang mulai turun dalam satu jam</string>
+    <string name="al_channel_alerts_title">Notifikasi cuaca</string>
+    <string name="al_channel_alerts_desc">Notifikasi hujan, angin, embun beku, UV, kualitas udara, serbuk sari, dan tekanan udara</string>
+    <string name="al_channel_daily_title">Ringkasan harian</string>
+    <string name="al_channel_daily_desc">Ringkasan pagi, cuaca besok, dan saran pakaian</string>
+    <string name="al_channel_reminders_title">Pengingat</string>
+    <string name="al_channel_reminders_desc">Pengingat obat alergi serbuk sari</string>
+    <string name="al_channel_friends_title">Keluarga &amp; teman</string>
+    <string name="al_channel_friends_desc">Peringatan di tempat keluarga dan teman Anda</string>
+    <string name="al_channel_ongoing_title">Cuaca di status bar</string>
+    <string name="al_channel_ongoing_desc">Cuaca saat ini, selalu terlihat</string>
+
+    <string name="al_checking_weather">Memeriksa cuaca…</string>
+
+    <string name="al_warning_title">Peringatan %2$s level %1$s</string>
+    <string name="al_warning_title_friend">%1$s: peringatan %3$s level %2$s</string>
+    <string name="al_warning_issued_by">Dikeluarkan oleh %1$s</string>
+
+    <string name="al_test_warning_event">Peringatan angin level Kuning</string>
+    <string name="al_test_warning_headline">Ini adalah uji coba notifikasi peringatan cuaca.</string>
+    <string name="al_test_warning_desc">Saat ini tidak ada peringatan aktif untuk %1$s. Peringatan sungguhan akan terlihat seperti ini.</string>
+    <string name="al_test_source">Uji coba</string>
+
+    <string name="al_nowcast_chip_rain">Hujan</string>
+    <string name="al_nowcast_chip_snow">Salju</string>
+    <string name="al_nowcast_chip_minutes">%1$d mnt</string>
+    <string name="al_nowcast_raining_now">Sedang hujan</string>
+    <string name="al_nowcast_snowing_now">Sedang turun salju</string>
+    <string name="al_nowcast_raining_now_in">Sedang hujan di %1$s</string>
+    <string name="al_nowcast_snowing_now_in">Sedang turun salju di %1$s</string>
+    <plurals name="al_nowcast_ending_in">
+        <item quantity="other">Berhenti dalam ~%1$d mnt</item>
+    </plurals>
+    <string name="al_nowcast_continuing">Akan berlanjut beberapa saat</string>
+    <string name="al_nowcast_kind_light_rain">Hujan ringan</string>
+    <string name="al_nowcast_kind_rain">Hujan</string>
+    <string name="al_nowcast_kind_heavy_rain">Hujan lebat</string>
+    <string name="al_nowcast_kind_light_snow">Salju ringan</string>
+    <string name="al_nowcast_kind_snow">Salju</string>
+    <string name="al_nowcast_kind_heavy_snow">Salju lebat</string>
+    <string name="al_nowcast_approaching">%1$s mendekat</string>
+    <string name="al_nowcast_approaching_place">%1$s mendekati %2$s</string>
+    <string name="al_nowcast_rain_any_moment">Hujan akan turun sebentar lagi</string>
+    <string name="al_nowcast_snow_any_moment">Salju akan turun sebentar lagi</string>
+    <plurals name="al_nowcast_starting_in">
+        <item quantity="other">Mulai dalam ~%1$d mnt</item>
+    </plurals>
+    <string name="al_nowcast_test_title">Hujan mendekat (uji coba)</string>
+
+    <string name="al_rain_expected_at">Hujan diperkirakan pukul %1$s</string>
+    <string name="al_snow_expected_at">Salju diperkirakan pukul %1$s</string>
+    <string name="al_rain_advice">Bawa payung sebelum keluar.</string>
+    <string name="al_snow_advice">Kenakan pakaian hangat dan siapkan waktu perjalanan ekstra.</string>
+    <string name="al_rain_big_amount">%1$s Peluang %2$d%%, sekitar %3$s dalam %4$d jam ke depan.</string>
+    <string name="al_rain_big">%1$s Peluang %2$d%%.</string>
+    <string name="al_no_rain_title">Tidak ada hujan</string>
+    <plurals name="al_no_rain_text">
+        <item quantity="other">Kering selama %1$d jam ke depan. Anda akan diberi tahu di sini jika hujan kemungkinan turun.</item>
+    </plurals>
+
+    <string name="al_storm_thunder_title">Kemungkinan badai petir mulai pukul %1$s</string>
+    <string name="al_storm_thunder_text">Petir, hujan deras, dan embusan kencang mungkin terjadi. Sebaiknya berada di dalam ruangan.</string>
+    <string name="al_storm_gust_title">Embusan hingga %1$s sekitar pukul %2$s</string>
+    <string name="al_storm_gust_text">Berangin mulai pukul %1$s. Amankan benda yang mudah terbang dan berhati-hatilah saat bersepeda atau mengemudikan kendaraan tinggi.</string>
+
+    <string name="al_pressure_rapid">Tekanan udara turun cepat (−%1$s)</string>
+    <string name="al_pressure_significant">Tekanan udara turun signifikan (−%1$s)</string>
+    <string name="al_pressure_moderate">Tekanan udara turun sedang (−%1$s)</string>
+    <string name="al_pressure_text">Tekanan udara diperkirakan turun %1$s selama 3 jam mulai pukul %2$s. Sebaiknya sesuaikan rencana Anda hari ini.</string>
+
+    <string name="al_heat_safe">Suhu bola basah aman untuk saat ini</string>
+    <string name="al_heat_danger_now">Suhu bola basah berbahaya saat ini: %1$s</string>
+    <string name="al_heat_danger_from">Suhu bola basah berbahaya mulai pukul %1$s</string>
+    <string name="al_heat_text_at">Suhu bola basah hingga %1$s (%2$s) sekitar pukul %3$s. %4$s</string>
+    <string name="al_heat_text">Suhu bola basah hingga %1$s (%2$s). %3$s</string>
+
+    <string name="al_ongoing_feels">Terasa %1$s</string>
+    <string name="al_ongoing_feels_high_low">Terasa %1$s · ↑%2$s ↓%3$s</string>
+    <string name="al_ongoing_wind">Angin %1$s %2$s</string>
+
+    <string name="al_wardrobe_title_today">Saran pakaian hari ini</string>
+    <string name="al_wardrobe_title_tomorrow">Saran pakaian besok</string>
+    <string name="al_frost_title">Peringatan embun beku malam ini</string>
+    <string name="al_frost_none_title">Tidak ada embun beku malam ini</string>
+    <string name="al_frost_low">Suhu terendah %1$s.</string>
+    <string name="al_frost_low_advice">Suhu terendah %1$s. Lindungi tanaman dan pipa, serta siapkan waktu untuk membersihkan es dari mobil.</string>
+    <string name="al_uv_title">Indeks UV: %1$d (%2$s)</string>
+    <string name="al_uv_peaks">Puncaknya sekitar pukul %1$s.</string>
+    <string name="al_uv_peaks_protect">Puncaknya sekitar pukul %1$s. Lindungi kulit Anda antara pukul %2$s dan %3$s.</string>
+    <string name="al_air_title">Kualitas udara: %1$s</string>
+    <string name="al_air_text">AQI Eropa hingga %1$d sekitar pukul %2$s.</string>
+    <string name="al_air_text_advice">AQI Eropa hingga %1$d sekitar pukul %2$s. Sebaiknya kurangi aktivitas berat di luar ruangan.</string>
+    <string name="al_tablet_title">Pengingat alergi serbuk sari</string>
+    <string name="al_tablet_text">Waktunya minum obat harian Anda.</string>
+
+    <string name="al_pollen_tree">pohon</string>
+    <string name="al_pollen_grass">rumput</string>
+    <string name="al_pollen_weed">gulma</string>
+    <string name="al_pollen_trees">pohon</string>
+    <string name="al_pollen_grasses">rumput</string>
+    <string name="al_pollen_weeds">gulma</string>
+    <string name="al_pollen_low_title">Serbuk sari rendah hari ini</string>
+    <string name="al_pollen_low_text">Kadarnya di bawah batas Anda untuk %1$s.</string>
+    <string name="al_pollen_one_very_high_title">Serbuk sari %1$s sangat tinggi hari ini</string>
+    <string name="al_pollen_one_high_title">Serbuk sari %1$s tinggi hari ini</string>
+    <string name="al_pollen_one_elevated_title">Serbuk sari %1$s meningkat hari ini</string>
+    <string name="al_pollen_one_very_high_text">%1$s: kadar serbuk sari sangat tinggi. Bersiaplah sebelum keluar.</string>
+    <string name="al_pollen_one_high_text">%1$s: kadar serbuk sari tinggi. Sebaiknya tutup jendela.</string>
+    <string name="al_pollen_one_elevated_text">%1$s: kadar serbuk sari meningkat hari ini.</string>
+    <string name="al_pollen_many_very_high_title">Kadar serbuk sari sangat tinggi hari ini</string>
+    <string name="al_pollen_many_high_title">Kadar serbuk sari tinggi hari ini</string>
+    <string name="al_pollen_many_elevated_title">Kadar serbuk sari meningkat hari ini</string>
+    <string name="al_pollen_many_text">Meningkat: %1$s. Sebaiknya tutup jendela.</string>
+
+    <string name="al_test_choose_place">Pilih tempat terlebih dahulu</string>
+    <string name="al_test_load_failed">Tidak dapat memuat prakiraan</string>
+    <string name="al_test_no_wet_bulb">Tidak ada data suhu bola basah untuk tempat ini</string>
+    <string name="al_test_nothing_now">Tidak ada yang perlu dilaporkan saat ini</string>
+    <string name="al_test_nothing_title">Tidak ada yang perlu dilaporkan</string>
+    <string name="al_test_nothing_text">Kondisinya di bawah batas Anda untuk beberapa jam ke depan.</string>
+    <string name="al_test_sent">Terkirim. Periksa notifikasi Anda.</string>
+
+    <string name="al_cmp_same_1">Kurang lebih sama dengan kemarin.</string>
+    <string name="al_cmp_same_2">Mirip dengan kemarin.</string>
+    <string name="al_cmp_same_3">Hampir sama seperti kemarin.</string>
+    <string name="al_cmp_warmer_slight_1">Sedikit lebih hangat dari kemarin.</string>
+    <string name="al_cmp_warmer_slight_2">Agak lebih hangat dari kemarin.</string>
+    <string name="al_cmp_warmer_slight_3">Sedikit lebih hangat dibandingkan kemarin.</string>
+    <string name="al_cmp_cooler_slight_1">Sedikit lebih sejuk dari kemarin.</string>
+    <string name="al_cmp_cooler_slight_2">Agak lebih sejuk dari kemarin.</string>
+    <string name="al_cmp_cooler_slight_3">Sedikit lebih sejuk dibandingkan kemarin.</string>
+    <string name="al_cmp_warmer_1">Beberapa derajat lebih hangat dari kemarin.</string>
+    <string name="al_cmp_warmer_2">Terasa lebih hangat dari kemarin.</string>
+    <string name="al_cmp_warmer_3">Lebih hangat dari kemarin.</string>
+    <string name="al_cmp_cooler_1">Beberapa derajat lebih sejuk dari kemarin.</string>
+    <string name="al_cmp_cooler_2">Terasa lebih sejuk dari kemarin.</string>
+    <string name="al_cmp_cooler_3">Lebih sejuk dari kemarin.</string>
+    <string name="al_cmp_warmer_big_1">Jauh lebih hangat dari kemarin.</string>
+    <string name="al_cmp_warmer_big_2">Jauh lebih hangat dibandingkan kemarin.</string>
+    <string name="al_cmp_warmer_big_3">Suhu naik drastis dari kemarin.</string>
+    <string name="al_cmp_colder_big_1">Jauh lebih dingin dari kemarin.</string>
+    <string name="al_cmp_colder_big_2">Jauh lebih dingin dibandingkan kemarin.</string>
+    <string name="al_cmp_colder_big_3">Suhu turun drastis dari kemarin.</string>
+
+    <string name="al_cond_thunder">Kemungkinan ada badai petir.</string>
+    <string name="al_cond_snow">Kemungkinan besar turun salju.</string>
+    <string name="al_cond_freezing">Kemungkinan hujan beku, hati-hati saat melangkah.</string>
+    <string name="al_cond_heavy_rain">Diperkirakan hujan lebat, bawa payung.</string>
+    <string name="al_cond_rain">Diperkirakan hujan, bawa payung.</string>
+    <string name="al_cond_drizzle">Kemungkinan besar gerimis ringan.</string>
+    <string name="al_cond_fog">Berkabut, jadi berkendaralah dengan hati-hati.</string>
+    <string name="al_cond_windy">Hari yang cukup berangin, akan ada embusan kencang.</string>
+    <string name="al_cond_cloudy">Mendung hampir sepanjang hari.</string>
+    <string name="al_cond_partly">Umumnya cerah dengan sedikit awan.</string>
+    <string name="al_cond_clear">Langit diperkirakan cerah.</string>
+    <string name="al_cond_mixed">Cuaca diperkirakan berubah-ubah.</string>
+
+    <string name="al_timing_rain_until">Kemungkinan hujan pukul %1$s hingga %2$s (%3$d%%).</string>
+    <string name="al_timing_snow_until">Kemungkinan salju pukul %1$s hingga %2$s (%3$d%%).</string>
+    <string name="al_timing_thunder_until">Kemungkinan badai petir pukul %1$s hingga %2$s (%3$d%%).</string>
+    <string name="al_timing_drizzle_until">Kemungkinan gerimis pukul %1$s hingga %2$s (%3$d%%).</string>
+    <string name="al_timing_rain">Kemungkinan hujan mulai pukul %1$s (%2$d%%).</string>
+    <string name="al_timing_snow">Kemungkinan salju mulai pukul %1$s (%2$d%%).</string>
+    <string name="al_timing_thunder">Kemungkinan badai petir mulai pukul %1$s (%2$d%%).</string>
+    <string name="al_timing_drizzle">Kemungkinan gerimis mulai pukul %1$s (%2$d%%).</string>
+
+    <string name="al_brief_gusts">Embusan hingga %1$s.</string>
+    <string name="al_brief_uv">UV %1$d (%2$s) sekitar tengah hari.</string>
+    <string name="al_brief_today_title">Hari ini: %1$s, %2$s / %3$s</string>
+    <string name="al_brief_tomorrow_title">Besok: %1$s, %2$s / %3$s</string>
+    <string name="al_tmr_unknown">Buka aplikasi untuk melihat prakiraan lengkap.</string>
+    <string name="al_tmr_much_warmer">Besok jauh lebih hangat dari hari ini.</string>
+    <string name="al_tmr_warmer">Besok sedikit lebih hangat dari hari ini.</string>
+    <string name="al_tmr_much_colder">Besok akan terasa jauh lebih dingin.</string>
+    <string name="al_tmr_colder">Besok sedikit lebih dingin dari hari ini.</string>
+    <string name="al_tmr_similar">Suhunya mirip dengan hari ini.</string>
+    <string name="al_tmr_snow">Kenakan pakaian hangat, suhu terendah sekitar %1$s.</string>
+    <string name="al_tmr_umbrella_must">Wajib bawa payung.</string>
+    <string name="al_tmr_umbrella_maybe">Payung mungkin akan berguna.</string>
+    <string name="al_tmr_gusty">Pegang topi Anda, angin akan berembus kencang.</string>
+    <string name="al_tmr_highs">Suhu tertinggi sekitar %1$s, turun hingga %2$s pada malam hari.</string>
+
+    <string name="al_cool_critical">Kritis</string>
+    <string name="al_cool_critical_text">Kondisi berbahaya. Hindari terlalu lama di luar ruangan dan carilah ruangan ber-AC.</string>
+    <string name="al_cool_very_difficult">Sangat sulit</string>
+    <string name="al_cool_very_difficult_text">Sangat membebani tubuh. Hindari aktivitas berat dan beristirahatlah di tempat teduh.</string>
+    <string name="al_cool_difficult">Sulit</string>
+    <string name="al_cool_difficult_text">Batasi aktivitas berat di luar ruangan. Beristirahatlah di tempat yang sejuk dan teduh, serta banyak minum air.</string>
+    <string name="al_cool_reduced">Berkurang</string>
+    <string name="al_cool_reduced_text">Beristirahatlah secara rutin di tempat teduh dan tetap cukup minum selama jam-jam terpanas.</string>
+    <string name="al_cool_good">Baik</string>
+    <string name="al_cool_good_text">Nyaman untuk aktivitas luar ruangan. Tetap cukup minum seperti biasa.</string>
+    <string name="al_cool_normal">Normal</string>
+    <string name="al_cool_normal_text">Tidak perlu tindakan khusus. Silakan beraktivitas di luar ruangan dengan bebas.</string>
+
+    <string name="al_eaqi_good">Baik</string>
+    <string name="al_eaqi_fair">Cukup</string>
+    <string name="al_eaqi_moderate">Sedang</string>
+    <string name="al_eaqi_poor">Buruk</string>
+    <string name="al_eaqi_very_poor">Sangat buruk</string>
+    <string name="al_eaqi_extremely_poor">Ekstrem</string>
+
+    <string name="al_wear_winter_coat">Mantel musim dingin</string>
+    <string name="al_wear_hat_gloves">Topi &amp; sarung tangan</string>
+    <string name="al_wear_thermal_layers">Pakaian dalam termal</string>
+    <string name="al_wear_warm_sweater">Sweter hangat</string>
+    <string name="al_wear_light_jacket">Jaket tipis</string>
+    <string name="al_wear_long_sleeve">Lengan panjang</string>
+    <string name="al_wear_light_top">Atasan tipis</string>
+    <string name="al_wear_layers">Pakaian berlapis</string>
+    <string name="al_wear_breathable_shoes">Sepatu berpori</string>
+    <string name="al_wear_snow_boots">Sepatu bot salju</string>
+    <string name="al_wear_raincoat">Jas hujan</string>
+    <string name="al_wear_waterproof_shoes">Sepatu kedap air</string>
+    <string name="al_wear_rain_jacket">Jaket hujan</string>
+    <string name="al_wear_water_resistant_shoes">Sepatu tahan air</string>
+    <string name="al_wear_umbrella">Payung</string>
+    <string name="al_wear_waterproof_hood">Tudung kedap air</string>
+    <string name="al_wear_windbreaker">Jaket antiangin</string>
+    <string name="al_wear_sun">Kacamata hitam &amp; SPF</string>
+    <string name="al_wear_summary">Tertinggi %1$s, terendah %2$s.</string>
+    <string name="al_day_today">Hari ini</string>
+    <string name="al_day_tomorrow">Besok</string>
+
+    <string name="al_screen_title">Notifikasi</string>
+    <string name="al_screen_subtitle">Notifikasi untuk peringatan, hujan, dan rencana harian Anda</string>
+    <string name="al_on">Aktif</string>
+    <string name="al_off">Nonaktif</string>
+    <string name="al_status_all_day">Sepanjang hari, %1$s–%2$s</string>
+    <string name="al_status_daily_at">Setiap hari pukul %1$s</string>
+    <string name="al_status_always_on">Selalu aktif</string>
+    <plurals name="al_status_checks_every">
+        <item quantity="other">Diperiksa tiap %1$d mnt</item>
+    </plurals>
+    <string name="al_banner_notif_title">Notifikasi nonaktif</string>
+    <string name="al_banner_notif_body">Izinkan notifikasi agar peringatan dan info cuaca sampai tepat waktu.</string>
+    <string name="al_banner_notif_action">Izinkan notifikasi</string>
+    <string name="al_banner_exact_title">Agar tepat waktu</string>
+    <string name="al_banner_exact_body">Beri izin \"Alarm &amp; pengingat\" agar notifikasi harian tiba tepat pada waktu yang Anda atur (jika tidak, selisihnya bisa ~10 menit).</string>
+    <string name="al_banner_exact_action">Izinkan di Setelan</string>
+    <string name="al_not_now">Lain kali</string>
+    <string name="al_active_warnings">Peringatan aktif</string>
+    <string name="al_active_warnings_place">Peringatan aktif · %1$s</string>
+    <string name="al_no_warnings">Tidak ada peringatan yang berlaku</string>
+    <string name="al_checked_with">Diperiksa melalui %1$s</string>
+    <string name="al_coverage">Peringatan resmi mencakup AS, Kanada, dan 37 negara Eropa</string>
+    <string name="al_recent">Notifikasi terbaru</string>
+    <string name="al_clear">Hapus</string>
+    <string name="al_quiet_hours">Jam tenang</string>
+    <string name="al_quiet_hours_desc">Notifikasi tiba tanpa suara pada malam hari. Peringatan oranye dan merah tetap berbunyi.</string>
+    <string name="al_quiet_from">Dari</string>
+    <string name="al_quiet_until">Hingga</string>
+    <string name="al_ok">Oke</string>
+    <string name="al_cancel">Batal</string>
+
+    <string name="al_how_it_works">Cara kerjanya</string>
+    <string name="al_active_hours">Jam aktif</string>
+    <string name="al_notification_time">Waktu notifikasi</string>
+    <string name="al_check">Periksa</string>
+    <string name="al_all_day">Sepanjang hari</string>
+    <string name="al_once_daily">Sekali sehari</string>
+    <string name="al_start">Mulai</string>
+    <string name="al_end">Selesai</string>
+    <string name="al_reminder_time">Waktu pengingat</string>
+    <string name="al_alert_time">Waktu notifikasi</string>
+    <string name="al_location">Lokasi</string>
+    <string name="al_home_location">Lokasi rumah</string>
+    <string name="al_work_location">Lokasi kerja</string>
+    <string name="al_checking_forecast">Memeriksa prakiraan…</string>
+    <string name="al_send_test">Kirim notifikasi uji coba</string>
+
+    <string name="al_loc_not_set">Belum diatur</string>
+    <string name="al_loc_not_set_sub">Gunakan lokasi rumah sepanjang hari</string>
+    <string name="al_loc_auto">Ikuti aplikasi</string>
+    <string name="al_loc_auto_sub">Tempat yang sedang Anda lihat</string>
+    <string name="al_loc_current">Lokasi saat ini</string>
+    <string name="al_loc_current_sub">Lokasi perangkat Anda</string>
+
+    <string name="al_disclaimer_warnings">Peringatan cuaca hanya sebagai panduan. Selalu ikuti arahan resmi dari layanan cuaca nasional dan pihak berwenang setempat.</string>
+    <string name="al_disclaimer_pollen">Data serbuk sari hanya sebagai panduan dan bukan pengganti saran profesional.</string>
+    <string name="al_disclaimer_health">Ini bukan saran medis. Hubungi tenaga kesehatan jika ada keluhan kesehatan.</string>
+    <string name="al_disclaimer_precip">Prakiraan curah hujan adalah perkiraan dan bisa berbeda dari kondisi sebenarnya.</string>
+
+    <string name="al_legend_yellow">Cuaca buruk mungkin terjadi. Tetap waspada dan bersiap.</string>
+    <string name="al_legend_amber">Cuaca buruk kemungkinan besar terjadi. Ambil tindakan agar tetap aman.</string>
+    <string name="al_legend_red">Cuaca ekstrem. Mengancam jiwa — segera ambil tindakan.</string>
+
+    <string name="al_opt_alert_levels">Level peringatan</string>
+    <string name="al_opt_notify_from">Beri tahu mulai dari</string>
+    <string name="al_opt_saved_locations">Lokasi tersimpan</string>
+    <string name="al_opt_saved_locations_sub">Beri tahu juga tentang peringatan di lokasi saat ini dan setiap tempat tersimpan</string>
+    <string name="al_opt_manage_friends">Kelola keluarga &amp; teman</string>
+    <string name="al_opt_sensitivity">Sensitivitas</string>
+    <string name="al_opt_intensity">Intensitas</string>
+    <string name="al_opt_intensity_any">Semua</string>
+    <string name="al_opt_intensity_moderate">Sedang+</string>
+    <string name="al_opt_intensity_heavy">Lebat</string>
+    <string name="al_opt_heads_up">Beri tahu lebih awal</string>
+    <plurals name="al_opt_min_before">
+        <item quantity="other">%1$d mnt sebelumnya</item>
+    </plurals>
+    <string name="al_opt_include_snow">Sertakan salju</string>
+    <string name="al_opt_rain">Hujan</string>
+    <string name="al_opt_lookahead_window">Rentang prakiraan</string>
+    <string name="al_opt_hours_short">%1$d jam</string>
+    <string name="al_opt_chance_of_rain">Peluang hujan</string>
+    <string name="al_opt_percent_or_more">%1$d%% atau lebih</string>
+    <string name="al_opt_thresholds">Batas</string>
+    <string name="al_opt_threshold">Batas</string>
+    <string name="al_opt_gusts">Embusan</string>
+    <string name="al_opt_look_ahead">Rentang ke depan</string>
+    <string name="al_opt_frost_low">Suhu terendah malam maksimal</string>
+    <string name="al_opt_uv_above">Indeks UV di atas</string>
+    <string name="al_opt_uv_caption">Geser untuk mengatur level UV minimum yang memicu notifikasi.</string>
+    <string name="al_opt_warn_from">Peringatkan mulai dari</string>
+    <string name="al_opt_heat_caption">Pada suhu bola basah sekitar 31°, tubuh tidak lagi dapat mendinginkan diri, bahkan saat beristirahat di tempat teduh.</string>
+    <string name="al_opt_alert_from">Beri tahu mulai dari</string>
+    <string name="al_opt_my_allergies">Alergi saya</string>
+    <string name="al_opt_allergy_trees">Pohon (alder, birch, zaitun)</string>
+    <string name="al_opt_allergy_grass">Rumput</string>
+    <string name="al_opt_allergy_weeds">Gulma (mugwort, ragweed)</string>
+    <string name="al_opt_sens_low">Rendah</string>
+    <string name="al_opt_sens_moderate">Sedang</string>
+    <string name="al_opt_sens_high">Tinggi</string>
+    <string name="al_opt_options">Opsi</string>
+    <string name="al_opt_pollen_days">Hanya saat serbuk sari tinggi</string>
+    <string name="al_opt_pollen_days_sub">Menggunakan alergi dan sensitivitas dari Notifikasi serbuk sari</string>
+    <string name="al_opt_drop_threshold">Batas penurunan</string>
+    <string name="al_opt_drop_low">Rendah (%1$s hPa/3 jam)</string>
+    <string name="al_opt_drop_medium">Sedang (%1$s hPa/3 jam)</string>
+    <string name="al_opt_drop_high">Tinggi (%1$s hPa/3 jam)</string>
+    <string name="al_opt_drop_sub">Notifikasi lebih sensitif untuk penurunan yang lebih kecil</string>
+    <string name="al_opt_you">Anda</string>
+    <string name="al_opt_commute">Perjalanan harian</string>
+    <string name="al_opt_commute_walk">Jalan &amp; sepeda</string>
+    <string name="al_opt_commute_transit">Angkutan &amp; mobil</string>
+    <string name="al_opt_commute_mixed">Campuran</string>
+    <string name="al_opt_commute_walk_sub">Perjalanan aktif yang banyak terpapar angin, cipratan air, dan dingin</string>
+    <string name="al_opt_commute_transit_sub">Kereta bawah tanah, bus, atau mobil, umumnya terlindung dari cuaca</string>
+    <string name="al_opt_commute_mixed_sub">Berjalan kaki ke angkutan umum, perjalanan campuran, atau saran umum</string>
+    <string name="al_opt_temp_sensitivity">Kepekaan terhadap suhu</string>
+    <string name="al_opt_feel_cold">Mudah dingin</string>
+    <string name="al_opt_feel_normal">Normal</string>
+    <string name="al_opt_feel_warm">Mudah gerah</string>
+    <string name="al_opt_temp_sensitivity_sub">Menyesuaikan saran dengan seberapa mudah Anda merasa dingin atau panas</string>
+
+    <string name="al_how_warnings">Sekitar setiap 30 menit, aplikasi memeriksa layanan cuaca nasional untuk lokasi Anda. Anda diberi tahu sekali per peringatan, dan sekali lagi jika levelnya dinaikkan. Peringatan oranye dan merah tetap berbunyi selama jam tenang.</string>
+    <string name="al_how_warnings_saved">Sekitar setiap 30 menit, aplikasi memeriksa layanan cuaca nasional untuk lokasi dan tempat tersimpan Anda. Anda diberi tahu sekali per peringatan, dan sekali lagi jika levelnya dinaikkan. Peringatan oranye dan merah tetap berbunyi selama jam tenang.</string>
+    <string name="al_how_nowcast_rain">hujan</string>
+    <string name="al_how_nowcast_rain_snow">hujan atau salju</string>
+    <string name="al_how_nowcast_moderate_rain">hujan sedang</string>
+    <string name="al_how_nowcast_moderate_rain_snow">hujan sedang atau salju</string>
+    <string name="al_how_nowcast_heavy_rain">hujan lebat</string>
+    <string name="al_how_nowcast_heavy_rain_snow">hujan lebat atau salju</string>
+    <plurals name="al_how_nowcast">
+        <item quantity="other">Setiap 15 menit, aplikasi memeriksa prakiraan curah hujan jangka pendek per 15 menit. Saat %2$s akan turun dalam %1$d menit, Anda mendapat hitung mundur langsung yang terus diperbarui hingga mulai turun, lalu memberi tahu kapan akan berhenti. Di Android 16, hitung mundur muncul sebagai chip Live Update di status bar.</item>
+    </plurals>
+    <plurals name="al_how_rain_all_day">
+        <item quantity="other">Kira-kira setiap 15 menit antara pukul %2$s dan %3$s, aplikasi memeriksa prakiraan %1$d jam ke depan. Saat peluang hujan mencapai %4$d%%, Anda akan diberi tahu, paling banyak sekali setiap 3 jam.</item>
+    </plurals>
+    <plurals name="al_how_rain_once">
+        <item quantity="other">Pada pukul %2$s, aplikasi memeriksa %1$d jam ke depan. Jika peluang hujan mencapai %3$d%%, Anda akan mendapat notifikasi dengan perkiraan waktu mulainya.</item>
+    </plurals>
+    <plurals name="al_how_storm">
+        <item quantity="other">Setiap 30 menit, aplikasi memeriksa %1$d jam ke depan untuk embusan %2$s atau lebih, atau badai petir. Paling banyak satu notifikasi setiap 8 jam.</item>
+    </plurals>
+    <string name="al_how_today">Pada pukul %1$s, Anda mendapat ringkasan singkat: kondisi cuaca, suhu tertinggi dan terendah, kapan hujan kemungkinan turun, angin atau UV yang perlu diperhatikan, dan perbandingannya dengan kemarin.</string>
+    <string name="al_how_tomorrow">Pada pukul %1$s, aplikasi melihat prakiraan besok dan mengirim ringkasan singkat yang mudah dibaca tentang cuaca yang akan datang dan perbandingannya dengan hari ini.</string>
+    <string name="al_how_wardrobe">Pada pukul %1$s (atau malam sebelumnya jika diatur setelah 15:00), aplikasi melihat jam-jam saat Anda di luar, menyesuaikannya dengan kepekaan Anda terhadap dingin dan perjalanan Anda, lalu menyarankan apa yang perlu dipakai dan dibawa.</string>
+    <string name="al_how_wardrobe_work">Prakiraan lokasi kerja Anda digunakan untuk pukul 09:00–17:00.</string>
+    <string name="al_how_frost">Pada pukul %1$s, aplikasi memeriksa suhu terendah malam ini hingga pukul 10:00 besok. Jika mencapai %2$s atau lebih rendah, Anda akan mendapat peringatan embun beku.</string>
+    <string name="al_how_uv">Pada pukul %1$s, aplikasi memeriksa prakiraan UV hari ini. Jika akan melampaui %2$d, Anda akan diberi tahu waktu puncaknya dan kapan perlu melindungi kulit.</string>
+    <plurals name="al_how_heat">
+        <item quantity="other">Setiap 30 menit, aplikasi memeriksa suhu bola basah saat ini dan untuk %1$d jam ke depan. Saat mencapai %2$s (%3$s), Anda langsung diperingatkan, dan sekali lagi di hari yang sama hanya jika kondisinya memburuk. Notifikasi ini tetap berbunyi selama jam tenang.</item>
+    </plurals>
+    <string name="al_how_air">Pada pukul %1$s, aplikasi memeriksa Indeks Kualitas Udara Eropa untuk 18 jam ke depan. Jika mencapai level %2$s atau lebih buruk, Anda akan mendapat notifikasi.</string>
+    <string name="al_how_pollen">Pada pukul %1$s, aplikasi memeriksa prakiraan serbuk sari untuk %2$s.</string>
+    <string name="al_how_pollen_fallback">alergen Anda</string>
+    <string name="al_how_pollen_low">Dengan sensitivitas rendah, Anda diberi tahu mulai dari kadar sangat tinggi.</string>
+    <string name="al_how_pollen_moderate">Dengan sensitivitas sedang, Anda diberi tahu mulai dari kadar tinggi.</string>
+    <string name="al_how_pollen_high">Dengan sensitivitas tinggi, Anda diberi tahu mulai dari kadar sedang.</string>
+    <string name="al_how_tablet">Pengingat harian pada pukul %1$s.</string>
+    <string name="al_how_tablet_pollen">Pengingat harian pada pukul %1$s, hanya pada hari saat batas notifikasi serbuk sari tercapai.</string>
+    <string name="al_how_pressure">Setiap 30 menit, aplikasi memeriksa 12 jam ke depan untuk penurunan tekanan udara sebesar %1$d hPa atau lebih dalam 3 jam. Paling banyak satu notifikasi setiap 18 jam.</string>
+    <string name="al_how_friends">Sekitar setiap 40 menit, aplikasi memeriksa peringatan resmi di setiap tempat Keluarga &amp; teman dan memberi tahu Anda tentang peringatan level %1$s atau lebih parah.</string>
+    <string name="al_how_ongoing">Notifikasi senyap menampilkan suhu saat ini di status bar, beserta suhu tertinggi dan terendah hari ini, waktu hujan, dan beberapa jam ke depan. Diperbarui di latar belakang setiap 15–30 menit.</string>
+
+    <plurals name="al_more_warnings">
+        <item quantity="other">+%1$d peringatan lainnya</item>
+    </plurals>
+    <string name="al_warnings_title">Peringatan cuaca</string>
+    <string name="al_warning_notifications">Notifikasi peringatan</string>
+    <string name="al_no_warnings_sentence">Tidak ada peringatan yang berlaku.</string>
+    <string name="al_no_warnings_for">Tidak ada peringatan yang berlaku untuk %1$s.</string>
+    <string name="al_warnings_sources">Peringatan berasal dari layanan cuaca nasional di setiap tempat: NWS (AS), Environment and Climate Change Canada, Deutscher Wetterdienst (melalui Bright Sky), dan MeteoAlarm/EUMETNET untuk 36 negara Eropa lainnya. Peringatan ini hanya sebagai panduan. Selalu ikuti arahan resmi dari layanan cuaca nasional dan pihak berwenang setempat.</string>
+    <string name="al_wardrobe_card_title">Saran pakaian</string>
+    <string name="al_wardrobe_settings">Setelan pakaian</string>
+    <string name="al_wardrobe_no_data">Data prakiraan tidak cukup untuk jam-jam saat Anda di luar.</string>
+</resources>

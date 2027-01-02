@@ -77,14 +77,9 @@
     </plurals>
     <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
     <string name="dt_about_metric">%1$s hakkında</string>
-    <!-- Chart legend for the second (dashed) line -->
-    <string name="dt_gusts">Hamleler</string>
     <!-- Chart legend: actual temperature (vs feels-like) -->
     <string name="dt_actual">Gerçek</string>
 
-    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
-    <string name="dt_wind_from">%1$s yönünden · %2$s</string>
-    <string name="dt_wind_gusts_up_to">Hamleler %1$s değerine kadar.</string>
     <string name="dt_wind_compass_note">Ok, rüzgarın estiği yönü gösterir. Telefonunuzun pusulasını izlediği için gerçek dünyayla örtüşür.</string>
     <string name="dt_wind_no_compass">Bu cihazda pusula yok, bu yüzden kuzey üstte.</string>
     <!-- Humidity hero -->

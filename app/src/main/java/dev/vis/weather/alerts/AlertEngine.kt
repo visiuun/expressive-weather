@@ -5,6 +5,7 @@ import android.content.Context
 import androidx.core.content.edit
 import dev.vis.weather.L
 import dev.vis.weather.R
+import dev.vis.weather.core.R as CoreR
 import dev.vis.weather.data.Forecast
 import dev.vis.weather.data.ForecastRepo
 import dev.vis.weather.data.Friends
@@ -24,45 +25,6 @@ import java.time.LocalDate
 import java.time.LocalTime
 import java.time.ZoneId
 import kotlin.math.roundToInt
-
-/** Last known warnings per place, shared by the app (banners) and the background job (notifications). */
-object WarningStore {
-    data class Entry(val time: Long, val warnings: List<Warning>)
-
-    private val _byPlace = MutableStateFlow<Map<String, Entry>>(emptyMap())
-    val byPlace: StateFlow<Map<String, Entry>> = _byPlace.asStateFlow()
-
-    private fun sp(c: Context) = c.getSharedPreferences("warnings", Context.MODE_PRIVATE)
-
-    fun get(context: Context, key: String): Entry? {
-        _byPlace.value[key]?.let { return it }
-        val s = sp(context).getString(key, null) ?: return null
-        return runCatching {
-            val o = JSONObject(s)
-            val a = o.getJSONArray("w")
-            Entry(o.getLong("t"), (0 until a.length()).map { Warning.fromJson(a.getJSONObject(it)) })
-        }.getOrNull()?.also { _byPlace.value = _byPlace.value + (key to it) }
-    }
-
-    fun put(context: Context, key: String, list: List<Warning>) {
-        val e = Entry(System.currentTimeMillis(), list)
-        _byPlace.value = _byPlace.value + (key to e)
-        sp(context).edit { putString(key, JSONObject().put("t", e.time).put("w", JSONArray(list.map { it.toJson() })).toString()) }
-    }
-
-    /** Fetch if older than [maxAgeMs]; returns the cached list on failure. */
-    suspend fun refresh(context: Context, place: Place, maxAgeMs: Long = 25 * 60_000L): List<Warning> {
-        val cached = get(context, place.key)
-        if (cached != null && System.currentTimeMillis() - cached.time < maxAgeMs) return active(cached.warnings)
-        return runCatching { WarningsApi.fetch(context, place).also { put(context, place.key, it) } }
-            .getOrElse { cached?.warnings?.let(::active) ?: emptyList() }
-    }
-
-    fun active(list: List<Warning>): List<Warning> {
-        val now = System.currentTimeMillis() / 1000
-        return list.filter { it.expires == 0L || it.expires > now }
-    }
-}
 
 object AlertEngine {
     private fun Double.ok() = !isNaN()
@@ -125,8 +87,8 @@ object AlertEngine {
         val f = Fmt(settings, zone)
         val now = System.currentTimeMillis() / 1000
         val window = when {
-            w.onset > now && w.expires > 0 -> L.s(R.string.al_warning_from_until, f.dayTime(w.onset), f.dayTime(w.expires))
-            w.expires > 0 -> L.s(R.string.al_warning_until, f.dayTime(w.expires))
+            w.onset > now && w.expires > 0 -> L.s(CoreR.string.al_warning_from_until, f.dayTime(w.onset), f.dayTime(w.expires))
+            w.expires > 0 -> L.s(CoreR.string.al_warning_until, f.dayTime(w.expires))
             else -> ""
         }
         val title = L.s(R.string.al_warning_title, w.severity.colorName, w.hazard.label.inSentence())
@@ -656,11 +618,4 @@ object AlertEngine {
             }
         }
     }
-}
-
-/** "Tue 14:00" or "14:00" today. */
-fun Fmt.dayTime(epoch: Long): String {
-    val d = localDate(epoch)
-    val today = LocalDate.now(zone)
-    return if (d == today) time(epoch) else "${dayName(d, today)} ${time(epoch)}"
 }

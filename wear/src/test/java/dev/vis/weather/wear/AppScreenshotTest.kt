@@ -1,10 +1,20 @@
 package dev.vis.weather.wear
 
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onNodeWithText
+import androidx.wear.compose.material3.AppScaffold
+import dev.vis.weather.alerts.Hazard
+import dev.vis.weather.alerts.Severity
+import dev.vis.weather.alerts.Warning
 import dev.vis.weather.data.Forecast
 import dev.vis.weather.data.Place
 import dev.vis.weather.data.Settings
+import dev.vis.weather.ui.Fmt
+import dev.vis.weather.wear.ui.Look
+import dev.vis.weather.wear.ui.ModelList
+import dev.vis.weather.wear.ui.WarningText
 import dev.vis.weather.wear.ui.WeatherApp
+import dev.vis.weather.wear.ui.WeatherWearTheme
 import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
@@ -39,13 +49,16 @@ class AppScreenshotTest(private val watch: Watch) {
         WeatherUiState.Ready(place, forecast, settings, failed = failed)
 
     private fun show(state: WeatherUiState, radar: RadarSource = fakeRadar()) = rule.setContent {
-        WeatherApp(state, onRefresh = {}, onAllowLocation = {}, onImperial = {}, nowSec = NOW, radar = radar)
+        WeatherApp(state, onRefresh = {}, onAllowLocation = {}, onImperial = {}, onModel = {}, nowSec = NOW, radar = radar)
     }
 
-    // header, hero, condition, range, "Hourly" + one card, "Radar" + card + credit, "Daily" + 7 days, "Right now" + 5 stats, units, updated.
-    private val dailyIndex get() = 9
+    // header, hero, condition, range, summary, "Hourly" + one card, "Radar" + card + credit, "Daily" + 7 days, "Right now" + 4 stats,
+    // "Wind" + 2 cards, "Pressure" + card + sentence, model, units, updated.
+    private val dailyIndex get() = 10
     private val nowIndex get() = dailyIndex + 8
-    private val lastIndex get() = nowIndex + 7
+    private val windIndex get() = nowIndex + 5
+    private val pressureIndex get() = windIndex + 3
+    private val lastIndex get() = pressureIndex + 5
 
     @Test
     fun sunnyTop() {
@@ -63,7 +76,7 @@ class AppScreenshotTest(private val watch: Watch) {
     @Test
     fun sunnyHourly() {
         show(ready(GHENT, fakeForecast()))
-        rule.scrollToEnd(5)
+        rule.scrollToEnd(6)
         rule.captureRound(watch, "app_sunny_hourly")
     }
 
@@ -71,7 +84,7 @@ class AppScreenshotTest(private val watch: Watch) {
     @Test
     fun sunnyHourlyScrolled() {
         show(ready(GHENT, fakeForecast()))
-        rule.scrollToEnd(5)
+        rule.scrollToEnd(6)
         rule.onNode(SemanticsMatcher.keyIsDefined(SemanticsProperties.HorizontalScrollAxisRange))
             .performSemanticsAction(SemanticsActions.ScrollBy) { it(10_000f, 0f) }
         rule.captureRound(watch, "app_sunny_hourly_scrolled")
@@ -94,29 +107,97 @@ class AppScreenshotTest(private val watch: Watch) {
     @Test
     fun rainStarts() {
         show(ready(GHENT, fakeForecast(rain = 90.0, minutes = listOf(0.0, 0.0, 0.0, 0.0, 0.2, 0.5, 1.4, 2.1, 0.9, 0.4, 0.0, 0.0))))
-        rule.scrollToEnd(7)
+        rule.scrollToEnd(8)
         rule.captureRound(watch, "app_rain_starts")
     }
 
     @Test
     fun staysDry() {
         show(ready(GHENT, fakeForecast(minutes = List(12) { 0.0 })))
-        rule.scrollToEnd(7)
+        rule.scrollToEnd(8)
         rule.captureRound(watch, "app_rain_dry")
     }
 
     @Test
     fun radar() {
         show(ready(GHENT, fakeForecast(), twelveHour))
-        rule.scrollToEnd(7)
+        rule.scrollToEnd(8)
         rule.captureRound(watch, "app_radar")
     }
 
     @Test
     fun radarUnavailable() {
         show(ready(GHENT, fakeForecast()), { _, _ -> flowOf(Radar(null, emptyList())) })
-        rule.scrollToEnd(7)
+        rule.scrollToEnd(8)
         rule.captureRound(watch, "app_radar_unavailable")
+    }
+
+    private fun warning(severity: Severity, event: String, onset: Long = NOW - 3600, hazard: Hazard = Hazard.WIND) = Warning(
+        "$event$severity", event, "$event in East Flanders", "Southwesterly gusts of 80 to 90 km/h are expected, locally 100 km/h near the coast.",
+        "Secure loose objects outdoors.\n\nKeep away from trees.", severity, hazard, onset, NOW + 30 * 3600, "Royal Meteorological Institute", "MeteoAlarm", null,
+    )
+
+    private val warnings get() = listOf(
+        warning(Severity.SEVERE, "Orange wind warning"),
+        warning(Severity.MODERATE, "Yellow thunderstorm and heavy rain warning", NOW + 7200, Hazard.THUNDERSTORM),
+    )
+
+    @Test
+    fun warningCards() {
+        show(ready(GHENT, fakeForecast(wind = 61.0)).copy(warnings = warnings))
+        rule.scrollToEnd(5)
+        rule.captureRound(watch, "app_warnings")
+    }
+
+    /** One that's over, in a forecast that's been on screen for a while, isn't shown. */
+    @Test
+    fun warningOver() {
+        show(ready(GHENT, fakeForecast()).copy(warnings = listOf(warning(Severity.SEVERE, "Orange wind warning").copy(expires = NOW - 60))))
+        rule.onNodeWithText("Orange wind warning").assertDoesNotExist()
+    }
+
+    @Test
+    fun warningText() {
+        rule.setContent {
+            WeatherWearTheme(Look.PARTLY_DAY) { AppScaffold { WarningText(warnings.first(), Fmt(metric, ZONE), NOW) } }
+        }
+        rule.captureRound(watch, "app_warning_text")
+    }
+
+    @Test
+    fun models() {
+        rule.setContent { WeatherWearTheme(Look.PARTLY_DAY) { AppScaffold { ModelList("dwd_icon_seamless") {} } } }
+        rule.captureRound(watch, "app_models")
+    }
+
+    @Test
+    fun summaryText() {
+        show(ready(GHENT, fakeForecast(rain = 90.0, wind = 40.0)))
+        rule.scrollToEnd(4)
+        rule.captureRound(watch, "app_summary")
+    }
+
+    @Test
+    fun wind() {
+        show(ready(GHENT, fakeForecast(wind = 61.0)))
+        rule.scrollToEnd(windIndex + 1)
+        rule.captureRound(watch, "app_wind")
+        rule.scrollToEnd(windIndex + 2)
+        rule.captureRound(watch, "app_wind_hours")
+    }
+
+    @Test
+    fun pressure() {
+        show(ready(GHENT, fakeForecast(), imperial))
+        rule.scrollToEnd(pressureIndex + 1)
+        rule.captureRound(watch, "app_pressure")
+    }
+
+    @Test
+    fun modelButton() {
+        show(ready(GHENT, fakeForecast(), metric.copy(forecastModel = "meteofrance_seamless")))
+        rule.scrollToEnd(pressureIndex + 3)
+        rule.captureRound(watch, "app_model_button")
     }
 
     @Test
@@ -129,7 +210,7 @@ class AppScreenshotTest(private val watch: Watch) {
     @Test
     fun rainNightHourly() {
         show(ready(LONG_PLACE, fakeForecast(temp = 6.0, code = 63, isDay = false, high = 8.0, low = 4.0, rain = 100.0, uv = 0.0), twelveHour))
-        rule.scrollToEnd(5)
+        rule.scrollToEnd(6)
         rule.captureRound(watch, "app_rain_night_hourly_12h")
     }
 

@@ -287,7 +287,6 @@
     <string name="s_data_title">データ</string>
     <string name="s_data_intro">予報データの提供元</string>
     <string name="s_data_intro_body">Expressive Weather は、各国の気象機関が提供する無料のオープンデータを使用しています。アカウントも API キーも不要で、トラッキングもありません。以下のサービスに送信されるのは、表示している場所の情報だけです。</string>
-    <string name="s_data_group_model">予報モデル</string>
     <string name="s_data_about_models">モデルについて</string>
     <string name="s_data_about_models_body">「自動」では、地域に最適な高解像度モデル（ドイツなら ICON-D2、フランスなら AROME、米国なら HRRR、オランダなら Harmonie など）を選び、数日先の予報には ECMWF と GFS を組み合わせます。モデルを手動で選ぶと比較に便利です。選んだモデルにデータがない項目（UV、視程、降水確率、数日先の予報）は、「自動」の予報で補われます。</string>
     <string name="s_data_group_accuracy">精度</string>

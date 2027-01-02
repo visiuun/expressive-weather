@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="h_customize_home">Sesuaikan beranda</string>
+    <string name="h_sections_hint">Tarik gagang untuk mengurutkan bagian. Nonaktifkan yang tidak diperlukan, dan ketuk bagian untuk mengaturnya.</string>
+    <string name="h_customize_sub">Urutkan bagian dan kartu, sembunyikan yang tidak diperlukan</string>
+    <string name="h_drag_handle">Tarik untuk mengurutkan</string>
+    <string name="h_options">Opsi</string>
+    <string name="h_warnings_always">Ditampilkan setiap kali ada peringatan yang berlaku</string>
+    <string name="h_tiles_shown">%1$d dari %2$d kartu</string>
+    <string name="h_tiles_hint">Pilih dan urutkan kartu. Beberapa hanya muncul saat ada info penting, seperti cuaca rawan kebakaran, kenyamanan pendinginan tubuh, laut, dan serbuk sari.</string>
+    <string name="h_tile_wide">Lebar</string>
+</resources>

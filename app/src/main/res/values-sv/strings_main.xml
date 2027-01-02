@@ -40,18 +40,6 @@
     <string name="m_hl_visibility">%1$s sikt</string>
 
     <!-- ===== Main screen: one-paragraph forecast summary ===== -->
-    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
-    <string name="m_summary_rain_likely">Regn troligt runt %1$s.</string>
-    <string name="m_summary_snow_likely">Snö troligt runt %1$s.</string>
-    <string name="m_summary_thunder_likely">Åska trolig runt %1$s.</string>
-    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
-    <string name="m_summary_today">I dag: %1$s, max %2$s.</string>
-    <!-- %1$s = tomorrow's high temperature -->
-    <string name="m_summary_warmer">I morgon blir det varmare (%1$s).</string>
-    <string name="m_summary_cooler">I morgon blir det svalare (%1$s).</string>
-    <string name="m_summary_similar">Liknande temperaturer i morgon.</string>
-    <!-- %1$s = wind speed with unit -->
-    <string name="m_summary_gusts">Kraftiga byar upp till %1$s.</string>
 
     <!-- ===== Main screen: stale data banner and footer ===== -->
     <!-- %1$s = error message (no trailing period), %2$s = time the data was fetched -->

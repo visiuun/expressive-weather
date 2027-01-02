@@ -92,47 +92,13 @@
     <string name="al_checking_weather">Kollar vädret…</string>
 
     <!-- ============================================================ Official warnings -->
-    <!-- CAP severity labels -->
-    <string name="al_severity_minor">Lindrig</string>
-    <string name="al_severity_moderate">Måttlig</string>
-    <string name="al_severity_severe">Allvarlig</string>
-    <string name="al_severity_extreme">Extrem</string>
-    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
-    <string name="al_level_blue">Blå</string>
-    <string name="al_level_yellow">Gul</string>
-    <string name="al_level_amber">Orange</string>
-    <string name="al_level_red">Röd</string>
-    <!-- Hazard types of an official warning -->
-    <string name="al_hazard_thunderstorm">Åska</string>
-    <string name="al_hazard_wind">Vind</string>
-    <string name="al_hazard_rain">Regn</string>
-    <string name="al_hazard_flood">Översvämning</string>
-    <string name="al_hazard_snow_ice">Snö &amp; is</string>
-    <string name="al_hazard_fog">Dimma</string>
-    <string name="al_hazard_heat">Värme</string>
-    <string name="al_hazard_cold">Kyla</string>
-    <string name="al_hazard_coastal">Kustväder</string>
-    <string name="al_hazard_fire">Brandrisk</string>
-    <string name="al_hazard_avalanche">Lavin</string>
-    <string name="al_hazard_tornado">Tornado</string>
-    <string name="al_hazard_hurricane">Orkan</string>
-    <string name="al_hazard_dust">Damm</string>
-    <string name="al_hazard_weather">Väder</string>
 
     <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
     <string name="al_warning_title">%1$s varning för %2$s</string>
     <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
     <string name="al_warning_title_friend">%1$s: %2$s varning för %3$s</string>
-    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
-    <string name="al_warning_from_until">Från %1$s till %2$s</string>
-    <string name="al_warning_until">Till %1$s</string>
     <!-- %1$s = issuing weather service -->
     <string name="al_warning_issued_by">Utfärdad av %1$s</string>
-    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
-    <string name="al_warning_issued_by_via">Utfärdad av %1$s · via %2$s</string>
-    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
-    <string name="al_warning_card_label">%1$s varning · %2$s</string>
-    <string name="al_warning_what_to_do">Vad du bör göra</string>
 
     <!-- Test warning notification (sent by "Send a test notification") -->
     <string name="al_test_warning_event">Gul varning för vind</string>

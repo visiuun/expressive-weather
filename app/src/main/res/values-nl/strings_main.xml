@@ -40,18 +40,6 @@
     <string name="m_hl_visibility">%1$s zicht</string>
 
     <!-- ===== Main screen: one-paragraph forecast summary ===== -->
-    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
-    <string name="m_summary_rain_likely">Waarschijnlijk regen rond %1$s.</string>
-    <string name="m_summary_snow_likely">Waarschijnlijk sneeuw rond %1$s.</string>
-    <string name="m_summary_thunder_likely">Waarschijnlijk onweer rond %1$s.</string>
-    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
-    <string name="m_summary_today">Vandaag: %1$s, max. %2$s.</string>
-    <!-- %1$s = tomorrow's high temperature -->
-    <string name="m_summary_warmer">Morgen wordt het warmer (%1$s).</string>
-    <string name="m_summary_cooler">Morgen wordt het koeler (%1$s).</string>
-    <string name="m_summary_similar">Morgen vergelijkbare temperaturen.</string>
-    <!-- %1$s = wind speed with unit -->
-    <string name="m_summary_gusts">Harde windstoten tot %1$s.</string>
 
     <!-- ===== Main screen: stale data banner and footer ===== -->
     <!-- %1$s = error message (no trailing period), %2$s = time the data was fetched -->

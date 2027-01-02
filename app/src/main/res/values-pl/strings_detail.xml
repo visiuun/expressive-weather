@@ -87,14 +87,9 @@
     </plurals>
     <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
     <string name="dt_about_metric">Objaśnienie: %1$s</string>
-    <!-- Chart legend for the second (dashed) line -->
-    <string name="dt_gusts">Porywy</string>
     <!-- Chart legend: actual temperature (vs feels-like) -->
     <string name="dt_actual">Rzeczywista</string>
 
-    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
-    <string name="dt_wind_from">Kierunek: %1$s · %2$s</string>
-    <string name="dt_wind_gusts_up_to">Porywy do %1$s.</string>
     <string name="dt_wind_compass_note">Strzałka pokazuje, dokąd wieje wiatr — korzysta z kompasu telefonu, więc zgadza się z rzeczywistością.</string>
     <string name="dt_wind_no_compass">To urządzenie nie ma kompasu, więc północ jest na górze.</string>
     <!-- Humidity hero -->

@@ -77,14 +77,9 @@
     </plurals>
     <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
     <string name="dt_about_metric">Info: %1$s</string>
-    <!-- Chart legend for the second (dashed) line -->
-    <string name="dt_gusts">Böen</string>
     <!-- Chart legend: actual temperature (vs feels-like) -->
     <string name="dt_actual">Tatsächlich</string>
 
-    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
-    <string name="dt_wind_from">Aus %1$s · %2$s</string>
-    <string name="dt_wind_gusts_up_to">Böen bis %1$s.</string>
     <string name="dt_wind_compass_note">Der Pfeil zeigt, wohin der Wind weht – er folgt dem Kompass deines Smartphones und passt so zur realen Umgebung.</string>
     <string name="dt_wind_no_compass">Dieses Gerät hat keinen Kompass, daher ist Norden oben.</string>
     <!-- Humidity hero -->

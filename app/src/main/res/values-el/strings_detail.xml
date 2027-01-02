@@ -78,14 +78,9 @@
     </plurals>
     <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
     <string name="dt_about_metric">Πληροφορίες: %1$s</string>
-    <!-- Chart legend for the second (dashed) line -->
-    <string name="dt_gusts">Ριπές</string>
     <!-- Chart legend: actual temperature (vs feels-like) -->
     <string name="dt_actual">Πραγματική</string>
 
-    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
-    <string name="dt_wind_from">Από %1$s · %2$s</string>
-    <string name="dt_wind_gusts_up_to">Ριπές έως %1$s.</string>
     <string name="dt_wind_compass_note">Το βέλος δείχνει προς τα πού φυσάει ο άνεμος — ακολουθεί την πυξίδα του τηλεφώνου σας, οπότε ταιριάζει με τον πραγματικό κόσμο.</string>
     <string name="dt_wind_no_compass">Αυτή η συσκευή δεν έχει πυξίδα, οπότε ο βορράς είναι επάνω.</string>
     <!-- Humidity hero -->

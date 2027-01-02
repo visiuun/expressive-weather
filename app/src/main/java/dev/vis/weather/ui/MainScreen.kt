@@ -5,6 +5,7 @@ package dev.vis.weather.ui
 import dev.vis.weather.inSentence
 import androidx.compose.ui.res.stringResource
 import dev.vis.weather.R
+import dev.vis.weather.core.R as CoreR
 import dev.vis.weather.L
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.LinearEasing
@@ -517,38 +518,6 @@ private fun Highlights(f: Forecast, fmt: Fmt, modifier: Modifier) {
             }
         }
     }
-}
-
-private fun summary(f: Forecast, fmt: Fmt): String {
-    val parts = mutableListOf<String>()
-    val today = f.today
-    val tomorrow = f.daily.getOrNull(1)
-    val upcoming = f.upcoming
-    // Next notable precipitation in the next 12 hours
-    val wetHour = upcoming.drop(1).take(12).firstOrNull { !it.precipProb.isNaN() && it.precipProb >= 50 }
-    if (wetHour != null && WeatherInfo.sky(f.current.code) !in setOf(Sky.RAIN, Sky.DRIZZLE)) {
-        val likely = when (WeatherInfo.sky(wetHour.code)) {
-            Sky.SNOW -> R.string.m_summary_snow_likely
-            Sky.THUNDER -> R.string.m_summary_thunder_likely
-            else -> R.string.m_summary_rain_likely
-        }
-        parts += L.s(likely, fmt.hour(wetHour.time))
-    }
-    if (today != null) {
-        val later = WeatherInfo.describe(today.code).inSentence()
-        parts += L.s(R.string.m_summary_today, later, fmt.temp(today.max))
-    }
-    if (today != null && tomorrow != null && !today.max.isNaN() && !tomorrow.max.isNaN()) {
-        val d = tomorrow.max - today.max
-        parts += when {
-            d >= 3 -> L.s(R.string.m_summary_warmer, fmt.temp(tomorrow.max))
-            d <= -3 -> L.s(R.string.m_summary_cooler, fmt.temp(tomorrow.max))
-            else -> L.s(R.string.m_summary_similar)
-        }
-    }
-    val gust = upcoming.take(12).maxOfOrNull { if (it.windGust.isNaN()) 0.0 else it.windGust } ?: 0.0
-    if (gust >= 50) parts += L.s(R.string.m_summary_gusts, fmt.wind(gust))
-    return parts.joinToString(" ")
 }
 
 @Composable

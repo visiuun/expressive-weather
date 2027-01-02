@@ -52,11 +52,8 @@
         <item quantity="other">अगली %d रातें</item>
     </plurals>
     <string name="dt_about_metric">%1$s के बारे में</string>
-    <string name="dt_gusts">झोंके</string>
     <string name="dt_actual">असल</string>
 
-    <string name="dt_wind_from">%1$s से · %2$s</string>
-    <string name="dt_wind_gusts_up_to">%1$s तक के झोंके।</string>
     <string name="dt_wind_compass_note">तीर दिखाता है कि हवा किस ओर बह रही है। यह आपके फ़ोन के कंपास के हिसाब से घूमता है, इसलिए असल दिशा से मेल खाता है।</string>
     <string name="dt_wind_no_compass">इस डिवाइस में कंपास नहीं है, इसलिए उत्तर दिशा ऊपर है।</string>
     <string name="dt_hum_hero_sub">ओस बिंदु %1$s। फ़ोन को झुकाएं या हिलाएं, पानी भी साथ में हिलेगा।</string>

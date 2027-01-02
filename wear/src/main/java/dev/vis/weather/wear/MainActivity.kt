@@ -28,6 +28,7 @@ class MainActivity : ComponentActivity() {
                     askLocation.launch(arrayOf(Manifest.permission.ACCESS_COARSE_LOCATION, Manifest.permission.ACCESS_FINE_LOCATION))
                 },
                 onImperial = vm::setImperial,
+                onModel = vm::setModel,
             )
         }
     }

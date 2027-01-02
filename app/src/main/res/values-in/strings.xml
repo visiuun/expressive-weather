@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Expressive Weather</string>
+
+    <string name="widget_now_label">Sekarang</string>
+    <string name="widget_now_desc">Cuaca saat ini. Perkecil jadi bentuk pil atau perbesar untuk menambahkan prakiraan per jam.</string>
+    <string name="widget_hourly_label">Per jam</string>
+    <string name="widget_hourly_desc">48 jam ke depan, buka halaman lain dengan tombol panah.</string>
+    <string name="widget_daily_label">Prakiraan 16 hari</string>
+    <string name="widget_daily_desc">Prakiraan harian yang bisa digulir dengan bilah rentang suhu.</string>
+    <string name="widget_forecast_label">Pusat prakiraan</string>
+    <string name="widget_forecast_desc">Interaktif: beralih antara tab per jam, harian, dan detail.</string>
+    <string name="widget_clock_label">Jam &amp; cuaca</string>
+    <string name="widget_clock_desc">Jam besar dan tanggal dengan cuaca saat ini. Ketuk jam untuk membuka alarm.</string>
+    <string name="widget_details_label">Detail</string>
+    <string name="widget_details_desc">Terasa seperti, angin, kelembapan, UV, kualitas udara, dan lainnya. Ketuk kartu untuk melihat detail.</string>
+    <string name="widget_rain_label">Hujan</string>
+    <string name="widget_rain_desc">Prakiraan hujan jangka pendek dan peluang hujan untuk beberapa jam ke depan.</string>
+    <string name="widget_sunmoon_label">Matahari &amp; bulan</string>
+    <string name="widget_sunmoon_desc">Posisi matahari, waktu terbit dan terbenam, serta fase bulan.</string>
+    <string name="widget_air_label">Kualitas udara</string>
+    <string name="widget_air_desc">AQI AS beserta levelnya, partikulat, dan serbuk sari.</string>
+
+    <string name="shortcut_map">Peta</string>
+    <string name="shortcut_map_long">Peta cuaca &amp; radar</string>
+    <string name="shortcut_alerts">Notifikasi</string>
+    <string name="shortcut_alerts_long">Notifikasi &amp; peringatan</string>
+    <string name="shortcut_friends">Teman</string>
+    <string name="shortcut_friends_long">Keluarga &amp; teman</string>
+
+    <string name="radar_title">Radar hujan</string>
+    <string name="radar_open_map">Peta</string>
+    <string name="radar_forecast">Prakiraan</string>
+    <string name="radar_credit">Radar © RainViewer · Peta © kontributor OpenStreetMap, © CARTO</string>
+    <string name="graph_wind_legend">Angin (%1$s)</string>
+    <string name="graph_gust_legend">Embusan</string>
+</resources>

@@ -77,14 +77,9 @@
     </plurals>
     <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
     <string name="dt_about_metric">Om %1$s</string>
-    <!-- Chart legend for the second (dashed) line -->
-    <string name="dt_gusts">Byar</string>
     <!-- Chart legend: actual temperature (vs feels-like) -->
     <string name="dt_actual">Faktisk</string>
 
-    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
-    <string name="dt_wind_from">Från %1$s · %2$s</string>
-    <string name="dt_wind_gusts_up_to">Byar upp till %1$s.</string>
     <string name="dt_wind_compass_note">Pilen pekar åt det håll vinden blåser – den följer telefonens kompass, så den stämmer med verkligheten.</string>
     <string name="dt_wind_no_compass">Enheten saknar kompass, så norr är uppåt.</string>
     <!-- Humidity hero -->

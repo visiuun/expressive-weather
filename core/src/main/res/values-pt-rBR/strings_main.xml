@@ -29,4 +29,56 @@
     <string name="m_nowcast_continue">A precipitação vai continuar por pelo menos 3 horas</string>
     <string name="m_nowcast_start">Precipitação prevista a partir das %1$s</string>
     <string name="radar_unavailable">Radar indisponível no momento</string>
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">Chuva provável por volta das %1$s.</string>
+    <string name="m_summary_snow_likely">Neve provável por volta das %1$s.</string>
+    <string name="m_summary_thunder_likely">Tempestades prováveis por volta das %1$s.</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">Hoje: %1$s, máxima de %2$s.</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">Amanhã será mais quente (%1$s).</string>
+    <string name="m_summary_cooler">Amanhã será mais fresco (%1$s).</string>
+    <string name="m_summary_similar">Temperaturas parecidas amanhã.</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">Rajadas fortes de até %1$s.</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Rajadas</string>
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">Do %1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Rajadas de até %1$s.</string>
+    <string name="s_data_group_model">Modelo de previsão</string>
+    <string name="al_warning_until">Até %1$s</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">De %1$s até %2$s</string>
+    <string name="al_warning_what_to_do">O que fazer</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">Emitido por %1$s · via %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">Alerta %1$s · %2$s</string>
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">Menor</string>
+    <string name="al_severity_moderate">Moderado</string>
+    <string name="al_severity_severe">Severo</string>
+    <string name="al_severity_extreme">Extremo</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">Azul</string>
+    <string name="al_level_yellow">Amarelo</string>
+    <string name="al_level_amber">Laranja</string>
+    <string name="al_level_red">Vermelho</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">Tempestade</string>
+    <string name="al_hazard_wind">Vento</string>
+    <string name="al_hazard_rain">Chuva</string>
+    <string name="al_hazard_flood">Inundação</string>
+    <string name="al_hazard_snow_ice">Neve e gelo</string>
+    <string name="al_hazard_fog">Nevoeiro</string>
+    <string name="al_hazard_heat">Calor</string>
+    <string name="al_hazard_cold">Frio</string>
+    <string name="al_hazard_coastal">Zona costeira</string>
+    <string name="al_hazard_fire">Incêndio</string>
+    <string name="al_hazard_avalanche">Avalanche</string>
+    <string name="al_hazard_tornado">Tornado</string>
+    <string name="al_hazard_hurricane">Furacão</string>
+    <string name="al_hazard_dust">Poeira</string>
+    <string name="al_hazard_weather">Tempo</string>
 </resources>

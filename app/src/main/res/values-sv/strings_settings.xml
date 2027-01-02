@@ -288,7 +288,6 @@
     <string name="s_data_title">Data</string>
     <string name="s_data_intro">Var din prognos kommer ifrån</string>
     <string name="s_data_intro_body">Expressive Weather använder fria, öppna data från nationella vädertjänster. Inget konto, ingen API-nyckel, ingen spårning: endast platsen du tittar på skickas till tjänsterna nedan.</string>
-    <string name="s_data_group_model">Prognosmodell</string>
     <string name="s_data_about_models">Om modellerna</string>
     <string name="s_data_about_models_body">Auto väljer den skarpaste modellen för ditt område – till exempel ICON-D2 i Tyskland, AROME i Frankrike, HRRR i USA eller Harmonie i Nederländerna – och väger in ECMWF och GFS för senare dagar. Att välja modell själv är bra för att jämföra; när den saknar data för något (UV, sikt, regnrisk eller senare dagar) fyller Auto-prognosen i luckan.</string>
     <string name="s_data_group_accuracy">Precision</string>

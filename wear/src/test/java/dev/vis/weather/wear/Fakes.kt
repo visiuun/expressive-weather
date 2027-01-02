@@ -42,7 +42,7 @@ fun fakeForecast(
             precipProb = if (i in 3..6) rain else 5.0, precip = 0.0,
             code = if (i in 3..6 && rain >= 40) (if (code >= 71) code else 61) else if (i in 1..2) maxOf(code, 2) else code,
             isDay = if (i <= 3) isDay else (i + 13) % 24 in 7..16,
-            windSpeed = wind, windDir = 200.0, windGust = wind * 1.6, uv = uv, pressure = 1016.0,
+            windSpeed = wind, windDir = 200.0, windGust = wind * 1.6, uv = uv, pressure = 1016.0 - i * 0.6,
             visibility = 24000.0, cloudCover = 20.0,
         )
     }

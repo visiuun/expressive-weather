@@ -40,18 +40,6 @@
     <string name="m_hl_visibility">%1$s de visibilidade</string>
 
     <!-- ===== Main screen: one-paragraph forecast summary ===== -->
-    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
-    <string name="m_summary_rain_likely">Chuva provável por volta das %1$s.</string>
-    <string name="m_summary_snow_likely">Neve provável por volta das %1$s.</string>
-    <string name="m_summary_thunder_likely">Tempestades prováveis por volta das %1$s.</string>
-    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
-    <string name="m_summary_today">Hoje: %1$s, máxima de %2$s.</string>
-    <!-- %1$s = tomorrow's high temperature -->
-    <string name="m_summary_warmer">Amanhã será mais quente (%1$s).</string>
-    <string name="m_summary_cooler">Amanhã será mais fresco (%1$s).</string>
-    <string name="m_summary_similar">Temperaturas parecidas amanhã.</string>
-    <!-- %1$s = wind speed with unit -->
-    <string name="m_summary_gusts">Rajadas fortes de até %1$s.</string>
 
     <!-- ===== Main screen: stale data banner and footer ===== -->
     <!-- %1$s = error message (no trailing period), %2$s = time the data was fetched -->

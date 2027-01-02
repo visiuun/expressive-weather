@@ -29,4 +29,56 @@
     <string name="m_nowcast_continue">Осадки продлятся ещё минимум 3 часа</string>
     <string name="m_nowcast_start">Осадки ожидаются примерно с %1$s</string>
     <string name="radar_unavailable">Радар сейчас недоступен</string>
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">Около %1$s вероятен дождь.</string>
+    <string name="m_summary_snow_likely">Около %1$s вероятен снег.</string>
+    <string name="m_summary_thunder_likely">Около %1$s вероятны грозы.</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">Сегодня: %1$s, до %2$s.</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">Завтра будет теплее (%1$s).</string>
+    <string name="m_summary_cooler">Завтра будет прохладнее (%1$s).</string>
+    <string name="m_summary_similar">Завтра температура почти не изменится.</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">Сильные порывы до %1$s.</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Порывы</string>
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">Направление %1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Порывы до %1$s.</string>
+    <string name="s_data_group_model">Модель прогноза</string>
+    <string name="al_warning_until">До %1$s</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">С %1$s до %2$s</string>
+    <string name="al_warning_what_to_do">Что делать</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">Источник: %1$s · через %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s уровень · %2$s</string>
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">Незначительная</string>
+    <string name="al_severity_moderate">Умеренная</string>
+    <string name="al_severity_severe">Сильная</string>
+    <string name="al_severity_extreme">Экстремальная</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">Синий</string>
+    <string name="al_level_yellow">Жёлтый</string>
+    <string name="al_level_amber">Оранжевый</string>
+    <string name="al_level_red">Красный</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">Гроза</string>
+    <string name="al_hazard_wind">Ветер</string>
+    <string name="al_hazard_rain">Дождь</string>
+    <string name="al_hazard_flood">Наводнение</string>
+    <string name="al_hazard_snow_ice">Снег и гололёд</string>
+    <string name="al_hazard_fog">Туман</string>
+    <string name="al_hazard_heat">Жара</string>
+    <string name="al_hazard_cold">Холод</string>
+    <string name="al_hazard_coastal">Прибрежные явления</string>
+    <string name="al_hazard_fire">Пожароопасность</string>
+    <string name="al_hazard_avalanche">Лавины</string>
+    <string name="al_hazard_tornado">Торнадо</string>
+    <string name="al_hazard_hurricane">Ураган</string>
+    <string name="al_hazard_dust">Пыль</string>
+    <string name="al_hazard_weather">Погода</string>
 </resources>

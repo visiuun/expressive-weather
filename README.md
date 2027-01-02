@@ -89,7 +89,7 @@ Twelve home screen widgets with big, chunky numbers and rounded tiles nested ins
 - **Weather icon packs**: use packs made for Breezy Weather, Geometric Weather or Chronus, or the Weather Icons font, in the app and on widgets
 - **Backup and restore**: settings, places, alerts, and family & friends in one file you keep, or saved **automatically** to a folder you choose, every day, every week or when something changed
 - **A minimal app icon** (the Material 3 Expressive sun shape in white on black), or one that **changes with the weather**, or any of 12 icons; plus app shortcuts for the map, alerts and friends
-- **Speaks your language**: English, German, French, Spanish, Italian, Dutch, Polish, Brazilian Portuguese, Swedish, Czech, Greek, Russian, Ukrainian, Turkish, Japanese, Korean, Simplified Chinese and Hindi, following your phone's language or the one you pick in *Settings → Language*. Yours isn't there? [Request it](https://github.com/visiuun/expressive-weather/issues/new?template=language_request.yml)
+- **Speaks your language**: English, German, French, Spanish, Italian, Dutch, Polish, Brazilian Portuguese, Swedish, Czech, Greek, Russian, Ukrainian, Turkish, Japanese, Korean, Simplified Chinese, Hindi and Indonesian, following your phone's language or the one you pick in *Settings → Language*. Yours isn't there? [Request it](https://github.com/visiuun/expressive-weather/issues/new?template=language_request.yml)
 - **Units**: °C/°F, km/h, m/s, mph, knots, Beaufort, mm/in, hPa, inHg, mmHg, km/mi, 12/24-hour clock
 - **Your activity**: check-in streaks, the hottest and coldest weather you've seen and the conditions you've collected, kept only on your phone
 - **Automatic updates** straight from this repository's releases
@@ -128,13 +128,19 @@ Expressive Weather also runs on **Wear OS** watches (Wear OS 3 and newer). It wo
 <img src="wear/src/test/screenshots/large/app_radar.png" alt="Watch app: rain radar" width="24%" />
 </p>
 <p>
+<img src="wear/src/test/screenshots/large/app_warnings.png" alt="Watch app: weather warnings" width="24%" />
+<img src="wear/src/test/screenshots/large/app_wind_hours.png" alt="Watch app: wind and gusts" width="24%" />
+<img src="wear/src/test/screenshots/large/app_pressure.png" alt="Watch app: barometer" width="24%" />
+<img src="wear/src/test/screenshots/large/app_models.png" alt="Watch app: weather models" width="24%" />
+</p>
+<p>
 <img src="wear/src/test/screenshots/large/tile_sunny.png" alt="Weather Tile" width="24%" />
 <img src="wear/src/test/screenshots/large/tile_hourly.png" alt="Next hours Tile" width="24%" />
 <img src="wear/src/test/screenshots/large/tile_daily.png" alt="Next days Tile" width="24%" />
 <img src="wear/src/test/screenshots/large/tile_now_hours.png" alt="Now and next hours Tile" width="24%" />
 </p>
 
-- **App:** current conditions, the next 12 hours, when rain starts or stops in the next 3 hours, a rain radar of the past 2 hours, the next 7 days, wind, rain, humidity and UV.
+- **App:** current conditions, the next 12 hours, when rain starts or stops in the next 3 hours, a rain radar of the past 2 hours, the next 7 days, humidity and UV. Official weather warnings for where you are, a short summary in words, the wind with gusts and direction for every hour, a barometer, and a choice of weather model.
 - **Four Tiles:** *Weather* (now, with what it feels like, the chance of rain and the wind), *Next hours* (temperature and chance of rain per hour), *Next days* (highest and lowest temperature per day), and *Now and next hours* together.
 - **Complications** for your watch face: temperature and chance of rain.
 

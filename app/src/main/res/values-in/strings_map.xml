@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="map_layer_none_title">Peta</string>
+    <string name="map_layer_none_short">Peta</string>
+    <string name="map_layer_radar_title">Radar</string>
+    <string name="map_layer_radar_short">Radar</string>
+    <string name="map_layer_temperature_title">Suhu</string>
+    <string name="map_layer_temperature_short">Suhu</string>
+    <string name="map_layer_wind_title">Angin</string>
+    <string name="map_layer_wind_short">Angin</string>
+    <string name="map_layer_clouds_title">Tutupan awan</string>
+    <string name="map_layer_clouds_short">Awan</string>
+    <string name="map_layer_pressure_title">Tekanan udara</string>
+    <string name="map_layer_pressure_short">Tekanan</string>
+    <string name="map_layer_precipitation_title">Curah hujan</string>
+    <string name="map_layer_precipitation_short">Hujan</string>
+    <string name="map_layer_storms_title">Badai tropis</string>
+    <string name="map_layer_storms_short">Badai</string>
+
+    <string name="map_error_radar">Tidak dapat memuat radar</string>
+    <string name="map_error_forecast">Tidak dapat memuat peta prakiraan</string>
+    <string name="map_error_storms">Tidak dapat memuat badai</string>
+    <string name="map_error_generic">Tidak dapat memuat data peta</string>
+    <string name="map_retry">Coba lagi</string>
+
+    <string name="map_now">Sekarang</string>
+    <string name="map_rel_minutes">%1$s%2$d mnt</string>
+    <string name="map_rel_hours">%1$s%2$d jam</string>
+    <string name="map_rel_hours_minutes">%1$s%2$dj %3$dm</string>
+    <string name="map_day_time">%1$s %2$s</string>
+    <string name="map_radar_forecast_time">Prakiraan · %1$s</string>
+
+    <string name="map_sub_radar">%1$s · %2$s · RainViewer</string>
+    <string name="map_sub_radar_empty">Saat ini tidak ada gambar radar</string>
+    <string name="map_sub_model">%1$s · %2$s · Open-Meteo</string>
+    <plurals name="map_sub_storms_active">
+        <item quantity="other">%1$d aktif · NOAA NHC</item>
+    </plurals>
+    <string name="map_loading">Memuat…</string>
+    <string name="map_no_storms">Saat ini tidak ada badai tropis aktif</string>
+
+    <string name="map_legend_radar_light">Ringan</string>
+    <string name="map_legend_radar_moderate">Sedang</string>
+    <string name="map_legend_radar_heavy">Lebat</string>
+    <string name="map_legend_cloud_clear">Cerah</string>
+    <string name="map_legend_cloud_partly">Sebagian</string>
+    <string name="map_legend_cloud_overcast">Mendung</string>
+    <string name="map_legend_per_hour">%1$s/jam</string>
+
+    <string name="map_cd_sources">Sumber data peta</string>
+    <string name="map_cd_recenter">Pusatkan ke tempat saya</string>
+    <string name="map_cd_play">Putar</string>
+    <string name="map_cd_pause">Jeda</string>
+    <string name="map_cd_back_to_now">Kembali ke sekarang</string>
+
+    <string name="map_sources_title">Data peta</string>
+    <string name="map_sources_body">Petak peta dan data cuaca diambil langsung dari layanan berikut. Tanpa akun, tanpa kunci API, dan tidak ada info tentang Anda yang dikirim selain area peta yang sedang dilihat.</string>
+    <string name="map_source_line">%1$s · %2$s</string>
+    <string name="map_source_osm_what">Data peta dan petak peta standar</string>
+    <string name="map_source_carto_what">Peta dasar Positron &amp; Dark Matter</string>
+    <string name="map_source_rainviewer_what">Citra radar</string>
+    <string name="map_source_rainviewer_license">API RainViewer gratis</string>
+    <string name="map_source_openmeteo_what">Suhu, angin, awan, tekanan udara &amp; curah hujan</string>
+    <string name="map_source_nhc_what">Badai tropis</string>
+    <string name="map_source_nhc_license">Domain publik AS</string>
+
+    <string name="map_storm_td">Depresi tropis</string>
+    <string name="map_storm_std">Depresi subtropis</string>
+    <string name="map_storm_ts">Badai tropis</string>
+    <string name="map_storm_sts">Badai subtropis</string>
+    <string name="map_storm_hu">Hurikan</string>
+    <string name="map_storm_hu_cat">Hurikan · Kategori %1$d</string>
+    <string name="map_storm_ty">Topan</string>
+    <string name="map_storm_ty_cat">Topan · Kategori %1$d</string>
+    <string name="map_storm_ptc">Siklon pascatropis</string>
+    <string name="map_storm_pc">Potensi siklon tropis</string>
+    <string name="map_storm_generic">Siklon tropis</string>
+    <string name="map_storm_unnamed">Tanpa nama</string>
+
+    <string name="map_storm_marker">%1$s · %2$s</string>
+    <string name="map_storm_cat_short">Kat. %1$d</string>
+    <string name="map_storm_cd">%1$s %2$s</string>
+
+    <string name="map_storm_wind">Angin berkelanjutan</string>
+    <string name="map_storm_pressure">Tekanan udara</string>
+    <string name="map_storm_moving">Pergerakan</string>
+    <string name="map_storm_stationary">Diam atau tidak diketahui</string>
+    <string name="map_storm_moving_value">%1$s, %2$s</string>
+    <string name="map_storm_position">Posisi</string>
+    <string name="map_storm_updated">Diperbarui</string>
+    <string name="map_storm_advisory">Baca buletin NHC</string>
+    <string name="map_hemi_north">LU</string>
+    <string name="map_hemi_south">LS</string>
+    <string name="map_hemi_east">BT</string>
+    <string name="map_hemi_west">BB</string>
+
+</resources>

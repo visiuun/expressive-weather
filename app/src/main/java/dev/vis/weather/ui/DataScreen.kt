@@ -4,6 +4,7 @@ package dev.vis.weather.ui
 
 import androidx.compose.ui.res.stringResource
 import dev.vis.weather.R
+import dev.vis.weather.core.R as CoreR
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.AutoAwesome
@@ -70,7 +71,7 @@ fun DataScreen(settings: Settings, update: ((Settings) -> Settings) -> Unit, onB
 
         item(key = "model") {
             val models = ForecastModels.all
-            SettingsGroup(stringResource(R.string.s_data_group_model), w) {
+            SettingsGroup(stringResource(CoreR.string.s_data_group_model), w) {
                 models.forEachIndexed { i, m ->
                     val isSel = m.id == selected.id
                     SettingsAction(

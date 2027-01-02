@@ -287,7 +287,6 @@
     <string name="s_data_title">数据</string>
     <string name="s_data_intro">你的预报从何而来</string>
     <string name="s_data_intro_body">Expressive Weather 使用各国气象服务提供的免费开放数据。无需账号、无需 API 密钥、无跟踪：只有你正在查看的位置会发送给以下服务。</string>
-    <string name="s_data_group_model">预报模型</string>
     <string name="s_data_about_models">关于模型</string>
     <string name="s_data_about_models_body">“自动”会为你所在的地区选择最精细的模型，例如德国的 ICON-D2、法国的 AROME、美国的 HRRR 或荷兰的 Harmonie，并在较远的日期中融合 ECMWF 和 GFS。自行选择模型非常适合用来对比；当所选模型缺少某项数据（紫外线、能见度、降雨概率或较远的日期）时，会由“自动”预报补全。</string>
     <string name="s_data_group_accuracy">准确性</string>

@@ -82,14 +82,9 @@
     </plurals>
     <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
     <string name="dt_about_metric">Info su: %1$s</string>
-    <!-- Chart legend for the second (dashed) line -->
-    <string name="dt_gusts">Raffiche</string>
     <!-- Chart legend: actual temperature (vs feels-like) -->
     <string name="dt_actual">Reale</string>
 
-    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
-    <string name="dt_wind_from">Da %1$s · %2$s</string>
-    <string name="dt_wind_gusts_up_to">Raffiche fino a %1$s.</string>
     <string name="dt_wind_compass_note">La freccia indica dove soffia il vento: segue la bussola del telefono, quindi corrisponde al mondo reale.</string>
     <string name="dt_wind_no_compass">Questo dispositivo non ha una bussola, quindi il nord è in alto.</string>
     <!-- Humidity hero -->

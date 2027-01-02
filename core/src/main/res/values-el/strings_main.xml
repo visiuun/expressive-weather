@@ -29,4 +29,56 @@
     <string name="m_nowcast_continue">Η βροχόπτωση θα συνεχιστεί για τουλάχιστον 3 ώρες</string>
     <string name="m_nowcast_start">Βροχόπτωση αναμένεται από τις %1$s περίπου</string>
     <string name="radar_unavailable">Το ραντάρ δεν είναι διαθέσιμο αυτή τη στιγμή</string>
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">Πιθανή βροχή γύρω στις %1$s.</string>
+    <string name="m_summary_snow_likely">Πιθανή χιονόπτωση γύρω στις %1$s.</string>
+    <string name="m_summary_thunder_likely">Πιθανές καταιγίδες γύρω στις %1$s.</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">Σήμερα: %1$s, μέγιστη %2$s.</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">Αύριο θα είναι πιο ζεστά (%1$s).</string>
+    <string name="m_summary_cooler">Αύριο θα είναι πιο δροσερά (%1$s).</string>
+    <string name="m_summary_similar">Παρόμοιες θερμοκρασίες αύριο.</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">Ισχυρές ριπές έως %1$s.</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Ριπές</string>
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">Από %1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Ριπές έως %1$s.</string>
+    <string name="s_data_group_model">Μοντέλο πρόγνωσης</string>
+    <string name="al_warning_until">Έως %1$s</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">Από %1$s έως %2$s</string>
+    <string name="al_warning_what_to_do">Τι να κάνετε</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">Έκδοση: %1$s · μέσω %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s προειδοποίηση · %2$s</string>
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">Ήπια</string>
+    <string name="al_severity_moderate">Μέτρια</string>
+    <string name="al_severity_severe">Σοβαρή</string>
+    <string name="al_severity_extreme">Ακραία</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning). Feminine, to agree with "προειδοποίηση". -->
+    <string name="al_level_blue">Μπλε</string>
+    <string name="al_level_yellow">Κίτρινη</string>
+    <string name="al_level_amber">Πορτοκαλί</string>
+    <string name="al_level_red">Κόκκινη</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">Καταιγίδα</string>
+    <string name="al_hazard_wind">Άνεμος</string>
+    <string name="al_hazard_rain">Βροχή</string>
+    <string name="al_hazard_flood">Πλημμύρα</string>
+    <string name="al_hazard_snow_ice">Χιόνι &amp; πάγος</string>
+    <string name="al_hazard_fog">Ομίχλη</string>
+    <string name="al_hazard_heat">Καύσωνας</string>
+    <string name="al_hazard_cold">Ψύχος</string>
+    <string name="al_hazard_coastal">Παράκτια φαινόμενα</string>
+    <string name="al_hazard_fire">Πυρκαγιά</string>
+    <string name="al_hazard_avalanche">Χιονοστιβάδα</string>
+    <string name="al_hazard_tornado">Ανεμοστρόβιλος</string>
+    <string name="al_hazard_hurricane">Τυφώνας</string>
+    <string name="al_hazard_dust">Σκόνη</string>
+    <string name="al_hazard_weather">Καιρός</string>
 </resources>

@@ -290,7 +290,6 @@
     <string name="s_data_title">Data</string>
     <string name="s_data_intro">Odkud pochází vaše předpověď</string>
     <string name="s_data_intro_body">Expressive Weather používá bezplatná otevřená data národních meteorologických služeb. Žádný účet, žádný klíč API, žádné sledování: níže uvedeným službám se odesílá jen místo, které si prohlížíte.</string>
-    <string name="s_data_group_model">Model předpovědi</string>
     <string name="s_data_about_models">O modelech</string>
     <string name="s_data_about_models_body">Režim Auto vybere nejpřesnější model pro vaši oblast — například ICON-D2 v Německu, AROME ve Francii, HRRR v USA nebo Harmonie v Nizozemsku — a pro pozdější dny přimíchá ECMWF a GFS. Ruční výběr modelu je skvělý pro srovnání; když model pro něco nemá data (UV, viditelnost, pravděpodobnost deště nebo pozdější dny), doplní je předpověď Auto.</string>
     <string name="s_data_group_accuracy">Přesnost</string>

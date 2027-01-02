@@ -234,7 +234,6 @@
     <string name="s_data_title">डेटा</string>
     <string name="s_data_intro">आपका पूर्वानुमान कहां से आता है</string>
     <string name="s_data_intro_body">Expressive Weather राष्ट्रीय मौसम सेवाओं का मुफ़्त ओपन डेटा इस्तेमाल करता है। न खाता, न API key, न ट्रैकिंग: नीचे दी गई सेवाओं को केवल वही जगह भेजी जाती है जिसे आप देख रहे हैं।</string>
-    <string name="s_data_group_model">पूर्वानुमान मॉडल</string>
     <string name="s_data_about_models">मॉडल के बारे में</string>
     <string name="s_data_about_models_body">\"ऑटो\" आपके इलाके के लिए सबसे बारीक मॉडल चुनता है — जैसे जर्मनी में ICON-D2, फ़्रांस में AROME, अमेरिका में HRRR या नीदरलैंड में Harmonie — और बाद के दिनों के लिए ECMWF और GFS को भी मिलाता है। तुलना करने के लिए खुद मॉडल चुनना बढ़िया है; जब उसके पास किसी चीज़ (UV, दृश्यता, बारिश की संभावना या बाद के दिन) का डेटा नहीं होता, तो \"ऑटो\" का पूर्वानुमान वह कमी पूरी करता है।</string>
     <string name="s_data_group_accuracy">सटीकता</string>

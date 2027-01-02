@@ -92,47 +92,13 @@
     <string name="al_checking_weather">Controllo del meteo…</string>
 
     <!-- ============================================================ Official warnings -->
-    <!-- CAP severity labels -->
-    <string name="al_severity_minor">Lieve</string>
-    <string name="al_severity_moderate">Moderata</string>
-    <string name="al_severity_severe">Grave</string>
-    <string name="al_severity_extreme">Estrema</string>
-    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
-    <string name="al_level_blue">Blu</string>
-    <string name="al_level_yellow">Gialla</string>
-    <string name="al_level_amber">Arancione</string>
-    <string name="al_level_red">Rossa</string>
-    <!-- Hazard types of an official warning -->
-    <string name="al_hazard_thunderstorm">Temporali</string>
-    <string name="al_hazard_wind">Vento</string>
-    <string name="al_hazard_rain">Pioggia</string>
-    <string name="al_hazard_flood">Alluvioni</string>
-    <string name="al_hazard_snow_ice">Neve e ghiaccio</string>
-    <string name="al_hazard_fog">Nebbia</string>
-    <string name="al_hazard_heat">Caldo</string>
-    <string name="al_hazard_cold">Freddo</string>
-    <string name="al_hazard_coastal">Mareggiate</string>
-    <string name="al_hazard_fire">Incendi</string>
-    <string name="al_hazard_avalanche">Valanghe</string>
-    <string name="al_hazard_tornado">Tornado</string>
-    <string name="al_hazard_hurricane">Uragano</string>
-    <string name="al_hazard_dust">Polvere</string>
-    <string name="al_hazard_weather">Maltempo</string>
 
     <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
     <string name="al_warning_title">Allerta %1$s per %2$s</string>
     <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
     <string name="al_warning_title_friend">%1$s: allerta %2$s per %3$s</string>
-    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
-    <string name="al_warning_from_until">Da %1$s fino a %2$s</string>
-    <string name="al_warning_until">Fino a %1$s</string>
     <!-- %1$s = issuing weather service -->
     <string name="al_warning_issued_by">Emessa da %1$s</string>
-    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
-    <string name="al_warning_issued_by_via">Emessa da %1$s · tramite %2$s</string>
-    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
-    <string name="al_warning_card_label">Allerta %1$s · %2$s</string>
-    <string name="al_warning_what_to_do">Cosa fare</string>
 
     <!-- Test warning notification (sent by "Send a test notification") -->
     <string name="al_test_warning_event">Allerta gialla per vento</string>

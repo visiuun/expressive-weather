@@ -19,7 +19,6 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.Air
 import androidx.compose.material.icons.rounded.LocationOff
 import androidx.compose.material.icons.rounded.NearMe
 import androidx.compose.material.icons.rounded.Refresh
@@ -28,6 +27,10 @@ import androidx.compose.material.icons.rounded.Umbrella
 import androidx.compose.material.icons.rounded.WaterDrop
 import androidx.compose.material.icons.rounded.WbSunny
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -45,6 +48,7 @@ import androidx.wear.compose.foundation.lazy.TransformingLazyColumnState
 import androidx.wear.compose.foundation.lazy.rememberTransformingLazyColumnState
 import androidx.wear.compose.material3.AppScaffold
 import androidx.wear.compose.material3.Button
+import androidx.wear.compose.material3.ButtonDefaults
 import androidx.wear.compose.material3.Card
 import androidx.wear.compose.material3.CardDefaults
 import androidx.wear.compose.material3.CircularProgressIndicator
@@ -61,7 +65,10 @@ import androidx.wear.compose.material3.lazy.TransformationSpec
 import androidx.wear.compose.material3.lazy.rememberTransformationSpec
 import androidx.wear.compose.material3.lazy.transformedHeight
 import androidx.compose.foundation.layout.PaddingValues
+import dev.vis.weather.alerts.Warning
 import dev.vis.weather.data.Day
+import dev.vis.weather.data.ForecastModels
+import dev.vis.weather.data.Indices
 import dev.vis.weather.data.Hour
 import dev.vis.weather.wear.nextDays
 import dev.vis.weather.wear.nextHours
@@ -71,6 +78,7 @@ import dev.vis.weather.data.WeatherInfo
 import dev.vis.weather.ui.Fmt
 import dev.vis.weather.ui.nextMinutes
 import dev.vis.weather.ui.nowcastText
+import dev.vis.weather.ui.summary
 import dev.vis.weather.wear.RadarSource
 import dev.vis.weather.wear.RainViewer
 import dev.vis.weather.wear.Conditions
@@ -96,6 +104,7 @@ fun WeatherApp(
     onRefresh: () -> Unit,
     onAllowLocation: () -> Unit,
     onImperial: (Boolean) -> Unit,
+    onModel: (String) -> Unit,
     listState: TransformingLazyColumnState = rememberTransformingLazyColumnState(),
     nowSec: Long = System.currentTimeMillis() / 1000,
     radar: RadarSource = RainViewer,
@@ -124,7 +133,7 @@ fun WeatherApp(
                     onAction = onRefresh,
                     listState = listState,
                 )
-                is WeatherUiState.Ready -> WeatherList(state, nowSec, onRefresh, onImperial, listState, radar)
+                is WeatherUiState.Ready -> WeatherList(state, nowSec, onRefresh, onImperial, onModel, listState, radar)
             }
         }
     }
@@ -136,6 +145,7 @@ private fun WeatherList(
     nowSec: Long,
     onRefresh: () -> Unit,
     onImperial: (Boolean) -> Unit,
+    onModel: (String) -> Unit,
     listState: TransformingLazyColumnState,
     radar: RadarSource,
 ) {
@@ -147,9 +157,14 @@ private fun WeatherList(
     val today = fmt.localDate(nowSec)
     val days = nextDays(f, nowSec, 7)
     val minutes = nextMinutes(f, nowSec)
+    val trend = Indices.pressureTrend(f, nowSec)
+    val pressures = pressureAround(f, nowSec)
+    val warnings = state.warnings.filter { it.expires == 0L || it.expires > nowSec }
+    val model = ForecastModels.byId(state.settings.forecastModel)
+    var openWarning by remember { mutableStateOf<Warning?>(null) }
+    var pickModel by remember { mutableStateOf(false) }
     val stats = listOf(
         Stat(Icons.Rounded.Thermostat, stringResource(CoreR.string.m_metric_feels), fmt.temp(now.feelsLike)),
-        Stat(Icons.Rounded.Air, stringResource(CoreR.string.m_metric_wind), "${fmt.wind(now.windKmh)} ${WeatherInfo.compass(now.windDir)}"),
         Stat(Icons.Rounded.Umbrella, stringResource(R.string.wr_rain_chance), fmt.pct(now.precipChance)),
         Stat(Icons.Rounded.WaterDrop, stringResource(CoreR.string.m_metric_humidity), fmt.pct(now.humidity)),
         Stat(Icons.Rounded.WbSunny, stringResource(CoreR.string.m_metric_uv), uvText(now.uv)),
@@ -201,6 +216,12 @@ private fun WeatherList(
                     maxLines = 2,
                 )
             }
+            warnings.forEach { w ->
+                item {
+                    WarningCard(w, fmt, nowSec, { openWarning = w }, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec))
+                }
+            }
+            item { Note(summary(f, fmt, nowSec, now.code), spec) }
             item { SectionHeader(stringResource(CoreR.string.d_card_hourly), spec) }
             item {
                 HourCard(hours, fmt, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec))
@@ -241,6 +262,26 @@ private fun WeatherList(
                     StatCard(s, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec))
                 }
             }
+            item { SectionHeader(stringResource(CoreR.string.m_metric_wind), spec) }
+            item { WindCard(now, fmt, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec)) }
+            item { WindHoursCard(hours, fmt, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec)) }
+            if (!now.pressure.isNaN()) {
+                item { SectionHeader(stringResource(CoreR.string.m_metric_pressure), spec) }
+                item {
+                    PressureCard(now.pressure, trend?.label, pressures, nowSec, fmt, Modifier.fillMaxWidth().transformedHeight(this, spec), SurfaceTransformation(spec))
+                }
+                if (trend != null) item { Note(trend.headache ?: trend.text, spec) }
+            }
+            item {
+                Button(
+                    onClick = { pickModel = true },
+                    modifier = Modifier.fillMaxWidth().padding(start = 6.dp, end = 6.dp, top = 8.dp).transformedHeight(this, spec),
+                    transformation = SurfaceTransformation(spec),
+                    colors = ButtonDefaults.filledTonalButtonColors(),
+                    secondaryLabel = { Text(model.name, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+                    label = { Text(stringResource(CoreR.string.s_data_group_model), maxLines = 2, overflow = TextOverflow.Ellipsis) },
+                )
+            }
             item {
                 SwitchButton(
                     checked = WatchSettings.isImperial(state.settings),
@@ -262,6 +303,20 @@ private fun WeatherList(
             }
         }
     }
+    WarningDialog(openWarning, fmt, nowSec) { openWarning = null }
+    ModelDialog(pickModel, model.id, { pickModel = false; onModel(it) }) { pickModel = false }
+}
+
+/** A sentence or two between the cards. */
+@Composable
+private fun TransformingLazyColumnItemScope.Note(text: String, spec: TransformationSpec) {
+    Text(
+        text,
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 12.dp, vertical = 4.dp).then(morph(spec)),
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        textAlign = TextAlign.Center,
+    )
 }
 
 /**
@@ -352,11 +407,14 @@ private val HourRowPadding = 10.dp
 private fun rainText(fmt: Fmt, chance: Double): String = if (chance.isNaN() || chance < RAIN_MATTERS) "" else fmt.pct(chance)
 
 /**
- * The next hours in one row that scrolls sideways: time, weather glyph, temperature and the chance
- * of rain. The columns are sized so the last visible one is cut off, which shows there is more.
+ * Hours in one card that scrolls sideways, with what [column] says about each. The columns are sized so the last visible
+ * one is cut off, which shows there is more.
  */
 @Composable
-private fun HourCard(hours: List<Hour>, fmt: Fmt, modifier: Modifier, transformation: SurfaceTransformation) {
+internal fun HoursCard(
+    hours: List<Hour>, fmt: Fmt, modifier: Modifier, transformation: SurfaceTransformation,
+    below: @Composable () -> Unit = {}, column: @Composable (Hour) -> Unit,
+) {
     Card(
         modifier = modifier,
         transformation = transformation,
@@ -367,8 +425,6 @@ private fun HourCard(hours: List<Hour>, fmt: Fmt, modifier: Modifier, transforma
         BoxWithConstraints(Modifier.fillMaxWidth()) {
             val visible = if (maxWidth >= 200.dp) 4.5f else 3.6f
             val columnWidth = (maxWidth - HourRowPadding) / visible
-            // With rain on the way every hour gets a percentage, so no column has an empty last line.
-            val showRain = hours.any { it.precipProb >= RAIN_MATTERS }
             Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = HourRowPadding)) {
                 hours.forEach { h ->
                     Column(
@@ -381,21 +437,32 @@ private fun HourCard(hours: List<Hour>, fmt: Fmt, modifier: Modifier, transforma
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             maxLines = 1,
                         )
-                        WeatherGlyph(h.code, h.isDay, Modifier.padding(vertical = 3.dp).size(22.dp))
-                        Text(fmt.temp(h.temp), style = MaterialTheme.typography.titleSmall, maxLines = 1)
-                        if (showRain) {
-                            val likely = h.precipProb >= RAIN_MATTERS
-                            Text(
-                                if (h.precipProb.isNaN()) "–" else fmt.pct(h.precipProb),
-                                style = MaterialTheme.typography.labelSmall,
-                                color = if (likely) MaterialTheme.colorScheme.primary
-                                else MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f),
-                                maxLines = 1,
-                            )
-                        }
+                        column(h)
                     }
                 }
             }
+        }
+        below()
+    }
+}
+
+/** The next hours: time, weather glyph, temperature and the chance of rain. */
+@Composable
+private fun HourCard(hours: List<Hour>, fmt: Fmt, modifier: Modifier, transformation: SurfaceTransformation) {
+    // With rain on the way every hour gets a percentage, so no column has an empty last line.
+    val showRain = hours.any { it.precipProb >= RAIN_MATTERS }
+    HoursCard(hours, fmt, modifier, transformation) { h ->
+        WeatherGlyph(h.code, h.isDay, Modifier.padding(vertical = 3.dp).size(22.dp))
+        Text(fmt.temp(h.temp), style = MaterialTheme.typography.titleSmall, maxLines = 1)
+        if (showRain) {
+            val likely = h.precipProb >= RAIN_MATTERS
+            Text(
+                if (h.precipProb.isNaN()) "–" else fmt.pct(h.precipProb),
+                style = MaterialTheme.typography.labelSmall,
+                color = if (likely) MaterialTheme.colorScheme.primary
+                else MaterialTheme.colorScheme.onSurfaceVariant.copy(alpha = 0.7f),
+                maxLines = 1,
+            )
         }
     }
 }

@@ -29,4 +29,56 @@
     <string name="m_nowcast_continue">降水将至少持续 3 小时</string>
     <string name="m_nowcast_start">预计 %1$s 前后开始降水</string>
     <string name="radar_unavailable">雷达暂时不可用</string>
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">%1$s 前后可能有雨。</string>
+    <string name="m_summary_snow_likely">%1$s 前后可能有雪。</string>
+    <string name="m_summary_thunder_likely">%1$s 前后可能有雷暴。</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">今天：%1$s，最高 %2$s。</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">明天会更暖（%1$s）。</string>
+    <string name="m_summary_cooler">明天会更凉（%1$s）。</string>
+    <string name="m_summary_similar">明天气温相近。</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">强阵风，最高 %1$s。</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">阵风</string>
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">风向%1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">阵风最高 %1$s。</string>
+    <string name="s_data_group_model">预报模型</string>
+    <string name="al_warning_until">截至 %1$s</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">%1$s 至 %2$s</string>
+    <string name="al_warning_what_to_do">应对措施</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">发布机构：%1$s · 来源：%2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s预警 · %2$s</string>
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">轻微</string>
+    <string name="al_severity_moderate">中等</string>
+    <string name="al_severity_severe">严重</string>
+    <string name="al_severity_extreme">极端</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">蓝色</string>
+    <string name="al_level_yellow">黄色</string>
+    <string name="al_level_amber">橙色</string>
+    <string name="al_level_red">红色</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">雷暴</string>
+    <string name="al_hazard_wind">大风</string>
+    <string name="al_hazard_rain">暴雨</string>
+    <string name="al_hazard_flood">洪水</string>
+    <string name="al_hazard_snow_ice">冰雪</string>
+    <string name="al_hazard_fog">大雾</string>
+    <string name="al_hazard_heat">高温</string>
+    <string name="al_hazard_cold">低温</string>
+    <string name="al_hazard_coastal">沿海</string>
+    <string name="al_hazard_fire">火险</string>
+    <string name="al_hazard_avalanche">雪崩</string>
+    <string name="al_hazard_tornado">龙卷风</string>
+    <string name="al_hazard_hurricane">飓风</string>
+    <string name="al_hazard_dust">沙尘</string>
+    <string name="al_hazard_weather">天气</string>
 </resources>

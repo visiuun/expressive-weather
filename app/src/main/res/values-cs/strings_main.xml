@@ -40,18 +40,6 @@
     <string name="m_hl_visibility">%1$s viditelnost</string>
 
     <!-- ===== Main screen: one-paragraph forecast summary ===== -->
-    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
-    <string name="m_summary_rain_likely">Kolem %1$s pravděpodobně déšť.</string>
-    <string name="m_summary_snow_likely">Kolem %1$s pravděpodobně sníh.</string>
-    <string name="m_summary_thunder_likely">Kolem %1$s pravděpodobně bouřky.</string>
-    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
-    <string name="m_summary_today">Dnes: %1$s, nejvýš %2$s.</string>
-    <!-- %1$s = tomorrow's high temperature -->
-    <string name="m_summary_warmer">Zítra bude tepleji (%1$s).</string>
-    <string name="m_summary_cooler">Zítra bude chladněji (%1$s).</string>
-    <string name="m_summary_similar">Zítra podobné teploty.</string>
-    <!-- %1$s = wind speed with unit -->
-    <string name="m_summary_gusts">Silné nárazy větru až %1$s.</string>
 
     <!-- ===== Main screen: stale data banner and footer ===== -->
     <!-- %1$s = error message (no trailing period), %2$s = time the data was fetched -->

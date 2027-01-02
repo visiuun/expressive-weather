@@ -92,47 +92,13 @@
     <string name="al_checking_weather">날씨 확인 중…</string>
 
     <!-- ============================================================ Official warnings -->
-    <!-- CAP severity labels -->
-    <string name="al_severity_minor">경미</string>
-    <string name="al_severity_moderate">보통</string>
-    <string name="al_severity_severe">심각</string>
-    <string name="al_severity_extreme">극심</string>
-    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
-    <string name="al_level_blue">청색</string>
-    <string name="al_level_yellow">황색</string>
-    <string name="al_level_amber">주황색</string>
-    <string name="al_level_red">적색</string>
-    <!-- Hazard types of an official warning -->
-    <string name="al_hazard_thunderstorm">뇌우</string>
-    <string name="al_hazard_wind">강풍</string>
-    <string name="al_hazard_rain">호우</string>
-    <string name="al_hazard_flood">홍수</string>
-    <string name="al_hazard_snow_ice">눈·결빙</string>
-    <string name="al_hazard_fog">안개</string>
-    <string name="al_hazard_heat">폭염</string>
-    <string name="al_hazard_cold">한파</string>
-    <string name="al_hazard_coastal">해안</string>
-    <string name="al_hazard_fire">화재</string>
-    <string name="al_hazard_avalanche">눈사태</string>
-    <string name="al_hazard_tornado">토네이도</string>
-    <string name="al_hazard_hurricane">허리케인</string>
-    <string name="al_hazard_dust">먼지</string>
-    <string name="al_hazard_weather">기상</string>
 
     <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
     <string name="al_warning_title">%1$s %2$s 경보</string>
     <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
     <string name="al_warning_title_friend">%1$s: %2$s %3$s 경보</string>
-    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
-    <string name="al_warning_from_until">%1$s부터 %2$s까지</string>
-    <string name="al_warning_until">%1$s까지</string>
     <!-- %1$s = issuing weather service -->
     <string name="al_warning_issued_by">발표: %1$s</string>
-    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
-    <string name="al_warning_issued_by_via">발표: %1$s · 출처: %2$s</string>
-    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
-    <string name="al_warning_card_label">%1$s 경보 · %2$s</string>
-    <string name="al_warning_what_to_do">행동 요령</string>
 
     <!-- Test warning notification (sent by "Send a test notification") -->
     <string name="al_test_warning_event">황색 강풍 경보</string>

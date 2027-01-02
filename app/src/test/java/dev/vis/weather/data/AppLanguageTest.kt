@@ -22,7 +22,7 @@ class AppLanguageTest {
 
     @Test fun `lists every translation`() {
         val tags = AppLanguage.all.map { it.toLanguageTag() }
-        assertTrue(tags.toString(), tags.containsAll(listOf("en", "de", "pt-BR", "zh-CN", "ja")))
+        assertTrue(tags.toString(), tags.containsAll(listOf("en", "de", "pt-BR", "zh-CN", "ja", "id")))
         assertEquals(tags.size, tags.toSet().size)
     }
 }

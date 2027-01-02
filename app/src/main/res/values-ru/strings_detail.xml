@@ -89,14 +89,9 @@
     </plurals>
     <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
     <string name="dt_about_metric">Подробнее: %1$s</string>
-    <!-- Chart legend for the second (dashed) line -->
-    <string name="dt_gusts">Порывы</string>
     <!-- Chart legend: actual temperature (vs feels-like) -->
     <string name="dt_actual">Фактическая</string>
 
-    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
-    <string name="dt_wind_from">Направление %1$s · %2$s</string>
-    <string name="dt_wind_gusts_up_to">Порывы до %1$s.</string>
     <string name="dt_wind_compass_note">Стрелка показывает, куда дует ветер. Она следует за компасом телефона, поэтому совпадает с реальными сторонами света.</string>
     <string name="dt_wind_no_compass">На этом устройстве нет компаса, поэтому север вверху.</string>
     <!-- Humidity hero -->

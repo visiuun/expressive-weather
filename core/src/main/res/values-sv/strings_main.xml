@@ -29,4 +29,56 @@
     <string name="m_nowcast_continue">Nederbörden fortsätter i minst 3 timmar</string>
     <string name="m_nowcast_start">Nederbörd väntas från runt %1$s</string>
     <string name="radar_unavailable">Radarn är inte tillgänglig just nu</string>
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">Regn troligt runt %1$s.</string>
+    <string name="m_summary_snow_likely">Snö troligt runt %1$s.</string>
+    <string name="m_summary_thunder_likely">Åska trolig runt %1$s.</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">I dag: %1$s, max %2$s.</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">I morgon blir det varmare (%1$s).</string>
+    <string name="m_summary_cooler">I morgon blir det svalare (%1$s).</string>
+    <string name="m_summary_similar">Liknande temperaturer i morgon.</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">Kraftiga byar upp till %1$s.</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Byar</string>
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">Från %1$s · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Byar upp till %1$s.</string>
+    <string name="s_data_group_model">Prognosmodell</string>
+    <string name="al_warning_until">Till %1$s</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">Från %1$s till %2$s</string>
+    <string name="al_warning_what_to_do">Vad du bör göra</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">Utfärdad av %1$s · via %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s varning · %2$s</string>
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">Lindrig</string>
+    <string name="al_severity_moderate">Måttlig</string>
+    <string name="al_severity_severe">Allvarlig</string>
+    <string name="al_severity_extreme">Extrem</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">Blå</string>
+    <string name="al_level_yellow">Gul</string>
+    <string name="al_level_amber">Orange</string>
+    <string name="al_level_red">Röd</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">Åska</string>
+    <string name="al_hazard_wind">Vind</string>
+    <string name="al_hazard_rain">Regn</string>
+    <string name="al_hazard_flood">Översvämning</string>
+    <string name="al_hazard_snow_ice">Snö &amp; is</string>
+    <string name="al_hazard_fog">Dimma</string>
+    <string name="al_hazard_heat">Värme</string>
+    <string name="al_hazard_cold">Kyla</string>
+    <string name="al_hazard_coastal">Kustväder</string>
+    <string name="al_hazard_fire">Brandrisk</string>
+    <string name="al_hazard_avalanche">Lavin</string>
+    <string name="al_hazard_tornado">Tornado</string>
+    <string name="al_hazard_hurricane">Orkan</string>
+    <string name="al_hazard_dust">Damm</string>
+    <string name="al_hazard_weather">Väder</string>
 </resources>

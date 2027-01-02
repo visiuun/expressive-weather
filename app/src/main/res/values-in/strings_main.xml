@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="m_now">Sekarang</string>
+    <string name="m_sunrise">Matahari terbit</string>
+    <string name="m_sunset">Matahari terbenam</string>
+    <string name="m_back">Kembali</string>
+
+    <string name="m_nav_weather">Cuaca</string>
+    <string name="m_nav_map">Peta</string>
+    <string name="m_nav_alerts">Notifikasi</string>
+    <string name="m_choose_place_first">Pilih tempat terlebih dahulu</string>
+
+    <string name="m_current_location">Lokasi saat ini</string>
+    <string name="m_choose_place">Pilih tempat</string>
+    <string name="m_settings">Setelan</string>
+
+    <string name="m_hero_feels">Terasa %1$s</string>
+    <string name="m_hero_wet_bulb">Bola basah %1$s</string>
+
+    <string name="m_hl_wind">%1$s %2$s</string>
+    <string name="m_hl_humidity">Kelembapan</string>
+    <string name="m_hl_rain_12h">Hujan 12 jam</string>
+    <string name="m_hl_uv">UV %1$s</string>
+    <string name="m_hl_air">Kualitas udara</string>
+    <string name="m_hl_visibility">%1$s jarak pandang</string>
+
+    <string name="m_error_showing_cached">%1$s. Menampilkan data dari %2$s.</string>
+    <string name="m_updated_just_now">Baru saja diperbarui</string>
+    <string name="m_updated_at">Diperbarui %1$s</string>
+    <string name="m_footer_credits">Data cuaca dari Open-Meteo.com (CC BY 4.0) · Kualitas udara: Copernicus CAMS · Tempat © kontributor OpenStreetMap</string>
+    <string name="m_footer_elevation">Ketinggian %1$d m · %2$s</string>
+
+    <string name="m_loading">Mengambil prakiraan…</string>
+    <string name="m_no_data_yet">Belum ada data</string>
+    <string name="m_welcome_title">Halo, cuaca</string>
+    <string name="m_welcome_body">Prakiraan mendetail dari data terbuka. Gunakan lokasi Anda atau cari tempat mana pun di Bumi.</string>
+    <string name="m_use_my_location">Gunakan lokasi saya</string>
+    <string name="m_search_place">Cari tempat</string>
+    <string name="m_permission_title">Akses lokasi</string>
+    <string name="m_permission_body">Izinkan akses lokasi untuk mendapatkan prakiraan di tempat Anda berada. Perkiraan lokasi sudah cukup.</string>
+    <string name="m_allow_location">Izinkan lokasi</string>
+    <string name="m_open_app_settings">Buka setelan aplikasi</string>
+    <string name="m_search_instead">Cari saja</string>
+    <string name="m_error_title">Tidak dapat memuat cuaca</string>
+    <string name="m_try_again">Coba lagi</string>
+    <string name="m_choose_another_place">Pilih tempat lain</string>
+
+    <string name="m_err_no_internet">Tidak ada koneksi internet</string>
+    <string name="m_err_timeout">Layanan cuaca terlalu lama merespons</string>
+    <string name="m_err_generic">Terjadi kesalahan</string>
+    <string name="m_err_location_off">Lokasi nonaktif. Aktifkan atau cari kota.</string>
+    <string name="m_err_location_failed">Tidak dapat menemukan lokasi Anda. Coba lagi atau cari kota.</string>
+    <string name="m_err_permission_denied">Izin lokasi ditolak. Anda tetap bisa mencari kota.</string>
+    <string name="m_search_failed">Pencarian gagal — periksa koneksi Anda</string>
+    <string name="m_secret_theme_unlocked">Tema rahasia terbuka: %1$s</string>
+
+    <string name="m_update_latest">Anda sudah memakai versi terbaru (%1$s)</string>
+    <string name="m_update_available">Versi %1$s tersedia</string>
+    <string name="m_update_check_failed">Tidak dapat memeriksa pembaruan</string>
+    <string name="m_update_allow_install">Izinkan penginstalan aplikasi dari Expressive Weather, lalu ketuk Perbarui lagi</string>
+    <string name="m_update_installing">Menginstal %1$s…</string>
+    <string name="m_update_failed">Pembaruan gagal: %1$s</string>
+    <string name="m_unknown_error">kesalahan tidak dikenal</string>
+
+    <string name="m_next_48_hours">48 jam ke depan</string>
+    <string name="m_hourly_temp">Suhu</string>
+    <string name="m_hourly_rain">Hujan</string>
+    <string name="m_hourly_wind">Angin</string>
+    <string name="m_hourly_uv">UV</string>
+    <plurals name="m_daily_forecast_title">
+        <item quantity="other">Prakiraan %1$d hari</item>
+    </plurals>
+
+    <string name="m_compass_north">U</string>
+    <string name="m_wind_from_gusts">Dari %1$s · embusan %2$s</string>
+    <string name="m_dew_point">Titik embun %1$s</string>
+    <string name="m_uv_today_max">Maks. hari ini %1$d. %2$s</string>
+    <string name="m_feels_actual">Sebenarnya %1$s</string>
+    <string name="m_feels_wind_colder">Angin membuatnya terasa lebih dingin.</string>
+    <string name="m_feels_colder">Terasa lebih dingin dari suhu sebenarnya.</string>
+    <string name="m_feels_humid_warmer">Kelembapan membuatnya terasa lebih panas.</string>
+    <string name="m_feels_warmer">Terasa lebih hangat dari suhu sebenarnya.</string>
+    <string name="m_feels_similar">Mirip dengan suhu sebenarnya.</string>
+    <string name="m_pressure_headache">Risiko sakit kepala bagi orang yang sensitif</string>
+    <string name="m_pressure_last_3h">dalam 3 jam terakhir</string>
+    <string name="m_precip_next_24h">diperkirakan dalam 24 jam ke depan</string>
+    <string name="m_precip_last_24h">%1$s dalam 24 jam terakhir</string>
+    <string name="m_precip_chance_today">Peluang hari ini %1$d%%</string>
+    <string name="m_cloud_clear">Langit cerah</string>
+    <string name="m_cloud_mostly_clear">Umumnya cerah</string>
+    <string name="m_cloud_partly">Cerah berawan</string>
+    <string name="m_cloud_mostly_cloudy">Umumnya berawan</string>
+    <string name="m_cloud_overcast">Mendung</string>
+    <string name="m_tile_today_precip">Hari ini</string>
+    <string name="m_snow_today">Salju %1$s hari ini</string>
+    <string name="m_precip_more_later">%1$s lagi nanti</string>
+    <string name="m_fire_peak_by">%1$s menjelang %2$s</string>
+    <string name="m_fire_scale">Indeks Fosberg, 0–100</string>
+    <string name="m_wet_bulb_temp">Suhu bola basah</string>
+    <string name="m_cooling_peak_around">%1$s sekitar %2$s</string>
+    <string name="m_sea_water">Air %1$s</string>
+    <string name="m_sea_swell">Alun %1$d dtk</string>
+    <string name="m_sea_from">dari %1$s</string>
+    <string name="m_next_24_hours">24 jam ke depan</string>
+    <string name="m_tide_high">Air pasang %1$s</string>
+    <string name="m_tide_low">Air surut %1$s</string>
+    <string name="m_sea_current_caution">Perenang harap waspada: arus kuat</string>
+    <string name="m_daylight">Lama siang</string>
+    <string name="m_sunshine_today">Diperkirakan ada %1$s sinar matahari hari ini.</string>
+    <plurals name="m_daylight_longer">
+        <item quantity="other">Besok %1$d mnt lebih panjang.</item>
+    </plurals>
+    <plurals name="m_daylight_shorter">
+        <item quantity="other">Besok %1$d mnt lebih pendek.</item>
+    </plurals>
+    <string name="m_daylight_same">Lama siang besok kurang lebih sama.</string>
+    <string name="m_moon_illuminated">%1$d%% tersinari</string>
+    <string name="m_moon_full_on">Purnama %1$s</string>
+    <string name="m_moon_new_on">Bulan baru %1$s</string>
+    <string name="m_aqi_us">AQI AS</string>
+    <string name="m_aqi_us_eu">AQI AS · AQI Eropa %1$d (%2$s)</string>
+    <string name="m_pollen_footer">butir/m³ · Khusus Eropa</string>
+</resources>

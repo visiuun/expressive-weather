@@ -92,47 +92,13 @@
     <string name="al_checking_weather">Έλεγχος καιρού…</string>
 
     <!-- ============================================================ Official warnings -->
-    <!-- CAP severity labels -->
-    <string name="al_severity_minor">Ήπια</string>
-    <string name="al_severity_moderate">Μέτρια</string>
-    <string name="al_severity_severe">Σοβαρή</string>
-    <string name="al_severity_extreme">Ακραία</string>
-    <!-- Warning colour levels (Yellow / Amber / Red warning). Feminine, to agree with "προειδοποίηση". -->
-    <string name="al_level_blue">Μπλε</string>
-    <string name="al_level_yellow">Κίτρινη</string>
-    <string name="al_level_amber">Πορτοκαλί</string>
-    <string name="al_level_red">Κόκκινη</string>
-    <!-- Hazard types of an official warning -->
-    <string name="al_hazard_thunderstorm">Καταιγίδα</string>
-    <string name="al_hazard_wind">Άνεμος</string>
-    <string name="al_hazard_rain">Βροχή</string>
-    <string name="al_hazard_flood">Πλημμύρα</string>
-    <string name="al_hazard_snow_ice">Χιόνι &amp; πάγος</string>
-    <string name="al_hazard_fog">Ομίχλη</string>
-    <string name="al_hazard_heat">Καύσωνας</string>
-    <string name="al_hazard_cold">Ψύχος</string>
-    <string name="al_hazard_coastal">Παράκτια φαινόμενα</string>
-    <string name="al_hazard_fire">Πυρκαγιά</string>
-    <string name="al_hazard_avalanche">Χιονοστιβάδα</string>
-    <string name="al_hazard_tornado">Ανεμοστρόβιλος</string>
-    <string name="al_hazard_hurricane">Τυφώνας</string>
-    <string name="al_hazard_dust">Σκόνη</string>
-    <string name="al_hazard_weather">Καιρός</string>
 
     <!-- Warning notification title. %1$s = colour level (e.g. "Yellow"), %2$s = hazard in lower case (e.g. "wind") -->
     <string name="al_warning_title">%1$s προειδοποίηση: %2$s</string>
     <!-- Friend's warning notification title. %1$s = friend's name, %2$s = colour level (lower case), %3$s = hazard (lower case) -->
     <string name="al_warning_title_friend">%1$s: %2$s προειδοποίηση · %3$s</string>
-    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
-    <string name="al_warning_from_until">Από %1$s έως %2$s</string>
-    <string name="al_warning_until">Έως %1$s</string>
     <!-- %1$s = issuing weather service -->
     <string name="al_warning_issued_by">Έκδοση: %1$s</string>
-    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
-    <string name="al_warning_issued_by_via">Έκδοση: %1$s · μέσω %2$s</string>
-    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
-    <string name="al_warning_card_label">%1$s προειδοποίηση · %2$s</string>
-    <string name="al_warning_what_to_do">Τι να κάνετε</string>
 
     <!-- Test warning notification (sent by "Send a test notification") -->
     <string name="al_test_warning_event">Κίτρινη προειδοποίηση για άνεμο</string>

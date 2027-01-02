@@ -289,7 +289,6 @@
     <string name="s_data_title">Données</string>
     <string name="s_data_intro">D\'où viennent vos prévisions</string>
     <string name="s_data_intro_body">Expressive Weather utilise des données ouvertes et gratuites provenant des services météo nationaux. Pas de compte, pas de clé API, aucun suivi : seul le lieu que vous consultez est envoyé aux services ci-dessous.</string>
-    <string name="s_data_group_model">Modèle de prévision</string>
     <string name="s_data_about_models">À propos des modèles</string>
     <string name="s_data_about_models_body">Auto choisit le modèle le plus précis pour votre région — par exemple ICON-D2 en Allemagne, AROME en France, HRRR aux États-Unis ou Harmonie aux Pays-Bas — et le combine avec ECMWF et GFS pour les jours suivants. Choisir vous-même un modèle est idéal pour comparer ; quand il manque une donnée (UV, visibilité, probabilité de pluie ou jours suivants), les prévisions Auto comblent le manque.</string>
     <string name="s_data_group_accuracy">Précision</string>

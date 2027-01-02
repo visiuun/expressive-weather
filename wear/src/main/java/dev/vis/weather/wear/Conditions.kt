@@ -23,6 +23,8 @@ data class Conditions(
     val humidity: Double,
     val precipChance: Double,
     val uv: Double,
+    val windGust: Double,
+    val pressure: Double,
 ) {
     val sky: Sky get() = WeatherInfo.sky(code)
 
@@ -36,10 +38,10 @@ data class Conditions(
             val chance = f.upcoming.take(12).maxOfOrNull { it.precipProb } ?: Double.NaN
             return if (stale && hour != null) Conditions(
                 hour.temp, hour.feelsLike, hour.code, hour.isDay, today?.max ?: Double.NaN, today?.min ?: Double.NaN,
-                hour.windSpeed, hour.windDir, hour.humidity, chance, hour.uv,
+                hour.windSpeed, hour.windDir, hour.humidity, chance, hour.uv, hour.windGust, hour.pressure,
             ) else Conditions(
                 c.temp, c.feelsLike, c.code, c.isDay, today?.max ?: Double.NaN, today?.min ?: Double.NaN,
-                c.windSpeed, c.windDir, c.humidity, chance, c.uv,
+                c.windSpeed, c.windDir, c.humidity, chance, c.uv, c.windGust, c.pressure,
             )
         }
     }

@@ -288,7 +288,6 @@
     <string name="s_data_title">Veri</string>
     <string name="s_data_intro">Tahmininiz nereden geliyor</string>
     <string name="s_data_intro_body">Expressive Weather, ulusal meteoroloji servislerinin ücretsiz açık verilerini kullanır. Hesap yok, API anahtarı yok, izleme yok: aşağıdaki hizmetlere yalnızca görüntülediğiniz konum gönderilir.</string>
-    <string name="s_data_group_model">Tahmin modeli</string>
     <string name="s_data_about_models">Modeller hakkında</string>
     <string name="s_data_about_models_body">Otomatik, bölgeniz için en ayrıntılı modeli seçer (örneğin Almanya\'da ICON-D2, Fransa\'da AROME, ABD\'de HRRR veya Hollanda\'da Harmonie) ve sonraki günler için ECMWF ile GFS\'yi harmanlar. Kendiniz bir model seçmek karşılaştırma için idealdir; modelde bir veri yoksa (UV, görüş mesafesi, yağmur olasılığı veya sonraki günler) boşluğu Otomatik tahmin doldurur.</string>
     <string name="s_data_group_accuracy">Doğruluk</string>

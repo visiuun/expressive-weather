@@ -290,7 +290,6 @@
     <string name="s_data_title">Дані</string>
     <string name="s_data_intro">Звідки береться ваш прогноз</string>
     <string name="s_data_intro_body">Expressive Weather використовує безплатні відкриті дані національних метеослужб. Без облікового запису, ключа API і стеження: до сервісів нижче надсилається лише місце, яке ви переглядаєте.</string>
-    <string name="s_data_group_model">Модель прогнозу</string>
     <string name="s_data_about_models">Про моделі</string>
     <string name="s_data_about_models_body">Режим «Авто» вибирає найточнішу модель для вашого регіону — наприклад, ICON-D2 у Німеччині, AROME у Франції, HRRR у США чи Harmonie в Нідерландах — і для подальших днів додає ECMWF і GFS. Вибір моделі вручну зручний для порівняння; якщо модель не має якихось даних (УФ, видимість, імовірність дощу чи подальші дні), прогалини заповнює прогноз «Авто».</string>
     <string name="s_data_group_accuracy">Точність</string>

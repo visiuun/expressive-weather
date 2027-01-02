@@ -72,14 +72,9 @@
     </plurals>
     <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
     <string name="dt_about_metric">%1$s 정보</string>
-    <!-- Chart legend for the second (dashed) line -->
-    <string name="dt_gusts">돌풍</string>
     <!-- Chart legend: actual temperature (vs feels-like) -->
     <string name="dt_actual">실제</string>
 
-    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
-    <string name="dt_wind_from">%1$s풍 · %2$s</string>
-    <string name="dt_wind_gusts_up_to">돌풍 최대 %1$s.</string>
     <string name="dt_wind_compass_note">화살표는 바람이 부는 방향을 가리켜요. 휴대전화 나침반을 따라 움직이므로 실제 방향과 일치합니다.</string>
     <string name="dt_wind_no_compass">이 기기에는 나침반이 없어서 위쪽이 북쪽입니다.</string>
     <!-- Humidity hero -->

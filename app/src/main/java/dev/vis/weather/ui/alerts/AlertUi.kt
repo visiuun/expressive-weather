@@ -74,10 +74,10 @@ import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import androidx.graphics.shapes.RoundedPolygon
 import dev.vis.weather.R
+import dev.vis.weather.core.R as CoreR
 import dev.vis.weather.alerts.AlertType
 import dev.vis.weather.alerts.Severity
 import dev.vis.weather.alerts.Warning
-import dev.vis.weather.alerts.dayTime
 import dev.vis.weather.ui.Fmt
 import java.time.LocalTime
 import java.time.format.DateTimeFormatter
@@ -222,7 +222,7 @@ fun WarningCard(w: Warning, fmt: Fmt?, modifier: Modifier = Modifier, expanded: 
                 Spacer(Modifier.width(12.dp))
                 Column(Modifier.weight(1f)) {
                     Text(
-                        stringResource(R.string.al_warning_card_label, w.severity.colorName, w.hazard.label),
+                        stringResource(CoreR.string.al_warning_card_label, w.severity.colorName, w.hazard.label),
                         style = MaterialTheme.typography.labelLarge, color = fg.copy(alpha = 0.85f),
                     )
                     Text(w.title, style = MaterialTheme.typography.titleMediumEmphasized, color = fg, fontWeight = FontWeight.SemiBold)
@@ -230,8 +230,8 @@ fun WarningCard(w: Warning, fmt: Fmt?, modifier: Modifier = Modifier, expanded: 
             }
             val window = when {
                 fmt == null -> ""
-                w.onset > System.currentTimeMillis() / 1000 && w.expires > 0 -> stringResource(R.string.al_warning_from_until, fmt.dayTime(w.onset), fmt.dayTime(w.expires))
-                w.expires > 0 -> stringResource(R.string.al_warning_until, fmt.dayTime(w.expires))
+                w.onset > System.currentTimeMillis() / 1000 && w.expires > 0 -> stringResource(CoreR.string.al_warning_from_until, fmt.dayTime(w.onset), fmt.dayTime(w.expires))
+                w.expires > 0 -> stringResource(CoreR.string.al_warning_until, fmt.dayTime(w.expires))
                 else -> ""
             }
             if (window.isNotBlank()) {
@@ -249,11 +249,11 @@ fun WarningCard(w: Warning, fmt: Fmt?, modifier: Modifier = Modifier, expanded: 
                 }
                 if (w.instruction.isNotBlank()) {
                     Spacer(Modifier.height(10.dp))
-                    Text(stringResource(R.string.al_warning_what_to_do), style = MaterialTheme.typography.titleSmall, color = fg)
+                    Text(stringResource(CoreR.string.al_warning_what_to_do), style = MaterialTheme.typography.titleSmall, color = fg)
                     Text(w.instruction, style = MaterialTheme.typography.bodyMedium, color = fg)
                 }
                 Spacer(Modifier.height(10.dp))
-                Text(stringResource(R.string.al_warning_issued_by_via, w.sender, w.source), style = MaterialTheme.typography.labelMedium, color = fg.copy(alpha = 0.8f))
+                Text(stringResource(CoreR.string.al_warning_issued_by_via, w.sender, w.source), style = MaterialTheme.typography.labelMedium, color = fg.copy(alpha = 0.8f))
             }
         }
     }

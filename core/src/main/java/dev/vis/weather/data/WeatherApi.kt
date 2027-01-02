@@ -105,7 +105,7 @@ object WeatherApi {
 
     suspend fun search(query: String): List<Place> = withContext(Dispatchers.IO) {
         val q = URLEncoder.encode(query.trim(), "UTF-8")
-        val lang = Locale.getDefault().language.ifBlank { "en" }
+        val lang = Locale.getDefault().toLanguageTag().substringBefore('-')
         val json = JSONObject(
             get("https://geocoding-api.open-meteo.com/v1/search?name=$q&count=12&language=$lang&format=json")
         )

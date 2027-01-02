@@ -29,4 +29,56 @@
     <string name="m_nowcast_continue">Yağış en az 3 saat daha sürecek</string>
     <string name="m_nowcast_start">%1$s civarından itibaren yağış bekleniyor</string>
     <string name="radar_unavailable">Radar şu anda kullanılamıyor</string>
+    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
+    <string name="m_summary_rain_likely">%1$s civarında yağmur bekleniyor.</string>
+    <string name="m_summary_snow_likely">%1$s civarında kar bekleniyor.</string>
+    <string name="m_summary_thunder_likely">%1$s civarında gök gürültülü sağanak bekleniyor.</string>
+    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
+    <string name="m_summary_today">Bugün: %1$s, en yüksek %2$s.</string>
+    <!-- %1$s = tomorrow's high temperature -->
+    <string name="m_summary_warmer">Yarın daha sıcak olacak (%1$s).</string>
+    <string name="m_summary_cooler">Yarın daha serin olacak (%1$s).</string>
+    <string name="m_summary_similar">Yarın sıcaklıklar benzer.</string>
+    <!-- %1$s = wind speed with unit -->
+    <string name="m_summary_gusts">%1$s hıza varan kuvvetli hamleler.</string>
+    <!-- Chart legend for the second (dashed) line -->
+    <string name="dt_gusts">Hamleler</string>
+    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
+    <string name="dt_wind_from">%1$s yönünden · %2$s</string>
+    <string name="dt_wind_gusts_up_to">Hamleler %1$s değerine kadar.</string>
+    <string name="s_data_group_model">Tahmin modeli</string>
+    <string name="al_warning_until">Bitiş: %1$s</string>
+    <!-- Time window of a warning. %1$s / %2$s = day and time, e.g. "Tue 14:00" -->
+    <string name="al_warning_from_until">%1$s – %2$s</string>
+    <string name="al_warning_what_to_do">Ne yapmalı</string>
+    <!-- %1$s = issuing weather service, %2$s = data source (e.g. "MeteoAlarm") -->
+    <string name="al_warning_issued_by_via">Yayımlayan: %1$s · Kaynak: %2$s</string>
+    <!-- Label on a warning card. %1$s = colour level ("Yellow"), %2$s = hazard ("Wind") -->
+    <string name="al_warning_card_label">%1$s uyarı · %2$s</string>
+    <!-- CAP severity labels -->
+    <string name="al_severity_minor">Hafif</string>
+    <string name="al_severity_moderate">Orta</string>
+    <string name="al_severity_severe">Şiddetli</string>
+    <string name="al_severity_extreme">Aşırı</string>
+    <!-- Warning colour levels (Yellow / Amber / Red warning) -->
+    <string name="al_level_blue">Mavi</string>
+    <string name="al_level_yellow">Sarı</string>
+    <string name="al_level_amber">Turuncu</string>
+    <string name="al_level_red">Kırmızı</string>
+    <!-- Hazard types of an official warning -->
+    <string name="al_hazard_thunderstorm">Gök gürültülü fırtına</string>
+    <string name="al_hazard_wind">Rüzgar</string>
+    <string name="al_hazard_rain">Yağmur</string>
+    <string name="al_hazard_flood">Sel</string>
+    <string name="al_hazard_snow_ice">Kar ve buzlanma</string>
+    <string name="al_hazard_fog">Sis</string>
+    <string name="al_hazard_heat">Sıcak hava</string>
+    <string name="al_hazard_cold">Soğuk hava</string>
+    <string name="al_hazard_coastal">Kıyı</string>
+    <string name="al_hazard_fire">Yangın</string>
+    <string name="al_hazard_avalanche">Çığ</string>
+    <string name="al_hazard_tornado">Hortum</string>
+    <string name="al_hazard_hurricane">Kasırga</string>
+    <string name="al_hazard_dust">Toz</string>
+    <string name="al_hazard_weather">Hava durumu</string>
 </resources>

@@ -4,15 +4,17 @@ import android.content.Context
 import android.util.Xml
 import androidx.annotation.StringRes
 import androidx.core.content.edit
-import dev.vis.weather.BuildConfig
 import dev.vis.weather.L
-import dev.vis.weather.R
+import dev.vis.weather.core.R
 import dev.vis.weather.data.Place
-import dev.vis.weather.data.Updater
+import dev.vis.weather.data.UserAgent
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.sync.Semaphore
 import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
@@ -112,8 +114,6 @@ data class Warning(
  *  - 36 more European countries: MeteoAlarm / EUMETNET (feeds.meteoalarm.org), matched by polygon or region name
  */
 object WarningsApi {
-    private val USER_AGENT = "ExpressiveWeather/${BuildConfig.VERSION_NAME} (+${Updater.REPO_URL})"
-
     /** The answer is bigger than the app is willing to load. */
     private class TooLarge(url: String) : IOException("Too large: $url")
 
@@ -123,7 +123,7 @@ object WarningsApi {
         try {
             conn.connectTimeout = 15_000
             conn.readTimeout = 25_000
-            conn.setRequestProperty("User-Agent", USER_AGENT)
+            conn.setRequestProperty("User-Agent", UserAgent.value)
             conn.setRequestProperty("Accept", accept)
             val code = conn.responseCode
             if (code !in 200..299) throw IOException("HTTP $code for $url")
@@ -502,6 +502,45 @@ object WarningsApi {
     }
 }
 
+/** Last known warnings per place, shared by the app (banners) and the background job (notifications). */
+object WarningStore {
+    data class Entry(val time: Long, val warnings: List<Warning>)
+
+    private val _byPlace = MutableStateFlow<Map<String, Entry>>(emptyMap())
+    val byPlace: StateFlow<Map<String, Entry>> = _byPlace.asStateFlow()
+
+    private fun sp(c: Context) = c.getSharedPreferences("warnings", Context.MODE_PRIVATE)
+
+    fun get(context: Context, key: String): Entry? {
+        _byPlace.value[key]?.let { return it }
+        val s = sp(context).getString(key, null) ?: return null
+        return runCatching {
+            val o = JSONObject(s)
+            val a = o.getJSONArray("w")
+            Entry(o.getLong("t"), (0 until a.length()).map { Warning.fromJson(a.getJSONObject(it)) })
+        }.getOrNull()?.also { _byPlace.value = _byPlace.value + (key to it) }
+    }
+
+    fun put(context: Context, key: String, list: List<Warning>) {
+        val e = Entry(System.currentTimeMillis(), list)
+        _byPlace.value = _byPlace.value + (key to e)
+        sp(context).edit { putString(key, JSONObject().put("t", e.time).put("w", JSONArray(list.map { it.toJson() })).toString()) }
+    }
+
+    /** Fetch if older than [maxAgeMs]; returns the cached list on failure. */
+    suspend fun refresh(context: Context, place: Place, maxAgeMs: Long = 25 * 60_000L): List<Warning> {
+        val cached = get(context, place.key)
+        if (cached != null && System.currentTimeMillis() - cached.time < maxAgeMs) return active(cached.warnings)
+        return runCatching { WarningsApi.fetch(context, place).also { put(context, place.key, it) } }
+            .getOrElse { cached?.warnings?.let(::active) ?: emptyList() }
+    }
+
+    fun active(list: List<Warning>): List<Warning> {
+        val now = System.currentTimeMillis() / 1000
+        return list.filter { it.expires == 0L || it.expires > now }
+    }
+}
+
 /**
  * Country code + local administrative names for a place, from OSM Nominatim (in the local language,
  * which is what national warning feeds use). Cached forever per place, so it costs one request per place.
@@ -526,14 +565,13 @@ object PlaceRegions {
         cached(context, place)?.let { return it }
         val r = withContext(Dispatchers.IO) {
             runCatching {
-                val ua = "ExpressiveWeather/${BuildConfig.VERSION_NAME} (+${Updater.REPO_URL})"
                 val conn = URL(
                     "https://nominatim.openstreetmap.org/reverse?lat=${String.format(Locale.US, "%.4f", place.lat)}" +
                         "&lon=${String.format(Locale.US, "%.4f", place.lon)}&format=jsonv2&zoom=12&addressdetails=1"
                 ).openConnection() as HttpURLConnection
                 conn.connectTimeout = 15_000
                 conn.readTimeout = 20_000
-                conn.setRequestProperty("User-Agent", ua)
+                conn.setRequestProperty("User-Agent", UserAgent.value)
                 val body = conn.inputStream.bufferedReader().use { it.readText() }
                 conn.disconnect()
                 val a = JSONObject(body).getJSONObject("address")

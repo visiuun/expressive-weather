@@ -85,6 +85,7 @@ import androidx.compose.ui.unit.sp
 import androidx.graphics.shapes.RoundedPolygon
 import dev.vis.weather.L
 import dev.vis.weather.R
+import dev.vis.weather.core.R as CoreR
 import dev.vis.weather.data.Astro
 import dev.vis.weather.data.Day
 import dev.vis.weather.data.Indices
@@ -278,7 +279,7 @@ private fun DayChart(hours: List<Hour>, fmt: Fmt, metric: DayMetric, now: Long, 
     val rain = fmt.s.precipUnit == PrecipUnit.IN
     fun num(v: Double) = if (v.isNaN()) "–" else v.roundToInt().toString()
     val feels = stringResource(R.string.dt_feels_like)
-    val gusts = stringResource(R.string.dt_gusts)
+    val gusts = stringResource(CoreR.string.dt_gusts)
     val soft = cs.onSurfaceVariant
     val main = remember(hours, fmt, metric, cs) {
         when (metric) {

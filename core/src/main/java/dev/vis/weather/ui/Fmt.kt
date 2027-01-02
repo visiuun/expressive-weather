@@ -96,6 +96,13 @@ class Fmt(val s: Settings, val zone: ZoneId) {
     fun time(epoch: Long): String = if (epoch == 0L) "–" else timeFmt.format(Instant.ofEpochSecond(epoch).atZone(zone))
     fun hour(epoch: Long): String = hourFmt.format(Instant.ofEpochSecond(epoch).atZone(zone))
 
+    /** "14:00", or "Tue 14:00" on another day. */
+    fun dayTime(epoch: Long): String {
+        val d = localDate(epoch)
+        val today = LocalDate.now(zone)
+        return if (d == today) time(epoch) else "${dayName(d, today)} ${time(epoch)}"
+    }
+
     fun dayName(date: LocalDate, today: LocalDate): String = when (date) {
         today -> L.s(R.string.m_today)
         today.plusDays(1) -> L.s(R.string.m_tomorrow)

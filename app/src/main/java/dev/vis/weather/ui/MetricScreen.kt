@@ -77,6 +77,7 @@ import androidx.compose.ui.unit.sp
 import androidx.graphics.shapes.RoundedPolygon
 import dev.vis.weather.L
 import dev.vis.weather.R
+import dev.vis.weather.core.R as CoreR
 import dev.vis.weather.data.Forecast
 import dev.vis.weather.data.Indices
 import dev.vis.weather.ui.detail.AirSections
@@ -348,8 +349,8 @@ private fun Hero(f: Forecast, fmt: Fmt, metric: Metric) {
                 Spacer(Modifier.height(18.dp))
                 BigNumber(
                     fmt.windNum(c.windSpeed), fmt.windUnit,
-                    stringResource(R.string.dt_wind_from, WeatherInfo.compass(c.windDir), WeatherInfo.beaufort(c.windSpeed)),
-                    stringResource(R.string.dt_wind_gusts_up_to, fmt.wind(c.windGust)) + " " +
+                    stringResource(CoreR.string.dt_wind_from, WeatherInfo.compass(c.windDir), WeatherInfo.beaufort(c.windSpeed)),
+                    stringResource(CoreR.string.dt_wind_gusts_up_to, fmt.wind(c.windGust)) + " " +
                         stringResource(if (heading != null) R.string.dt_wind_compass_note else R.string.dt_wind_no_compass),
                 )
             }
@@ -573,7 +574,7 @@ private fun seriesFor(f: Forecast, fmt: Fmt, m: Metric): Series? {
     return when (m) {
         Metric.WIND -> Series(
             times, icons, hrs.map { fmt.windValue(it.windSpeed) }, { dash(it) }, false, Teal,
-            lo = 0.0, second = hrs.map { fmt.windValue(it.windGust) }, secondName = L.s(R.string.dt_gusts),
+            lo = 0.0, second = hrs.map { fmt.windValue(it.windGust) }, secondName = L.s(CoreR.string.dt_gusts),
             bottom = { WeatherInfo.compass(hrs[it].windDir) }, unit = " ${fmt.windUnit}",
         )
         Metric.HUMIDITY -> Series(

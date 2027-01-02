@@ -40,18 +40,6 @@
     <string name="m_hl_visibility">視程 %1$s</string>
 
     <!-- ===== Main screen: one-paragraph forecast summary ===== -->
-    <!-- %1$s = time, e.g. "Rain likely around 3 PM." -->
-    <string name="m_summary_rain_likely">%1$s頃に雨の見込みです。</string>
-    <string name="m_summary_snow_likely">%1$s頃に雪の見込みです。</string>
-    <string name="m_summary_thunder_likely">%1$s頃に雷雨の見込みです。</string>
-    <!-- %1$s = today's weather in lower case (e.g. "partly cloudy"), %2$s = high temperature -->
-    <string name="m_summary_today">今日は%1$s、最高気温 %2$s。</string>
-    <!-- %1$s = tomorrow's high temperature -->
-    <string name="m_summary_warmer">明日は今日より暖かくなります（%1$s）。</string>
-    <string name="m_summary_cooler">明日は今日より涼しくなります（%1$s）。</string>
-    <string name="m_summary_similar">明日も同じくらいの気温です。</string>
-    <!-- %1$s = wind speed with unit -->
-    <string name="m_summary_gusts">最大 %1$s の強い突風が吹くでしょう。</string>
 
     <!-- ===== Main screen: stale data banner and footer ===== -->
     <!-- %1$s = error message (no trailing period), %2$s = time the data was fetched -->

@@ -72,14 +72,9 @@
     </plurals>
     <!-- Section title, %1$s = metric name in lower case, e.g. "About humidity" -->
     <string name="dt_about_metric">关于%1$s</string>
-    <!-- Chart legend for the second (dashed) line -->
-    <string name="dt_gusts">阵风</string>
     <!-- Chart legend: actual temperature (vs feels-like) -->
     <string name="dt_actual">实际</string>
 
-    <!-- Wind hero. %1$s = compass direction, %2$s = Beaufort description -->
-    <string name="dt_wind_from">风向%1$s · %2$s</string>
-    <string name="dt_wind_gusts_up_to">阵风最高 %1$s。</string>
     <string name="dt_wind_compass_note">箭头指向风吹去的方向。它跟随手机指南针转动，与现实方向一致。</string>
     <string name="dt_wind_no_compass">此设备没有指南针，因此上方为北。</string>
     <!-- Humidity hero -->

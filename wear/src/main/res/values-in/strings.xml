@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wr_location_needed">Izinkan lokasi untuk melihat cuaca di tempat Anda.</string>
+    <string name="wr_allow">Izinkan</string>
+    <string name="wr_no_location">Lokasi tidak ditemukan. Pastikan lokasi aktif.</string>
+    <string name="wr_retry">Coba lagi</string>
+    <string name="wr_refresh">Muat ulang</string>
+    <string name="wr_updated">Diperbarui %1$s</string>
+    <string name="wr_offline">Gagal memperbarui</string>
+    <string name="wr_imperial">Satuan imperial</string>
+    <string name="wr_rain_chance">Peluang hujan</string>
+    <string name="wr_tile_label">Cuaca</string>
+    <string name="wr_tile_description">Cuaca saat ini di tempat Anda.</string>
+    <string name="wr_tile_setup">Buka aplikasi untuk melihat cuaca.</string>
+    <string name="wr_open">Buka</string>
+    <string name="wr_now">Saat ini</string>
+    <string name="wr_tile_hourly_label">Jam berikutnya</string>
+    <string name="wr_tile_hourly_description">Suhu dan peluang hujan untuk beberapa jam ke depan.</string>
+    <string name="wr_tile_daily_label">Hari berikutnya</string>
+    <string name="wr_tile_daily_description">Cuaca dan suhu untuk beberapa hari ke depan.</string>
+    <string name="wr_tile_now_hours_label">Kini dan jam berikutnya</string>
+    <string name="wr_tile_now_hours_description">Cuaca saat ini, dengan beberapa jam ke depan di bawahnya.</string>
+</resources>
